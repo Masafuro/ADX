@@ -10,6 +10,7 @@ $mcpProc    = $null
 $MCP_PORT   = 3030
 $stdoutLog  = $null
 $stderrLog  = $null
+$pidFile    = $null
 
 function Write-Step {
     param([string]$Step, [string]$Message)
@@ -64,6 +65,87 @@ function Stop-ProcessTree {
             Stop-Process -Id $RootPid -Force -ErrorAction SilentlyContinue
         }
     } catch {}
+}
+
+function Get-ListeningPidsForPort {
+    param([int]$Port)
+    $pids = @()
+    try {
+        $conns = Get-NetTCPConnection -LocalAddress "127.0.0.1" -LocalPort $Port -State Listen -ErrorAction Stop
+        $pids = @($conns | Select-Object -ExpandProperty OwningProcess -Unique | Where-Object { $_ -gt 0 })
+    } catch {
+        try {
+            $lines = netstat -ano -p tcp 2>$null
+            foreach ($line in $lines) {
+                if ($line -match "^\s*TCP\s+127\.0\.0\.1:${Port}\s+\S+\s+LISTENING\s+(\d+)\s*$") {
+                    $pids += [int]$Matches[1]
+                }
+            }
+            $pids = @($pids | Select-Object -Unique)
+        } catch {}
+    }
+    return $pids
+}
+
+function Stop-StaleEasyEdaMcpProcess {
+    param([int]$Port, [string]$PidFilePath)
+
+    $savedPid = $null
+    if ($PidFilePath -and (Test-Path $PidFilePath)) {
+        try {
+            $rawPid = (Get-Content -Path $PidFilePath -Raw -ErrorAction SilentlyContinue).Trim()
+            if ($rawPid -match '^\d+$') { $savedPid = [int]$rawPid }
+        } catch {}
+    }
+
+    $listenerPids = @(Get-ListeningPidsForPort -Port $Port)
+    if ($listenerPids.Count -eq 0) {
+        return $false
+    }
+
+    $cleanedAny = $false
+    foreach ($lpid in $listenerPids) {
+        $procInfo = Get-CimInstance Win32_Process -Filter "ProcessId = $lpid" -ErrorAction SilentlyContinue
+        if (-not $procInfo) { continue }
+
+        $rootToKill = $null
+        $cur = $procInfo
+        for ($depth = 0; $depth -lt 4 -and $cur; $depth++) {
+            $curCmd = if ($cur.CommandLine) { $cur.CommandLine } else { "" }
+            if ($curCmd -match '--mcp' -and $curCmd -match "--port[=\s]+${Port}\b") {
+                $rootToKill = [int]$cur.ProcessId
+                break
+            }
+            if ($savedPid -and [int]$cur.ProcessId -eq $savedPid -and ($procInfo.Name -match 'easyeda|node')) {
+                $rootToKill = $savedPid
+                break
+            }
+            if ($cur.ParentProcessId -gt 0) {
+                $cur = Get-CimInstance Win32_Process -Filter "ProcessId = $($cur.ParentProcessId)" -ErrorAction SilentlyContinue
+            } else {
+                $cur = $null
+            }
+        }
+
+        if ($rootToKill) {
+            Write-WarnLine "Found leftover EasyEDA MCP process on port $Port (PID=$rootToKill, Name=$($procInfo.Name)). Cleaning up..."
+            Stop-ProcessTree -RootPid $rootToKill
+            $cleanedAny = $true
+        } else {
+            Write-ErrLine "Port 127.0.0.1:$Port is held by an unrelated process: PID=$lpid, Name=$($procInfo.Name)."
+        }
+    }
+
+    if ($cleanedAny) {
+        for ($i = 0; $i -lt 15; $i++) {
+            if (-not (Test-LocalTcpPort -Port $Port)) {
+                Write-Ok "Leftover EasyEDA MCP process stopped; port 127.0.0.1:$Port is now free."
+                return $true
+            }
+            Start-Sleep -Milliseconds 200
+        }
+    }
+    return (-not (Test-LocalTcpPort -Port $Port))
 }
 
 function Show-LogIfAny {
@@ -175,14 +257,19 @@ try {
     # [3/5] Start EasyEDA Pro HTTP MCP server on 127.0.0.1
     # ------------------------------------------------------------------
     Write-Step "[3/5]" "Starting EasyEDA Pro HTTP MCP on 127.0.0.1:$MCP_PORT ..."
+    $pidFile = Join-Path $env:TEMP "easyeda_mcp_$MCP_PORT.pid"
     if (Test-LocalTcpPort -Port $MCP_PORT) {
-        Write-ErrLine "Port 127.0.0.1:$MCP_PORT is already in use. Stop the existing process or change MCP_PORT."
-        exit 1
+        Write-WarnLine "Port 127.0.0.1:$MCP_PORT is already in use. Checking for leftover EasyEDA MCP process..."
+        $freed = Stop-StaleEasyEdaMcpProcess -Port $MCP_PORT -PidFilePath $pidFile
+        if (-not $freed) {
+            Write-ErrLine "Port 127.0.0.1:$MCP_PORT is still in use. Stop the existing process or change MCP_PORT."
+            exit 1
+        }
     }
 
     $stdoutLog = Join-Path $env:TEMP "easyeda_mcp_$MCP_PORT.stdout.log"
     $stderrLog = Join-Path $env:TEMP "easyeda_mcp_$MCP_PORT.stderr.log"
-    Remove-Item $stdoutLog, $stderrLog -Force -ErrorAction SilentlyContinue
+    Remove-Item $stdoutLog, $stderrLog, $pidFile -Force -ErrorAction SilentlyContinue
 
     $mcpArgs = @("--mcp", "http", "--host", "127.0.0.1", "--port", "$MCP_PORT", "--token", "$MCP_TOKEN")
     Write-Host "           cmd: $($easyedaCmd.Source) --mcp http --host 127.0.0.1 --port $MCP_PORT --token <hidden>" -ForegroundColor Gray
@@ -191,6 +278,7 @@ try {
         -PassThru -WindowStyle Hidden `
         -RedirectStandardOutput $stdoutLog `
         -RedirectStandardError  $stderrLog
+    try { Set-Content -Path $pidFile -Value "$($mcpProc.Id)" -Encoding ASCII -NoNewline } catch {}
 
     $ready = $false
     for ($i = 0; $i -lt 40; $i++) {
@@ -278,6 +366,9 @@ try {
     if ($mcpProc) {
         Write-Host "           Stopping PID tree rooted at PID=$($mcpProc.Id)..." -ForegroundColor Gray
         Stop-ProcessTree -RootPid $mcpProc.Id
+    }
+    if ($pidFile -and (Test-Path $pidFile)) {
+        Remove-Item $pidFile -Force -ErrorAction SilentlyContinue
     }
     Start-Sleep -Milliseconds 300
     if (Test-LocalTcpPort -Port $MCP_PORT) {
