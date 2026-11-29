@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U (rev6) SANDBOX",
+  "page": {
+    "index": 5,
+    "name": "P5_LED_UI",
+    "title": "PAGE 5: AUTOMOTIVE 110C STATUS LEDS (500-SERIES)",
+    "subtitle": "LED_SYS (HVRTB-3433EPX #1: Green+JP_PWR_LED / Cyan Debug / Red Upstream Fault+10k Shunt) | LED_MCU (HVRTB-3433EPX #2: Amber R+G Hard PWM via PB4)"
+  },
+  "components": [
+    {
+      "ref": "R501",
+      "lcsc_id": "C17477",
+      "value": "0R 0805 (JP_PWR_LED)",
+      "role": "Removable 0805 0Ohm power-save jumper for LED_SYS Green (DNP for ~180uA deep sleep)",
+      "x": 220,
+      "y": 650,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R502",
+      "lcsc_id": "C4190",
+      "value": "2.2k",
+      "role": "LED_SYS Green current limit (~0.7mA @4.5V, ~1.2mA @5.5V)",
+      "x": 380,
+      "y": 650,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R503",
+      "lcsc_id": "C21190",
+      "value": "1k",
+      "role": "LED_SYS Blue current limit (~1.5mA @4.5V, ~2.5mA @5.5V -> Cyan with Green)",
+      "x": 380,
+      "y": 590,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R504",
+      "lcsc_id": "C4190",
+      "value": "2.2k",
+      "role": "LED_SYS Red current limit from upstream USB_VBUS (~1.8mA @5.9V, 4.5mA/45mW @12V)",
+      "x": 380,
+      "y": 530,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "LED501",
+      "lcsc_id": "C5246356",
+      "value": "LED_SYS (HVRTB-3433EPX)",
+      "role": "System hardware status RGB LED (-40~+110C AEC-Q102: G=PWR, G+B=DEBUG, R=FAULT)",
+      "x": 540,
+      "y": 590,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "1", "b": "6" },
+        { "type": "above", "a": "6", "b": "5" }
+      ]
+    },
+    {
+      "ref": "R507",
+      "lcsc_id": "C25804",
+      "value": "10k",
+      "role": "LED_SYS Red parallel shunt (bypasses up to 140uA Zener/eFuse leakage -> 0 ghost-glow @5.5V/+70C)",
+      "x": 540,
+      "y": 510,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "Q501",
+      "lcsc_id": "C20917",
+      "value": "AO3400A",
+      "role": "LED_SYS Blue low-side N-MOS switch driven by USB_COM_EN (3.3V logic-level, -55~+150C)",
+      "x": 830,
+      "y": 550,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "3", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R506",
+      "lcsc_id": "C4190",
+      "value": "2.2k",
+      "role": "LED_MCU Green leg of Amber (~0.7mA @4.5V, ~1.2mA @5.5V)",
+      "x": 380,
+      "y": 370,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R505",
+      "lcsc_id": "C21190",
+      "value": "1k",
+      "role": "LED_MCU Red leg of Amber (~2.3mA @4.5V, ~3.5mA @5.5V)",
+      "x": 380,
+      "y": 310,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "LED502",
+      "lcsc_id": "C5246356",
+      "value": "LED_MCU (HVRTB-3433EPX)",
+      "role": "User/AI PWM Amber status LED (-40~+110C AEC-Q102: R+G parallel, Blue die NC)",
+      "x": 540,
+      "y": 340,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "1", "b": "6" },
+        { "type": "above", "a": "6", "b": "5" }
+      ]
+    },
+    {
+      "ref": "Q502",
+      "lcsc_id": "C20917",
+      "value": "AO3400A",
+      "role": "LED_MCU Amber low-side N-MOS PWM driver (PB4 TCA0 WO1*, -55~+150C)",
+      "x": 830,
+      "y": 300,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "3", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_USB_VBUS",    "dir": "IN", "net": "USB_VBUS",    "x": 200, "y": 530, "rot": 0 },
+    { "id": "P_EFUSE_FLT_N", "dir": "IN", "net": "EFUSE_FLT_N", "x": 930, "y": 480, "rot": 180 },
+    { "id": "P_USB_COM_EN",  "dir": "IN", "net": "USB_COM_EN",  "x": 750, "y": 550, "rot": 0 },
+    { "id": "P_MCU_LED_PWM", "dir": "IN", "net": "MCU_LED_PWM", "x": 750, "y": 300, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_VBUS_SYS_G",  "type": "Power",  "net": "VBUS_PROT", "x": 170, "y": 680, "rot": 0 },
+    { "id": "F_VBUS_SYS_B",  "type": "Power",  "net": "VBUS_PROT", "x": 320, "y": 620, "rot": 0 },
+    { "id": "F_GND_SYS_G",   "type": "Ground", "net": "GND",       "x": 620, "y": 605, "rot": 0 },
+    { "id": "F_GND_Q501",    "type": "Ground", "net": "GND",       "x": 840, "y": 490, "rot": 0 },
+    { "id": "F_VBUS_MCU",    "type": "Power",  "net": "VBUS_PROT", "x": 300, "y": 400, "rot": 0 },
+    { "id": "F_GND_Q502",    "type": "Ground", "net": "GND",       "x": 840, "y": 240, "rot": 0 }
+  ],
+  "intentional_nc": [
+    { "ref": "LED502", "pin": "2", "reason": "LED_MCU configured as Amber (R+G); Blue anode (B+) intentionally unused" },
+    { "ref": "LED502", "pin": "3", "reason": "LED_MCU configured as Amber (R+G); Blue cathode (B-) intentionally unused" }
+  ],
+  "connections": {
+    "VBUS_PROT": [
+      "FLAG:F_VBUS_SYS_G", "R501.1", "FLAG:F_VBUS_SYS_B", "R503.1",
+      "FLAG:F_VBUS_MCU", "R506.1", "R505.1"
+    ],
+    "LED_SYS_G_JP": [
+      "R501.2", "R502.1"
+    ],
+    "LED_SYS_G_A": [
+      "R502.2", "LED501.6"
+    ],
+    "LED_SYS_B_A": [
+      "R503.2", "LED501.2"
+    ],
+    "LED_SYS_B_K": [
+      "LED501.3", "Q501.3"
+    ],
+    "USB_VBUS": [
+      "PORT:P_USB_VBUS", "R504.1"
+    ],
+    "LED_SYS_R_A": [
+      "R504.2", "LED501.5", "R507.1"
+    ],
+    "EFUSE_FLT_N": [
+      "LED501.4", "R507.2", "PORT:P_EFUSE_FLT_N"
+    ],
+    "USB_COM_EN": [
+      "PORT:P_USB_COM_EN", "Q501.1"
+    ],
+    "LED_MCU_G_A": [
+      "R506.2", "LED502.6"
+    ],
+    "LED_MCU_R_A": [
+      "R505.2", "LED502.5"
+    ],
+    "LED_MCU_K": [
+      "LED502.1", "LED502.4", "Q502.3"
+    ],
+    "MCU_LED_PWM": [
+      "PORT:P_MCU_LED_PWM", "Q502.1"
+    ],
+    "GND": [
+      "LED501.1", "Q501.2", "Q502.2"
+    ]
+  },
+  "wires": [
+    { "net": "VBUS_PROT",    "path": ["FLAG:F_VBUS_SYS_G", [170, 650], "R501.1"] },
+    { "net": "LED_SYS_G_JP", "path": ["R501.2", "R502.1"] },
+    { "net": "LED_SYS_G_A",  "path": ["R502.2", [460, 650]] },
+    { "net": "LED_SYS_G_A",  "path": [[460, 650], [460, 610], "LED501.6"] },
+    { "net": "GND",          "path": ["LED501.1", [620, 610], "FLAG:F_GND_SYS_G"] },
+
+    { "net": "VBUS_PROT",    "path": ["FLAG:F_VBUS_SYS_B", [320, 590], "R503.1"] },
+    { "net": "LED_SYS_B_A",  "path": ["R503.2", "LED501.2"] },
+    { "net": "LED_SYS_B_K",  "path": ["LED501.3", [600, 590], [600, 570], [840, 570], "Q501.3"] },
+    { "net": "USB_COM_EN",   "path": ["PORT:P_USB_COM_EN", "Q501.1"] },
+    { "net": "GND",          "path": ["Q501.2", "FLAG:F_GND_Q501"] },
+
+    { "net": "USB_VBUS",     "path": ["PORT:P_USB_VBUS", "R504.1"] },
+    { "net": "LED_SYS_R_A",  "path": ["R504.2", [470, 530]] },
+    { "net": "LED_SYS_R_A",  "path": [[470, 530], [470, 570], [490, 570]] },
+    { "net": "LED_SYS_R_A",  "path": [[490, 570], "LED501.5"] },
+    { "net": "LED_SYS_R_A",  "path": [[490, 570], [490, 510], "R507.1"] },
+    { "net": "EFUSE_FLT_N",  "path": ["LED501.4", [590, 570], [590, 510]] },
+    { "net": "EFUSE_FLT_N",  "path": ["R507.2", [590, 510]] },
+    { "net": "EFUSE_FLT_N",  "path": [[590, 510], [590, 480], "PORT:P_EFUSE_FLT_N"] },
+
+    { "net": "VBUS_PROT",    "path": ["FLAG:F_VBUS_MCU", [300, 370]] },
+    { "net": "VBUS_PROT",    "path": [[300, 370], "R506.1"] },
+    { "net": "VBUS_PROT",    "path": [[300, 370], [300, 310], "R505.1"] },
+    { "net": "LED_MCU_G_A",  "path": ["R506.2", [460, 370]] },
+    { "net": "LED_MCU_G_A",  "path": [[460, 370], [460, 360], "LED502.6"] },
+    { "net": "LED_MCU_R_A",  "path": ["R505.2", [460, 310]] },
+    { "net": "LED_MCU_R_A",  "path": [[460, 310], [460, 320], "LED502.5"] },
+    { "net": "LED_MCU_K",    "path": ["LED502.1", [620, 360], [620, 320]] },
+    { "net": "LED_MCU_K",    "path": ["LED502.4", [620, 320]] },
+    { "net": "LED_MCU_K",    "path": [[620, 320], "Q502.3"] },
+    { "net": "MCU_LED_PWM",  "path": ["PORT:P_MCU_LED_PWM", "Q502.1"] },
+    { "net": "GND",          "path": ["Q502.2", "FLAG:F_GND_Q502"] }
+  ],
+  "notes": [
+    { "x": 80,  "y": 765, "text": "P5_LED_UI (500-Series) - ADX CORE-U rev6 SANDBOX", "size": 14, "color": "#113388", "bold": true },
+    { "x": 80,  "y": 720, "text": "1. LED_SYS (HARDWARE-ONLY 0-PIN MONITOR): Green=PWR | Cyan(G+B)=Mode3 Debug | Red=eFuse Fault (OVLO/OC/TSD)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 225, "y": 685, "text": "JP_PWR_LED: Remove/DNP 0805 0R for Mode 1 ultra-low-power sleep", "size": 8, "color": "#336633", "bold": false },
+    { "x": 455, "y": 485, "text": "R507 (10k) shunts Zener/eFuse leakage -> 0 ghost-glow @5.5V/+70C", "size": 8, "color": "#993300", "bold": false },
+    { "x": 80,  "y": 430, "text": "2. LED_MCU (MCU HARDWARE PWM STATUS): Amber (R+G parallel) driven by ATtiny1616 PB4 (TCA0 WO1*)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 455, "y": 270, "text": "Blue die (Pins 2/3) intentionally NC | Active-HIGH PWM (100k PD on P3)", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U (rev6) SANDBOX",
+  "page": {
+    "index": 4,
+    "name": "P4_USB_Debug",
+    "title": "PAGE 4: USB-COM, SOFT-START POWER GATE, CH342K & 74HC4066D ISOLATION (400-SERIES)",
+    "subtitle": "USB-COM (16P) -> SMF12A + USBLC6 (Floating Clamp) -> Q402 Soft-Start -> SN74LVC1G17 Sequencer -> CH342K + BAT54WS UPDI -> 74HC4066D"
+  },
+  "components": [
+    {
+      "ref": "J401",
+      "lcsc_id": "C36936538",
+      "value": "USB-COM 16P",
+      "role": "USB-COM 16P Data Type-C (UC09-0B16F00P11, THT 4-leg shell, LCP -40~+85C)",
+      "x": 180,
+      "y": 590,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "B6", "b": "A6" },
+        { "type": "above", "a": "A1", "b": "A12" }
+      ]
+    },
+    {
+      "ref": "R401",
+      "lcsc_id": "C23186",
+      "value": "5.1k",
+      "role": "USB-COM CC1 pulldown (5.1k 1%, independent)",
+      "x": 85,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R402",
+      "lcsc_id": "C23186",
+      "value": "5.1k",
+      "role": "USB-COM CC2 pulldown (5.1k 1%, independent)",
+      "x": 270,
+      "y": 530,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "D401",
+      "lcsc_id": "C178259",
+      "value": "SMF12A",
+      "role": "USB_COM_VBUS 12V-safe TVS protection (Vrwm=12V, -55~+150C, BOM reuse from P1)",
+      "x": 115,
+      "y": 380,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "U401",
+      "lcsc_id": "C2827654",
+      "value": "USBLC6-2SC6",
+      "role": "USB 2.0 D+/D- ESD array (-55~+125C, floating Pin 5 rail clamp -> 12V VBUS safe)",
+      "x": 400,
+      "y": 590,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "6", "b": "1" }
+      ]
+    },
+    {
+      "ref": "C401",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "U401 Pin 5 local ESD clamp reservoir cap (isolated from USB_COM_VBUS)",
+      "x": 475,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R403",
+      "lcsc_id": "C25819",
+      "value": "47k",
+      "role": "USB-COM VBUS detect divider top (~34uA @5V, 8.16V<12V @12V mis-plug)",
+      "x": 180,
+      "y": 395,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R404",
+      "lcsc_id": "C25803",
+      "value": "100k",
+      "role": "USB-COM VBUS detect divider bottom (holds Q401 OFF when unplugged)",
+      "x": 180,
+      "y": 310,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "Q401",
+      "lcsc_id": "C20917",
+      "value": "AO3400A",
+      "role": "USB-COM VBUS detect N-MOS (pulls USB_COM_EN_N LOW on plug-in; 0 backfeed)",
+      "x": 270,
+      "y": 350,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "3", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R405",
+      "lcsc_id": "C25803",
+      "value": "100k",
+      "role": "USB_COM_EN_N pull-up to 3V3 (holds Q402 OFF in Mode 1/2)",
+      "x": 330,
+      "y": 400,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R407",
+      "lcsc_id": "C25819",
+      "value": "47k",
+      "role": "Q402 Miller soft-start gate resistor (limits 3V3_USB ramp to ~0.67ms, droop <5mV)",
+      "x": 395,
+      "y": 370,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "Q402",
+      "lcsc_id": "C15127",
+      "value": "AO3401A",
+      "role": "3V3 -> 3V3_USB soft-start high-side P-MOS (S=3V3, D=3V3_USB, G=Q402_G)",
+      "x": 480,
+      "y": 325,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "3", "b": "2" },
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C405",
+      "lcsc_id": "C57112",
+      "value": "10nF 50V X7R",
+      "role": "Q402 G-D Miller soft-start cap (inrush ~5.4mA -> 0 ATtiny1616 BOD reset)",
+      "x": 525,
+      "y": 370,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R406",
+      "lcsc_id": "C25803",
+      "value": "100k",
+      "role": "3V3_USB bleed resistor to GND (guarantees 0.00V off-state & clean POR)",
+      "x": 570,
+      "y": 275,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R408",
+      "lcsc_id": "C25803",
+      "value": "100k",
+      "role": "Sequencing RC delay resistor (3V3_USB settles ~8-10ms before 74HC4066D closes)",
+      "x": 655,
+      "y": 315,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "D403",
+      "lcsc_id": "C124205",
+      "value": "BAT54WS-7-F",
+      "role": "Fast-discharge Schottky across R408 (K->3V3_USB, A->USB_COM_EN_DLY: instant unplug isolate)",
+      "x": 655,
+      "y": 355,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "C406",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "Sequencing RC delay cap (tau=10ms -> crosses U404 VT+ after 3V3_USB settles)",
+      "x": 715,
+      "y": 275,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "U404",
+      "lcsc_id": "C7394021",
+      "value": "SN74LVC1G17DBVR",
+      "role": "Schmitt buffer (-40~+125C, Ioff, <1uA Mode1, <3ns/V edge & full 3.3V USB_COM_EN)",
+      "x": 825,
+      "y": 305,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "4", "b": "2" },
+        { "type": "above", "a": "2", "b": "3" }
+      ]
+    },
+    {
+      "ref": "C407",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "U404 (SN74LVC1G17DBVR) 3V3 local bypass MLCC",
+      "x": 915,
+      "y": 270,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "U402",
+      "lcsc_id": "C2826608",
+      "value": "CH342K",
+      "role": "Dual USB-UART bridge (3.3V supply: VDD5+V3+VIO=3V3_USB; Mode 1/2 0mW storage -55~+105C)",
+      "x": 635,
+      "y": 590,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "10", "b": "1" },
+        { "type": "above", "a": "1", "b": "5" }
+      ]
+    },
+    {
+      "ref": "C402",
+      "lcsc_id": "C28323",
+      "value": "1uF 50V X7R",
+      "role": "CH342K 3V3_USB local bulk MLCC (0805 50V X7R)",
+      "x": 585,
+      "y": 485,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C403",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "CH342K V3/VDD5/VIO HF decoupling MLCC (0603 50V X7R)",
+      "x": 635,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "D402",
+      "lcsc_id": "C124205",
+      "value": "BAT54WS-7-F",
+      "role": "SerialUPDI Schottky diode (K->TXD0, A->CH342_UPDI: <=0.16mA PA0 sink, CT<=10pF)",
+      "x": 770,
+      "y": 625,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "U403",
+      "lcsc_id": "C5628",
+      "value": "74HC4066D,653",
+      "role": "Quad SPST isolation switch (-40~+125C, IS(OFF)<=1uA; ch1=UPDI, ch2=TX, ch3=RX, ch4=GND)",
+      "x": 930,
+      "y": 590,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "14", "b": "1" },
+        { "type": "above", "a": "1", "b": "7" }
+      ]
+    },
+    {
+      "ref": "C404",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "74HC4066D VCC (3V3) local bypass MLCC",
+      "x": 995,
+      "y": 670,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_USB_COM_EN", "dir": "OUT", "net": "USB_COM_EN", "x": 1015, "y": 365, "rot": 0 },
+    { "id": "P_MCU_UPDI",   "dir": "BI",  "net": "MCU_UPDI",   "x": 1085, "y": 630, "rot": 0 },
+    { "id": "P_MCU_USB_TX", "dir": "IN",  "net": "MCU_USB_TX", "x": 1085, "y": 590, "rot": 180 },
+    { "id": "P_MCU_USB_RX", "dir": "OUT", "net": "MCU_USB_RX", "x": 1085, "y": 540, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_GND_J401_TOP", "type": "Ground", "net": "GND", "x": 280,  "y": 695, "rot": 0 },
+    { "id": "F_GND_J401_BOT", "type": "Ground", "net": "GND", "x": 180,  "y": 485, "rot": 0 },
+    { "id": "F_GND_R401",     "type": "Ground", "net": "GND", "x": 85,   "y": 475, "rot": 0 },
+    { "id": "F_GND_R402",     "type": "Ground", "net": "GND", "x": 270,  "y": 495, "rot": 0 },
+    { "id": "F_GND_D401",     "type": "Ground", "net": "GND", "x": 115,  "y": 325, "rot": 0 },
+    { "id": "F_GND_U401",     "type": "Ground", "net": "GND", "x": 340,  "y": 510, "rot": 0 },
+    { "id": "F_GND_C401",     "type": "Ground", "net": "GND", "x": 475,  "y": 495, "rot": 0 },
+    { "id": "F_GND_R404",     "type": "Ground", "net": "GND", "x": 180,  "y": 245, "rot": 0 },
+    { "id": "F_GND_Q401",     "type": "Ground", "net": "GND", "x": 280,  "y": 245, "rot": 0 },
+    { "id": "F_3V3_R405",     "type": "Power",  "net": "3V3", "x": 330,  "y": 430, "rot": 0 },
+    { "id": "F_3V3_Q402",     "type": "Power",  "net": "3V3", "x": 430,  "y": 340, "rot": 0 },
+    { "id": "F_GND_R406",     "type": "Ground", "net": "GND", "x": 570,  "y": 235, "rot": 0 },
+    { "id": "F_GND_C406",     "type": "Ground", "net": "GND", "x": 715,  "y": 235, "rot": 0 },
+    { "id": "F_GND_U404",     "type": "Ground", "net": "GND", "x": 770,  "y": 235, "rot": 0 },
+    { "id": "F_3V3_U404",     "type": "Power",  "net": "3V3", "x": 945,  "y": 330, "rot": 0 },
+    { "id": "F_GND_C407",     "type": "Ground", "net": "GND", "x": 915,  "y": 235, "rot": 0 },
+    { "id": "F_GND_U402_P3",  "type": "Ground", "net": "GND", "x": 550,  "y": 525, "rot": 0 },
+    { "id": "F_GND_U402_EP",  "type": "Ground", "net": "GND", "x": 670,  "y": 660, "rot": 0 },
+    { "id": "F_GND_C402",     "type": "Ground", "net": "GND", "x": 585,  "y": 440, "rot": 0 },
+    { "id": "F_GND_C403",     "type": "Ground", "net": "GND", "x": 635,  "y": 440, "rot": 0 },
+    { "id": "F_3V3_U403",     "type": "Power",  "net": "3V3", "x": 995,  "y": 710, "rot": 0 },
+    { "id": "F_GND_C404",     "type": "Ground", "net": "GND", "x": 995,  "y": 635, "rot": 0 },
+    { "id": "F_GND_U403_P7",  "type": "Ground", "net": "GND", "x": 860,  "y": 490, "rot": 0 },
+    { "id": "F_GND_U403_CH4", "type": "Ground", "net": "GND", "x": 1020, "y": 490, "rot": 0 }
+  ],
+  "intentional_nc": [
+    { "ref": "J401", "pin": "A8", "reason": "USB-COM SBU1 unused in USB 2.0 mode" },
+    { "ref": "J401", "pin": "B8", "reason": "USB-COM SBU2 unused in USB 2.0 mode" },
+    { "ref": "U404", "pin": "1",  "reason": "SN74LVC1G17DBVR Pin 1 is NC per UMW datasheet Sec 4" }
+  ],
+  "connections": {
+    "USB_COM_CC1": [ "J401.A5", "R401.1" ],
+    "USB_COM_CC2": [ "J401.B5", "R402.1" ],
+    "USB_COM_VBUS": [
+      "J401.A4", "J401.A9", "J401.B4", "J401.B9", "D401.1", "R403.1"
+    ],
+    "U401_VBUS_CLAMP": [
+      "U401.5", "C401.1"
+    ],
+    "USB_COM_DP": [
+      "J401.A6", "J401.B6", "U401.1", "U401.6", "U402.1"
+    ],
+    "USB_COM_DN": [
+      "J401.A7", "J401.B7", "U401.3", "U401.4", "U402.2"
+    ],
+    "USB_COM_DET_G": [
+      "R403.2", "R404.1", "Q401.1"
+    ],
+    "USB_COM_EN_N": [
+      "Q401.3", "R405.2", "R407.1"
+    ],
+    "Q402_G": [
+      "R407.2", "Q402.1", "C405.1"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_R405", "R405.1", "FLAG:F_3V3_Q402", "Q402.2",
+      "FLAG:F_3V3_U404", "C407.1", "U404.5",
+      "FLAG:F_3V3_U403", "C404.1", "U403.14"
+    ],
+    "3V3_USB": [
+      "Q402.3", "C405.2", "R406.1", "R408.1", "D403.1",
+      "C402.1", "C403.1", "U402.4", "U402.7", "U402.10"
+    ],
+    "USB_COM_EN_DLY": [
+      "R408.2", "D403.2", "C406.1", "U404.2"
+    ],
+    "USB_COM_EN": [
+      "U404.4", "PORT:P_USB_COM_EN", "U403.13", "U403.5", "U403.6"
+    ],
+    "CH342_UPDI_TX": [
+      "U402.8", "D402.1"
+    ],
+    "CH342_UPDI": [
+      "D402.2", "U402.9", "U403.2"
+    ],
+    "CH342_RXD1": [
+      "U402.6", "U403.4"
+    ],
+    "CH342_TXD1": [
+      "U402.5", "U403.8"
+    ],
+    "MCU_UPDI": [
+      "U403.1", "PORT:P_MCU_UPDI"
+    ],
+    "MCU_USB_TX": [
+      "U403.3", "PORT:P_MCU_USB_TX"
+    ],
+    "MCU_USB_RX": [
+      "U403.9", "PORT:P_MCU_USB_RX"
+    ],
+    "GND": [
+      "J401.A1", "J401.A12", "J401.B1", "J401.B12",
+      "J401.17", "J401.18", "J401.19", "J401.20",
+      "R401.2", "R402.2", "D401.2", "U401.2", "C401.2",
+      "R404.2", "Q401.2", "R406.2", "C406.2", "U404.3", "C407.2",
+      "U402.3", "U402.11", "C402.2", "C403.2",
+      "C404.2", "U403.7", "U403.10", "U403.11", "U403.12"
+    ]
+  },
+  "wires": [
+    { "net": "GND", "path": ["J401.A1", [105, 650], [105, 700], [160, 700]] },
+    { "net": "GND", "path": ["J401.20", [160, 700]] },
+    { "net": "GND", "path": [[160, 700], [200, 700]] },
+    { "net": "GND", "path": ["J401.19", [200, 700]] },
+    { "net": "GND", "path": [[200, 700], [260, 700]] },
+    { "net": "GND", "path": ["J401.B12", [260, 650], [260, 700]] },
+    { "net": "GND", "path": [[260, 700], [280, 700], "FLAG:F_GND_J401_TOP"] },
+
+    { "net": "GND", "path": ["J401.A12", [105, 540], [105, 490], [160, 490]] },
+    { "net": "GND", "path": ["J401.17", [160, 490]] },
+    { "net": "GND", "path": [[160, 490], [180, 490]] },
+    { "net": "GND", "path": [[180, 490], [200, 490]] },
+    { "net": "GND", "path": ["J401.18", [200, 490]] },
+    { "net": "GND", "path": ["J401.B1", [255, 540], [255, 490], [200, 490]] },
+    { "net": "GND", "path": [[180, 490], "FLAG:F_GND_J401_BOT"] },
+
+    { "net": "USB_COM_CC1", "path": ["J401.A5", [85, 610], "R401.1"] },
+    { "net": "GND",         "path": ["R401.2", "FLAG:F_GND_R401"] },
+    { "net": "USB_COM_CC2", "path": ["J401.B5", [270, 580], "R402.1"] },
+    { "net": "GND",         "path": ["R402.2", "FLAG:F_GND_R402"] },
+
+    { "net": "USB_COM_VBUS", "path": [[180, 455], [290, 455]] },
+    { "net": "USB_COM_VBUS", "path": [[115, 455], [180, 455]] },
+    { "net": "USB_COM_VBUS", "path": ["J401.A4", [65, 620], [65, 570]] },
+    { "net": "USB_COM_VBUS", "path": ["J401.A9", [65, 570]] },
+    { "net": "USB_COM_VBUS", "path": [[65, 570], [65, 455], [115, 455]] },
+    { "net": "USB_COM_VBUS", "path": [[115, 455], "D401.1"] },
+    { "net": "GND",          "path": ["D401.2", "FLAG:F_GND_D401"] },
+    { "net": "USB_COM_VBUS", "path": ["J401.B9", [290, 620], [290, 570]] },
+    { "net": "USB_COM_VBUS", "path": ["J401.B4", [290, 570]] },
+    { "net": "USB_COM_VBUS", "path": [[290, 570], [290, 455]] },
+    { "net": "USB_COM_VBUS", "path": [[180, 455], "R403.1"] },
+
+    { "net": "U401_VBUS_CLAMP", "path": ["U401.5", [475, 590], "C401.1"] },
+    { "net": "GND",             "path": ["C401.2", "FLAG:F_GND_C401"] },
+
+    { "net": "USB_COM_DP", "path": [[320, 660], [510, 660]] },
+    { "net": "USB_COM_DP", "path": ["J401.A6", [55, 600], [55, 660], [320, 660]] },
+    { "net": "USB_COM_DP", "path": ["J401.B6", [320, 590], [320, 600]] },
+    { "net": "USB_COM_DP", "path": [[320, 660], [320, 600]] },
+    { "net": "USB_COM_DP", "path": [[320, 600], "U401.1"] },
+    { "net": "USB_COM_DP", "path": ["U401.6", [510, 600], [510, 610]] },
+    { "net": "USB_COM_DP", "path": [[510, 660], [510, 610]] },
+    { "net": "USB_COM_DP", "path": [[510, 610], "U402.1"] },
+
+    { "net": "USB_COM_DN", "path": [[310, 640], [530, 640]] },
+    { "net": "USB_COM_DN", "path": ["J401.A7", [45, 590], [45, 640], [310, 640]] },
+    { "net": "USB_COM_DN", "path": ["J401.B7", [310, 600], [310, 580]] },
+    { "net": "USB_COM_DN", "path": [[310, 640], [310, 600]] },
+    { "net": "USB_COM_DN", "path": [[310, 580], "U401.3"] },
+    { "net": "USB_COM_DN", "path": ["U401.4", [530, 580], [530, 600]] },
+    { "net": "USB_COM_DN", "path": [[530, 640], [530, 600]] },
+    { "net": "USB_COM_DN", "path": [[530, 600], "U402.2"] },
+
+    { "net": "GND", "path": ["U401.2", [340, 590], "FLAG:F_GND_U401"] },
+
+    { "net": "USB_COM_DET_G", "path": [[180, 350], "Q401.1"] },
+    { "net": "USB_COM_DET_G", "path": ["R403.2", [180, 350]] },
+    { "net": "USB_COM_DET_G", "path": [[180, 350], "R404.1"] },
+    { "net": "GND",           "path": ["R404.2", "FLAG:F_GND_R404"] },
+    { "net": "GND",           "path": ["Q401.2", "FLAG:F_GND_Q401"] },
+
+    { "net": "USB_COM_EN_N", "path": ["Q401.3", [330, 370]] },
+    { "net": "USB_COM_EN_N", "path": [[330, 370], "R407.1"] },
+    { "net": "USB_COM_EN_N", "path": ["R405.2", [330, 370]] },
+    { "net": "3V3",          "path": ["FLAG:F_3V3_R405", "R405.1"] },
+
+    { "net": "Q402_G", "path": ["R407.2", [480, 370]] },
+    { "net": "Q402_G", "path": [[480, 370], "Q402.1"] },
+    { "net": "Q402_G", "path": [[480, 370], "C405.1"] },
+    { "net": "3V3",    "path": ["FLAG:F_3V3_Q402", [430, 315], "Q402.2"] },
+
+    { "net": "3V3_USB", "path": [[570, 520], [585, 520]] },
+    { "net": "3V3_USB", "path": ["Q402.3", [570, 315]] },
+    { "net": "3V3_USB", "path": [[570, 315], "R406.1"] },
+    { "net": "3V3_USB", "path": [[570, 315], [610, 315]] },
+    { "net": "3V3_USB", "path": [[610, 315], "R408.1"] },
+    { "net": "3V3_USB", "path": [[610, 315], [610, 355], "D403.1"] },
+    { "net": "3V3_USB", "path": ["C405.2", [570, 370]] },
+    { "net": "3V3_USB", "path": [[570, 315], [570, 370]] },
+    { "net": "3V3_USB", "path": [[570, 370], [570, 520]] },
+    { "net": "3V3_USB", "path": [[585, 520], "C402.1"] },
+    { "net": "3V3_USB", "path": [[585, 520], [635, 520]] },
+    { "net": "3V3_USB", "path": [[635, 520], "C403.1"] },
+    { "net": "3V3_USB", "path": [[585, 520], [585, 580], "U402.4"] },
+    { "net": "3V3_USB", "path": [[635, 520], [700, 520], [700, 580]] },
+    { "net": "3V3_USB", "path": [[700, 580], "U402.7"] },
+    { "net": "3V3_USB", "path": [[700, 580], [700, 610], "U402.10"] },
+    { "net": "GND",     "path": ["R406.2", "FLAG:F_GND_R406"] },
+    { "net": "GND",     "path": ["C402.2", "FLAG:F_GND_C402"] },
+    { "net": "GND",     "path": ["C403.2", "FLAG:F_GND_C403"] },
+    { "net": "GND",     "path": ["U402.3", [550, 590], "FLAG:F_GND_U402_P3"] },
+    { "net": "GND",     "path": ["U402.11", [635, 675], [670, 675], "FLAG:F_GND_U402_EP"] },
+
+    { "net": "USB_COM_EN_DLY", "path": [[715, 315], "U404.2"] },
+    { "net": "USB_COM_EN_DLY", "path": ["R408.2", [715, 315]] },
+    { "net": "USB_COM_EN_DLY", "path": ["D403.2", [715, 355], [715, 315]] },
+    { "net": "USB_COM_EN_DLY", "path": [[715, 315], "C406.1"] },
+    { "net": "GND",            "path": ["C406.2", "FLAG:F_GND_C406"] },
+    { "net": "GND",            "path": ["U404.3", [770, 295], "FLAG:F_GND_U404"] },
+
+    { "net": "3V3", "path": ["U404.5", [915, 295]] },
+    { "net": "3V3", "path": [[915, 295], "C407.1"] },
+    { "net": "3V3", "path": [[915, 295], [945, 295], "FLAG:F_3V3_U404"] },
+    { "net": "GND", "path": ["C407.2", "FLAG:F_GND_C407"] },
+
+    { "net": "USB_COM_EN", "path": ["U404.4", [885, 315], [885, 365]] },
+    { "net": "USB_COM_EN", "path": [[885, 365], [980, 365]] },
+    { "net": "USB_COM_EN", "path": [[980, 365], "PORT:P_USB_COM_EN"] },
+    { "net": "USB_COM_EN", "path": [[885, 365], [885, 395], [850, 395], [850, 570]] },
+    { "net": "USB_COM_EN", "path": [[850, 570], "U403.6"] },
+    { "net": "USB_COM_EN", "path": [[850, 570], [850, 580], "U403.5"] },
+    { "net": "USB_COM_EN", "path": [[980, 365], [980, 610], "U403.13"] },
+
+    { "net": "CH342_UPDI_TX", "path": [[715, 625], "D402.1"] },
+    { "net": "CH342_UPDI_TX", "path": ["U402.8", [715, 590], [715, 625]] },
+    { "net": "CH342_UPDI",    "path": [[795, 610], "U403.2"] },
+    { "net": "CH342_UPDI",    "path": ["D402.2", [795, 625], [795, 610]] },
+    { "net": "CH342_UPDI",    "path": ["U402.9", [795, 600], [795, 610]] },
+
+    { "net": "CH342_RXD1", "path": [[790, 590], "U403.4"] },
+    { "net": "CH342_RXD1", "path": ["U402.6", [790, 570], [790, 590]] },
+
+    { "net": "CH342_TXD1", "path": [[770, 530], [995, 530]] },
+    { "net": "CH342_TXD1", "path": ["U402.5", [565, 570], [565, 530], [770, 530]] },
+    { "net": "CH342_TXD1", "path": [[995, 530], [995, 560], "U403.8"] },
+
+    { "net": "MCU_UPDI",   "path": ["U403.1", [875, 620], [875, 660], [1045, 660], [1045, 630], "PORT:P_MCU_UPDI"] },
+    { "net": "MCU_USB_TX", "path": ["U403.3", [835, 600], [835, 645], [1060, 645], [1060, 590], "PORT:P_MCU_USB_TX"] },
+    { "net": "MCU_USB_RX", "path": ["U403.9", [1010, 570], [1010, 540], "PORT:P_MCU_USB_RX"] },
+
+    { "net": "3V3", "path": ["FLAG:F_3V3_U403", [995, 695]] },
+    { "net": "3V3", "path": [[995, 695], "C404.1"] },
+    { "net": "3V3", "path": [[995, 695], [975, 695], [975, 620], "U403.14"] },
+    { "net": "GND", "path": ["C404.2", "FLAG:F_GND_C404"] },
+    { "net": "GND", "path": ["U403.7", [860, 560], "FLAG:F_GND_U403_P7"] },
+    { "net": "GND", "path": ["U403.12", [1020, 600], [1020, 590]] },
+    { "net": "GND", "path": ["U403.11", [1020, 590]] },
+    { "net": "GND", "path": [[1020, 590], [1020, 580]] },
+    { "net": "GND", "path": ["U403.10", [1020, 580]] },
+    { "net": "GND", "path": [[1020, 580], "FLAG:F_GND_U403_CH4"] }
+  ],
+  "notes": [
+    { "x": 80,  "y": 765, "text": "P4_USB_Debug (400-Series) - ADX CORE-U rev6 SANDBOX", "size": 14, "color": "#113388", "bold": true },
+    { "x": 80,  "y": 730, "text": "1. USB-COM 16P (DATA-ONLY) -> SMF12A + USBLC6 (FLOATING CLAMP) -> CH342K + BAT54WS UPDI -> 74HC4066D ISOLATION", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 80,  "y": 430, "text": "2. SOFT-START POWER GATE (~0.67ms, <5mV DROOP) & SCHMITT SEQUENCER", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 545, "y": 700, "text": "CH342K 3.3V Mode: VDD5+V3+VIO=3V3_USB | NO series R on UD+/UD- | D402=BAT54WS UPDI", "size": 8, "color": "#336633", "bold": false },
+    { "x": 595, "y": 400, "text": "3V3_USB settles ~8-10ms before U404 enables 74HC4066D (<3ns/V edge); D403 fast-discharges on unplug", "size": 8, "color": "#993300", "bold": false },
+    { "x": 385, "y": 240, "text": "Mode 1/2: 3V3_USB=0V (R406 bleed) & U404<1uA; Unused 74HC4066D ch4 tied to GND", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

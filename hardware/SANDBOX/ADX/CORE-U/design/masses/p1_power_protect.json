@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U (rev6) SANDBOX",
+  "page": {
+    "index": 1,
+    "name": "P1_Power_Protect",
+    "title": "PAGE 1: POWER INPUT, PROTECTION & 3.3V LDO (100-SERIES)",
+    "subtitle": "USB-POW (6P LCP/THT) -> SMF12A TVS -> TPS259470ARPWR eFuse (OVLO 5.90V / ILIM 2.78A / AUXOFF||FLT# Wired-OR / DVDT 2.2nF Soft-Start) -> VBUS_EFUSE | VBUS_PROT -> SMF12A -> TPS70933DBVR -> 3V3"
+  },
+  "components": [
+    {
+      "ref": "J101",
+      "lcsc_id": "C52711237",
+      "value": "USB-POW 6P",
+      "role": "USB-POW 6P Type-C (THT 4-leg shell, LCP -40~+85C)",
+      "x": 150,
+      "y": 560,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "B5", "b": "7" }
+      ]
+    },
+    {
+      "ref": "R102",
+      "lcsc_id": "C23186",
+      "value": "5.1k",
+      "role": "USB-POW CC2 pulldown (5.1k 1%)",
+      "x": 260,
+      "y": 640,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R101",
+      "lcsc_id": "C23186",
+      "value": "5.1k",
+      "role": "USB-POW CC1 pulldown (5.1k 1%)",
+      "x": 290,
+      "y": 490,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "D101",
+      "lcsc_id": "C178259",
+      "value": "SMF12A",
+      "role": "Upstream USB_VBUS TVS (Vrwm=12V, Vc=19.9V < 23V, -55~+150C)",
+      "x": 410,
+      "y": 570,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C102",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "Upstream USB_VBUS bulk MLCC (50V X7R 1206)",
+      "x": 470,
+      "y": 575,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C101",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "Upstream USB_VBUS HF bypass MLCC near U101 IN",
+      "x": 520,
+      "y": 570,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R103",
+      "lcsc_id": "C25819",
+      "value": "47k",
+      "role": "TPS259470 EN/UVLO top divider (UVLO<=4.16V<4.5V; V_EN<=6.02V@19.9V)",
+      "x": 575,
+      "y": 650,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R104",
+      "lcsc_id": "C4184",
+      "value": "20k",
+      "role": "TPS259470 EN/UVLO bottom divider (Basic 20k 1%)",
+      "x": 575,
+      "y": 550,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R105",
+      "lcsc_id": "C25819",
+      "value": "47k",
+      "role": "TPS259470 OVLO top divider (5.90V typ, 5.72-6.11V worst)",
+      "x": 635,
+      "y": 650,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R106",
+      "lcsc_id": "C22790",
+      "value": "12k",
+      "role": "TPS259470 OVLO bottom divider",
+      "x": 635,
+      "y": 550,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "U101",
+      "lcsc_id": "C3662799",
+      "value": "TPS259470ARPWR",
+      "role": "Smart eFuse (True reverse blocking, -40~+125C, QFN-10)",
+      "x": 810,
+      "y": 600,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "6", "b": "5" }
+      ]
+    },
+    {
+      "ref": "D102",
+      "lcsc_id": "C66198",
+      "value": "MMSZ5231BT1G 5.1V",
+      "role": "FLT# pin 5.1V Zener clamp (<6.5V abs max, 500mW -55~+150C)",
+      "x": 790,
+      "y": 390,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R107",
+      "lcsc_id": "C22765",
+      "value": "1.2k",
+      "role": "TPS259470 ILM current limit resistor (~2.78A)",
+      "x": 950,
+      "y": 650,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "C106",
+      "lcsc_id": "C1604",
+      "value": "2.2nF 50V X7R",
+      "role": "TPS259470 DVDT soft-start cap (SR~0.91V/ms, ~5.5ms ramp; 50V >> VIN+5V)",
+      "x": 940,
+      "y": 525,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C103",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "VBUS_EFUSE output bulk MLCC near U101 OUT",
+      "x": 1000,
+      "y": 525,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "D103",
+      "lcsc_id": "C178259",
+      "value": "SMF12A",
+      "role": "Downstream VBUS_PROT TVS (Mode 1 IDC surge protection)",
+      "x": 220,
+      "y": 280,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C104",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "TPS70933 IN / VBUS_PROT bulk MLCC (>=1uF X7R required)",
+      "x": 300,
+      "y": 285,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "U102",
+      "lcsc_id": "C89347",
+      "value": "TPS70933DBVR",
+      "role": "30V High-Voltage 3.3V LDO (1uA Iq, reverse-current blocking, -40~+125C)",
+      "x": 420,
+      "y": 320,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "5", "b": "1" }
+      ]
+    },
+    {
+      "ref": "C105",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "TPS70933 OUT 3V3 bulk MLCC (>=2.2uF effective X7R required)",
+      "x": 530,
+      "y": 285,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_USB_VBUS",    "dir": "OUT", "net": "USB_VBUS",    "x": 1050, "y": 700, "rot": 0 },
+    { "id": "P_VBUS_EFUSE",  "dir": "OUT", "net": "VBUS_EFUSE",  "x": 1050, "y": 580, "rot": 0 },
+    { "id": "P_EFUSE_FLT_N", "dir": "OUT", "net": "EFUSE_FLT_N", "x": 1050, "y": 440, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_GND_EH",    "type": "Ground", "net": "GND",       "x": 90,   "y": 460, "rot": 0 },
+    { "id": "F_GND_J101",  "type": "Ground", "net": "GND",       "x": 240,  "y": 460, "rot": 0 },
+    { "id": "F_GND_R101",  "type": "Ground", "net": "GND",       "x": 290,  "y": 460, "rot": 0 },
+    { "id": "F_GND_R102",  "type": "Ground", "net": "GND",       "x": 300,  "y": 610, "rot": 0 },
+    { "id": "F_GND_D101",  "type": "Ground", "net": "GND",       "x": 410,  "y": 460, "rot": 0 },
+    { "id": "F_GND_C102",  "type": "Ground", "net": "GND",       "x": 470,  "y": 460, "rot": 0 },
+    { "id": "F_GND_C101",  "type": "Ground", "net": "GND",       "x": 520,  "y": 460, "rot": 0 },
+    { "id": "F_GND_R104",  "type": "Ground", "net": "GND",       "x": 575,  "y": 460, "rot": 0 },
+    { "id": "F_GND_R106",  "type": "Ground", "net": "GND",       "x": 635,  "y": 460, "rot": 0 },
+    { "id": "F_GND_D102",  "type": "Ground", "net": "GND",       "x": 790,  "y": 350, "rot": 0 },
+    { "id": "F_GND_U101",  "type": "Ground", "net": "GND",       "x": 900,  "y": 460, "rot": 0 },
+    { "id": "F_GND_C106",  "type": "Ground", "net": "GND",       "x": 940,  "y": 460, "rot": 0 },
+    { "id": "F_GND_R107",  "type": "Ground", "net": "GND",       "x": 990,  "y": 625, "rot": 0 },
+    { "id": "F_GND_C103",  "type": "Ground", "net": "GND",       "x": 1000, "y": 460, "rot": 0 },
+    { "id": "F_VBUS_PROT", "type": "Power",  "net": "VBUS_PROT", "x": 160,  "y": 360, "rot": 0 },
+    { "id": "F_3V3",       "type": "Power",  "net": "3V3",       "x": 600,  "y": 360, "rot": 0 },
+    { "id": "F_GND_D103",  "type": "Ground", "net": "GND",       "x": 220,  "y": 240, "rot": 0 },
+    { "id": "F_GND_C104",  "type": "Ground", "net": "GND",       "x": 300,  "y": 240, "rot": 0 },
+    { "id": "F_GND_U102",  "type": "Ground", "net": "GND",       "x": 350,  "y": 240, "rot": 0 },
+    { "id": "F_GND_C105",  "type": "Ground", "net": "GND",       "x": 530,  "y": 240, "rot": 0 }
+  ],
+  "intentional_nc": [
+    { "ref": "U101", "pin": "10", "reason": "TPS259470 ITIMER left open for fastest overcurrent response per TI datasheet Table 6-1" },
+    { "ref": "U102", "pin": "3",  "reason": "TPS70933 EN has 7V abs max and internal 300nA pull-up; leave floating per TI SBVS186G Sec 7.4 (DO NOT tie to IN)" },
+    { "ref": "U102", "pin": "4",  "reason": "TPS70933 NC pin; leave unconnected per TI SBVS186G Table 4" }
+  ],
+  "connections": {
+    "USB_VBUS": [
+      "J101.A9", "J101.B9", "D101.1", "C102.1", "C101.1", "R103.1", "R105.1", "U101.5", "PORT:P_USB_VBUS"
+    ],
+    "USB_POW_CC1": [
+      "J101.A5", "R101.1"
+    ],
+    "USB_POW_CC2": [
+      "J101.B5", "R102.1"
+    ],
+    "EFUSE_EN": [
+      "R103.2", "R104.1", "U101.1"
+    ],
+    "EFUSE_OVLO": [
+      "R105.2", "R106.1", "U101.2"
+    ],
+    "EFUSE_ILM": [
+      "U101.9", "R107.1"
+    ],
+    "EFUSE_DVDT": [
+      "U101.7", "C106.1"
+    ],
+    "EFUSE_FLT_N": [
+      "U101.3", "U101.4", "D102.1", "PORT:P_EFUSE_FLT_N"
+    ],
+    "VBUS_EFUSE": [
+      "U101.6", "C103.1", "PORT:P_VBUS_EFUSE"
+    ],
+    "VBUS_PROT": [
+      "FLAG:F_VBUS_PROT", "D103.1", "C104.1", "U102.1"
+    ],
+    "3V3": [
+      "U102.5", "C105.1", "FLAG:F_3V3"
+    ],
+    "GND": [
+      "J101.7", "J101.A12", "J101.B12",
+      "R101.2", "R102.2", "D101.2", "C102.2", "C101.2",
+      "R104.2", "R106.2", "D102.2", "U101.8", "R107.2", "C106.2", "C103.2",
+      "D103.2", "C104.2", "U102.2", "C105.2"
+    ]
+  },
+  "wires": [
+    { "net": "GND", "path": ["J101.7", [90, 560], "FLAG:F_GND_EH"] },
+    { "net": "GND", "path": ["J101.B12", [240, 560], [240, 550]] },
+    { "net": "GND", "path": ["J101.A12", [240, 550]] },
+    { "net": "GND", "path": [[240, 550], "FLAG:F_GND_J101"] },
+    { "net": "USB_POW_CC1", "path": ["J101.A5", [290, 530], "R101.1"] },
+    { "net": "GND", "path": ["R101.2", "FLAG:F_GND_R101"] },
+    { "net": "USB_POW_CC2", "path": ["J101.B5", [220, 580], [220, 640], "R102.1"] },
+    { "net": "GND", "path": ["R102.2", [300, 640], "FLAG:F_GND_R102"] },
+
+    { "net": "USB_VBUS", "path": ["J101.A9", [350, 540], [350, 570]] },
+    { "net": "USB_VBUS", "path": ["J101.B9", [350, 570]] },
+    { "net": "USB_VBUS", "path": [[350, 570], [350, 700], [410, 700]] },
+    { "net": "USB_VBUS", "path": [[410, 700], [470, 700]] },
+    { "net": "USB_VBUS", "path": [[470, 700], [520, 700]] },
+    { "net": "USB_VBUS", "path": [[520, 700], [575, 700]] },
+    { "net": "USB_VBUS", "path": [[575, 700], [635, 700]] },
+    { "net": "USB_VBUS", "path": [[635, 700], [690, 700]] },
+    { "net": "USB_VBUS", "path": [[690, 700], "PORT:P_USB_VBUS"] },
+
+    { "net": "USB_VBUS", "path": [[410, 700], "D101.1"] },
+    { "net": "GND",      "path": ["D101.2", "FLAG:F_GND_D101"] },
+    { "net": "USB_VBUS", "path": [[470, 700], "C102.1"] },
+    { "net": "GND",      "path": ["C102.2", "FLAG:F_GND_C102"] },
+    { "net": "USB_VBUS", "path": [[520, 700], "C101.1"] },
+    { "net": "GND",      "path": ["C101.2", "FLAG:F_GND_C101"] },
+
+    { "net": "USB_VBUS", "path": [[575, 700], "R103.1"] },
+    { "net": "EFUSE_EN", "path": [[575, 620], [705, 620]] },
+    { "net": "EFUSE_EN", "path": [[705, 620], "U101.1"] },
+    { "net": "EFUSE_EN", "path": ["R103.2", [575, 620]] },
+    { "net": "EFUSE_EN", "path": [[575, 620], "R104.1"] },
+    { "net": "GND",      "path": ["R104.2", "FLAG:F_GND_R104"] },
+
+    { "net": "USB_VBUS",   "path": [[635, 700], "R105.1"] },
+    { "net": "EFUSE_OVLO", "path": [[635, 610], [715, 610]] },
+    { "net": "EFUSE_OVLO", "path": [[715, 610], "U101.2"] },
+    { "net": "EFUSE_OVLO", "path": ["R105.2", [635, 610]] },
+    { "net": "EFUSE_OVLO", "path": [[635, 610], "R106.1"] },
+    { "net": "GND",        "path": ["R106.2", "FLAG:F_GND_R106"] },
+
+    { "net": "USB_VBUS",    "path": [[690, 700], [690, 580], "U101.5"] },
+    { "net": "EFUSE_FLT_N", "path": ["U101.3", [710, 600], [710, 590]] },
+    { "net": "EFUSE_FLT_N", "path": ["U101.4", [710, 590]] },
+    { "net": "EFUSE_FLT_N", "path": [[710, 590], [710, 440], [790, 440]] },
+    { "net": "EFUSE_FLT_N", "path": [[790, 440], "D102.1"] },
+    { "net": "EFUSE_FLT_N", "path": [[790, 440], "PORT:P_EFUSE_FLT_N"] },
+    { "net": "GND",         "path": ["D102.2", "FLAG:F_GND_D102"] },
+
+    { "net": "EFUSE_ILM",  "path": ["U101.9", [900, 610], [900, 650]] },
+    { "net": "EFUSE_ILM",  "path": [[900, 650], "R107.1"] },
+    { "net": "GND",        "path": ["R107.2", [990, 650], "FLAG:F_GND_R107"] },
+    { "net": "GND",        "path": ["U101.8", [900, 600], "FLAG:F_GND_U101"] },
+    { "net": "EFUSE_DVDT", "path": ["U101.7", [940, 590]] },
+    { "net": "EFUSE_DVDT", "path": [[940, 590], "C106.1"] },
+    { "net": "GND",        "path": ["C106.2", "FLAG:F_GND_C106"] },
+    { "net": "VBUS_EFUSE", "path": ["U101.6", [1000, 580]] },
+    { "net": "VBUS_EFUSE", "path": [[1000, 580], "C103.1"] },
+    { "net": "VBUS_EFUSE", "path": [[1000, 580], "PORT:P_VBUS_EFUSE"] },
+    { "net": "GND",        "path": ["C103.2", "FLAG:F_GND_C103"] },
+
+    { "net": "VBUS_PROT", "path": ["FLAG:F_VBUS_PROT", [160, 330], [220, 330]] },
+    { "net": "VBUS_PROT", "path": [[220, 330], "D103.1"] },
+    { "net": "VBUS_PROT", "path": [[220, 330], [300, 330]] },
+    { "net": "VBUS_PROT", "path": [[300, 330], "C104.1"] },
+    { "net": "VBUS_PROT", "path": [[300, 330], "U102.1"] },
+    { "net": "GND",       "path": ["D103.2", "FLAG:F_GND_D103"] },
+    { "net": "GND",       "path": ["C104.2", "FLAG:F_GND_C104"] },
+    { "net": "GND",       "path": ["U102.2", [350, 320], "FLAG:F_GND_U102"] },
+
+    { "net": "3V3", "path": ["U102.5", [530, 330]] },
+    { "net": "3V3", "path": [[530, 330], "C105.1"] },
+    { "net": "3V3", "path": [[530, 330], [600, 330], "FLAG:F_3V3"] },
+    { "net": "GND", "path": ["C105.2", "FLAG:F_GND_C105"] }
+  ],
+  "notes": [
+    { "x": 80,  "y": 765, "text": "P1_Power_Protect (100-Series) - ADX CORE-U rev6 SANDBOX", "size": 14, "color": "#113388", "bold": true },
+    { "x": 80,  "y": 740, "text": "1. USB-POW (5V 2A) -> UPSTREAM TVS (SMF12A) -> TPS259470ARPWR eFuse (OVLO 5.90V / ILIM 2.78A / True Reverse Blocking)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 460, "y": 720, "text": "EN/UVLO: 47k/20k (UVLO<=4.16V, <=6.02V@19.9V)", "size": 8, "color": "#336633", "bold": false },
+    { "x": 700, "y": 720, "text": "OVLO: 47k/12k = 5.90V typ (5.72-6.11V; safe @5.5V)", "size": 8, "color": "#336633", "bold": false },
+    { "x": 925, "y": 680, "text": "ILM: 1.2k (~2.78A) | DVDT: 2.2nF (~5.5ms)", "size": 8, "color": "#336633", "bold": false },
+    { "x": 815, "y": 420, "text": "AUXOFF(3) || FLT#(4) Wired-OR (OVLO+OC+TSD) + 5.1V Zener (D102)", "size": 8, "color": "#993300", "bold": false },
+    { "x": 80,  "y": 395, "text": "2. DOWNSTREAM VBUS_PROT TVS & 30V HIGH-VOLTAGE 3.3V LDO (TPS70933DBVR, -40~+125C)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 620, "y": 315, "text": "NOTE: U102 Pin3 (EN) FLOATING", "size": 8, "color": "#993300", "bold": false },
+    { "x": 620, "y": 300, "text": "(7V abs max; internal 300nA PU)", "size": 8, "color": "#993300", "bold": false }
+  ]
+}

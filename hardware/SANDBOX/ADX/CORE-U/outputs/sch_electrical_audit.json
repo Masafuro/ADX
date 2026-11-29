@@ -1,0 +1,194 @@
+{
+  "overall_pass": true,
+  "pages_audited": [
+    "P1_Power_Protect",
+    "P2_Sense_Analog",
+    "P3_MCU_Bus",
+    "P4_USB_Debug",
+    "P5_LED_UI"
+  ],
+  "pass_count": 15,
+  "total_checks": 15,
+  "checks": [
+    {
+      "check": "bom_ref_match",
+      "pass": true,
+      "detail": {
+        "expected": 69,
+        "actual": 69,
+        "missing": [],
+        "extra": []
+      }
+    },
+    {
+      "check": "db_provenance_and_pdfs",
+      "pass": true,
+      "detail": {
+        "issues": []
+      }
+    },
+    {
+      "check": "mode1_temperature_compliance",
+      "pass": true,
+      "detail": {
+        "issues": []
+      }
+    },
+    {
+      "check": "netlist_exact_ssot_match",
+      "pass": true,
+      "detail": {
+        "expected_nets": 54,
+        "actual_nets": 54,
+        "errors": []
+      }
+    },
+    {
+      "check": "drc_zero_non_float_issues",
+      "pass": true,
+      "detail": {
+        "non_float_count": 0,
+        "issues": []
+      }
+    },
+    {
+      "check": "intentional_nc_exact_count",
+      "pass": true,
+      "detail": {
+        "drc_float_count": 8,
+        "documented_nc_count": 8,
+        "accidentally_wired_nc": [],
+        "documented_nc": [
+          "J401.A8",
+          "J401.B8",
+          "LED502.2",
+          "LED502.3",
+          "U101.10",
+          "U102.3",
+          "U102.4",
+          "U404.1"
+        ]
+      }
+    },
+    {
+      "check": "p1_diode_tvs_zener_polarity",
+      "pass": true,
+      "detail": {
+        "D101_SMF12A": {
+          "1(C)": "USB_VBUS",
+          "2(A)": "GND"
+        },
+        "D102_5V1_Zener": {
+          "1(K)": "EFUSE_FLT_N",
+          "2(A)": "GND"
+        },
+        "D103_SMF12A": {
+          "1(C)": "VBUS_PROT",
+          "2(A)": "GND"
+        }
+      }
+    },
+    {
+      "check": "p1_tps259470_thresholds_auxoff_dvdt_and_6v5_safety",
+      "pass": true,
+      "detail": {
+        "wired_ok": true,
+        "auxoff_and_flt_wired_or": true,
+        "dvdt_cap_connected": true,
+        "v_en_at_4v5": 1.343,
+        "v_uvlo_worst_max": 4.155,
+        "v_en_at_19v9_worst_max": 6.024,
+        "v_ovlo_typ": 5.9,
+        "v_ovlo_worst_range": [
+          5.725,
+          6.11
+        ],
+        "v_ovlo_pin_at_20v": 4.068,
+        "i_lim_typ_a": 2.78
+      }
+    },
+    {
+      "check": "p1_tps70933_en_floating_and_caps",
+      "pass": true,
+      "detail": {
+        "U102.1(IN)": "VBUS_PROT",
+        "U102.2(GND)": "GND",
+        "U102.3(EN)": "FLOATING_OK",
+        "U102.5(OUT)": "3V3"
+      }
+    },
+    {
+      "check": "p1_vbus_mlcc_25v_x7r",
+      "pass": true,
+      "detail": {
+        "checked": [
+          "C101",
+          "C102",
+          "C103",
+          "C104"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "check": "p1_usb_pow_independent_cc_5k1",
+      "pass": true,
+      "detail": {
+        "CC1": "USB_POW_CC1",
+        "CC2": "USB_POW_CC2"
+      }
+    },
+    {
+      "check": "p2_shunt_tp181a2_polarity_and_vsense",
+      "pass": true,
+      "detail": {
+        "U201.4(IN+)": "VBUS_EFUSE",
+        "U201.5(IN-)": "VBUS_PROT",
+        "U201.1(REF)": "GND",
+        "U201.6(OUT)": "VBUS_ISENSE",
+        "VBUS_VSENSE_pins": [
+          "C202.1",
+          "R202.2",
+          "R203.1",
+          "U301.6"
+        ]
+      }
+    },
+    {
+      "check": "p3_adx_bus_v5_exact_20pin_and_updi_isolated",
+      "pass": true,
+      "detail": {
+        "bus_errors": [],
+        "mcu_aux_ok": true,
+        "updi_exposed_on_cn301": []
+      }
+    },
+    {
+      "check": "p4_zero_sneak_path_softstart_schmitt_updi_and_isolation",
+      "pass": true,
+      "detail": {
+        "usb_com_vbus_isolated_and_smf12a_protected": true,
+        "u401_floating_clamp_isolated_from_vbus": true,
+        "usb_com_cc_independent": true,
+        "q402_miller_soft_start_and_polarity": true,
+        "u404_schmitt_sequencer_and_fast_discharge": true,
+        "ch342k_3v3_usb_supply_all_3_pins": true,
+        "ch342k_usb_dp_dn_direct_no_series_r": true,
+        "updi_bat54ws_schottky_and_sw_ch1": true,
+        "uart_crossover_tx_to_rx": true,
+        "sw_en_all_3ch_usb_com_en": true,
+        "sw_unused_ch4_tied_gnd": true
+      }
+    },
+    {
+      "check": "p5_automotive_leds_and_red_shunt",
+      "pass": true,
+      "detail": {
+        "led_sys_green_jp_pwr_led": true,
+        "led_sys_blue_usb_com_en": true,
+        "led_sys_red_upstream_and_10k_shunt": true,
+        "led_mcu_amber_pwm_blue_nc": true
+      }
+    }
+  ]
+}

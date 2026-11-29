@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U (rev6) SANDBOX",
+  "page": {
+    "index": 3,
+    "name": "P3_MCU_Bus",
+    "title": "PAGE 3: ATTINY1616-MNR MCU & ADX-BUS-SPEC-v5.0 20P HEADER (300-SERIES)",
+    "subtitle": "ATtiny1616-MNR (QFN-20-EP, -40~+105C, All 20 Pins Used) <-> CN301 (C9039 20P Eject Header, v5.0: Pin6=PA4 DE, Pin7=PA1 TX, Pin8=PA2 RX, UPDI Omitted)"
+  },
+  "components": [
+    {
+      "ref": "U301",
+      "lcsc_id": "C507118",
+      "value": "ATTINY1616-MNR",
+      "role": "Main MCU (QFN-20-EP 3x3mm, -40~+105C, 3.3V 10MHz internal osc)",
+      "x": 380,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "20", "b": "1" },
+        { "type": "above", "a": "1", "b": "10" }
+      ]
+    },
+    {
+      "ref": "CN301",
+      "lcsc_id": "C9039",
+      "value": "ADX-BUS 20P (C9039)",
+      "role": "2.54mm 2x10P THT Eject Header (-55~+105C, ADX-BUS-SPEC-v5.0)",
+      "x": 890,
+      "y": 525,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" },
+        { "type": "above", "a": "1", "b": "19" }
+      ]
+    },
+    {
+      "ref": "C301",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "ATtiny1616 VDD (3V3) HF bypass MLCC (closest to Pin 4)",
+      "x": 120,
+      "y": 580,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C302",
+      "lcsc_id": "C28323",
+      "value": "1uF 50V X7R",
+      "role": "ATtiny1616 VDD (3V3) local bulk MLCC (0805 50V X7R)",
+      "x": 165,
+      "y": 585,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R304",
+      "lcsc_id": "C25804",
+      "value": "10k",
+      "role": "PB5 (USB_COM_DET) series current-limiting protection resistor",
+      "x": 195,
+      "y": 400,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R303",
+      "lcsc_id": "C25803",
+      "value": "100k",
+      "role": "PB4 (MCU_LED_PWM) pulldown (guarantees LED_MCU OFF during MCU reset)",
+      "x": 290,
+      "y": 290,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R301",
+      "lcsc_id": "C25819",
+      "value": "47k",
+      "role": "PA0 (MCU_UPDI) weak pull-up to 3V3 (EMI hardening in Mode 1/2, UPDI compliant)",
+      "x": 580,
+      "y": 390,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R302",
+      "lcsc_id": "C25803",
+      "value": "100k",
+      "role": "PB3 (MCU_USB_RX) pull-up to 3V3 (prevents floating UART RX in Mode 1/2)",
+      "x": 580,
+      "y": 270,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_VBUS_VSENSE", "dir": "IN",  "net": "VBUS_VSENSE", "x": 140, "y": 490, "rot": 0 },
+    { "id": "P_VBUS_ISENSE", "dir": "IN",  "net": "VBUS_ISENSE", "x": 140, "y": 470, "rot": 0 },
+    { "id": "P_USB_COM_EN",  "dir": "IN",  "net": "USB_COM_EN",  "x": 140, "y": 400, "rot": 0 },
+    { "id": "P_MCU_LED_PWM", "dir": "OUT", "net": "MCU_LED_PWM", "x": 350, "y": 340, "rot": 0 },
+    { "id": "P_MCU_UPDI",    "dir": "BI",  "net": "MCU_UPDI",    "x": 660, "y": 350, "rot": 0 },
+    { "id": "P_MCU_USB_TX",  "dir": "OUT", "net": "MCU_USB_TX",  "x": 660, "y": 320, "rot": 0 },
+    { "id": "P_MCU_USB_RX",  "dir": "IN",  "net": "MCU_USB_RX",  "x": 660, "y": 240, "rot": 180 }
+  ],
+  "net_flags": [
+    { "id": "F_3V3_MCU",       "type": "Power",  "net": "3V3",       "x": 120,  "y": 630, "rot": 0 },
+    { "id": "F_GND_C301",      "type": "Ground", "net": "GND",       "x": 120,  "y": 540, "rot": 0 },
+    { "id": "F_GND_C302",      "type": "Ground", "net": "GND",       "x": 165,  "y": 540, "rot": 0 },
+    { "id": "F_GND_U301_EP",   "type": "Ground", "net": "GND",       "x": 540,  "y": 570, "rot": 0 },
+    { "id": "F_GND_R303",      "type": "Ground", "net": "GND",       "x": 290,  "y": 250, "rot": 0 },
+    { "id": "F_3V3_R301",      "type": "Power",  "net": "3V3",       "x": 580,  "y": 420, "rot": 0 },
+    { "id": "F_3V3_R302",      "type": "Power",  "net": "3V3",       "x": 580,  "y": 300, "rot": 0 },
+    { "id": "F_GND_CN_TOP",    "type": "Ground", "net": "GND",       "x": 800,  "y": 575, "rot": 0 },
+    { "id": "F_GND_CN_11",     "type": "Ground", "net": "GND",       "x": 800,  "y": 460, "rot": 0 },
+    { "id": "F_GND_CN_16",     "type": "Ground", "net": "GND",       "x": 1030, "y": 450, "rot": 0 },
+    { "id": "F_VBUS_PROT_CN",  "type": "Power",  "net": "VBUS_PROT", "x": 890,  "y": 360, "rot": 0 }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3": [
+      "FLAG:F_3V3_MCU", "C301.1", "C302.1", "U301.4",
+      "FLAG:F_3V3_R301", "R301.1", "FLAG:F_3V3_R302", "R302.1"
+    ],
+    "VBUS_PROT": [
+      "CN301.17", "CN301.18", "CN301.19", "CN301.20", "FLAG:F_VBUS_PROT_CN"
+    ],
+    "VBUS_VSENSE": [
+      "PORT:P_VBUS_VSENSE", "U301.6"
+    ],
+    "VBUS_ISENSE": [
+      "PORT:P_VBUS_ISENSE", "U301.8"
+    ],
+    "USB_COM_EN": [
+      "PORT:P_USB_COM_EN", "R304.1"
+    ],
+    "MCU_USB_COM_DET": [
+      "R304.2", "U301.9"
+    ],
+    "MCU_LED_PWM": [
+      "U301.10", "R303.1", "PORT:P_MCU_LED_PWM"
+    ],
+    "MCU_UPDI": [
+      "U301.19", "R301.2", "PORT:P_MCU_UPDI"
+    ],
+    "MCU_USB_TX": [
+      "U301.12", "PORT:P_MCU_USB_TX"
+    ],
+    "MCU_USB_RX": [
+      "U301.11", "R302.2", "PORT:P_MCU_USB_RX"
+    ],
+    "ADX_P01_AIN":  [ "U301.7",  "CN301.2" ],
+    "ADX_P02_CLK":  [ "U301.2",  "CN301.4" ],
+    "ADX_P03_DE":   [ "U301.5",  "CN301.6" ],
+    "ADX_P04_TX":   [ "U301.20", "CN301.7" ],
+    "ADX_P05_RX":   [ "U301.1",  "CN301.8" ],
+    "ADX_P06_SCL":  [ "U301.14", "CN301.9" ],
+    "ADX_P07_SDA":  [ "U301.13", "CN301.10" ],
+    "ADX_P08_CS":   [ "U301.18", "CN301.12" ],
+    "ADX_P09_MOSI": [ "U301.17", "CN301.13" ],
+    "ADX_P10_MISO": [ "U301.16", "CN301.14" ],
+    "ADX_P11_SCK":  [ "U301.15", "CN301.15" ],
+    "GND": [
+      "C301.2", "C302.2", "U301.3", "U301.21", "R303.2",
+      "CN301.1", "CN301.3", "CN301.5", "CN301.11", "CN301.16"
+    ]
+  },
+  "wires": [
+    { "net": "3V3", "path": ["FLAG:F_3V3_MCU", [120, 610], [165, 610]] },
+    { "net": "3V3", "path": [[120, 610], "C301.1"] },
+    { "net": "3V3", "path": [[165, 610], "C302.1"] },
+    { "net": "3V3", "path": [[165, 610], [215, 610], [215, 510], "U301.4"] },
+    { "net": "GND", "path": ["C301.2", "FLAG:F_GND_C301"] },
+    { "net": "GND", "path": ["C302.2", [165, 550]] },
+    { "net": "GND", "path": ["U301.3", [235, 520], [235, 550], [165, 550]] },
+    { "net": "GND", "path": [[165, 550], "FLAG:F_GND_C302"] },
+    { "net": "GND", "path": ["U301.21", [500, 550], [500, 590], [540, 590], "FLAG:F_GND_U301_EP"] },
+
+    { "net": "VBUS_VSENSE",     "path": ["PORT:P_VBUS_VSENSE", "U301.6"] },
+    { "net": "VBUS_ISENSE",     "path": ["PORT:P_VBUS_ISENSE", "U301.8"] },
+    { "net": "USB_COM_EN",      "path": ["PORT:P_USB_COM_EN", "R304.1"] },
+    { "net": "MCU_USB_COM_DET", "path": ["R304.2", [270, 400]] },
+    { "net": "MCU_USB_COM_DET", "path": [[270, 400], [270, 460], "U301.9"] },
+    { "net": "MCU_LED_PWM",     "path": ["U301.10", [290, 450], [290, 340]] },
+    { "net": "MCU_LED_PWM",     "path": [[290, 340], "R303.1"] },
+    { "net": "MCU_LED_PWM",     "path": [[290, 340], "PORT:P_MCU_LED_PWM"] },
+    { "net": "GND",             "path": ["R303.2", "FLAG:F_GND_R303"] },
+
+    { "net": "MCU_UPDI",   "path": ["U301.19", [520, 530], [520, 350], [580, 350]] },
+    { "net": "MCU_UPDI",   "path": [[580, 350], "R301.2"] },
+    { "net": "MCU_UPDI",   "path": [[580, 350], "PORT:P_MCU_UPDI"] },
+    { "net": "3V3",        "path": ["FLAG:F_3V3_R301", "R301.1"] },
+    { "net": "MCU_USB_TX", "path": ["U301.12", [500, 460], [500, 320], "PORT:P_MCU_USB_TX"] },
+    { "net": "MCU_USB_RX", "path": ["U301.11", [485, 450], [485, 240], [580, 240]] },
+    { "net": "MCU_USB_RX", "path": [[580, 240], "R302.2"] },
+    { "net": "MCU_USB_RX", "path": [[580, 240], "PORT:P_MCU_USB_RX"] },
+    { "net": "3V3",        "path": ["FLAG:F_3V3_R302", "R302.1"] },
+
+    { "net": "ADX_P01_AIN",  "path": [[250, 680], [1020, 680]] },
+    { "net": "ADX_P01_AIN",  "path": ["U301.7", [250, 480], [250, 680]] },
+    { "net": "ADX_P01_AIN",  "path": [[1020, 680], [1020, 570], "CN301.2"] },
+
+    { "net": "ADX_P02_CLK",  "path": [[265, 660], [1000, 660]] },
+    { "net": "ADX_P02_CLK",  "path": ["U301.2", [265, 530], [265, 660]] },
+    { "net": "ADX_P02_CLK",  "path": [[1000, 660], [1000, 560], "CN301.4"] },
+
+    { "net": "ADX_P03_DE",   "path": [[280, 640], [980, 640]] },
+    { "net": "ADX_P03_DE",   "path": ["U301.5", [280, 500], [280, 640]] },
+    { "net": "ADX_P03_DE",   "path": [[980, 640], [980, 550], "CN301.6"] },
+
+    { "net": "ADX_P05_RX",   "path": [[295, 620], [960, 620]] },
+    { "net": "ADX_P05_RX",   "path": ["U301.1", [295, 540], [295, 620]] },
+    { "net": "ADX_P05_RX",   "path": [[960, 620], [960, 540], "CN301.8"] },
+
+    { "net": "ADX_P04_TX",   "path": ["U301.20", [700, 540]] },
+    { "net": "ADX_P04_TX",   "path": [[700, 540], "CN301.7"] },
+
+    { "net": "ADX_P06_SCL",  "path": ["U301.14", [610, 480]] },
+    { "net": "ADX_P06_SCL",  "path": [[610, 480], [720, 480], [720, 530], "CN301.9"] },
+
+    { "net": "ADX_P09_MOSI", "path": ["U301.17", [610, 510]] },
+    { "net": "ADX_P09_MOSI", "path": [[610, 510], [740, 510], "CN301.13"] },
+
+    { "net": "ADX_P11_SCK",  "path": ["U301.15", [610, 490]] },
+    { "net": "ADX_P11_SCK",  "path": [[610, 490], [760, 490], [760, 500], "CN301.15"] },
+
+    { "net": "ADX_P07_SDA",  "path": [[690, 440], [960, 440]] },
+    { "net": "ADX_P07_SDA",  "path": ["U301.13", [690, 470], [690, 440]] },
+    { "net": "ADX_P07_SDA",  "path": [[960, 440], [960, 530], "CN301.10"] },
+
+    { "net": "ADX_P08_CS",   "path": [[670, 420], [980, 420]] },
+    { "net": "ADX_P08_CS",   "path": ["U301.18", [670, 520], [670, 420]] },
+    { "net": "ADX_P08_CS",   "path": [[980, 420], [980, 520], "CN301.12"] },
+
+    { "net": "ADX_P10_MISO", "path": [[650, 400], [1000, 400]] },
+    { "net": "ADX_P10_MISO", "path": ["U301.16", [650, 500], [650, 400]] },
+    { "net": "ADX_P10_MISO", "path": [[1000, 400], [1000, 510], "CN301.14"] },
+
+    { "net": "GND", "path": ["CN301.1", [825, 570], [825, 560]] },
+    { "net": "GND", "path": ["CN301.3", [825, 560]] },
+    { "net": "GND", "path": [[825, 560], [825, 550]] },
+    { "net": "GND", "path": ["CN301.5", [825, 550]] },
+    { "net": "GND", "path": [[825, 570], [825, 595], [800, 595], "FLAG:F_GND_CN_TOP"] },
+
+    { "net": "GND", "path": ["CN301.11", [800, 520], "FLAG:F_GND_CN_11"] },
+    { "net": "GND", "path": ["CN301.16", [1030, 500], "FLAG:F_GND_CN_16"] },
+
+    { "net": "VBUS_PROT", "path": ["CN301.17", [825, 490], [825, 480]] },
+    { "net": "VBUS_PROT", "path": ["CN301.19", [825, 480]] },
+    { "net": "VBUS_PROT", "path": [[825, 480], [825, 340], [890, 340]] },
+    { "net": "VBUS_PROT", "path": ["CN301.18", [945, 490], [945, 480]] },
+    { "net": "VBUS_PROT", "path": ["CN301.20", [945, 480]] },
+    { "net": "VBUS_PROT", "path": [[945, 480], [945, 340], [890, 340]] },
+    { "net": "VBUS_PROT", "path": [[890, 340], "FLAG:F_VBUS_PROT_CN"] }
+  ],
+  "notes": [
+    { "x": 80,  "y": 765, "text": "P3_MCU_Bus (300-Series) - ADX CORE-U rev6 SANDBOX", "size": 14, "color": "#113388", "bold": true },
+    { "x": 80,  "y": 730, "text": "ATtiny1616-MNR (All 20 Pins Utilized) <-> ADX-BUS-SPEC-v5.0 20P Eject Header (C9039)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 430, "y": 700, "text": "ADX-BUS v5.0 Top Lanes: P01(AIN)=PA6, P02(CLK)=PA3, P03(DE)=PA4, P05(RX)=PA2", "size": 8, "color": "#336633", "bold": false },
+    { "x": 790, "y": 310, "text": "CN301 Pins 17-20: Bidirectional VBUS_PROT (Mode 1 IN / Mode 2-3 OUT 2A)", "size": 8, "color": "#993300", "bold": false },
+    { "x": 80,  "y": 205, "text": "NOTE: PA0 (UPDI) is ONBOARD-ONLY (not on CN301)", "size": 8, "color": "#993300", "bold": false },
+    { "x": 80,  "y": 190, "text": "PB2/PB3=USB UART (Def); PA1/PA2/PA4=IDC UART/RS-485 (Alt)", "size": 8, "color": "#993300", "bold": false }
+  ]
+}

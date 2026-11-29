@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U (rev6) SANDBOX",
+  "page": {
+    "index": 2,
+    "name": "P2_Sense_Analog",
+    "title": "PAGE 2: HIGH-SIDE CURRENT & VBUS VOLTAGE SENSING (200-SERIES)",
+    "subtitle": "VBUS_EFUSE -> 10mOhm 1% 1W Shunt (R201) -> VBUS_PROT | TP181A2-CR (100V/V, 1.00V/A) -> VBUS_ISENSE | 10k/10k (0.50V/V) -> VBUS_VSENSE"
+  },
+  "components": [
+    {
+      "ref": "R201",
+      "lcsc_id": "C2903499",
+      "value": "10mR 1% 1W",
+      "role": "High-side 10mOhm 1% 1W 1206 current shunt (-55~+155C, Kelvin 4-wire on PCB)",
+      "x": 460,
+      "y": 640,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "U201",
+      "lcsc_id": "C2902350",
+      "value": "TP181A2-CR",
+      "role": "High-side zero-drift current sense amp 100V/V (-40~+125C, 42V abs max)",
+      "x": 465,
+      "y": 510,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "6", "b": "1" }
+      ]
+    },
+    {
+      "ref": "C201",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "TP181A2-CR V+ (3V3) local bypass MLCC",
+      "x": 310,
+      "y": 470,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R202",
+      "lcsc_id": "C25804",
+      "value": "10k 1%",
+      "role": "VBUS_PROT 1/2 voltage sense top divider (0-6.60V -> 0-3.30V)",
+      "x": 320,
+      "y": 315,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R203",
+      "lcsc_id": "C25804",
+      "value": "10k 1%",
+      "role": "VBUS_PROT 1/2 voltage sense bottom divider",
+      "x": 320,
+      "y": 255,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C202",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "VBUS_VSENSE RC anti-aliasing filter (fc ~ 318Hz) & ADC S&H reservoir",
+      "x": 420,
+      "y": 255,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_VBUS_EFUSE",  "dir": "IN",  "net": "VBUS_EFUSE",  "x": 200, "y": 640, "rot": 0 },
+    { "id": "P_VBUS_ISENSE", "dir": "OUT", "net": "VBUS_ISENSE", "x": 820, "y": 520, "rot": 0 },
+    { "id": "P_VBUS_VSENSE", "dir": "OUT", "net": "VBUS_VSENSE", "x": 620, "y": 285, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_VBUS_PROT_SHUNT", "type": "Power",  "net": "VBUS_PROT", "x": 760, "y": 670, "rot": 0 },
+    { "id": "F_3V3_U201",        "type": "Power",  "net": "3V3",       "x": 250, "y": 540, "rot": 0 },
+    { "id": "F_GND_C201",        "type": "Ground", "net": "GND",       "x": 310, "y": 440, "rot": 0 },
+    { "id": "F_GND_U201",        "type": "Ground", "net": "GND",       "x": 390, "y": 440, "rot": 0 },
+    { "id": "F_VBUS_PROT_DIV",   "type": "Power",  "net": "VBUS_PROT", "x": 320, "y": 355, "rot": 0 },
+    { "id": "F_GND_R203",        "type": "Ground", "net": "GND",       "x": 320, "y": 220, "rot": 0 },
+    { "id": "F_GND_C202",        "type": "Ground", "net": "GND",       "x": 420, "y": 220, "rot": 0 }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "VBUS_EFUSE": [
+      "PORT:P_VBUS_EFUSE", "R201.1", "U201.4"
+    ],
+    "VBUS_PROT": [
+      "R201.2", "U201.5", "FLAG:F_VBUS_PROT_SHUNT", "FLAG:F_VBUS_PROT_DIV", "R202.1"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_U201", "C201.1", "U201.3"
+    ],
+    "VBUS_ISENSE": [
+      "U201.6", "PORT:P_VBUS_ISENSE"
+    ],
+    "VBUS_VSENSE": [
+      "R202.2", "R203.1", "C202.1", "PORT:P_VBUS_VSENSE"
+    ],
+    "GND": [
+      "C201.2", "U201.1", "U201.2", "R203.2", "C202.2"
+    ]
+  },
+  "wires": [
+    { "net": "VBUS_EFUSE", "path": ["PORT:P_VBUS_EFUSE", [400, 640]] },
+    { "net": "VBUS_EFUSE", "path": [[400, 640], "R201.1"] },
+    { "net": "VBUS_EFUSE", "path": [[400, 640], [400, 580], [540, 580], [540, 500], "U201.4"] },
+
+    { "net": "VBUS_PROT",  "path": ["R201.2", [570, 640]] },
+    { "net": "VBUS_PROT",  "path": [[570, 640], [760, 640], "FLAG:F_VBUS_PROT_SHUNT"] },
+    { "net": "VBUS_PROT",  "path": [[570, 640], [570, 510], "U201.5"] },
+
+    { "net": "3V3",        "path": ["FLAG:F_3V3_U201", [250, 500], [310, 500]] },
+    { "net": "3V3",        "path": [[310, 500], "C201.1"] },
+    { "net": "3V3",        "path": [[310, 500], "U201.3"] },
+    { "net": "GND",        "path": ["C201.2", "FLAG:F_GND_C201"] },
+
+    { "net": "GND",        "path": ["U201.1", [390, 520], [390, 510]] },
+    { "net": "GND",        "path": ["U201.2", [390, 510]] },
+    { "net": "GND",        "path": [[390, 510], "FLAG:F_GND_U201"] },
+
+    { "net": "VBUS_ISENSE", "path": ["U201.6", "PORT:P_VBUS_ISENSE"] },
+
+    { "net": "VBUS_PROT",   "path": ["FLAG:F_VBUS_PROT_DIV", "R202.1"] },
+    { "net": "VBUS_VSENSE", "path": ["R202.2", [320, 285]] },
+    { "net": "VBUS_VSENSE", "path": [[320, 285], "R203.1"] },
+    { "net": "VBUS_VSENSE", "path": [[320, 285], [420, 285]] },
+    { "net": "VBUS_VSENSE", "path": [[420, 285], "C202.1"] },
+    { "net": "VBUS_VSENSE", "path": [[420, 285], "PORT:P_VBUS_VSENSE"] },
+    { "net": "GND",         "path": ["R203.2", "FLAG:F_GND_R203"] },
+    { "net": "GND",         "path": ["C202.2", "FLAG:F_GND_C202"] }
+  ],
+  "notes": [
+    { "x": 80,  "y": 765, "text": "P2_Sense_Analog (200-Series) - ADX CORE-U rev6 SANDBOX", "size": 14, "color": "#113388", "bold": true },
+    { "x": 80,  "y": 725, "text": "1. HIGH-SIDE 2A CURRENT SENSE (10mOhm 1% 1W Shunt + TP181A2-CR 100V/V -> 1.00 V/A, 0-3.30A)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 405, "y": 680, "text": "PCB LAYOUT MUST: Kelvin 4-wire sense traces from R201 inner pads to U201 IN+(4)/IN-(5)", "size": 8, "color": "#993300", "bold": false },
+    { "x": 585, "y": 548, "text": "Unidirectional (REF=GND): Mode 1 ~0V; Mode 2 auto-detect >=70-100mA (VOL=10-50mV)", "size": 8, "color": "#336633", "bold": false },
+    { "x": 80,  "y": 395, "text": "2. VBUS_PROT VOLTAGE SENSE (10k/10k 1% = 0.50 V/V, 0-6.60V Full Scale, fc ~ 318Hz)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 465, "y": 315, "text": "Standard 10k/10k maintained per 3-1 decision (temp accuracy & noise immunity)", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

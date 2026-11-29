@@ -1,0 +1,2546 @@
+# Our Basic Parts DB — Review-Time YAML Export
+# Generated from: parts.sqlite
+# Note: Read-only review artifact generated explicitly at review checkpoints.
+#       Do NOT edit this YAML directly; mutate via tools/parts_db.py and re-export.
+
+review_export_meta:
+  generated_at: "2026-11-29T06:38:16Z"
+  schema_version: "1.0"
+  total_parts: 33
+  anomaly_part_count: 4
+integrity_anomalies:
+  - lcsc_id: C2902350
+    mpn: TP181A2-CR
+    issues:
+      - "low_jlcpcb_stock(1371)"
+  - lcsc_id: C507118
+    mpn: ATTINY1616-MNR
+    issues:
+      - "low_jlcpcb_stock(2993)"
+  - lcsc_id: C2826608
+    mpn: CH342K
+    issues:
+      - "low_jlcpcb_stock(4365)"
+  - lcsc_id: C3662799
+    mpn: TPS259470ARPWR
+    issues:
+      - "low_jlcpcb_stock(3572)"
+parts:
+  - lcsc_id: C2902350
+    mpn: TP181A2-CR
+    manufacturer: 3PEAK
+    status: active
+    role_category: AnalogIC
+    jlcpcb_category: Amplifiers/Comparators / Current Sense Amplifiers
+    package: SC-70-6
+    primary_use: "High-side current sense amp 100V/V (TP181A2-CR SC-70-6)"
+    notes: "Mode1 -40~+125C. Gain=100V/V verified (with 10mOhm shunt -> 1.00V/A, 0-3.30A). Supply/Input abs max 42V. Tie REF directly to GND for unidirectional sensing. Kelvin 4-wire sense traces from R201 inner pads to IN+/IN-. 100nF bypass close to V+."
+    operating_temp_c:
+      min: -40.0
+      max: 125.0
+      raw: "-40℃~+125℃"
+    voltage_max_v: 42.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:04Z"
+      jlcpcb_stock: 1371
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.2463
+      unit_price_100pc_usd: 0.1946
+      fetch_status: ok
+    datasheet:
+      url: null
+      official_url: null
+      local_path: datasheets/C2902350_TP181A2-CR.pdf
+      sha256: 214e56c31e2640f5a37bc0edf45c23399f122b73f96fc64d5be03dcc5d675a6d
+    easyeda:
+      device_uuid: c3e21111adc2495a9a830f62598034b9
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SC-70-6_L2.2-W1.3-P0.65-LS2.1-TL
+      has_3d_model: true
+      sch_pin_count: 6
+      pcb_pad_count: 6
+      sch_pins_summary:
+        - "1:REF"
+        - "2:GND"
+        - "3:V+"
+        - "4:IN+"
+        - "5:IN-"
+        - "6:OUT"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.34
+        max_x: 1.34
+        min_y: -0.826
+        max_y: 0.826
+        width: 2.68
+        depth: 1.652
+      body_mm:
+        width: 2.1
+        depth: 1.25
+        height: 1.1
+      courtyard_mm:
+        min_x: -1.6
+        max_x: 1.6
+        min_y: -1.1
+        max_y: 1.1
+        width: 3.2
+        depth: 2.2
+      special_keepouts: []
+    specs:
+      Bandwidth: 30kHz
+      "Common Mode Rejection Ratio (CMRR)": 120dB
+      Features: "High-side detection、Low-side detection、Bidirectional detection、Zero drift / auto-zero、Analog output interface"
+      Gain: 100V/V
+      Ib - Input Bias Current: 35nA
+      "Input Offset Voltage Drift(Vos TC)": "0.5uV/℃"
+      Number of Channels: "1"
+      Operating Temperature: "-40℃~+125℃"
+      Output Current: 35mA
+      Quiescent Current: 120uA
+      Single Supply: "2.7V~30V"
+      Slew Rate: 0.6V/us
+      Vcm - Common Mode Voltage: "-300mV~36V"
+      Vos - Input Offset Voltage: 10uV
+  - lcsc_id: C5628
+    mpn: "74HC4066D,653"
+    manufacturer: Nexperia
+    status: active
+    role_category: AnalogSW
+    jlcpcb_category: "Interface / Analog Switches, Multiplexers"
+    package: SO-14
+    primary_use: "Quad SPST analog switch -40~+125C (74HC4066D,653 SO-14)"
+    notes: "Upgraded from SN74LV4066APWR (+85C) to Nexperia 74HC4066D (-40~+125C, IS(OFF)<=1uA @125C, 64k stock). Powered by 3V3 (Pin14), GND (Pin7). Controls 1E(13),2E(5),3E(6) driven by USB_COM_EN (0V=Hi-Z in Mode1/2, 3.3V=ON in Mode3). Tie unused ch4 (4E=12,4Y=11,4Z=10) to GND."
+    operating_temp_c:
+      min: -40.0
+      max: 125.0
+      raw: "-40℃~+125℃"
+    voltage_max_v: 9.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:06Z"
+      jlcpcb_stock: 64395
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.2702
+      unit_price_100pc_usd: 0.2099
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2410301810_Nexperia-74HC4066D-653_C5628.pdf"
+      official_url: null
+      local_path: datasheets/C5628_74HC4066D_653.pdf
+      sha256: 3fca0cb9e46e306fcbcc878c288214406752d63f9a62b5d5f745d771f92d37b0
+    easyeda:
+      device_uuid: b0406b72931344f88549076d54b55987
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOIC-14_L8.7-W3.9-P1.27-LS6.0-BL
+      has_3d_model: true
+      sch_pin_count: 14
+      pcb_pad_count: 14
+      sch_pins_summary:
+        - "1:1Y"
+        - "2:1Z"
+        - "3:2Z"
+        - "4:2Y"
+        - "5:2E"
+        - "6:3E"
+        - "7:GND"
+        - "8:3Y"
+        - "9:3Z"
+        - "10:4Z"
+        - "11:4Y"
+        - "12:4E"
+        - "13:1E"
+        - "14:VCC"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -4.097
+        max_x: 4.097
+        min_y: -3.637
+        max_y: 3.637
+        width: 8.194
+        depth: 7.274
+      body_mm:
+        width: 8.7
+        depth: 3.9
+        height: 1.75
+      courtyard_mm:
+        min_x: -4.4
+        max_x: 4.4
+        min_y: -3.95
+        max_y: 3.95
+        width: 8.8
+        depth: 7.9
+      special_keepouts: []
+    specs:
+      Bandwidth: 200MHz
+      Con: 8pF
+      Features: Bidirectional analog channel
+      Number of Channels: "4"
+      Operating Temperature: "-40℃~+125℃"
+      "Propagation Delay (tpd)": 15ns
+      Ron: "54Ω"
+      Switch Circuit: "1:1"
+      Turn-off time: 38ns
+      Turn-on time: 25ns
+      Voltage - Supply: "2V~10V"
+  - lcsc_id: C36936538
+    mpn: UC09-0B16F00P11
+    manufacturer: BXCONN
+    status: active
+    role_category: Connector
+    jlcpcb_category: Connectors / USB Connectors
+    package: SMD
+    primary_use: "USB-COM 16P Data Type-C (UC09-0B16F00P11, THT 4-leg shell, LCP)"
+    notes: "Datasheet verified: LCP UL94 V-0 black housing, 4 THT shell legs, -40~+85C, 3A 10k cycles. Body 8.94x7.35x3.26mm. Data only (no power draw; VBUS feeds 47k/100k detect only). Independent 5.1k on CC1(A5) and CC2(B5)."
+    operating_temp_c:
+      min: -40.0
+      max: 85.0
+      raw: "-45℃~+85℃"
+    voltage_max_v: 20.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:15Z"
+      jlcpcb_stock: 7666
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.0514
+      unit_price_100pc_usd: 0.0453
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2407311111_BXCONN-UC09-0B16F00P11_C36936538.pdf"
+      official_url: null
+      local_path: datasheets/C36936538_UC09-0B16F00P11.pdf
+      sha256: 1e98120988312fe8a473d584e1ef01fdc796ba37a2290fb352b466077b1e6fbe
+    easyeda:
+      device_uuid: 8bea4b67249b4f9785340fb7cf434f34
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: USB-C_UC09-0B16F00P11
+      has_3d_model: true
+      sch_pin_count: 20
+      pcb_pad_count: 20
+      sch_pins_summary:
+        - "B1:GND"
+        - "B4:VBUS"
+        - "B5:CC2"
+        - "B6:Dp2"
+        - "B7:Dn2"
+        - "B8:SBU2"
+        - "B9:VBUS"
+        - "B12:GND"
+        - "18:EH"
+        - "17:EH"
+        - "A1:GND"
+        - "A4:VBUS"
+        - "A5:CC1"
+        - "A6:Dp1"
+        - "A7:Dn1"
+        - "A8:SBU1"
+        - "A9:VBUS"
+        - "A12:GND"
+        - "19:EH"
+        - "20:EH"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -4.87
+        max_x: 4.87
+        min_y: -3.528
+        max_y: 2.982
+        width: 9.74
+        depth: 6.51
+      body_mm:
+        width: 8.94
+        depth: 7.35
+        height: 3.26
+      courtyard_mm:
+        min_x: -5.1
+        max_x: 5.1
+        min_y: -5.0
+        max_y: 3.3
+        width: 10.2
+        depth: 8.3
+      special_keepouts:
+        - name: usb_c_front_edge_datum
+          board_edge_dy_mm: -4.977
+          note: "At rot=0 mouth faces -Y; place center at Y=5.00mm for flush edge and 1.47mm front slot clearance"
+    specs:
+      Connect-Disconnect Life: "10,000 cycles"
+      Connector Type: Type-C
+      Current Rating-Power: 3A
+      Gender: Female
+      Length: 7.35mm
+      Mounting Type: "Surface Mount, Right Angle"
+      Number of Contacts: 16P
+      Number of Ports: "1"
+      Operating Temperature: "-45℃~+85℃"
+      Voltage Rating: 20V
+  - lcsc_id: C52711237
+    mpn: "HH 6P TYPE-C (Y026X)"
+    manufacturer: HH
+    status: active
+    role_category: Connector
+    jlcpcb_category: Connectors / USB Connectors
+    package: SMD
+    primary_use: "USB-POW 6P Power-Only Type-C (HH Y026X, THT 4-leg shell, LCP)"
+    notes: "Datasheet verified: LCP UL94 V-0 black housing, 4 THT shell legs (0.95mm), -40~+85C, 3A 20V. Body 8.94x6.80x3.26mm. Product Edge 2.60mm from front shell legs. Independent 5.1k on CC1(A5) and CC2(B5)."
+    operating_temp_c:
+      min: -40.0
+      max: 85.0
+      raw: "-40℃~+85℃"
+    voltage_max_v: 20.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:14Z"
+      jlcpcb_stock: 15327
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.0368
+      unit_price_100pc_usd: 0.0368
+      fetch_status: ok
+    datasheet:
+      url: null
+      official_url: null
+      local_path: datasheets/C52711237_HH_6P_TYPE-C_Y026X.pdf
+      sha256: 474ab32b7aa5554a13c55efd5c0271507d4e93af5d632359ab7521baf6e7c37f
+    easyeda:
+      device_uuid: 073aa31b404e4bda84bf7563a3278cbc
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: TYPE-C-SMD_TYPE-C-6P
+      has_3d_model: true
+      sch_pin_count: 7
+      pcb_pad_count: 10
+      sch_pins_summary:
+        - "7:EH"
+        - "B5:CC2"
+        - "B9:VBUS"
+        - "B12:GND"
+        - "A12:GND"
+        - "A9:VBUS"
+        - "A5:CC1"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -4.821
+        max_x: 4.821
+        min_y: -2.874
+        max_y: 2.625
+        width: 9.642
+        depth: 5.499
+      body_mm:
+        width: 8.94
+        depth: 6.8
+        height: 3.26
+      courtyard_mm:
+        min_x: -5.1
+        max_x: 5.1
+        min_y: -4.7
+        max_y: 3.0
+        width: 10.2
+        depth: 7.7
+      special_keepouts:
+        - name: usb_c_front_edge_datum
+          board_edge_dy_mm: -4.624
+          note: "At rot=0 mouth faces -Y; place center at Y=4.62mm for flush edge and 1.75mm front slot clearance"
+    specs:
+      Connect-Disconnect Life: "3,000 Cycles"
+      Connector Type: Type-C
+      Current Rating-Power: 3A
+      Detection color: Black
+      Gender: Female
+      Length: 6.8mm
+      Mounting Type: "Surface Mount, Right Angle"
+      Number of Contacts: 6P
+      Number of Ports: "1"
+      Operating Temperature: "-40℃~+85℃"
+      Voltage Rating: 20V
+  - lcsc_id: C9039
+    mpn: "2.54-2*10PStraight Header"
+    manufacturer: "BOOMELE(Boom Precision Elec)"
+    status: active
+    role_category: Connector
+    jlcpcb_category: Connectors / IDC Connectors
+    package: "Plugin,P=2.54mm"
+    primary_use: "ADX 20P Bus v5.0 THT Eject Header (2.54-2*10P straight)"
+    notes: "Mode1 -55~+105C, 3A/pin. Placed at 8858 standard center (44.0, 51.0) mm, Pin1 at (32.57, 49.73) mm, center key facing down. Body 44.6x8.9mm, open-latch swing ~58mm wide! VBUS pins 17-20 joined with 2x2 copper island."
+    operating_temp_c:
+      min: -55.0
+      max: 105.0
+      raw: "-55℃~+105℃"
+    voltage_max_v: null
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:13Z"
+      jlcpcb_stock: 25943
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.3693
+      unit_price_100pc_usd: 0.2981
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_1811132212_BOOMELE-Boom-Precision-Elec-2-54-2-10P_C9039.pdf"
+      official_url: null
+      local_path: datasheets/C9039_2.54-2_10PStraight_Header.pdf
+      sha256: 73cac96a053d75a5bfcb6badcee168a10714c92bff686af80a78cc87c206447f
+    easyeda:
+      device_uuid: be2d44a97305496888413a7c822ef074
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: IDC-TH_HORNBUCKLE-2.54MM-20
+      has_3d_model: true
+      sch_pin_count: 20
+      pcb_pad_count: 20
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+        - "3:3"
+        - "4:4"
+        - "5:5"
+        - "6:6"
+        - "7:7"
+        - "8:8"
+        - "9:9"
+        - "10:10"
+        - "11:11"
+        - "12:12"
+        - "13:13"
+        - "14:14"
+        - "15:15"
+        - "16:16"
+        - "17:17"
+        - "18:18"
+        - "19:19"
+        - "20:20"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -12.192
+        max_x: 12.192
+        min_y: -2.032
+        max_y: 2.032
+        width: 24.384
+        depth: 4.064
+      body_mm:
+        width: 44.6
+        depth: 8.9
+        height: 17.5
+      courtyard_mm:
+        min_x: -22.8
+        max_x: 22.8
+        min_y: -4.9
+        max_y: 4.9
+        width: 45.6
+        depth: 9.8
+      special_keepouts:
+        - name: eject_latch_open_swing
+          min_x: -29.0
+          max_x: 29.0
+          min_y: -4.9
+          max_y: 4.9
+          note: "C9039 open latches extend to ~58mm width; avoid silk/tall components"
+    specs:
+      Color: Black
+      Connector Type: IDC Header
+      Contact Material: Brass
+      Contact Plating: Gold
+      Current Rating: 3A
+      Holder Type: Through Hole
+      Number of PINs Per Row: "10"
+      Number of Positions or Pins: 2x10P
+      Number of Rows: "2"
+      Operating Temperature: "-55℃~+105℃"
+      Pitch: 2.54mm
+      Row Spacing: 2.54mm
+  - lcsc_id: C124205
+    mpn: BAT54WS-7-F
+    manufacturer: Diodes Incorporated
+    status: active
+    role_category: Diode
+    jlcpcb_category: Diodes / Schottky Diodes
+    package: SOD-323
+    primary_use: "Small-signal low-capacitance Schottky diode (BAT54WS-7-F SOD-323: SerialUPDI + RC fast discharge)"
+    notes: "Diodes Inc DS30098 verified: -65~+150C, VF<=240mV@0.1mA, <=320mV@1mA, CT<=10pF@1V, IR<=2uA@25V. D402 K->TXD0 / A->CH342_UPDI; D403 A->USB_COM_EN_DLY / K->3V3_USB."
+    operating_temp_c:
+      min: -65.0
+      max: 150.0
+      raw: null
+    voltage_max_v: 30.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T06:17:03Z"
+      jlcpcb_stock: 43176
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.1044
+      unit_price_100pc_usd: 0.0862
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_1806121749_Diodes-Incorporated-BAT54WS-7-F_C124205.pdf"
+      official_url: null
+      local_path: datasheets/C124205_BAT54WS-7-F.pdf
+      sha256: a910241faa214991993fa171bd226bdbb8730c0f453c18993c738d96226f26d6
+    easyeda:
+      device_uuid: 7233bad4903d445e984c952c4e25fcbc
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOD-323_L1.8-W1.3-LS2.5-RD
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.674
+        max_x: 1.674
+        min_y: -0.351
+        max_y: 0.351
+        width: 3.348
+        depth: 0.702
+      body_mm:
+        width: 1.7
+        depth: 1.25
+        height: 1.05
+      courtyard_mm:
+        min_x: -1.9
+        max_x: 1.9
+        min_y: -0.85
+        max_y: 0.85
+        width: 3.8
+        depth: 1.7
+      special_keepouts: []
+    specs:
+      Current - Rectified: 100mA
+      Diode Configuration: 1 Independent
+      Non-Repetitive Peak Forward Surge Current: 600mA
+      Operating Junction Temperature Range: "-65℃~+150℃"
+      Power Dissipation: 200mW
+      "Reverse Leakage Current (Ir)": 2uA@25V
+      "Voltage - DC Reverse(Vr)": 30V
+      "Voltage - Forward(Vf@If)": 1V@100mA
+  - lcsc_id: C2827654
+    mpn: USBLC6-2SC6
+    manufacturer: TECH PUBLIC
+    status: active
+    role_category: ESD
+    jlcpcb_category: "Circuit Protection / ESD and Surge Protection (TVS/ESD)"
+    package: SOT-23-6
+    primary_use: "USB 2.0 low-cap ESD array +/-30kV (USBLC6-2SC6 SOT-23-6)"
+    notes: "Mode1 -55~+125C. Pin1/6=I/O1 (D+), Pin3/4=I/O2 (D-), Pin2=GND, Pin5=VBUS (USB_COM_VBUS). Place directly adjacent to USB-COM connector."
+    operating_temp_c:
+      min: -55.0
+      max: 125.0
+      raw: "-55℃~+125℃"
+    voltage_max_v: 5.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:07Z"
+      jlcpcb_stock: 176198
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.045
+      unit_price_100pc_usd: 0.0358
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2108132230_TECH-PUBLIC-USBLC6-2SC6_C2827654.pdf"
+      official_url: null
+      local_path: datasheets/C2827654_USBLC6-2SC6.pdf
+      sha256: 348040b106a76f5d567af4cfec022a224cba6636debba82da94d3f5157d021b1
+    easyeda:
+      device_uuid: cda07cab775141c092546121f42b0c96
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL
+      has_3d_model: true
+      sch_pin_count: 6
+      pcb_pad_count: 6
+      sch_pins_summary:
+        - "1:IO1"
+        - "2:GND"
+        - "3:IO2"
+        - "4:IO2"
+        - "5:VBUS"
+        - "6:IO1"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.215
+        max_x: 1.215
+        min_y: -1.684
+        max_y: 1.684
+        width: 2.43
+        depth: 3.368
+      body_mm:
+        width: 2.9
+        depth: 1.6
+        height: 1.45
+      courtyard_mm:
+        min_x: -1.55
+        max_x: 1.55
+        min_y: -1.95
+        max_y: 1.95
+        width: 3.1
+        depth: 3.9
+      special_keepouts: []
+    specs:
+      Clamping Voltage: 12V
+      Junction Capacitance: 0.35pF
+      Number of Channels: "2"
+      Operating Temperature: "-55℃~+125℃"
+      "Peak Pulse Current (Ipp)": 6A
+      "Peak Pulse Power Dissipation (Ppp)": 150W
+      Polarity: Unidirectional
+      "Reverse Leakage Current (Ir)": 80nA
+      "Reverse Stand-Off Voltage (Vrwm)": 5V
+      Type: ESD
+      Voltage - Breakdown: 6V
+      level of protection: IEC 61000-4-2
+  - lcsc_id: C89347
+    mpn: TPS70933DBVR
+    manufacturer: Texas Instruments
+    status: active
+    role_category: LDO
+    jlcpcb_category: "Power Management (PMIC) / Voltage Regulators - Linear, Low Drop Out (LDO) Regulators"
+    package: SOT-23-5
+    primary_use: "High-voltage 3.3V LDO 30V 150mA 1uA Iq (TPS70933DBVR SOT-23-5)"
+    notes: "Mode1 -40~+125C. Vin abs max 32V, reverse current protection built-in. CRITICAL: EN (Pin3) abs max 7V (<=6.5V rec) - leave EN floating (internal pull-up) to enable safely! Cout MUST be >=2.2uF X7R (use 4.7uF 50V X7R C29823)."
+    operating_temp_c:
+      min: -40.0
+      max: 125.0
+      raw: "-40℃~+125℃@(Tj)"
+    voltage_max_v: 30.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:03Z"
+      jlcpcb_stock: 210652
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.3009
+      unit_price_100pc_usd: 0.2313
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_1810151811_Texas-Instruments-TPS70933DBVR_C89347.pdf"
+      official_url: "https://www.ti.com/cn/lit/ds/symlink/tps709.pdf"
+      local_path: datasheets/C89347_TPS70933DBVR.pdf
+      sha256: e296f2d753ea26c4c8f27983f2a9bf958f3e87cd3b2be143a3a3706b96037fa8
+    easyeda:
+      device_uuid: 9d956188dae6480981d46568d5997698
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR
+      has_3d_model: true
+      sch_pin_count: 5
+      pcb_pad_count: 5
+      sch_pins_summary:
+        - "1:IN"
+        - "2:GND"
+        - "3:EN"
+        - "4:NC"
+        - "5:OUT"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.85
+        max_x: 1.85
+        min_y: -1.25
+        max_y: 1.25
+        width: 3.7
+        depth: 2.5
+      body_mm:
+        width: 2.9
+        depth: 1.6
+        height: 1.45
+      courtyard_mm:
+        min_x: -2.1
+        max_x: 2.1
+        min_y: -1.55
+        max_y: 1.55
+        width: 4.2
+        depth: 3.1
+      special_keepouts: []
+    specs:
+      Features: "Over Current Protection、Thermal shutdown、Enable control、Input under-voltage protection、Reverse-polarity current protection"
+      Noise: 190uVrms
+      Number of Outputs: "1"
+      Operating Temperature: "-40℃~+125℃@(Tj)"
+      Output Configuration: Positive
+      Output Current: 150mA
+      Output Type: Fixed
+      Output Voltage: 3.3V
+      "Power Supply Rejection Ratio (PSRR)": "80dB@(10Hz)"
+      Voltage - Supply: 30V
+      Voltage Dropout: "960mV@(150mA)"
+      standby current: 1.4uA
+  - lcsc_id: C5246356
+    mpn: HVRTB-3433EPX
+    manufacturer: "HONGLITRONIC(Hongli Zhihui (HONGLITRONIC))"
+    status: active
+    role_category: LED
+    jlcpcb_category: Optoelectronics / RGB LEDs
+    package: "SMD-6P,3.4x3.3mm"
+    primary_use: "Automotive -40~+110C RGB LED (HVRTB-3433EPX PLCC6 3.4x3.3)"
+    notes: "AEC-Q102, Topr -40~+110C, Tj 125C. Driven from 5V rail (VBUS_PROT/USB_VBUS) with low-side N-MOS. Vf(20mA): R=2.05V, G=2.85V (+0.3V@-40C), B=2.85V. Not suitable for ultrasonic cleaning. Pinout verified from datasheet p.13 + EasyEDA probe."
+    operating_temp_c:
+      min: -40.0
+      max: 110.0
+      raw: "-40℃~+110℃"
+    voltage_max_v: 5.5
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:11Z"
+      jlcpcb_stock: 8328
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.3189
+      unit_price_100pc_usd: 0.2486
+      fetch_status: ok
+    datasheet:
+      url: "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2211031700_HONGLITRONIC-Hongli-Zhihui--HONGLITRONIC-HVRTB-3433EPX_C5246356.pdf"
+      official_url: null
+      local_path: datasheets/C5246356_HVRTB-3433EPX.pdf
+      sha256: ac34846bc85d0734cd75d98b08e00d7648e31d9c35974d7eedeb29508051523b
+    easyeda:
+      device_uuid: 841aef88b7b54f90a4f38a2ca25a16c1
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: LED-SMD_6P-L3.4-W3.4-P1.10_HVRTB-3433EPX
+      has_3d_model: true
+      sch_pin_count: 6
+      pcb_pad_count: 6
+      sch_pins_summary:
+        - "6:T+"
+        - "1:T-"
+        - "2:B+"
+        - "3:B-"
+        - "5:R+"
+        - "4:R-"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -2.101
+        max_x: 2.101
+        min_y: -1.4
+        max_y: 1.4
+        width: 4.202
+        depth: 2.8
+      body_mm:
+        width: 3.4
+        depth: 3.3
+        height: 1.9
+      courtyard_mm:
+        min_x: -2.35
+        max_x: 2.35
+        min_y: -1.95
+        max_y: 1.95
+        width: 4.7
+        depth: 3.9
+      special_keepouts: []
+    specs:
+      Antistatic Capacity: "R:2000V、G:8000V、B:8000V"
+      Diode Configuration: Discrete Diode
+      Dominant Wavelength - B: "447nm~476nm"
+      Dominant Wavelength - G: "519nm~546nm"
+      Dominant Wavelength - R: "620nm~632nm"
+      Forward Current - B: 20mA
+      Forward Current - G: 20mA
+      Forward Current - R: 20mA
+      "Forward Voltage(Vf) - B": "2.7V~3.4V"
+      "Forward Voltage(Vf) - G": "2.5V~3.5V"
+      "Forward Voltage(Vf) - R": "1.8V~2.4V"
+      Height: 1.9mm
+      Length: 3.4mm
+      Lens Color: Water Clear
+      Luminous Intensity - B: "180mcd~560mcd"
+      Luminous Intensity - G: "1250mcd~2010mcd"
+      Luminous Intensity - R: "500mcd~1000mcd"
+      Operating Temperature: "-40℃~+110℃"
+      Peak Wavelength - B: 460nm
+      Peak Wavelength - G: 528nm
+      Peak Wavelength - R: 625nm
+      Viewing Angle: "120°"
+      Width: 3.3mm
+  - lcsc_id: C7394021
+    mpn: "SN74LVC1G17DBVR(UMW)"
+    manufacturer: "UMW(Youtai Semiconductor Co., Ltd.)"
+    status: active
+    role_category: Logic
+    jlcpcb_category: "Logic / Buffers, Drivers, Receivers, Transceivers"
+    package: SOT-23-5
+    primary_use: "Single non-inverting Schmitt-trigger buffer -40~+125C (SN74LVC1G17DBVR SOT-23-5)"
+    notes: "UMW PDF verified: -40~+125C, 1.65-5.5V, Ioff partial power-down, ICC<=1uA@25C, VT+~1.63-2.1V / VT-~0.98-1.32V @3.3V, 24mA drive (<3ns/V edge for 74HC4066D). Pin1=NC, 2=INA, 3=GND, 4=OUTY, 5=VCC."
+    operating_temp_c:
+      min: -40.0
+      max: 125.0
+      raw: "-55℃~+125℃"
+    voltage_max_v: 5.5
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T06:17:06Z"
+      jlcpcb_stock: 21688
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.0388
+      unit_price_100pc_usd: 0.0315
+      fetch_status: ok
+    datasheet:
+      url: "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311091745_UMW-Youtai-Semiconductor-Co---Ltd--SN74LVC1G17DBVR-UMW_C7394021.pdf"
+      official_url: null
+      local_path: datasheets/C7394021_SN74LVC1G17DBVR_UMW.pdf
+      sha256: 6ffaff5ab4f590d40784a8cc08d2070500f5cf5af98b17ea1e6232d85f3d89b2
+    easyeda:
+      device_uuid: 1a775d3ae0f04aed8a0ad13cc3fcbb51
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR
+      has_3d_model: true
+      sch_pin_count: 5
+      pcb_pad_count: 5
+      sch_pins_summary:
+        - "1:NC"
+        - "2:INA"
+        - "3:GND"
+        - "4:OUTY"
+        - "5:VCC"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.6
+        max_x: 1.6
+        min_y: -1.25
+        max_y: 1.25
+        width: 3.2
+        depth: 2.5
+      body_mm:
+        width: 2.92
+        depth: 1.6
+        height: 1.25
+      courtyard_mm:
+        min_x: -1.9
+        max_x: 1.9
+        min_y: -1.55
+        max_y: 1.55
+        width: 3.8
+        depth: 3.1
+      special_keepouts: []
+    specs:
+      Channel Type: Unidirectional
+      "Current - Output High(IOH)": 32mA
+      "Current - Output Low(IOL)": 32mA
+      Input type: Schmitt trigger
+      Logic Family: 74LVC
+      Number of Bits per Element: "1"
+      Number of Elements: "1"
+      Operating Temperature: "-55℃~+125℃"
+      Propagation Delay: "2.9ns@3.3V,50pF"
+      Quiescent Current: 10uA
+      Voltage - Supply: "1.65V~5.5V"
+  - lcsc_id: C507118
+    mpn: ATTINY1616-MNR
+    manufacturer: Microchip Tech
+    status: active
+    role_category: MCU
+    jlcpcb_category: "Embedded Processors & Controllers / Microcontrollers (MCU/MPU/SOC)"
+    package: "QFN-20-EP(3x3)"
+    primary_use: "Main MCU (ATtiny1616-MNR QFN-20-EP 3x3mm)"
+    notes: "Mode1 -40~+105C. 3.3V/10MHz internal osc. PA0(UPDI) onboard only (47k PU), PB2/PB3=USB UART(Def), PA1/PA2/PA4=IDC UART(Alt)+XDIR, PA5=VSENSE, PA7=ISENSE, PB4=LED_MCU PWM, PB5=USB_COM_DET. EP(Pin21)=GND with thermal vias 0.20-0.25mm."
+    operating_temp_c:
+      min: -40.0
+      max: 105.0
+      raw: "-40℃~+105℃"
+    voltage_max_v: 5.5
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:00Z"
+      jlcpcb_stock: 2993
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 1.2074
+      unit_price_100pc_usd: 0.7431
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2004232205_Microchip-Tech-ATTINY1616-MNR_C507118.pdf"
+      official_url: null
+      local_path: datasheets/C507118_ATTINY1616-MNR.pdf
+      sha256: 97b2c869328aea7719b58372e315a925ab533ad7fcdc2cfa00bf7338530d34c5
+    easyeda:
+      device_uuid: 541389332b58481592855419d596c100
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: QFN-20_L3.0-W3.0-P0.40-BL-EP1.7
+      has_3d_model: true
+      sch_pin_count: 21
+      pcb_pad_count: 21
+      sch_pins_summary:
+        - "1:PA2"
+        - "2:EXTCLK/PA3"
+        - "3:GND"
+        - "4:VDD"
+        - "5:PA4"
+        - "6:PA5"
+        - "7:PA6"
+        - "8:PA7"
+        - "9:PB5"
+        - "10:PB4"
+        - "11:PB3/TOSC1"
+        - "12:PB2/TOSC2"
+        - "13:PB1"
+        - "14:PB0"
+        - "15:PC0"
+        - "16:PC1"
+        - "17:PC2"
+        - "18:PC3"
+        - "19:PA0/RESET#/UPDI"
+        - "20:PA1"
+        - "21:EP"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.74
+        max_x: 1.74
+        min_y: -1.74
+        max_y: 1.74
+        width: 3.48
+        depth: 3.48
+      body_mm:
+        width: 3.0
+        depth: 3.0
+        height: 0.9
+      courtyard_mm:
+        min_x: -2.1
+        max_x: 2.1
+        min_y: -2.1
+        max_y: 2.1
+        width: 4.2
+        depth: 4.2
+      special_keepouts:
+        - name: qfn_thermal_pad
+          min_x: -0.85
+          max_x: 0.85
+          min_y: -0.85
+          max_y: 0.85
+          note: Place 0.20-0.25mm thermal vias to GND plane
+    specs:
+      "ADC (Bit)": 10bit
+      CPU Core: AVR
+      CPU Maximum Speed: 20MHz
+      Core Size: 8 Bit
+      "DAC (Bit)": 8bit
+      EEPROM: 256Byte
+      Features: "Power-on reset (POR)、Undervoltage detection (BOR/LVD/LVR/LVI)、Built-in general-purpose timer、Hardware CRC、Touch function、Window watchdog (WWDG)"
+      Number of I/O: "18"
+      Operating Temperature: "-40℃~+105℃"
+      Oscillator Type: Built-in
+      Program Memory Type: FLASH
+      Program Storage Size: 16KB
+      RAM Size: 2KB
+      Voltage - Supply: "1.8V~5.5V"
+  - lcsc_id: C14663
+    mpn: CC0603KRX7R9BB104
+    manufacturer: YAGEO
+    status: active
+    role_category: MLCC
+    jlcpcb_category: Capacitors / Multilayer Ceramic Capacitors MLCC - SMD/SMT
+    package: "0603"
+    primary_use: "100nF 50V X7R 0603 decoupling capacitor (Basic)"
+    notes: "Mode1 -55~+125C X7R 50V. Standard bypass for MCU, TP181A2, 74HC4066, CH342K, VSENSE filter, USB_VBUS."
+    operating_temp_c:
+      min: -55.0
+      max: 125.0
+      raw: null
+    voltage_max_v: 50.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:18Z"
+      jlcpcb_stock: 43489338
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0048
+      unit_price_100pc_usd: 0.0048
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+      official_url: null
+      local_path: datasheets/C14663_CC0603KRX7R9BB104.pdf
+      sha256: 61a606825ab314ea318cfb5362848a62fdffb851efa9818d642e9a541c56a648
+    easyeda:
+      device_uuid: a299e4f29fd2469688f76621c3d59c4d
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: C0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.101
+        max_x: 1.101
+        min_y: -0.45
+        max_y: 0.45
+        width: 2.202
+        depth: 0.9
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.351
+        max_x: 1.351
+        min_y: -0.7
+        max_y: 0.7
+        width: 2.702
+        depth: 1.4
+      special_keepouts: []
+    specs:
+      Capacitance: 100nF
+      Temperature Coefficient: X7R
+      Tolerance: "±10%"
+      Voltage Rating: 50V
+  - lcsc_id: C1604
+    mpn: 0603B222K500NT
+    manufacturer: "FH (Guangdong Fenghua Advanced Tech)"
+    status: active
+    role_category: MLCC
+    jlcpcb_category: Capacitors / Multilayer Ceramic Capacitors MLCC - SMD/SMT
+    package: "0603"
+    primary_use: "2.2nF 50V X7R 0603 soft-start cap (TPS259470 DVDT)"
+    notes: "Mode1 -55~+125C Basic 50V X7R. Placed on TPS259470 DVDT (Pin 7) -> SR~0.91V/ms (~5.5ms soft-start, inrush ~200mA into 220uF external CARD). Rated 50V >> VIN+5V."
+    operating_temp_c:
+      min: -55.0
+      max: 125.0
+      raw: null
+    voltage_max_v: 50.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T04:03:44Z"
+      jlcpcb_stock: 815821
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0109
+      unit_price_100pc_usd: 0.0109
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B222K500NT_C1604.pdf"
+      official_url: null
+      local_path: datasheets/C1604_0603B222K500NT.pdf
+      sha256: 705023d3be0454148a96fc2715d249a32d8ff442e70b64d1116d3490ed1d8136
+    easyeda:
+      device_uuid: e27e4e388c6c48578d79a836966a6f5b
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: C0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.101
+        max_x: 1.101
+        min_y: -0.45
+        max_y: 0.45
+        width: 2.202
+        depth: 0.9
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.351
+        max_x: 1.351
+        min_y: -0.7
+        max_y: 0.7
+        width: 2.702
+        depth: 1.4
+      special_keepouts: []
+    specs:
+      Capacitance: 2.2nF
+      Temperature Coefficient: X7R
+      Tolerance: "±10%"
+      Voltage Rating: 50V
+  - lcsc_id: C28323
+    mpn: CL21B105KBFNNNE
+    manufacturer: Samsung Electro-Mechanics
+    status: active
+    role_category: MLCC
+    jlcpcb_category: Capacitors / Multilayer Ceramic Capacitors MLCC - SMD/SMT
+    package: "0805"
+    primary_use: "1uF 50V X7R 0805 decoupling capacitor (Basic)"
+    notes: "Mode1 -55~+125C X7R 50V (datasheet verified). Used on 3V3 MCU rail and 3V3_USB rail."
+    operating_temp_c:
+      min: -55.0
+      max: 125.0
+      raw: null
+    voltage_max_v: 50.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:20Z"
+      jlcpcb_stock: 3970307
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0279
+      unit_price_100pc_usd: 0.0207
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21B105KBFNNNE_C28323.pdf"
+      official_url: null
+      local_path: datasheets/C28323_CL21B105KBFNNNE.pdf
+      sha256: 96baebe4bd0ce363e87be28b5b003f511f1502e084a6fc4f02333ded56c808f6
+    easyeda:
+      device_uuid: bd0ab8c8665e42c78ff50447e704d96c
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: C0805
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.706
+        max_x: 1.706
+        min_y: -0.674
+        max_y: 0.674
+        width: 3.412
+        depth: 1.348
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.956
+        max_x: 1.956
+        min_y: -0.924
+        max_y: 0.924
+        width: 3.912
+        depth: 1.848
+      special_keepouts: []
+    specs:
+      Capacitance: 1uF
+      Temperature Coefficient: X7R
+      Tolerance: "±10%"
+      Voltage Rating: 50V
+  - lcsc_id: C29823
+    mpn: 1206B475K500NT
+    manufacturer: "FH (Guangdong Fenghua Advanced Tech)"
+    status: active
+    role_category: MLCC
+    jlcpcb_category: Capacitors / Multilayer Ceramic Capacitors MLCC - SMD/SMT
+    package: "1206"
+    primary_use: "4.7uF 50V X7R 1206 bulk/LDO capacitor (Basic)"
+    notes: "Mode1 -55~+125C X7R 50V (datasheet verified). Minimal DC bias loss at 5V/12V. Used for USB_VBUS bulk, VBUS_PROT bulk, and TPS70933 IN/OUT (>=2.2uF req)."
+    operating_temp_c:
+      min: -55.0
+      max: 125.0
+      raw: null
+    voltage_max_v: 50.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:21Z"
+      jlcpcb_stock: 845892
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.056
+      unit_price_100pc_usd: 0.0443
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-1206B475K500NT_C29823.pdf"
+      official_url: null
+      local_path: datasheets/C29823_1206B475K500NT.pdf
+      sha256: 705023d3be0454148a96fc2715d249a32d8ff442e70b64d1116d3490ed1d8136
+    easyeda:
+      device_uuid: c946ab056fae4300b07639973360a54e
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: C1206
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -2.336
+        max_x: 2.336
+        min_y: -0.864
+        max_y: 0.864
+        width: 4.672
+        depth: 1.728
+      body_mm: null
+      courtyard_mm:
+        min_x: -2.586
+        max_x: 2.586
+        min_y: -1.114
+        max_y: 1.114
+        width: 5.172
+        depth: 2.228
+      special_keepouts: []
+    specs:
+      Capacitance: 4.7uF
+      Temperature Coefficient: X7R
+      Tolerance: "±10%"
+      Voltage Rating: 50V
+  - lcsc_id: C57112
+    mpn: 0603B103K500NT
+    manufacturer: "FH (Guangdong Fenghua Advanced Tech)"
+    status: active
+    role_category: MLCC
+    jlcpcb_category: Capacitors / Multilayer Ceramic Capacitors MLCC - SMD/SMT
+    package: "0603"
+    primary_use: "10nF 50V X7R 0603 Miller soft-start cap (Q402 3V3_USB power gate)"
+    notes: "Mode1 -55~+125C Basic 50V X7R (PDF p.5 verified). With R408=47k: Q402 3V3_USB ramp ~0.67ms, inrush ~5.4mA, 3V3 droop <5mV."
+    operating_temp_c:
+      min: -55.0
+      max: 125.0
+      raw: null
+    voltage_max_v: 50.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T06:16:59Z"
+      jlcpcb_stock: 3903323
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.007
+      unit_price_100pc_usd: 0.007
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.pdf"
+      official_url: null
+      local_path: datasheets/C57112_0603B103K500NT.pdf
+      sha256: 705023d3be0454148a96fc2715d249a32d8ff442e70b64d1116d3490ed1d8136
+    easyeda:
+      device_uuid: ee3bb0172e7649e28dc34409ae665313
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: C0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.101
+        max_x: 1.101
+        min_y: -0.45
+        max_y: 0.45
+        width: 2.202
+        depth: 0.9
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.351
+        max_x: 1.351
+        min_y: -0.7
+        max_y: 0.7
+        width: 2.702
+        depth: 1.4
+      special_keepouts: []
+    specs:
+      Capacitance: 10nF
+      Temperature Coefficient: X7R
+      Tolerance: "±10%"
+      Voltage Rating: 50V
+  - lcsc_id: C15127
+    mpn: AO3401A
+    manufacturer: "Alpha & Omega Semicon"
+    status: active
+    role_category: MOSFET
+    jlcpcb_category: Transistors/Thyristors / MOSFETs
+    package: SOT-23
+    primary_use: "Logic-level P-MOS -30V (AO3401A SOT-23, Basic)"
+    notes: "Mode1 -55~+150C (datasheet verified). RDS(on) specified down to VGS=-2.5V -> fully enhanced by 3.3V gate drive. Power gate for 3V3 -> 3V3_USB (CH342K cutoff in Mode1/2)."
+    operating_temp_c:
+      min: -55.0
+      max: 150.0
+      raw: null
+    voltage_max_v: 30.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:16Z"
+      jlcpcb_stock: 853413
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0822
+      unit_price_100pc_usd: 0.0648
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2412061733_Alpha---Omega-Semicon-AO3401A_C15127.pdf"
+      official_url: null
+      local_path: datasheets/C15127_AO3401A.pdf
+      sha256: 0d8e3261ae280e007b5837fff60c55142f2d92af71edc4d02aee6f7a760a785c
+    easyeda:
+      device_uuid: f58385f66b144586baef3753ba84f65d
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOT-23_L2.9-W1.3-P1.90-LS2.4-BR
+      has_3d_model: true
+      sch_pin_count: 3
+      pcb_pad_count: 3
+      sch_pins_summary:
+        - "3:D"
+        - "1:G"
+        - "2:S"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.651
+        max_x: 1.651
+        min_y: -1.25
+        max_y: 1.25
+        width: 3.302
+        depth: 2.5
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.901
+        max_x: 1.901
+        min_y: -1.5
+        max_y: 1.5
+        width: 3.802
+        depth: 3.0
+      special_keepouts: []
+    specs:
+      "Current - Continuous Drain(Id)": 4A
+      Drain to Source Voltage: 30V
+      "Gate Charge(Qg)": 14nC@10V
+      "Gate Threshold Voltage (Vgs(th))": 900mV
+      "Input Capacitance(Ciss)": 645pF
+      Number: 1 P-Channel
+      "Output Capacitance(Coss)": 80pF
+      "RDS(on)": "47mΩ@10V、60mΩ@4.5V、85mΩ@2.5V"
+      "Reverse Transfer Capacitance (Crss@Vds)": 55pF
+  - lcsc_id: C20917
+    mpn: AO3400A
+    manufacturer: "Alpha & Omega Semicon"
+    status: active
+    role_category: MOSFET
+    jlcpcb_category: Transistors/Thyristors / MOSFETs
+    package: SOT-23
+    primary_use: "Logic-level N-MOS 30V (AO3400A SOT-23, Basic)"
+    notes: "Mode1 -55~+150C. Low VGS(th) (logic-level, ~1.45V max) ensures rock-solid turn-on at -40C from both 3.3V MCU/logic and USB-COM VBUS divider. Used for USB-COM detect, LED_SYS Blue, LED_MCU Amber."
+    operating_temp_c:
+      min: -55.0
+      max: 150.0
+      raw: "-55℃~+150℃"
+    voltage_max_v: 30.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:17Z"
+      jlcpcb_stock: 1275775
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.078
+      unit_price_100pc_usd: 0.0614
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_1811081213_Alpha---Omega-Semicon-AO3400A_C20917.pdf"
+      official_url: null
+      local_path: datasheets/C20917_AO3400A.pdf
+      sha256: e5bfeef6cd3aa209f2e191ba42d5616259e8e7143ff01ed6c532b8ec3b13ab73
+    easyeda:
+      device_uuid: 1c95a10b7c4a4095b426799cbca7b1b2
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+      has_3d_model: true
+      sch_pin_count: 3
+      pcb_pad_count: 3
+      sch_pins_summary:
+        - "3:D"
+        - "1:G"
+        - "2:S"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.501
+        max_x: 1.501
+        min_y: -1.275
+        max_y: 1.275
+        width: 3.002
+        depth: 2.55
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.751
+        max_x: 1.751
+        min_y: -1.525
+        max_y: 1.525
+        width: 3.502
+        depth: 3.05
+      special_keepouts: []
+    specs:
+      "Current - Continuous Drain(Id)": 5.7A
+      Drain to Source Voltage: 30V
+      "Gate Charge(Qg)": 7nC@10V
+      "Gate Threshold Voltage (Vgs(th))": 1.45V
+      "Input Capacitance(Ciss)": 630pF
+      Number: 1 N-channel
+      Operating Temperature: "-55℃~+150℃"
+      "Output Capacitance(Coss)": 75pF
+      Pd - Power Dissipation: 1.4W
+      "RDS(on)": "48mΩ@2.5V"
+      "Reverse Transfer Capacitance (Crss@Vds)": 50pF
+      Type: N-Channel
+      Vgs: "±12V"
+  - lcsc_id: C17477
+    mpn: 0805W8F0000T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0805"
+    primary_use: "0Ohm 0805 removable jumper resistor (Basic)"
+    notes: "Mode1 -55~+155C. JP_PWR_LED in series with LED_SYS Green limiting resistor (spec 6.4 Option: removable for deep sleep without trace cutting)."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: null
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:32Z"
+      jlcpcb_stock: 3448060
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0031
+      unit_price_100pc_usd: 0.0031
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0805W8F0000T5E_C17477.pdf"
+      official_url: null
+      local_path: datasheets/C17477_0805W8F0000T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: 0036981203134fceadc070778727ed53
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0805
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.567
+        max_x: 1.567
+        min_y: -0.688
+        max_y: 0.688
+        width: 3.134
+        depth: 1.376
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.817
+        max_x: 1.817
+        min_y: -0.938
+        max_y: 0.938
+        width: 3.634
+        depth: 1.876
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 125mW
+      Resistance: "0Ω"
+      Temperature Coefficient: "±800ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 150V
+  - lcsc_id: C21190
+    mpn: 0603WAF1001T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "1kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. Used for SerialUPDI TX0->RX0 coupling, LED_SYS Blue, LED_MCU Red."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:22Z"
+      jlcpcb_stock: 35985773
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0015
+      unit_price_100pc_usd: 0.0015
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
+      official_url: null
+      local_path: datasheets/C21190_0603WAF1001T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: 2340647df7144fc5a30489ed06518eb5
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "1kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C22765
+    mpn: 0603WAF1201T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "1.2kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. Used for TPS259470 R_ILM (~2.78A current limit, protects 3A USB-C & IDC)."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:24Z"
+      jlcpcb_stock: 1492081
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0034
+      unit_price_100pc_usd: 0.0034
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1201T5E_C22765.pdf"
+      official_url: null
+      local_path: datasheets/C22765_0603WAF1201T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: 4586761c7a9b48979be87ab66bf4a1c4
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "1.2kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C22790
+    mpn: 0603WAF1202T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "12kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. TPS259470 OVLO bottom resistor paired with 47k top -> 5.90V typ (5.72-6.11V worst-case, safe at 5.5V)."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:29Z"
+      jlcpcb_stock: 1105171
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0016
+      unit_price_100pc_usd: 0.0016
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1202T5E_C22790.pdf"
+      official_url: null
+      local_path: datasheets/C22790_0603WAF1202T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: 1462f08aff7d47ae91a5c9a1860545c2
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "12kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C23186
+    mpn: 0603WAF5101T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "5.1kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. Independent CC1/CC2 Rd pull-downs on USB-POW and USB-COM (x4)."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:26Z"
+      jlcpcb_stock: 17192606
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0015
+      unit_price_100pc_usd: 0.0015
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf"
+      official_url: null
+      local_path: datasheets/C23186_0603WAF5101T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: 5e5266518f0e41f791738aa9f7251c1d
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "5.1kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C25803
+    mpn: 0603WAF1003T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "100kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. TPS259470 EN/UVLO top, USB-COM detect bottom, USB_COM_EN/_N pull-ups, PB3 RX pull-up, PB4 LED pull-down."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:31Z"
+      jlcpcb_stock: 13672692
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0026
+      unit_price_100pc_usd: 0.0026
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf"
+      official_url: null
+      local_path: datasheets/C25803_0603WAF1003T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: c728373c421046ff8f40bf82a79ee519
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "100kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C25804
+    mpn: 0603WAF1002T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "10kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. VBUS_VSENSE 1/2 divider (x2) and PB5 (USB_COM_DET) series protection."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:28Z"
+      jlcpcb_stock: 38779539
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0017
+      unit_price_100pc_usd: 0.0017
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+      official_url: null
+      local_path: datasheets/C25804_0603WAF1002T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: b0602c6e20fc41faa226d9f001a9bead
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "10kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C25819
+    mpn: 0603WAF4702T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "47kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. TPS259470 OVLO top, EN/UVLO bottom (paired with 100k top), PA0 UPDI weak pull-up, USB-COM VBUS detect top."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:30Z"
+      jlcpcb_stock: 4613628
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0036
+      unit_price_100pc_usd: 0.0036
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF4702T5E_C25819.pdf"
+      official_url: null
+      local_path: datasheets/C25819_0603WAF4702T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: b37953171ed04bc6822268db8e82ce1c
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "47kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C4184
+    mpn: 0603WAF2002T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "20k 1% 0603 resistor (TPS259470 EN/UVLO bottom divider with 47k top)"
+    notes: "Mode1 -55~+155C Basic. With 47k top (R103): V_UVLO(R)=4.02V typ (4.16V max < 4.5V), V_EN@19.9V=6.02V max (<6.5V abs max)."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T04:03:41Z"
+      jlcpcb_stock: 4826276
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0018
+      unit_price_100pc_usd: 0.0018
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2002T5E_C4184.pdf"
+      official_url: null
+      local_path: datasheets/C4184_0603WAF2002T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: 2579b49da28f4d3fad19cc810307bb99
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "20kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C4190
+    mpn: 0603WAF2201T5E
+    manufacturer: "UNI-ROYAL(Uniroyal Elec)"
+    status: active
+    role_category: Resistor
+    jlcpcb_category: Resistors / Chip Resistor - Surface Mount
+    package: "0603"
+    primary_use: "2.2kOhm 1% 0603 resistor (Basic)"
+    notes: "Mode1 -55~+155C, 100mW. Used for LED_SYS Red (45mW @ 12V fault < 100mW!), LED_SYS Green (~0.8-1.2mA), LED_MCU Green."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: "-55℃~+155℃"
+    voltage_max_v: 75.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:25Z"
+      jlcpcb_stock: 3647768
+      lcsc_stock: null
+      part_class: Basic
+      is_buyable: true
+      unit_price_1pc_usd: 0.0018
+      unit_price_100pc_usd: 0.0018
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+      official_url: null
+      local_path: datasheets/C4190_0603WAF2201T5E.pdf
+      sha256: 11cd644d5d8a34a6d12775afb80bf58d8fc11f0c3b700dbd0f7a59942ceaa5ef
+    easyeda:
+      device_uuid: be60f304bdf4486e908bd15535a43c6d
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R0603
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.158
+        max_x: 1.158
+        min_y: -0.432
+        max_y: 0.432
+        width: 2.316
+        depth: 0.864
+      body_mm: null
+      courtyard_mm:
+        min_x: -1.408
+        max_x: 1.408
+        min_y: -0.682
+        max_y: 0.682
+        width: 2.816
+        depth: 1.364
+      special_keepouts: []
+    specs:
+      Operating Temperature: "-55℃~+155℃"
+      "Power(Watts)": 100mW
+      Resistance: "2.2kΩ"
+      Temperature Coefficient: "±100ppm/℃"
+      Tolerance: "±1%"
+      Type: Thick Film Resistor
+      "Voltage-Supply(Max)": 75V
+  - lcsc_id: C2903499
+    mpn: HoJLR1206-1W-10mR-1%
+    manufacturer: Milliohm
+    status: active
+    role_category: Shunt
+    jlcpcb_category: Resistors / Current Sense Resistors / Shunt Resistors
+    package: "1206"
+    primary_use: "10mOhm 1% 1W 1206 current sense shunt (HoJLR1206-1W-10mR-1%)"
+    notes: "Mode1 -55~+155C (datasheet verified, derating starts 100C -> full 1W at +85C), TCR +/-50ppm/C. Use Kelvin 4-wire inner-pad sensing to TP181A2-CR."
+    operating_temp_c:
+      min: -55.0
+      max: 155.0
+      raw: null
+    voltage_max_v: null
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:12Z"
+      jlcpcb_stock: 7052
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.0694
+      unit_price_100pc_usd: 0.0576
+      fetch_status: ok
+    datasheet:
+      url: "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2111221030_Milliohm-HoJLR1206-1W-10mR-1-_C2903499.pdf"
+      official_url: null
+      local_path: datasheets/C2903499_HoJLR1206-1W-10mR-1.pdf
+      sha256: 5f25c8668d8dfaeff9a3063cdc5f4b427d8cedfc1b7c9f464b85a67207e3ba43
+    easyeda:
+      device_uuid: e2357c12cf064e11bba2d439c30d9d70
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: R1206
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:2"
+        - "1:1"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -2.082
+        max_x: 2.082
+        min_y: -0.851
+        max_y: 0.851
+        width: 4.164
+        depth: 1.702
+      body_mm:
+        width: 3.2
+        depth: 1.6
+        height: 0.65
+      courtyard_mm:
+        min_x: -2.35
+        max_x: 2.35
+        min_y: -1.1
+        max_y: 1.1
+        width: 4.7
+        depth: 2.2
+      special_keepouts: []
+    specs:
+      Mounting Type: Surface Mount
+      "Power(Watts)": 1W
+      Resistance: "10mΩ"
+      Tolerance: "±1%"
+      Type: Current Sense Resistor
+  - lcsc_id: C178259
+    mpn: SMF12A
+    manufacturer: Shandong Jingdao Microelectronics
+    status: active
+    role_category: TVS
+    jlcpcb_category: "Circuit Protection / ESD and Surge Protection (TVS/ESD)"
+    package: SOD-123FL
+    primary_use: "Unidirectional 12V 200W TVS (SMF12A SOD-123FL)"
+    notes: "Mode1 -55~+150C. Vrwm=12V, Vbr=13.3-14.7V, Vc=19.9V (<23V TPS259470 rec), Ir<=2.5uA@12V (<1uA@5V). Pin1=Cathode(bar), Pin2=Anode(GND). Used on both USB_VBUS (upstream) and VBUS_PROT (downstream)."
+    operating_temp_c:
+      min: -55.0
+      max: 150.0
+      raw: "-55℃~+150℃"
+    voltage_max_v: 12.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:09Z"
+      jlcpcb_stock: 41806
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.026
+      unit_price_100pc_usd: 0.026
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Shandong-Jingdao-Microelectronics-SMF12A_C178259.pdf"
+      official_url: null
+      local_path: datasheets/C178259_SMF12A.pdf
+      sha256: 815402489fb370678b50ec2cc9ec01b51917b7d4b54d25eae2ef6e473fde1ecf
+    easyeda:
+      device_uuid: 7676221474c148aaa625cb252838c9df
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOD-123F_L2.8-W1.8-LS3.7-RD
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "1:C"
+        - "2:A"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -2.151
+        max_x: 2.151
+        min_y: -0.599
+        max_y: 0.599
+        width: 4.302
+        depth: 1.198
+      body_mm:
+        width: 2.9
+        depth: 1.9
+        height: 1.1
+      courtyard_mm:
+        min_x: -2.4
+        max_x: 2.4
+        min_y: -1.2
+        max_y: 1.2
+        width: 4.8
+        depth: 2.4
+      special_keepouts: []
+    specs:
+      Clamping Voltage: 19.9V
+      Number of Channels: Single-channel
+      Operating Temperature: "-55℃~+150℃"
+      "Peak Pulse Current (Ipp)": 10.1A
+      "Peak Pulse Power Dissipation (Ppp)": 200W@10/1000us
+      Polarity: Unidirectional
+      "Reverse Leakage Current (Ir)": 2.5uA
+      "Reverse Stand-Off Voltage (Vrwm)": 12V
+      Type: TVS
+      Voltage - Breakdown: 14.7V
+  - lcsc_id: C2826608
+    mpn: CH342K
+    manufacturer: "WCH(Jiangsu Qin Heng)"
+    status: active
+    role_category: USB_Bridge
+    jlcpcb_category: Interface / USB Converters
+    package: ESSOP-10-150mil
+    primary_use: "Dual CDC USB-UART bridge (CH342K ESSOP-10, Mode 3 only)"
+    notes: "Oper -40~+85C, Storage -55~+105C (powered off 0mW in Mode1/2 via Q402 AO3401A). For 3.3V operation: tie VDD5(4), V3(10), VIO(7) together to 3V3_USB with 100nF+1uF decoupling. NO series resistors on UD+(1)/UD-(2). Port0(8=TXD0,9=RXD0)=SerialUPDI, Port1(5=TXD1,6=RXD1)=UART. EP(0)+Pin3=GND."
+    operating_temp_c:
+      min: -40.0
+      max: 85.0
+      raw: "-40℃~+85℃"
+    voltage_max_v: 3.6
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:05Z"
+      jlcpcb_stock: 4365
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 1.3599
+      unit_price_100pc_usd: 0.9285
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2403131130_WCH-Jiangsu-Qin-Heng-CH342K_C2826608.pdf"
+      official_url: null
+      local_path: datasheets/C2826608_CH342K.pdf
+      sha256: c93c4b2fae1968d918290ee2a315a6e80b23d5d15065ec1de99b91ed4d3402d5
+    easyeda:
+      device_uuid: 0325ad202e8240b8aa49c7ad6bef9621
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SSOP-10_L5.0-W3.9-P1.00-LS6.0-BL-EP
+      has_3d_model: true
+      sch_pin_count: 11
+      pcb_pad_count: 11
+      sch_pins_summary:
+        - "1:UD+"
+        - "2:UD-"
+        - "3:GND"
+        - "4:VDD5"
+        - "5:TXD1"
+        - "6:RXD1"
+        - "7:VIO"
+        - "8:TXD0"
+        - "9:RXD0"
+        - "10:V3"
+        - "11:GND"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -2.278
+        max_x: 2.278
+        min_y: -3.406
+        max_y: 3.406
+        width: 4.556
+        depth: 6.812
+      body_mm:
+        width: 4.9
+        depth: 3.9
+        height: 1.75
+      courtyard_mm:
+        min_x: -2.6
+        max_x: 2.6
+        min_y: -3.7
+        max_y: 3.7
+        width: 5.2
+        depth: 7.4
+      special_keepouts: []
+    specs:
+      Applications Function: USB to serial
+      Current - Supply: 15mA
+      Data Rate: 3Mbps
+      Number of Channels: "2"
+      Operating Temperature: "-40℃~+85℃"
+      Quiescent Supply Current: 50uA
+      USB Protocol: USB 2.0
+      Voltage - Supply: "3.3V、5V"
+  - lcsc_id: C66198
+    mpn: MMSZ5231BT1G
+    manufacturer: onsemi
+    status: active
+    role_category: Zener
+    jlcpcb_category: Diodes / Zener Diodes
+    package: SOD-123
+    primary_use: "5.1V 500mW Zener diode (MMSZ5231BT1G SOD-123)"
+    notes: "Mode1 -55~+150C. Clamps TPS259470 FLT pin strictly <=5.1V (<6.5V abs max) during 12V mis-plug fault. Cathode to FLT, Anode to GND."
+    operating_temp_c:
+      min: -55.0
+      max: 150.0
+      raw: "-55℃~+150℃"
+    voltage_max_v: 5.1
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:09Z"
+      jlcpcb_stock: 71389
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.036
+      unit_price_100pc_usd: 0.036
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_onsemi-MMSZ5231BT1G_C66198.pdf"
+      official_url: null
+      local_path: datasheets/C66198_MMSZ5231BT1G.pdf
+      sha256: dd020fc5576bb75b00adaf5724224ed2538e9296eca2ec6325ba61cefc93760f
+    easyeda:
+      device_uuid: a18da9429d014633bbbcc37ccbec247e
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: SOD-123_L2.8-W1.8-LS3.7-RD
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:A"
+        - "1:K"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -2.167
+        max_x: 2.167
+        min_y: -0.575
+        max_y: 0.575
+        width: 4.334
+        depth: 1.15
+      body_mm:
+        width: 2.7
+        depth: 1.6
+        height: 1.15
+      courtyard_mm:
+        min_x: -2.4
+        max_x: 2.4
+        min_y: -1.05
+        max_y: 1.05
+        width: 4.8
+        depth: 2.1
+      special_keepouts: []
+    specs:
+      Diode Configuration: 1 Independent
+      "Impedance(Zzk)": "1.6kΩ"
+      "Impedance(Zzt)": "17Ω"
+      Operating Junction Temperature Range: "-55℃~+150℃"
+      Pd - Power Dissipation: 500mW
+      "Reverse Leakage Current (Ir)": 5uA
+      Tolerance: "±5%"
+      "Zener Voltage(Nom)": 5.1V
+      "Zener Voltage(Range)": "4.85V~5.36V"
+  - lcsc_id: C3662799
+    mpn: TPS259470ARPWR
+    manufacturer: Texas Instruments
+    status: active
+    role_category: eFuse
+    jlcpcb_category: "Power Management (PMIC) / Surge Protection Devices (SPDs)"
+    package: "QFN-10(2x2)"
+    primary_use: "Smart eFuse 28V 6A Auto-Retry (TPS259470ARPWR QFN-10 2x2)"
+    notes: "Mode1 -40~+125C. True reverse current blocking (RCB). CRITICAL: EN/UVLO, OVLO, FLT abs max 6.5V! Use 100k/47k divider on EN/UVLO (safe up to 20V), 47k/12k on OVLO (5.90V typ, 5.72-6.11V worst-case, never trips at 5.5V), R_ILM=1.2k (~2.78A), clamp FLT with 5.1V Zener C66198. Bottom pad=GND thermal vias."
+    operating_temp_c:
+      min: -40.0
+      max: 125.0
+      raw: "-40℃~+125℃"
+    voltage_max_v: 28.0
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-11-29T03:31:01Z"
+      jlcpcb_stock: 3572
+      lcsc_stock: null
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 1.3779
+      unit_price_100pc_usd: 0.8793
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121729_Texas-Instruments-TPS259470ARPWR_C3662799.pdf"
+      official_url: "https://www.ti.com/cn/lit/gpn/tps25947"
+      local_path: datasheets/C3662799_TPS259470ARPWR.pdf
+      sha256: 54d00dc315a9f94d800e140637766c51942aa97154771eefd168f1ab41ad1570
+    easyeda:
+      device_uuid: 9d9235b0aa3d48f484f5bdb3affad04a
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: VQFN-10_L2.0-W2.0-P0.45-TL
+      has_3d_model: true
+      sch_pin_count: 10
+      pcb_pad_count: 10
+      sch_pins_summary:
+        - "10:ITIMER"
+        - "9:ILM"
+        - "8:GND"
+        - "7:DVDT"
+        - "6:OUT"
+        - "5:IN"
+        - "4:FLT#/PGTH"
+        - "3:PG/AUXOFF"
+        - "2:OVLO/OVCSEL"
+        - "1:EN/UVLO"
+    footprint_geometry:
+      source: datasheet_verified
+      units: mm
+      pad_bbox_mm:
+        min_x: -1.214
+        max_x: 1.214
+        min_y: -1.2
+        max_y: 1.2
+        width: 2.428
+        depth: 2.4
+      body_mm:
+        width: 2.0
+        depth: 2.0
+        height: 0.75
+      courtyard_mm:
+        min_x: -1.6
+        max_x: 1.6
+        min_y: -1.6
+        max_y: 1.6
+        width: 3.2
+        depth: 3.2
+      special_keepouts:
+        - name: power_thermal_pour
+          note: "Wide 2A copper pours on IN(5) and OUT(6) + thermal vias on GND(8)"
+    specs:
+      FET Type: Integrated FET
+      Features: "Overcurrent Protection、Short-Circuit  Protection、Under-voltage lockout、Thermal Protection、Overvoltage clamping protection"
+      Height: 1mm
+      Length: 2mm
+      Mounting Type: Surface Mount
+      Number of Lines: "1"
+      Operating temperature: "-40℃~+125℃"
+      "RDS(on)": "28.3mΩ"
+      Trigger Current: "500mA~6A"
+      Voltage Rating: "2.7V~23V"
+      Width: 2mm
+recent_audit_log:
+  - id: 97
+    changed_at: "2026-11-29T06:19:07Z"
+    action: set_geometry
+    lcsc_id: C7394021
+    summary: "Verified geometry: body=[2.92, 1.6, 1.25], courtyard=[-1.9, 1.9, -1.55, 1.55], keepouts=False"
+  - id: 96
+    changed_at: "2026-11-29T06:19:07Z"
+    action: set_geometry
+    lcsc_id: C124205
+    summary: "Verified geometry: body=[1.7, 1.25, 1.05], courtyard=[-1.9, 1.9, -0.85, 0.85], keepouts=False"
+  - id: 95
+    changed_at: "2026-11-29T06:17:42Z"
+    action: import_easyeda
+    lcsc_id: C7394021
+    summary: "EasyEDA probe: sch_pins=5, pcb_pads=5, 3d=True"
+  - id: 94
+    changed_at: "2026-11-29T06:17:42Z"
+    action: import_easyeda
+    lcsc_id: C124205
+    summary: "EasyEDA probe: sch_pins=2, pcb_pads=2, 3d=True"
+  - id: 93
+    changed_at: "2026-11-29T06:17:42Z"
+    action: import_easyeda
+    lcsc_id: C57112
+    summary: "EasyEDA probe: sch_pins=2, pcb_pads=2, 3d=True"
+  - id: 92
+    changed_at: "2026-11-29T06:17:08Z"
+    action: update_meta
+    lcsc_id: C7394021
+    summary: "Updated fields: ['temp_min_c', 'temp_max_c']"
+  - id: 91
+    changed_at: "2026-11-29T06:17:08Z"
+    action: register
+    lcsc_id: C7394021
+    summary: "register SN74LVC1G17DBVR(UMW) (jlc_stock=21688, pdf=downloaded)"
+  - id: 90
+    changed_at: "2026-11-29T06:17:06Z"
+    action: update_meta
+    lcsc_id: C124205
+    summary: "Updated fields: ['temp_min_c', 'temp_max_c']"
+  - id: 89
+    changed_at: "2026-11-29T06:17:06Z"
+    action: register
+    lcsc_id: C124205
+    summary: "register BAT54WS-7-F (jlc_stock=43176, pdf=downloaded)"
+  - id: 88
+    changed_at: "2026-11-29T06:17:03Z"
+    action: update_meta
+    lcsc_id: C57112
+    summary: "Updated fields: ['temp_min_c', 'temp_max_c']"
+  - id: 87
+    changed_at: "2026-11-29T06:17:03Z"
+    action: register
+    lcsc_id: C57112
+    summary: "register 0603B103K500NT (jlc_stock=3903323, pdf=downloaded)"
+  - id: 86
+    changed_at: "2026-11-29T04:07:44Z"
+    action: update_meta
+    lcsc_id: C1604
+    summary: "Updated fields: ['temp_min_c', 'temp_max_c']"
+  - id: 85
+    changed_at: "2026-11-29T04:04:18Z"
+    action: import_easyeda
+    lcsc_id: C1604
+    summary: "EasyEDA probe: sch_pins=2, pcb_pads=2, 3d=True"
+  - id: 84
+    changed_at: "2026-11-29T04:04:18Z"
+    action: import_easyeda
+    lcsc_id: C4184
+    summary: "EasyEDA probe: sch_pins=2, pcb_pads=2, 3d=True"
+  - id: 83
+    changed_at: "2026-11-29T04:03:47Z"
+    action: register
+    lcsc_id: C1604
+    summary: "register 0603B222K500NT (jlc_stock=815821, pdf=downloaded)"
+  - id: 82
+    changed_at: "2026-11-29T04:03:44Z"
+    action: register
+    lcsc_id: C4184
+    summary: "register 0603WAF2002T5E (jlc_stock=4826276, pdf=downloaded)"
+  - id: 81
+    changed_at: "2026-11-29T03:31:33Z"
+    action: stock_check
+    lcsc_id: null
+    summary: "Checked 28 parts (mode=bom_lot_120)"
+  - id: 80
+    changed_at: "2026-11-29T03:31:00Z"
+    action: set_geometry
+    lcsc_id: C2903499
+    summary: "Verified geometry: body=[3.2, 1.6, 0.65], courtyard=[-2.35, 2.35, -1.1, 1.1], keepouts=False"
+  - id: 79
+    changed_at: "2026-11-29T03:31:00Z"
+    action: set_geometry
+    lcsc_id: C66198
+    summary: "Verified geometry: body=[2.7, 1.6, 1.15], courtyard=[-2.4, 2.4, -1.05, 1.05], keepouts=False"
+  - id: 78
+    changed_at: "2026-11-29T03:31:00Z"
+    action: set_geometry
+    lcsc_id: C178259
+    summary: "Verified geometry: body=[2.9, 1.9, 1.1], courtyard=[-2.4, 2.4, -1.2, 1.2], keepouts=False"
