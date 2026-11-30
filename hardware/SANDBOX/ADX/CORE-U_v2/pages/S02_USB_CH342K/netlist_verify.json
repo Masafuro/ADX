@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "expectedNetCount": 10,
+  "actualNetCount": 10,
+  "actualNetToPins": {
+    "USB_COM_DP": [
+      "U402.1"
+    ],
+    "USB_COM_DN": [
+      "U402.2"
+    ],
+    "GND": [
+      "U402.3",
+      "U402.11",
+      "C402.2",
+      "C403.2",
+      "C404.2"
+    ],
+    "USB_COM_VBUS": [
+      "U402.4",
+      "C402.1"
+    ],
+    "MCU_USB_RX": [
+      "U402.5"
+    ],
+    "MCU_USB_TX": [
+      "U402.6"
+    ],
+    "3V3": [
+      "U402.7",
+      "C404.1"
+    ],
+    "CH342_UPDI_TX": [
+      "U402.8",
+      "D402.1"
+    ],
+    "MCU_UPDI": [
+      "U402.9",
+      "D402.2"
+    ],
+    "CH342_V3": [
+      "U402.10",
+      "C403.1"
+    ]
+  },
+  "errors": []
+}

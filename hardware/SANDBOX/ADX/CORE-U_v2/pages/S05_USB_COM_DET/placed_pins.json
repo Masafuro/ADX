@@ -1,0 +1,119 @@
+[
+  {
+    "ref": "U404",
+    "lcsc_id": "C7394021",
+    "pid": "21b288894023de1b",
+    "x": 560,
+    "y": 500,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "21b288894023de1b-e5",
+        "number": "1",
+        "name": "NC",
+        "x": 520,
+        "y": 500
+      },
+      "2": {
+        "primitiveId": "21b288894023de1b-e9",
+        "number": "2",
+        "name": "INA",
+        "x": 520,
+        "y": 510
+      },
+      "3": {
+        "primitiveId": "21b288894023de1b-e13",
+        "number": "3",
+        "name": "GND",
+        "x": 520,
+        "y": 490
+      },
+      "4": {
+        "primitiveId": "21b288894023de1b-e17",
+        "number": "4",
+        "name": "OUTY",
+        "x": 600,
+        "y": 510
+      },
+      "5": {
+        "primitiveId": "21b288894023de1b-e21",
+        "number": "5",
+        "name": "VCC",
+        "x": 600,
+        "y": 490
+      }
+    }
+  },
+  {
+    "ref": "R403",
+    "lcsc_id": "C25819",
+    "pid": "81b77a2a550994d8",
+    "x": 340,
+    "y": 580,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "81b77a2a550994d8-e7",
+        "number": "1",
+        "name": "1",
+        "x": 340,
+        "y": 600
+      },
+      "2": {
+        "primitiveId": "81b77a2a550994d8-e3",
+        "number": "2",
+        "name": "2",
+        "x": 340,
+        "y": 560
+      }
+    }
+  },
+  {
+    "ref": "R404",
+    "lcsc_id": "C25803",
+    "pid": "ef4eeeaeb637d0ed",
+    "x": 340,
+    "y": 440,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "ef4eeeaeb637d0ed-e4",
+        "number": "1",
+        "name": "1",
+        "x": 340,
+        "y": 460
+      },
+      "2": {
+        "primitiveId": "ef4eeeaeb637d0ed-e0",
+        "number": "2",
+        "name": "2",
+        "x": 340,
+        "y": 420
+      }
+    }
+  },
+  {
+    "ref": "C407",
+    "lcsc_id": "C14663",
+    "pid": "c62307fb23d07d43",
+    "x": 760,
+    "y": 390,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "c62307fb23d07d43-e1",
+        "number": "1",
+        "name": "1",
+        "x": 760,
+        "y": 410
+      },
+      "2": {
+        "primitiveId": "c62307fb23d07d43-e7",
+        "number": "2",
+        "name": "2",
+        "x": 760,
+        "y": 370
+      }
+    }
+  }
+]

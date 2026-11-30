@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v2 (PBP / 3M Parent)",
+  "pbp_meta": {
+    "page_id": "S03",
+    "parent_ref": "J401",
+    "parent_lcsc_id": "C36936538",
+    "parent_mpn": "UC09-0B16F00P11",
+    "status": "Frozen"
+  },
+  "page": {
+    "index": 1,
+    "name": "S03_USB_COM_16P",
+    "title": "S03: USB-COM 16P TYPE-C RECEPTACLE — UC09-0B16F00P11 (3M PARENT)",
+    "subtitle": "PC Data-Only USB 2.0 Type-C (THT 4-Leg Shell, LCP UL94 V-0, -40~+85C) | Independent 5.1k CC1/CC2 Rd | SBU1/SBU2 Intentional NC"
+  },
+  "components": [
+    {
+      "ref": "J401",
+      "lcsc_id": "C36936538",
+      "value": "UC09-0B16F00P11",
+      "role": "[PARENT] USB-COM 16P USB 2.0 Type-C receptacle (BXCONN, 4 THT shell legs, LCP UL94 V-0, -40~+85C, 20V 3A, 10k cycles)",
+      "x": 480,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "B6", "b": "A6" },
+        { "type": "above", "a": "A1", "b": "A12" }
+      ]
+    },
+    {
+      "ref": "R401",
+      "lcsc_id": "C23186",
+      "value": "5.1k 1%",
+      "role": "USB-COM CC1 (A5) independent UFP Rd pulldown resistor (0603, 5.1k ohm +/-1%, 100mW, 75V, -55~+155C)",
+      "x": 220,
+      "y": 440,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R402",
+      "lcsc_id": "C23186",
+      "value": "5.1k 1%",
+      "role": "USB-COM CC2 (B5) independent UFP Rd pulldown resistor (0603, 5.1k ohm +/-1%, 100mW, 75V, -55~+155C)",
+      "x": 690,
+      "y": 430,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_USB_COM_VBUS", "dir": "OUT", "net": "USB_COM_VBUS", "x": 900, "y": 650, "rot": 0 },
+    { "id": "P_USB_COM_DP",   "dir": "BI",  "net": "USB_COM_DP",   "x": 900, "y": 540, "rot": 0 },
+    { "id": "P_USB_COM_DN",   "dir": "BI",  "net": "USB_COM_DN",   "x": 900, "y": 510, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_GND_TOP",  "type": "Ground", "net": "GND", "x": 365, "y": 575, "rot": 0 },
+    { "id": "F_GND_A12",  "type": "Ground", "net": "GND", "x": 400, "y": 395, "rot": 0 },
+    { "id": "F_GND_B1",   "type": "Ground", "net": "GND", "x": 560, "y": 395, "rot": 0 },
+    { "id": "F_GND_R401", "type": "Ground", "net": "GND", "x": 220, "y": 390, "rot": 0 },
+    { "id": "F_GND_R402", "type": "Ground", "net": "GND", "x": 690, "y": 380, "rot": 0 }
+  ],
+  "intentional_nc": [
+    { "ref": "J401", "pin": "A8", "reason": "SBU1 (Sideband Use 1) is unused in USB 2.0 Full-Speed communication mode; native EasyEDA N.C. flag applied." },
+    { "ref": "J401", "pin": "B8", "reason": "SBU2 (Sideband Use 2) is unused in USB 2.0 Full-Speed communication mode; native EasyEDA N.C. flag applied." }
+  ],
+  "connections": {
+    "USB_COM_VBUS": [
+      "J401.A4", "J401.A9", "J401.B4", "J401.B9", "PORT:P_USB_COM_VBUS"
+    ],
+    "USB_COM_CC1": [
+      "J401.A5", "R401.1"
+    ],
+    "USB_COM_CC2": [
+      "J401.B5", "R402.1"
+    ],
+    "USB_COM_DP": [
+      "J401.A6", "J401.B6", "PORT:P_USB_COM_DP"
+    ],
+    "USB_COM_DN": [
+      "J401.A7", "J401.B7", "PORT:P_USB_COM_DN"
+    ],
+    "GND": [
+      "J401.A1", "J401.A12", "J401.B1", "J401.B12",
+      "J401.17", "J401.18", "J401.19", "J401.20",
+      "R401.2", "R402.2"
+    ]
+  },
+  "wires": [
+    { "net": "GND", "path": ["FLAG:F_GND_TOP", [365, 610], [400, 610]] },
+    { "net": "GND", "path": ["J401.A1", [400, 560], [400, 610]] },
+    { "net": "GND", "path": [[400, 610], [460, 610]] },
+    { "net": "GND", "path": ["J401.20", [460, 610]] },
+    { "net": "GND", "path": [[460, 610], [500, 610]] },
+    { "net": "GND", "path": ["J401.19", [500, 610]] },
+    { "net": "GND", "path": [[500, 610], [560, 610], [560, 560], "J401.B12"] },
+
+    { "net": "GND", "path": ["J401.A12", [400, 450], [400, 420]] },
+    { "net": "GND", "path": ["J401.17", [400, 420]] },
+    { "net": "GND", "path": [[400, 420], "FLAG:F_GND_A12"] },
+
+    { "net": "GND", "path": ["J401.B1", [560, 450], [560, 420]] },
+    { "net": "GND", "path": ["J401.18", [560, 420]] },
+    { "net": "GND", "path": [[560, 420], "FLAG:F_GND_B1"] },
+
+    { "net": "USB_COM_VBUS", "path": ["J401.A4", [320, 530], [320, 650]] },
+    { "net": "USB_COM_VBUS", "path": [[320, 650], [600, 650]] },
+    { "net": "USB_COM_VBUS", "path": ["J401.B9", [600, 530], [600, 650]] },
+    { "net": "USB_COM_VBUS", "path": [[600, 650], "PORT:P_USB_COM_VBUS"] },
+    { "net": "USB_COM_VBUS", "path": [[320, 650], [140, 650], [140, 290], [380, 290]] },
+    { "net": "USB_COM_VBUS", "path": ["J401.A9", [380, 480], [380, 290]] },
+    { "net": "USB_COM_VBUS", "path": [[380, 290], [600, 290], [600, 480], "J401.B4"] },
+
+    { "net": "USB_COM_CC1", "path": [[305, 520], [220, 520], "R401.1"] },
+    { "net": "USB_COM_CC1", "path": ["J401.A5", [305, 520]] },
+    { "net": "GND",         "path": ["R401.2", "FLAG:F_GND_R401"] },
+
+    { "net": "USB_COM_CC2", "path": [[625, 470], [690, 470], "R402.1"] },
+    { "net": "USB_COM_CC2", "path": ["J401.B5", [625, 490], [625, 470]] },
+    { "net": "GND",         "path": ["R402.2", "FLAG:F_GND_R402"] },
+
+    { "net": "USB_COM_DP", "path": ["J401.A6", [330, 510], [330, 320], [815, 320], [815, 500]] },
+    { "net": "USB_COM_DP", "path": ["J401.B6", [815, 500]] },
+    { "net": "USB_COM_DP", "path": [[815, 500], [815, 540], "PORT:P_USB_COM_DP"] },
+
+    { "net": "USB_COM_DN", "path": ["J401.A7", [355, 500], [355, 345], [790, 345], [790, 510]] },
+    { "net": "USB_COM_DN", "path": ["J401.B7", [790, 510]] },
+    { "net": "USB_COM_DN", "path": [[790, 510], "PORT:P_USB_COM_DN"] }
+  ],
+  "notes": [
+    { "x": 110, "y": 760, "text": "S03_USB_COM_16P — ADX CORE-U v2 (PBP / 3M Parent)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 738, "text": "Parent: J401 UC09-0B16F00P11 (C36936538, 16P+4 THT Shell) + 2 Two-Pin Passives | PC Data-Only USB 2.0 Port", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 140, "y": 675, "text": "USB_COM_VBUS (5V from PC only; isolated from USB-POW/IDC 5V) -> feeds S02(CH342K VDD5), S04(USBLC6 VBUS), S05(Mode 3 Detect)", "size": 8, "color": "#336633", "bold": false },
+    { "x": 140, "y": 265, "text": "USB-C UFP Rd: independent 5.1k 1% on CC1(A5) & CC2(B5) | Shell EH(17-20) tied to common GND | SBU1(A8)/SBU2(B8) N.C.", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

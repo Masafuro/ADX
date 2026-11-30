@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v2 (PBP / 3M Parent)",
+  "pbp_meta": {
+    "page_id": "S02",
+    "parent_ref": "U402",
+    "parent_lcsc_id": "C2826608",
+    "parent_mpn": "CH342K",
+    "status": "Frozen"
+  },
+  "page": {
+    "index": 1,
+    "name": "S02_USB_CH342K",
+    "title": "S02: DUAL USB-UART / SERIAL-UPDI BRIDGE — CH342K (3M PARENT)",
+    "subtitle": "WCH Dual-Supply (VDD5=USB_COM_VBUS 5V / V3=100nF Int. 3.3V / VIO=3V3 MCU Rail) | Direct MCU UPDI+UART | NO Series R on UD+/UD-"
+  },
+  "components": [
+    {
+      "ref": "U402",
+      "lcsc_id": "C2826608",
+      "value": "CH342K",
+      "role": "[PARENT] Dual CDC USB-UART bridge (ESSOP-10+EP, Dual-Supply VDD5=5V / VIO=3V3, Oper -40~+85C / Stor -55~+125C)",
+      "x": 520,
+      "y": 520,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "10", "b": "1" },
+        { "type": "above", "a": "1", "b": "5" }
+      ]
+    },
+    {
+      "ref": "C402",
+      "lcsc_id": "C28323",
+      "value": "1uF 50V X7R",
+      "role": "CH342K VDD5 (USB_COM_VBUS 5V) local bulk decoupling MLCC (0805 50V X7R)",
+      "x": 270,
+      "y": 645,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C403",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "CH342K V3 (Pin 10) internal 3.3V LDO output decoupling MLCC to GND only (0603 50V X7R)",
+      "x": 650,
+      "y": 665,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C404",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "CH342K VIO (Pin 7, 3V3 MCU rail) local HF decoupling MLCC (0603 50V X7R)",
+      "x": 650,
+      "y": 415,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "D402",
+      "lcsc_id": "C124205",
+      "value": "BAT54WS-7-F",
+      "role": "SerialUPDI Schottky diode (K=Pin1->TXD0, A=Pin2->MCU_UPDI; VF<=240mV@0.1mA, CT<=10pF)",
+      "x": 760,
+      "y": 540,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "2", "b": "1" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_USB_COM_VBUS", "dir": "IN",  "net": "USB_COM_VBUS", "x": 180, "y": 690, "rot": 0 },
+    { "id": "P_USB_COM_DP",   "dir": "BI",  "net": "USB_COM_DP",   "x": 240, "y": 540, "rot": 180 },
+    { "id": "P_USB_COM_DN",   "dir": "BI",  "net": "USB_COM_DN",   "x": 240, "y": 530, "rot": 180 },
+    { "id": "P_MCU_UPDI",     "dir": "BI",  "net": "MCU_UPDI",     "x": 940, "y": 575, "rot": 0 },
+    { "id": "P_MCU_USB_TX",   "dir": "IN",  "net": "MCU_USB_TX",   "x": 940, "y": 500, "rot": 180 },
+    { "id": "P_MCU_USB_RX",   "dir": "OUT", "net": "MCU_USB_RX",   "x": 940, "y": 315, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_GND_C402",    "type": "Ground", "net": "GND", "x": 270, "y": 590, "rot": 0 },
+    { "id": "F_GND_C403",    "type": "Ground", "net": "GND", "x": 650, "y": 620, "rot": 0 },
+    { "id": "F_3V3_VIO",     "type": "Power",  "net": "3V3", "x": 605, "y": 465, "rot": 0 },
+    { "id": "F_GND_C404",    "type": "Ground", "net": "GND", "x": 650, "y": 370, "rot": 0 },
+    { "id": "F_GND_U402_P3", "type": "Ground", "net": "GND", "x": 430, "y": 455, "rot": 0 },
+    { "id": "F_GND_U402_EP", "type": "Ground", "net": "GND", "x": 470, "y": 595, "rot": 0 }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "USB_COM_VBUS": [
+      "PORT:P_USB_COM_VBUS", "C402.1", "U402.4"
+    ],
+    "CH342_V3": [
+      "U402.10", "C403.1"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_VIO", "C404.1", "U402.7"
+    ],
+    "USB_COM_DP": [
+      "PORT:P_USB_COM_DP", "U402.1"
+    ],
+    "USB_COM_DN": [
+      "PORT:P_USB_COM_DN", "U402.2"
+    ],
+    "CH342_UPDI_TX": [
+      "U402.8", "D402.1"
+    ],
+    "MCU_UPDI": [
+      "U402.9", "D402.2", "PORT:P_MCU_UPDI"
+    ],
+    "MCU_USB_TX": [
+      "U402.6", "PORT:P_MCU_USB_TX"
+    ],
+    "MCU_USB_RX": [
+      "U402.5", "PORT:P_MCU_USB_RX"
+    ],
+    "GND": [
+      "C402.2", "C403.2", "C404.2", "U402.3", "U402.11"
+    ]
+  },
+  "wires": [
+    { "net": "USB_COM_VBUS", "path": ["PORT:P_USB_COM_VBUS", [270, 690]] },
+    { "net": "USB_COM_VBUS", "path": [[270, 690], "C402.1"] },
+    { "net": "USB_COM_VBUS", "path": [[270, 690], [450, 690], [450, 510], "U402.4"] },
+    { "net": "GND",          "path": ["C402.2", "FLAG:F_GND_C402"] },
+
+    { "net": "CH342_V3", "path": [[595, 700], [650, 700]] },
+    { "net": "CH342_V3", "path": ["U402.10", [595, 540], [595, 700]] },
+    { "net": "CH342_V3", "path": [[650, 700], "C403.1"] },
+    { "net": "GND",      "path": ["C403.2", "FLAG:F_GND_C403"] },
+
+    { "net": "3V3", "path": ["U402.7", [585, 510], [585, 445], [605, 445]] },
+    { "net": "3V3", "path": [[605, 445], "FLAG:F_3V3_VIO"] },
+    { "net": "3V3", "path": [[605, 445], [650, 445], "C404.1"] },
+    { "net": "GND", "path": ["C404.2", "FLAG:F_GND_C404"] },
+
+    { "net": "USB_COM_DP", "path": ["PORT:P_USB_COM_DP", "U402.1"] },
+    { "net": "USB_COM_DN", "path": ["PORT:P_USB_COM_DN", "U402.2"] },
+    { "net": "GND",        "path": ["U402.3", [430, 520], "FLAG:F_GND_U402_P3"] },
+    { "net": "GND",        "path": ["U402.11", [520, 625], [470, 625], "FLAG:F_GND_U402_EP"] },
+
+    { "net": "MCU_UPDI",      "path": ["U402.9", [615, 530], [615, 575], [760, 575]] },
+    { "net": "MCU_UPDI",      "path": [[760, 575], "D402.2"] },
+    { "net": "MCU_UPDI",      "path": [[760, 575], "PORT:P_MCU_UPDI"] },
+    { "net": "CH342_UPDI_TX", "path": [[630, 520], [720, 520]] },
+    { "net": "CH342_UPDI_TX", "path": ["U402.8", [630, 520]] },
+    { "net": "CH342_UPDI_TX", "path": [[720, 520], "D402.1"] },
+
+    { "net": "MCU_USB_TX", "path": ["U402.6", "PORT:P_MCU_USB_TX"] },
+    { "net": "MCU_USB_RX", "path": ["U402.5", [460, 500], [460, 315], "PORT:P_MCU_USB_RX"] }
+  ],
+  "notes": [
+    { "x": 110, "y": 760, "text": "S02_USB_CH342K — ADX CORE-U v2 (PBP / 3M Parent)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 738, "text": "Parent: U402 CH342K (C2826608, ESSOP-10+EP) + 4 Two-Pin Passives | WCH Official Dual-Supply (VDD5=5V / V3=100nF / VIO=3V3)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 180, "y": 715, "text": "VDD5=USB_COM_VBUS (5V, PC only) | Unplug -> Core Off (VIO->VDD5 backfeed 0, 2uA typ) | VIO=0V -> Auto Reset", "size": 8, "color": "#336633", "bold": false },
+    { "x": 200, "y": 510, "text": "NO series resistors on UD+/UD- (WCH CH342 Ver.1E Sec 3/4)", "size": 8, "color": "#993300", "bold": false },
+    { "x": 755, "y": 605, "text": "Port 0 SerialUPDI direct to PA0: D402 (BAT54WS) K->TXD0 / A->MCU_UPDI", "size": 8, "color": "#336633", "bold": false },
+    { "x": 755, "y": 480, "text": "Port 1 UART direct to ATtiny1616 PB2(TX)/PB3(RX) (74HC4066D omitted)", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "ref": "U401",
+    "lcsc_id": "C2827654",
+    "pid": "3a4e19ab23decfe3",
+    "x": 520,
+    "y": 500,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "3a4e19ab23decfe3-e5",
+        "number": "1",
+        "name": "IO1",
+        "x": 480,
+        "y": 510
+      },
+      "2": {
+        "primitiveId": "3a4e19ab23decfe3-e9",
+        "number": "2",
+        "name": "GND",
+        "x": 480,
+        "y": 500
+      },
+      "3": {
+        "primitiveId": "3a4e19ab23decfe3-e13",
+        "number": "3",
+        "name": "IO2",
+        "x": 480,
+        "y": 490
+      },
+      "4": {
+        "primitiveId": "3a4e19ab23decfe3-e17",
+        "number": "4",
+        "name": "IO2",
+        "x": 560,
+        "y": 490
+      },
+      "5": {
+        "primitiveId": "3a4e19ab23decfe3-e21",
+        "number": "5",
+        "name": "VBUS",
+        "x": 560,
+        "y": 500
+      },
+      "6": {
+        "primitiveId": "3a4e19ab23decfe3-e25",
+        "number": "6",
+        "name": "IO1",
+        "x": 560,
+        "y": 510
+      }
+    }
+  },
+  {
+    "ref": "C401",
+    "lcsc_id": "C14663",
+    "pid": "f91f76e5d0173e88",
+    "x": 720,
+    "y": 440,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "f91f76e5d0173e88-e1",
+        "number": "1",
+        "name": "1",
+        "x": 720,
+        "y": 460
+      },
+      "2": {
+        "primitiveId": "f91f76e5d0173e88-e7",
+        "number": "2",
+        "name": "2",
+        "x": 720,
+        "y": 420
+      }
+    }
+  }
+]

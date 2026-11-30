@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v2 (PBP / 3M Parent)",
+  "pbp_meta": {
+    "page_id": "S05",
+    "parent_ref": "U404",
+    "parent_lcsc_id": "C7394021",
+    "parent_mpn": "SN74LVC1G17DBVR(UMW)",
+    "status": "Documented"
+  },
+  "page": {
+    "index": 1,
+    "name": "S05_USB_COM_DET",
+    "title": "S05: USB-COM MODE 3 DETECT — SN74LVC1G17DBVR (3M PARENT)",
+    "subtitle": "1-Chip 5V-Tolerant Schmitt Trigger Buffer (VCC=3V3, IOFF<=10uA Partial Power-Down, 0 Backfeed) | 47k/100k Divider (~34uA) | Pin 1 N.C."
+  },
+  "components": [
+    {
+      "ref": "U404",
+      "lcsc_id": "C7394021",
+      "value": "SN74LVC1G17DBVR",
+      "role": "[PARENT] Single non-inverting Schmitt trigger buffer (UMW, SOT-23-5, VCC=1.65~5.5V, 5V-tolerant VI=0~5.5V independent of VCC, IOFF partial power-down, -40~+125C)",
+      "x": 560,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "4", "b": "2" },
+        { "type": "above", "a": "2", "b": "3" }
+      ]
+    },
+    {
+      "ref": "R403",
+      "lcsc_id": "C25819",
+      "value": "47k 1%",
+      "role": "USB_COM_VBUS detect divider top / current limiter (0603, 47k +/-1%, 100mW, 75V, -55~+155C; V_INA=3.40V@5V, ~34uA)",
+      "x": 340,
+      "y": 580,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R404",
+      "lcsc_id": "C25803",
+      "value": "100k 1%",
+      "role": "USB_COM_VBUS detect divider bottom / unplugged pulldown (0603, 100k +/-1%, 100mW, 75V, -55~+155C; holds INA=0V when unplugged)",
+      "x": 340,
+      "y": 440,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C407",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "U404 VCC (3V3) local decoupling MLCC (0603, 50V X7R +/-10%, -55~+125C)",
+      "x": 760,
+      "y": 390,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_USB_COM_VBUS", "dir": "IN",  "net": "USB_COM_VBUS", "x": 200, "y": 620, "rot": 0 },
+    { "id": "P_USB_COM_EN",   "dir": "OUT", "net": "USB_COM_EN",   "x": 860, "y": 510, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_GND_R404", "type": "Ground", "net": "GND", "x": 340, "y": 385, "rot": 0 },
+    { "id": "F_GND_U404", "type": "Ground", "net": "GND", "x": 480, "y": 445, "rot": 0 },
+    { "id": "F_3V3_U404", "type": "Power",  "net": "3V3", "x": 690, "y": 450, "rot": 0 },
+    { "id": "F_GND_C407", "type": "Ground", "net": "GND", "x": 760, "y": 335, "rot": 0 }
+  ],
+  "intentional_nc": [
+    { "ref": "U404", "pin": "1", "reason": "SN74LVC1G17DBVR Pin 1 is internally N.C. per UMW datasheet Section 3 & 4 (p.1-2); native EasyEDA N.C. flag applied." }
+  ],
+  "connections": {
+    "USB_COM_VBUS": [
+      "PORT:P_USB_COM_VBUS", "R403.1"
+    ],
+    "USB_COM_DET_IN": [
+      "R403.2", "R404.1", "U404.2"
+    ],
+    "USB_COM_EN": [
+      "U404.4", "PORT:P_USB_COM_EN"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_U404", "U404.5", "C407.1"
+    ],
+    "GND": [
+      "R404.2", "U404.3", "C407.2"
+    ]
+  },
+  "wires": [
+    { "net": "USB_COM_VBUS",   "path": ["PORT:P_USB_COM_VBUS", [340, 620], "R403.1"] },
+    { "net": "USB_COM_DET_IN", "path": [[340, 510], [465, 510]] },
+    { "net": "USB_COM_DET_IN", "path": [[465, 510], "U404.2"] },
+    { "net": "USB_COM_DET_IN", "path": ["R403.2", [340, 510]] },
+    { "net": "USB_COM_DET_IN", "path": [[340, 510], "R404.1"] },
+    { "net": "GND",            "path": ["R404.2", "FLAG:F_GND_R404"] },
+
+    { "net": "GND", "path": ["U404.3", [480, 490], "FLAG:F_GND_U404"] },
+
+    { "net": "USB_COM_EN", "path": ["U404.4", "PORT:P_USB_COM_EN"] },
+
+    { "net": "3V3", "path": ["U404.5", [660, 490], [660, 430], [690, 430]] },
+    { "net": "3V3", "path": [[690, 430], "FLAG:F_3V3_U404"] },
+    { "net": "3V3", "path": [[690, 430], [760, 430], "C407.1"] },
+    { "net": "GND", "path": ["C407.2", "FLAG:F_GND_C407"] }
+  ],
+  "notes": [
+    { "x": 110, "y": 760, "text": "S05_USB_COM_DET — ADX CORE-U v2 (PBP / 3M Parent)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 738, "text": "Parent: U404 SN74LVC1G17DBVR (C7394021, SOT-23-5, -40~+125C) + 3 Two-Pin Passives | 1-Chip Mode 3 Detect", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 200, "y": 655, "text": "Divider 47k/100k: V_INA=3.40V@5V (3.21V min@4.75V >> VT+max~2.1V), ~34uA | Unplugged: 0V | Unpowered (3V3=0V): IOFF<=10uA, 0 backfeed", "size": 8, "color": "#336633", "bold": false },
+    { "x": 200, "y": 300, "text": "USB_COM_EN (3.3V push-pull Active-HIGH) -> direct to ATtiny1616 PB5 (Mode 3 wake/detect) & Q501 gate (Mode 3 LED); Q401/R304 omitted", "size": 8, "color": "#336633", "bold": false }
+  ]
+}
