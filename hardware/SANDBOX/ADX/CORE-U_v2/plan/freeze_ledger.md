@@ -34,7 +34,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | **`S11`** | [`pages/S11_LED_SYS/`](../pages/S11_LED_SYS/) | `HVRTB-3433EPX` (`C5246356`) | 6 / 6 | 5 点 | **`Frozen`** | `2026-11-30` | システム監視 3 色 LED（緑=PWR＋`JP_PWR_LED`・シアン=Mode 3・赤=eFuse Fault `5.1k`＋`10k` ブリード・承認書: [approval.md](../pages/S11_LED_SYS/approval.md) / `masafuro`） |
 | **`S12`** | [`pages/S12_LED_DRV_Q501/`](../pages/S12_LED_DRV_Q501/) | `AO3400A` (`C20917`) | 3 / 3 | 1 点 | **`Frozen`** | `2026-11-30` | `LED_SYS` 青ローサイド N-MOS 駆動（`USB_COM_EN` 駆動＋`S05` 監査 F-03 準拠 `100kΩ` ゲート PD・承認書: [approval.md](../pages/S12_LED_DRV_Q501/approval.md) / `masafuro`） |
 | **`S13`** | [`pages/S13_LED_MCU/`](../pages/S13_LED_MCU/) | `HVRTB-3433EPX` (`C5246356`) | 6 / 6 | 2 点 | **`Frozen`** | `2026-11-30` | MCU 制御アンバー PWM ステータス灯（R `1kΩ`＋G `2.2kΩ` 並列・青ダイ Pin 2/3 意図的NC・`DRC strictPass=true`・承認書: [approval.md](../pages/S13_LED_MCU/approval.md) / `masafuro`） |
-| **`S14`** | [`pages/S14_LED_DRV_Q502/`](../pages/S14_LED_DRV_Q502/) | `AO3400A` (`C20917`) | 3 / 3 | 1 点 | **`Documented`** | — | `LED_MCU` アンバー PWM ローサイド駆動（`PB4` 駆動＋`S13` 監査 WARN-03 準拠 `1kΩ` ゲート直列抵抗・独立監査 `PASS WITH NOTES`・人間検収待ち） |
+| **`S14`** | [`pages/S14_LED_DRV_Q502/`](../pages/S14_LED_DRV_Q502/) | `AO3400A` (`C20917`) | 3 / 3 | 1 点 | **`Frozen`** | `2026-11-30` | `LED_MCU` アンバー PWM ローサイド駆動（`PB4` 駆動＋`S13` 監査 WARN-03 準拠 `1kΩ` ゲート直列抵抗・承認書: [approval.md](../pages/S14_LED_DRV_Q502/approval.md) / `masafuro`） |
 
 ---
 

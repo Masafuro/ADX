@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # S14_LED_DRV_Q502 — ページ設計説明書
 
 - **Page ID**: `S14`（全 14 ページ最終ページ）
-- **状態**: **`Documented`**（独立 PDF 監査 PASS・人間検収待ち）
+- **状態**: **`Frozen`**（2026-11-30、承認者：`masafuro` / [approval.md](approval.md)）
 - **親部品（3M Parent）**: `Q502` — Alpha & Omega `AO3400A`（LCSC: [`C20917`](https://jlcpcb.com/parts/componentSearch?searchTxt=C20917)、SCH 3p / PCB 3p、SOT-23-3、`30V` / `5.7A`、`RDS(on) < 48mΩ @ 2.5V`、`-55〜+150℃`、Basic Part）
 - **付随 2 端子部品**: 1 点（`R509` `1kΩ ±1%` ゲート直列制限抵抗 — 凍結済 `S13` 監査 `WARN-03` 勧告を実装）
 - **関連成果物**:
