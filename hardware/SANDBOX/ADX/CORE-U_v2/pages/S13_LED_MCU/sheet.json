@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v2 (PBP / 3M Parent)",
+  "pbp_meta": {
+    "page_id": "S13",
+    "parent_ref": "LED502",
+    "parent_lcsc_id": "C5246356",
+    "parent_mpn": "HVRTB-3433EPX",
+    "status": "Frozen"
+  },
+  "page": {
+    "index": 1,
+    "name": "S13_LED_MCU",
+    "title": "S13: MCU PWM STATUS AMBER LED — LED502 (3M PARENT)",
+    "subtitle": "HVRTB-3433EPX (AEC-Q102 -40~+110C) | Amber = Red (1k, ~3.15mA) + True Green (2.2k, ~1.11mA) Parallel | Blue Die (Pins 2/3) Intentional NC"
+  },
+  "components": [
+    {
+      "ref": "LED502",
+      "lcsc_id": "C5246356",
+      "value": "LED_MCU (HVRTB-3433EPX)",
+      "role": "[PARENT] Automotive PLCC-6 RGB LED configured as Amber (R+G parallel) for ATtiny1616 PB4 TCA0 PWM status indicator (-40~+110C, AEC-Q102)",
+      "x": 560,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "1", "b": "6" },
+        { "type": "above", "a": "6", "b": "5" }
+      ]
+    },
+    {
+      "ref": "R506",
+      "lcsc_id": "C4190",
+      "value": "2.2k 1%",
+      "role": "LED_MCU True Green leg of Amber (0.89mA @4.5V, 1.11mA @5.0V, 7.9mA @19.9V surge << 50mA)",
+      "x": 420,
+      "y": 550,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R505",
+      "lcsc_id": "C21190",
+      "value": "1k 1%",
+      "role": "LED_MCU Red leg of Amber (2.65mA @4.5V, 3.15mA @5.0V, 18.0mA @19.9V surge << 50mA)",
+      "x": 290,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_LED_MCU_K", "dir": "OUT", "net": "LED_MCU_K", "x": 760, "y": 460, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_VBUS_MCU_G", "type": "Power", "net": "VBUS_PROT", "x": 420, "y": 595, "rot": 0 },
+    { "id": "F_VBUS_MCU_R", "type": "Power", "net": "VBUS_PROT", "x": 290, "y": 545, "rot": 0 }
+  ],
+  "intentional_nc": [
+    { "ref": "LED502", "pin": "2", "reason": "LED_MCU configured as Amber (R+G parallel); Blue anode (B+) intentionally unused" },
+    { "ref": "LED502", "pin": "3", "reason": "LED_MCU configured as Amber (R+G parallel); Blue cathode (B-) intentionally unused" }
+  ],
+  "connections": {
+    "VBUS_PROT": [
+      "FLAG:F_VBUS_MCU_G", "R506.1", "FLAG:F_VBUS_MCU_R", "R505.1"
+    ],
+    "LED_MCU_G_A": [
+      "R506.2", "LED502.6"
+    ],
+    "LED_MCU_R_A": [
+      "R505.2", "LED502.5"
+    ],
+    "LED_MCU_K": [
+      "LED502.1", "LED502.4", "PORT:P_LED_MCU_K"
+    ]
+  },
+  "wires": [
+    { "net": "VBUS_PROT",   "path": ["FLAG:F_VBUS_MCU_G", "R506.1"] },
+    { "net": "LED_MCU_G_A", "path": ["R506.2", [420, 500], "LED502.6"] },
+    { "net": "VBUS_PROT",   "path": ["FLAG:F_VBUS_MCU_R", "R505.1"] },
+    { "net": "LED_MCU_R_A", "path": ["R505.2", [290, 460], "LED502.5"] },
+    { "net": "LED_MCU_K",   "path": ["LED502.1", [650, 500], [650, 460]] },
+    { "net": "LED_MCU_K",   "path": ["LED502.4", [650, 460]] },
+    { "net": "LED_MCU_K",   "path": [[650, 460], "PORT:P_LED_MCU_K"] }
+  ],
+  "notes": [
+    { "x": 140, "y": 655, "text": "USER / AI PWM STATUS LED (ARDUINO D13 EQUIVALENT): AMBER = RED (1k, 3.15mA) + GREEN (2.2k, 1.11mA) -> TOTAL 4.26mA @ 5V" },
+    { "x": 140, "y": 355, "text": "BLUE DIE (PINS 2/3) INTENTIONAL NC (NATIVE X); BOTH LEGS >= 1k (>470R SURGE RULE); LOW-SIDE PWM DRIVEN BY S14 Q502 (PB4 TCA0)" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "LED_MCU_K": [
+      "LED502.1",
+      "LED502.4"
+    ],
+    "LED_MCU_R_A": [
+      "LED502.5",
+      "R505.2"
+    ],
+    "LED_MCU_G_A": [
+      "LED502.6",
+      "R506.2"
+    ],
+    "VBUS_PROT": [
+      "R506.1",
+      "R505.1"
+    ]
+  },
+  "errors": []
+}
