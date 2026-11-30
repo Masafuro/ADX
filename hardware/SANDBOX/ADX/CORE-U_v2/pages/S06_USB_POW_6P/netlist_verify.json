@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "GND": [
+      "J101.7",
+      "J101.B12",
+      "J101.A12",
+      "R102.2",
+      "R101.2",
+      "D101.2",
+      "C102.2"
+    ],
+    "USB_POW_CC2": [
+      "J101.B5",
+      "R102.1"
+    ],
+    "USB_VBUS": [
+      "J101.B9",
+      "J101.A9",
+      "D101.1",
+      "C102.1"
+    ],
+    "USB_POW_CC1": [
+      "J101.A5",
+      "R101.1"
+    ]
+  },
+  "errors": []
+}

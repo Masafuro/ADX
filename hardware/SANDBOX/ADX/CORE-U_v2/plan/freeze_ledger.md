@@ -25,7 +25,10 @@ SPDX-License-Identifier: CC-BY-4.0
 | **`S02`** | [`pages/S02_USB_CH342K/`](../pages/S02_USB_CH342K/) | `CH342K` (`C2826608`) | 11 / 11 | 4 点 | **`Frozen`** | `2026-11-30` | WCH 公式デュアル電源・MCU 直結（承認書: [approval.md](../pages/S02_USB_CH342K/approval.md) / `masafuro`） |
 | **`S03`** | [`pages/S03_USB_COM_16P/`](../pages/S03_USB_COM_16P/) | `UC09-0B16F00P11` (`C36936538`) | 20 / 20 | 2 点 | **`Frozen`** | `2026-11-30` | USB-COM 16P Type-C（THT 4足シェル・LCP・独立 CC 5.1kΩ×2・SBU1/2 意図的NC・承認書: [approval.md](../pages/S03_USB_COM_16P/approval.md) / `masafuro`） |
 | **`S04`** | [`pages/S04_USB_COM_ESD/`](../pages/S04_USB_COM_ESD/) | `USBLC6-2SC6` (`C2827654`) | 6 / 6 | 1 点 | **`Frozen`** | `2026-11-30` | USB-COM ESD 保護（Pin 5 VBUS 直結標準トポロジ＋100nF・`±30kV`・`-55〜+125℃`・承認書: [approval.md](../pages/S04_USB_COM_ESD/approval.md) / `masafuro`） |
-| **`S05`** | [`pages/S05_USB_COM_DET/`](../pages/S05_USB_COM_DET/) | `SN74LVC1G17DBVR(UMW)` (`C7394021`) | 5 / 5 | 3 点 | `Documented` | — | USB-COM Mode 3 接続検知（1チップ 5V トレラント・`47k/100k`・`IOFF` 無回り込み・Pin 1 意図的NC・監査 PASS WITH NOTES） |
+| **`S05`** | [`pages/S05_USB_COM_DET/`](../pages/S05_USB_COM_DET/) | `SN74LVC1G17DBVR(UMW)` (`C7394021`) | 5 / 5 | 3 点 | **`Frozen`** | `2026-11-30` | USB-COM Mode 3 接続検知（1チップ 5V トレラント・`47k/100k`・`IOFF` 無回り込み・Pin 1 意図的NC・承認書: [approval.md](../pages/S05_USB_COM_DET/approval.md) / `masafuro`） |
+| **`S06`** | [`pages/S06_USB_POW_6P/`](../pages/S06_USB_POW_6P/) | `HH 6P TYPE-C (Y026X)` (`C52711237`) | 7 / 10 | 4 点 | **`Frozen`** | `2026-11-30` | USB-POW 6P Type-C 電源入口（独立 CC 5.1kΩ×2・`SMF12A` 単方向 TVS・`4.7µF 50V` バルク・承認書: [approval.md](../pages/S06_USB_POW_6P/approval.md) / `masafuro`） |
+| **`S07`** | [`pages/S07_LDO_TPS70933/`](../pages/S07_LDO_TPS70933/) | `TPS70933DBVR` (`C89347`) | 5 / 5 | 3 点 | **`Frozen`** | `2026-11-30` | 3.3V 超低 Iq LDO（`VBUS_PROT`→`3V3`・`SMF12A`＋`4.7µF`×2・Pin 3 `EN`/Pin 4 `NC` 意図的NC・承認書: [approval.md](../pages/S07_LDO_TPS70933/approval.md) / `masafuro`） |
+| **`S08`** | [`pages/S08_SENSE_TP181A2/`](../pages/S08_SENSE_TP181A2/) | `TP181A2-CR` (`C2902350`) | 6 / 6 | 5 点 | `Documented` | — | ハイサイド電流・電圧計測（`10mΩ 1W` シャント＋`100V/V` `ISENSE`・`10k/10k+100nF` `VSENSE`・監査 PASS WITH NOTES） |
 
 ---
 

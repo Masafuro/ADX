@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # S05_USB_COM_DET — ページ設計説明書
 
 - **Page ID**: `S05`
-- **状態**: `Documented`（人間マネージャー承認・凍結待ち）
+- **状態**: **`Frozen`**（2026-11-30、承認者：`masafuro` / [approval.md](approval.md)）
 - **親部品（3M Parent）**: `U404` — UMW `SN74LVC1G17DBVR(UMW)`（LCSC: [`C7394021`](https://jlcpcb.com/parts/componentSearch?searchTxt=C7394021)、SCH 5p / PCB 5p、SOT-23-5）
 - **付随 2 端子部品**: 3 点（`R403` `47kΩ ±1%`、`R404` `100kΩ ±1%`、`C407` `100nF 50V X7R`）
 - **関連成果物**:
