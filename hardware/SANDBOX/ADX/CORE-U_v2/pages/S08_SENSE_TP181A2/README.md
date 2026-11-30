@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # S08_SENSE_TP181A2 — ページ設計説明書
 
 - **Page ID**: `S08`
-- **状態**: `Documented`（人間マネージャー承認・凍結待ち）
+- **状態**: **`Frozen`**（2026-11-30、承認者：`masafuro` / [approval.md](approval.md)）
 - **親部品（3M Parent）**: `U201` — 3PEAK `TP181A2-CR`（LCSC: [`C2902350`](https://jlcpcb.com/parts/componentSearch?searchTxt=C2902350)、SCH 6p / PCB 6p、SC-70-6、ゲイン `100 V/V`）
 - **付随 2 端子部品**: 5 点（`R201` `10mΩ ±1% 1W` シャント、`C201` `100nF` バイパス、および `VBUS_VSENSE` 分圧ブロック `R202`/`R203` `10kΩ ±1%` ＋ `C202` `100nF`）
 - **関連成果物**:
