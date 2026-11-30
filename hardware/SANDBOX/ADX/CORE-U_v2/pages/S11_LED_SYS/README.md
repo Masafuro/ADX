@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # S11_LED_SYS — ページ設計説明書
 
 - **Page ID**: `S11`
-- **状態**: **`Documented`**（独立 PDF 監査 PASS・人間検収待ち）
+- **状態**: **`Frozen`**（2026-11-30、承認者：`masafuro` / [approval.md](approval.md)）
 - **親部品（3M Parent）**: `LED501` — HONGLITRONIC `HVRTB-3433EPX`（LCSC: [`C5246356`](https://jlcpcb.com/parts/componentSearch?searchTxt=C5246356)、SCH 6p / PCB 6p、PLCC-6 `3.4×3.3mm`、AEC-Q102 車載 3 色 RGB LED、`-40〜+110℃`、`IF_max = 50 mA`）
 - **付随 2 端子部品**: 5 点（`R501` `0805 0Ω` 省電力ジャンパ `JP_PWR_LED`、`R502` `2.2kΩ` 緑制限、`R503` `1kΩ` 青制限、`R504` `5.1kΩ` 赤制限、`R507` `10kΩ` 赤ゴースト点灯防止ブリード）
 - **関連成果物**:
