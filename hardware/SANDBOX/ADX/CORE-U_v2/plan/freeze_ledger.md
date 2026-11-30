@@ -30,7 +30,8 @@ SPDX-License-Identifier: CC-BY-4.0
 | **`S07`** | [`pages/S07_LDO_TPS70933/`](../pages/S07_LDO_TPS70933/) | `TPS70933DBVR` (`C89347`) | 5 / 5 | 3 点 | **`Frozen`** | `2026-11-30` | 3.3V 超低 Iq LDO（`VBUS_PROT`→`3V3`・`SMF12A`＋`4.7µF`×2・Pin 3 `EN`/Pin 4 `NC` 意図的NC・承認書: [approval.md](../pages/S07_LDO_TPS70933/approval.md) / `masafuro`） |
 | **`S08`** | [`pages/S08_SENSE_TP181A2/`](../pages/S08_SENSE_TP181A2/) | `TP181A2-CR` (`C2902350`) | 6 / 6 | 5 点 | **`Frozen`** | `2026-11-30` | ハイサイド電流・電圧計測（`10mΩ 1W` シャント＋`100V/V` `ISENSE`・`10k/10k+100nF` `VSENSE`・承認書: [approval.md](../pages/S08_SENSE_TP181A2/approval.md) / `masafuro`） |
 | **`S09`** | [`pages/S09_MCU_ATTINY1616/`](../pages/S09_MCU_ATTINY1616/) | `ATTINY1616-MNR` (`C507118`) | 21 / 21 | 5 点 | **`Frozen`** | `2026-11-30` | メイン MCU（VQFN-20-EP・全 20 ピン割当・`47k` UPDI PU・`100k` RX PU / PWM PD・承認書: [approval.md](../pages/S09_MCU_ATTINY1616/approval.md) / `masafuro`） |
-| **`S10`** | [`pages/S10_BUS_IDC20P/`](../pages/S10_BUS_IDC20P/) | `2.54-2*10PStraight Header` (`C9039`) | 20 / 20 | 0 点 | **`Documented`** | — | ADX-BUS v5.0 20P THT エジェクトヘッダ（`P01–P11` 双方向＋`GND×5`＋`VBUS_PROT×4`・独立監査 `PASS WITH NOTES`・人間検収待ち） |
+| **`S10`** | [`pages/S10_BUS_IDC20P/`](../pages/S10_BUS_IDC20P/) | `2.54-2*10PStraight Header` (`C9039`) | 20 / 20 | 0 点 | **`Frozen`** | `2026-11-30` | ADX-BUS v5.0 20P THT エジェクトヘッダ（`P01–P11` 双方向＋`GND×5`＋`VBUS_PROT×4`・承認書: [approval.md](../pages/S10_BUS_IDC20P/approval.md) / `masafuro`） |
+| **`S11`** | [`pages/S11_LED_SYS/`](../pages/S11_LED_SYS/) | `HVRTB-3433EPX` (`C5246356`) | 6 / 6 | 5 点 | **`Documented`** | — | システム監視 3 色 LED（緑=PWR＋`JP_PWR_LED`・シアン=Mode 3・赤=eFuse Fault `5.1k`＋`10k` ブリード・独立監査 `PASS WITH NOTES`・人間検収待ち） |
 
 ---
 

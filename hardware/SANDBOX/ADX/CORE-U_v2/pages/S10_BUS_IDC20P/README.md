@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # S10_BUS_IDC20P — ページ設計説明書
 
 - **Page ID**: `S10`
-- **状態**: **`Documented`**（独立 PDF・バス規格監査 PASS・人間検収待ち）
+- **状態**: **`Frozen`**（2026-11-30、承認者：`masafuro` / [approval.md](approval.md)）
 - **親部品（3M Parent）**: `CN301` — BOOMELE `2.54-2*10PStraight Header`（LCSC: [`C9039`](https://jlcpcb.com/parts/componentSearch?searchTxt=C9039)、SCH 20p / PCB 20p、THT 2.54mm 2×10P ラッチ付きエジェクトヘッダ、`3A/pin`、`-55〜+105℃`）
 - **付随 2 端子部品**: 0 点（純粋なバックプレーンコネクタページ。`VBUS_PROT` 保護は凍結済 `S07`、`P03` プルダウン・`P06/P07` プルアップは `ADX-BUS-SPEC-v5.0` 準拠で拡張 CARD 側要件）
 - **関連成果物**:
