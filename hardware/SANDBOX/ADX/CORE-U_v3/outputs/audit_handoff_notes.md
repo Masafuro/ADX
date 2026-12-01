@@ -69,3 +69,9 @@ SPDX-License-Identifier: CC-BY-4.0
 - **`WARN-01`（Phase 4 / 5A `J101.A9/B9` 出口窓）**: `J101`（`C52711237`）の `B9`/`A9`（`0.701 mm` パッド）は両隣パッドとの空き幅から `0.15 mm × 2` を引いたトラック出口窓が **`1.1495 mm`**（`POWER_2A min = 1.20 mm` より `0.0505 mm` 狭い）。グローバル `POWER_2A` は絶対緩和せず、Phase 5A で **`J101.A9/B9 → D101.1 → C102.1` を Top 層 Solid Region / Copper Pour で接続**するか、`U101_FANOUT` と併せて局所 **`J101_FANOUT` Region Rule**（`minWidth = 0.70 mm`, パッド端 `<= 0.50 mm`）を設定して対処すること。
 - **`WARN-02`（Phase 5A 差動ペア GUI 確認）**: `pcb_rules_applied.json` の `readbackNetRules` で `USB_COM_DP`/`USB_COM_DN` の差動ペア欄が `"default"` を指している（`default` 自体が `DIFF_USB_COM` と 100% 同一値 `0.20/0.25/0.35 mm`, 間隔 `0.15/0.15/0.20 mm`, 長さ差 `2.00 mm` で実効等価）。Phase 5A 差動配線着手時に EasyEDA GUI 上で `DIFF_USB_COM` 動作を目視確認すること。
 - **`WARN-03`（原価試算・保守的側）**: `bom_lock.md` の 120 枚試算は `120` 個フラット参照で `\$4.9771`/枚としているが、実購入総数 `120 × Qty` 厳密ティア再計算では **`\$4.8647`/枚**（`-\$0.1124`/枚、目標上限 `\$6.50` に対し実残枠 `\$1.6353`/枚）。原価レポート改版時に `lot × Qty` 統一推奨。
+
+---
+
+## Phase 5（`5_route/`）案 β 運用申し送り（Phase 6 `verify_pcb_rules.py` 必須チェック項目）
+- EasyEDA Pro GUI の Constraint Region 全 3 枠を撤去（0 個、`8858` §3.1 禁止帯 8 領域のみ維持）し、`J101.A9/B9`・`U101.5/6` の 2A 出口は Top 層 `Solid Region` 銅箔で接続、`POWER_2A (min 1.20 mm)`・`POWER_LOGIC (min 0.40 mm)`・全ビア `>= 0.30 mm` は EasyEDA 上で完全維持。
+- `U301`（`0.40 mm` ピッチ QFN）のスムーズな引き出しのため、`ANALOG_SENSE`（`VBUS_ISENSE`, `VBUS_VSENSE`, `VBUS_EFUSE_SNS`, `VBUS_PROT_SNS`）および `ADX_P01_AIN`, `MCU_LED_PWM` の EasyEDA 上の `Safe Spacing` は `CLR_SIG_STD (0.18/0.15 mm)` へ調整済。**Phase 5 ライブレビュー ＆ Phase 6 `verify_pcb_rules.py` にて、`U301` 中心 `R > 2.5 mm` 枠外での `ANALOG_SENSE >= 0.35 mm`・`ADX_P01_AIN`/`MCU_LED_PWM >= 0.30 mm` 実測離隔を必ず決定論検証すること。**

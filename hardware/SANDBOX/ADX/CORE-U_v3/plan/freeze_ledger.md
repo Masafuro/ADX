@@ -49,7 +49,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | **Phase 3** | [`3_nets/`](../3_nets/) | 統合 SCH DRC 0・`One Net, One Rule` ルール注入・3-Way BOM・独立横断監査 | **`Frozen`** | `2026-12-01` | 人間承認済（[3_nets/approval.md](../3_nets/approval.md) `2026/12/01 21:37`）。統合 SCH DRC `strictPass=true`・9 NetClass/58 ネット注入（未配線 DRC 0）・4 点 BOM 整合（`NT*` 0 件）・Gate 2 独立監査 `PASS WITH NOTES` (`F:0/W:3/P:6`, `CLEARED`) |
 | **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Frozen`** | `2026-12-01` | 人間承認済（[4_preplace/approval.md](../4_preplace/approval.md) `2026/12/01 22:33`）。Rev 2 協働配置（人間ロック 5 点 `0.000 mm` 保全・8858 §3.1 禁止帯 8/8 保全・70/70 配置・配線 0・未配線 DRC `0`・総 MST `744 mm`） |
-| **Phase 5** | [`5_route/`](../5_route/) | 3 局所 Region Rule・非 GND 全 57 ネット配線・`NT*` 10/10 橋接同期（Bottom 3 大聖域保全） | **`In Progress`** | — | **Step 0 完了**（3 局所 Region Rule 仕込み＆正負対照 DRC 証明 PASS・8858 禁止帯 8/8 保全）→ 人間実配線（Block A 骨格）開始可 |
+| **Phase 5** | [`5_route/`](../5_route/) | 非 GND 全 57 ネット配線・`NT*` 10/10 橋接同期（案 β：Constraint Region 0・Bottom 3 大聖域保全） | **`In Progress`** | — | **Step 0 完了（案 β）**：Constraint Region 全削除・8858 禁止帯 8/8 保全・`POWER_2A`/`POWER_LOGIC` 厳格維持 → 人間実配線（Block A 骨格）開始可 |
 | **Phase 6** | `6_finish/` | GND ベタ・全ビア（コンデンサ/リターン/サーマル/スティッチング）・放熱・ティアドロップ・シルク・最終決定論＆独立 PCB/DFM 監査（`FAIL: 0`）・製造出図 | `Open` | — | Phase 5 凍結後に着手 |
 
 ---

@@ -1,0 +1,73 @@
+{
+  "appliedAt": "2026-12-01T14:27:19.420Z",
+  "mode": "isolated_cli",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "result": {
+    "deletedConstraintCount": 0,
+    "preservedProhibitCount": 8,
+    "overwriteCfgOk": true,
+    "overwriteNetRulesOk": true,
+    "relaxedList": [
+      {
+        "type": "netClass",
+        "name": "ANALOG_SENSE",
+        "spacing": "CLR_SIG_STD",
+        "track": "TRK_ANALOG_SENSE"
+      },
+      {
+        "type": "net",
+        "name": "VBUS_VSENSE",
+        "spacing": "CLR_SIG_STD",
+        "track": "TRK_ANALOG_SENSE"
+      },
+      {
+        "type": "net",
+        "name": "VBUS_EFUSE_SNS",
+        "spacing": "CLR_SIG_STD",
+        "track": "TRK_ANALOG_SENSE"
+      },
+      {
+        "type": "net",
+        "name": "VBUS_PROT_SNS",
+        "spacing": "CLR_SIG_STD",
+        "track": "TRK_ANALOG_SENSE"
+      },
+      {
+        "type": "net",
+        "name": "VBUS_ISENSE",
+        "spacing": "CLR_SIG_STD",
+        "track": "TRK_ANALOG_SENSE"
+      },
+      {
+        "type": "net",
+        "name": "ADX_P01_AIN",
+        "spacing": "CLR_SIG_STD",
+        "track": "TRK_SIG_STD"
+      },
+      {
+        "type": "net",
+        "name": "MCU_LED_PWM",
+        "spacing": "CLR_SIG_STD",
+        "track": "TRK_SIG_STD"
+      }
+    ],
+    "u301FanoutDrcCount": 0,
+    "power2aCheckDrcCount": 1,
+    "power2aCheckDrc": [
+      {
+        "cat": "Physical Error",
+        "sub": "Track",
+        "rule": "TRK_POWER_2A",
+        "obj1": "Track (USB_POW_VBUS): e47",
+        "obj2": ""
+      }
+    ],
+    "finalState": {
+      "totalRegions": 8,
+      "constraintRegionRuleCount": 0,
+      "copperTrackCount": 0,
+      "viaCount": 0,
+      "liveNonConnDrcErrorCount": 0
+    }
+  }
+}
