@@ -48,7 +48,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | Phase | フォルダ | スコープ | 状態 | 凍結日 | 備考 |
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | **Phase 3** | [`3_nets/`](../3_nets/) | 統合 SCH DRC 0・`One Net, One Rule` ルール注入・3-Way BOM・独立横断監査 | **`Frozen`** | `2026-12-01` | 人間承認済（[3_nets/approval.md](../3_nets/approval.md) `2026/12/01 21:37`）。統合 SCH DRC `strictPass=true`・9 NetClass/58 ネット注入（未配線 DRC 0）・4 点 BOM 整合（`NT*` 0 件）・Gate 2 独立監査 `PASS WITH NOTES` (`F:0/W:3/P:6`, `CLEARED`) |
-| **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Documented`** | — | Rev 1 適用済（8858 外形・M3 4/4・**8858 §3.1 Prohibited Area 8/8 厳密ロック済**・70/70 配置・配線 0・未配線 DRC `0`・最小隙間 `0.80 mm`）→ 人間検討・GUI `Lock` 協働待ち |
+| **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Documented`** | — | **Rev 2 協働再整列済**（人間ロック 5 点 `0.000 mm` 保全・8858 §3.1 禁止帯 8/8 保全・70/70 配置・配線 0・未配線 DRC `0`・総 MST `744 mm`）→ 人間検討中 |
 | **Phase 5A** | `5_route/` *(前半)* | 人間主導 PCB 実配線・ベタ GND・シルク・`sync_reducer_pads.mjs`・Live DRC 0 | `Open` | — | — |
 | **Phase 5B** | `5_route/` *(後半)* | `verify_reducer_pads.py`・汎用 PCB/DFM 検証・独立 PCB 監査（`FAIL: 0`）・出図凍結 | `Open` | — | — |
 

@@ -298,17 +298,17 @@ def main():
     plt.close(fig)
     print(f"Wrote {out_sig}")
 
-    # 2. Zoomed 3-Panel Critical Blocks View
+    # 2. Zoomed 3-Panel Critical Blocks View (Rev 2 — aligned to human-locked J401@31 / LED502@43.5 / LED501@58.5 / J101@71)
     fig, axes = plt.subplots(1, 3, figsize=(18.5, 7.4), dpi=180, facecolor="#0D1117")
     draw_board_scene(axes[0], comps_rb, metrics_map, plan_map, net_to_class, mst_by_net,
-                     xlim=(14, 41), ylim=(-2, 32), show_gnd=False, show_pin_labels=True,
-                     title="Block 1: USB-COM Straight-Through\n(J401 -> U401 -> U402 -> U404)")
+                     xlim=(21, 50), ylim=(-2, 33), show_gnd=False, show_pin_labels=True,
+                     title="Block 1: USB-COM Straight-Through & LED502\n(J401@31 -> U401 -> U402 -> U404 | LED502@43.5)")
     draw_board_scene(axes[1], comps_rb, metrics_map, plan_map, net_to_class, mst_by_net,
-                     xlim=(20, 68), ylim=(25, 57), show_gnd=False, show_pin_labels=True,
-                     title="Block 2: MCU Core + NT301/R304 <-> ADX-BUS 20P\n(C302->C301->NT301->U301.4 | NT502/503)")
+                     xlim=(21, 69), ylim=(25, 57), show_gnd=False, show_pin_labels=True,
+                     title="Block 2: MCU Core + NT301/R304 <-> ADX-BUS 20P\n(C302->C301->NT301->U301.4 | NT503/502)")
     draw_board_scene(axes[2], comps_rb, metrics_map, plan_map, net_to_class, mst_by_net,
-                     xlim=(49, 79), ylim=(-2, 46), show_gnd=False, show_pin_labels=True,
-                     title="Block 3: POWER_2A + 7x NT* + Kelvin + LDO\n(J101 -> U101 -> R201/NT201-202/U201 -> NT204/C201 -> U102)")
+                     xlim=(51, 84), ylim=(-2, 46), show_gnd=False, show_pin_labels=True,
+                     title="Block 3: POWER_2A + LED501 + 7x NT* + Kelvin + LDO\n(J101@71 / LED501@58.5 -> U101 -> R201/U201 -> U102@79)")
     plt.tight_layout()
     out_zoom = ROOT / "4_preplace" / "preplace_zoom_blocks.png"
     fig.savefig(out_zoom, dpi=180, bbox_inches="tight", facecolor=fig.get_facecolor())

@@ -56,7 +56,6 @@ const sl = mcpCall("session.list", {});
 const aliveUserSessions = (sl?.data || []).filter(
   (s) =>
     s.status === "alive" &&
-    s.origin === "user" &&
     String(s.title || s.path || "").includes(projectName)
 );
 
