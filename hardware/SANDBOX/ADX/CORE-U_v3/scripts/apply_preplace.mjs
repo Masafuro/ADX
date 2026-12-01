@@ -128,6 +128,83 @@ try {
       holeResults.push({ name: mh.name, x_mm: mh.x_mm, y_mm: mh.y_mm, drill_mm: mh.drill_mm, ok, padId, err });
     }
 
+    // 3b. Clean any prior PROHIBIT regions (NEVER touch CONSTRAINT region rules!) & create 8x ADX 8858 §3.1 Prohibited Areas
+    const existingRegions = (await eda.pcb_PrimitiveRegion?.getAll?.()) || [];
+    const oldProhibitIds = [];
+    for (const rg of existingRegions) {
+      const rt = rg.getState_RuleType?.() || [];
+      if (!Array.isArray(rt) || !rt.includes(9)) {
+        oldProhibitIds.push(rg.getState_PrimitiveId());
+      }
+    }
+    if (oldProhibitIds.length > 0) {
+      try { await eda.pcb_PrimitiveRegion.delete(oldProhibitIds); } catch {}
+    }
+
+    const toPoly = (ptsMm) => {
+      const flat = [];
+      for (let i = 0; i < ptsMm.length; i++) {
+        const px = snap(ptsMm[i][0] * MM);
+        const py = snap(ptsMm[i][1] * MM);
+        if (i === 0) flat.push(px, py, "L");
+        else flat.push(px, py);
+      }
+      return eda.pcb_MathPolygon.createPolygon(flat);
+    };
+    const mkRectPoly = (x1, y1, x2, y2) => toPoly([[x1, y1], [x2, y1], [x2, y2], [x1, y2], [x1, y1]]);
+    const mkCornerPoly = (corner, Wmm, Hmm, m = 6.0, r = 5.0, segs = 16) => {
+      const pts = [];
+      const addArc = (cx, cy, degStart, degEnd) => {
+        for (let i = 0; i <= segs; i++) {
+          const rad = ((degStart + ((degEnd - degStart) * i) / segs) * Math.PI) / 180;
+          pts.push([cx + r * Math.cos(rad), cy + r * Math.sin(rad)]);
+        }
+      };
+      const span = m + r;
+      if (corner === "BL") { pts.push([0, 0], [span, 0]); addArc(m, m, 0, 90); pts.push([0, span], [0, 0]); }
+      else if (corner === "BR") { pts.push([Wmm, 0], [Wmm, span]); addArc(Wmm - m, m, 90, 180); pts.push([Wmm - span, 0], [Wmm, 0]); }
+      else if (corner === "TR") { pts.push([Wmm, Hmm], [Wmm - span, Hmm]); addArc(Wmm - m, Hmm - m, 180, 270); pts.push([Wmm, Hmm - span], [Wmm, Hmm]); }
+      else if (corner === "TL") { pts.push([0, Hmm], [0, Hmm - span]); addArc(m, Hmm - m, 270, 360); pts.push([span, Hmm], [0, Hmm]); }
+      return toPoly(pts);
+    };
+
+    const boardW = plan.mechanical.width_mm;
+    const boardH = plan.mechanical.height_mm;
+    const cg = 3.0;
+    const edge = 0.508;
+    const ALL_PROHIBIT = [2, 5, 6, 7, 8];
+
+    const prohibitSpecs = [
+      { name: "ADX_8858_CARD_GUIDE_L", layer: 12, rules: ALL_PROHIBIT, poly: mkRectPoly(0, 0, cg, boardH),             desc: "Card guide left 3.000mm" },
+      { name: "ADX_8858_CARD_GUIDE_R", layer: 12, rules: ALL_PROHIBIT, poly: mkRectPoly(boardW - cg, 0, boardW, boardH), desc: "Card guide right 3.000mm" },
+      { name: "ADX_8858_EDGE_B",       layer: 12, rules: ALL_PROHIBIT, poly: mkRectPoly(0, 0, boardW, edge),           desc: "Bottom V-cut 0.508mm" },
+      { name: "ADX_8858_EDGE_T",       layer: 12, rules: ALL_PROHIBIT, poly: mkRectPoly(0, boardH - edge, boardW, boardH), desc: "Top V-cut 0.508mm" },
+      { name: "ADX_8858_CORNER_BL",    layer: 12, rules: ALL_PROHIBIT, poly: mkCornerPoly("BL", boardW, boardH),       desc: "BL 11x11mm inner R=5.0mm corner" },
+      { name: "ADX_8858_CORNER_TL",    layer: 12, rules: ALL_PROHIBIT, poly: mkCornerPoly("TL", boardW, boardH),       desc: "TL 11x11mm inner R=5.0mm corner" },
+      { name: "ADX_8858_CORNER_BR",    layer: 12, rules: ALL_PROHIBIT, poly: mkCornerPoly("BR", boardW, boardH),       desc: "BR 11x11mm inner R=5.0mm corner" },
+      { name: "ADX_8858_CORNER_TR",    layer: 12, rules: ALL_PROHIBIT, poly: mkCornerPoly("TR", boardW, boardH),       desc: "TR 11x11mm inner R=5.0mm corner" },
+    ];
+
+    const prohibitResults = [];
+    for (const sp of prohibitSpecs) {
+      let ok = false, id = null, locked = false, err = null;
+      try {
+        const rg = await eda.pcb_PrimitiveRegion.create(sp.layer, sp.poly, sp.rules, sp.name, 10);
+        if (rg) {
+          id = rg.getState_PrimitiveId();
+          ok = true;
+          try {
+            await eda.pcb_PrimitiveRegion.modify(id, { primitiveLock: true });
+            const rb = await eda.pcb_PrimitiveRegion.get(id);
+            locked = Boolean(rb?.getState_PrimitiveLock?.());
+          } catch {}
+        }
+      } catch (e) {
+        err = String(e?.message || e);
+      }
+      prohibitResults.push({ name: sp.name, layer: sp.layer, rules: sp.rules, desc: sp.desc, ok, id, locked, err });
+    }
+
     // 4. Place all 70 footprints on Top Layer (layer = 1)
     const allComps = (await eda.pcb_PrimitiveComponent.getAll()) || [];
     const compByDes = {};
@@ -245,6 +322,7 @@ try {
     return {
       outlineOk: Boolean(outlineCreated),
       holeResults,
+      prohibitResults,
       placedCount: placeResults.filter((x) => x.ok).length,
       placeErrors: placeResults.filter((x) => !x.ok),
       copperTrackCount: copperLines.length,
@@ -286,7 +364,9 @@ try {
   fs.writeFileSync(OUT_REPORT, JSON.stringify(report, null, 2) + "\n", "utf8");
 
   console.log("=== PHASE 4 PRE-PLACE SUMMARY (CORE-U v3) ===");
-  console.log(`outlineOk=${res.outlineOk} | M3 holes=${res.holeResults.filter((h) => h.ok).length}/4 | placed=${res.placedCount}/70`);
+  const prOk = (res.prohibitResults || []).filter((x) => x.ok).length;
+  const prLock = (res.prohibitResults || []).filter((x) => x.locked).length;
+  console.log(`outlineOk=${res.outlineOk} | M3 holes=${res.holeResults.filter((h) => h.ok).length}/4 | ProhibitedAreas=${prOk}/${(res.prohibitResults || []).length} (locked=${prLock}) | placed=${res.placedCount}/70`);
   console.log(`No-Routing check: copperTracks=${res.copperTrackCount}, vias=${res.viaCount}`);
   console.log(`Phase 3 rules preserved: NetClasses=${res.preservedNetClassCount}/9, DiffPairs=${res.preservedDiffPairCount}/1`);
   console.log(`Unrouted airwires: ${res.unroutedAirwireCount}`);

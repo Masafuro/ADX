@@ -21,6 +21,7 @@ const TMP_DIR = path.join(ROOT, "outputs");
 fs.mkdirSync(TMP_DIR, { recursive: true });
 
 const projectRef = JSON.parse(fs.readFileSync(REF_PATH, "utf8"));
+const projectName = projectRef.projectName || projectRef.project;
 const plan = JSON.parse(fs.readFileSync(PLAN_PATH, "utf8"));
 
 if (JSON.stringify(projectRef.source_sheets_sha256) !== JSON.stringify(plan.source_sheets_sha256)) {
@@ -57,7 +58,7 @@ function mcpInvoke(session, jsBody, inputObj = {}, timeoutMs = 120000) {
 
 const sl = mcpCall("session.list", {});
 const userSessions = (sl?.data || []).filter(
-  (s) => s.status === "alive" && s.origin === "user" && String(s.title || s.path || "").includes(projectRef.project)
+  (s) => s.status === "alive" && s.origin === "user" && String(s.title || s.path || "").includes(projectName)
 );
 
 let guiSession = null;
@@ -72,7 +73,7 @@ for (const us of userSessions.reverse()) {
 }
 
 if (!guiSession) {
-  console.error(`ANDON: Active user GUI PCB session for ${projectRef.project} not found — aborting live collaborative update so we don't desync GUI.`);
+  console.error(`ANDON: Active user GUI PCB session for ${projectName} not found — aborting live collaborative update so we don't desync GUI.`);
   process.exit(1);
 }
 

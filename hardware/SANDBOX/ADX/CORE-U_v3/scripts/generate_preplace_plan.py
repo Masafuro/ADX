@@ -171,8 +171,14 @@ def main():
     assert not missing and not extra, f"Mismatch: missing={missing}, extra={extra}"
     assert len(placements) == 70, f"Expected 70 footprints, got {len(placements)}"
 
-    # 2. Geometric Keepout & Collision Checks
+    # 2. Geometric Keepout & Collision Checks (8858 §3.1 exact)
     m3_holes = [(6.0, 6.0), (6.0, 52.0), (82.0, 6.0), (82.0, 52.0)]
+    corner_outer_boxes = [
+        ("CORNER_BL_H", (0.0, 0.0, 11.0, 6.0)), ("CORNER_BL_V", (0.0, 6.0, 6.0, 11.0)),
+        ("CORNER_TL_H", (0.0, 52.0, 11.0, 58.0)), ("CORNER_TL_V", (0.0, 47.0, 6.0, 52.0)),
+        ("CORNER_BR_H", (77.0, 0.0, 88.0, 6.0)), ("CORNER_BR_V", (82.0, 6.0, 88.0, 11.0)),
+        ("CORNER_TR_H", (77.0, 52.0, 88.0, 58.0)), ("CORNER_TR_V", (82.0, 47.0, 88.0, 52.0)),
+    ]
     marker_zones = [
         ("M1", (3.0, 41.0, 9.0, 47.0)),
         ("M2", (79.0, 41.0, 85.0, 47.0)),
@@ -187,14 +193,18 @@ def main():
         bb = comp_world_bbox(comp_map[ref], p["x"], p["y"], p["rot"])
         bboxes[ref] = bb
 
-        if bb[0] < 3.10 or bb[2] > 84.90:
-            errors.append(f"CARD_GUIDE_VIOLATION: {ref} X=[{bb[0]:.2f}, {bb[2]:.2f}] outside [3.10, 84.90]")
+        if bb[0] < 3.00 or bb[2] > 85.00:
+            errors.append(f"CARD_GUIDE_VIOLATION: {ref} X=[{bb[0]:.2f}, {bb[2]:.2f}] outside [3.00, 85.00]")
         if bb[1] < 0.508 or bb[3] > 57.492:
-            errors.append(f"EDGE_MARGIN_VIOLATION: {ref} Y=[{bb[1]:.2f}, {bb[3]:.2f}] outside [0.51, 57.49]")
+            errors.append(f"EDGE_MARGIN_VIOLATION: {ref} Y=[{bb[1]:.2f}, {bb[3]:.2f}] outside [0.508, 57.492]")
 
         for mx, my in m3_holes:
             if rect_circle_overlap(bb, mx, my, 5.0):
                 errors.append(f"M3_KEEPOUT_VIOLATION: {ref} {bb} overlaps M3 ({mx},{my}) R=5.0mm")
+
+        for cname, crect in corner_outer_boxes:
+            if rect_overlap(bb, crect, margin=0.0):
+                errors.append(f"CORNER_KEEPOUT_VIOLATION: {ref} {bb} overlaps {cname} {crect}")
 
         for mname, mrect in marker_zones:
             if rect_overlap(bb, mrect, margin=0.0):
@@ -240,7 +250,9 @@ def main():
                 {"name": "MH3_BR", "x_mm": 82.0, "y_mm":  6.0, "drill_mm": 3.30, "keepout_r_mm": 5.0},
                 {"name": "MH4_TR", "x_mm": 82.0, "y_mm": 52.0, "drill_mm": 3.30, "keepout_r_mm": 5.0},
             ],
-            "card_guide_keepout_x_mm": [3.1, 84.9],
+            "card_guide_keepout_x_mm": [3.0, 85.0],
+            "long_edge_keepout_y_mm": [0.508, 57.492],
+            "corner_keepout_spec": "8858 §3.1: 4x 11.0x11.0mm corner blocks with inner R=5.0mm quarter-round fillet (centered on M3 holes)",
             "marker_zones_reserved": [
                 {"id": "M1", "x_mm": 6.0,  "y_mm": 44.0, "size_mm": 6.0, "status": "reserved_empty"},
                 {"id": "M2", "x_mm": 82.0, "y_mm": 44.0, "size_mm": 6.0, "status": "reserved_empty"},

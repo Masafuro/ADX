@@ -45,6 +45,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | [`preplace_plan.json`](preplace_plan.json) | 全 70 フットプリント宣言的配置正本（座標・回転・ゾーン・Hard/Soft 区分・R9 SHA-256） |
 | [`footprint_metrics.json`](footprint_metrics.json) | EasyEDA 実 PCB から抽出した全 70 フットプリント・244 パッド幾何データ |
 | [`preplace_report.json`](preplace_report.json) | EasyEDA 実配置リードバック・配線ゼロ確認・Phase 3 ルール保全・未配線 DRC 0 証跡 |
+| [`prohibited_areas_report.json`](prohibited_areas_report.json) | ADX `8858` §3.1 標準 `Prohibited Area` 8 領域（`0.000 mm` 厳密座標・全ロック済）適用＆DRC 0 証跡 |
 | [`preplace_full.png`](preplace_full.png) | EasyEDA Pro ネイティブ PCB 全体画像 |
 | [`preplace_ratsnest_sig.png`](preplace_ratsnest_sig.png) | 57 本（GND 非表示）NetClass 色分けラッツネスト ＆ 10 点 `NT*` ハイライト全体図 |
 | [`preplace_zoom_blocks.png`](preplace_zoom_blocks.png) | クリティカル 3 ブロック拡大図（USB-COM / MCU+`NT301`+IDC / `POWER_2A`+7×`NT*`+Kelvin+LDO） |
@@ -56,6 +57,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | 検証項目 | 実測結果 | 判定 |
 | :--- | :--- | :-: |
 | **基板外形・M3 NPTH** | `88.0 × 58.0 mm` C0 外形 OK / 四隅 M3 NPTH `Φ3.30 mm` (`4/4` OK) | **PASS** |
+| **8858 §3.1 Prohibited Areas** | **8 / 8 領域設置・8 / 8 `locked = true`**（左右カードガイド `3.000 mm` ×2・上下 V カット `0.508 mm` ×2・四隅 `11×11 mm` 内側 `R=5.0 mm` 丸角一体ポリゴン ×4、全 Multi-Layer `COMPONENT/TRACK/FILL/COPPER/PLANE`、`M1〜M4` 任意除外） | **PASS** |
 | **フットプリント配置数** | **`70 / 70`**（実部品 `60` + `NT*` Reducer Pad `10`）、最小パッド外枠間隔 **`0.80 mm`**（全ペア `>= 0.75 mm`）、全キープアウト違反 `0` 件 | **PASS** |
 | **配線ゼロ厳守（R4）** | `copperTracks = 0`, `vias = 0` | **PASS** |
 | **Phase 3 ルール保全** | `NetClasses = 9/9`, `DiffPairs = 1/1`（`DIFF_USB_COM`） | **PASS** |

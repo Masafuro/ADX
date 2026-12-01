@@ -21,6 +21,7 @@ const TMP_DIR = path.join(ROOT, "outputs");
 fs.mkdirSync(TMP_DIR, { recursive: true });
 
 const projectRef = JSON.parse(fs.readFileSync(REF_PATH, "utf8"));
+const projectName = projectRef.projectName || projectRef.project;
 const plan = JSON.parse(fs.readFileSync(PLAN_PATH, "utf8"));
 const planByRef = Object.fromEntries(plan.placements.map((p) => [p.ref, p]));
 
@@ -56,7 +57,7 @@ const aliveUserSessions = (sl?.data || []).filter(
   (s) =>
     s.status === "alive" &&
     s.origin === "user" &&
-    String(s.title || s.path || "").includes(projectRef.project)
+    String(s.title || s.path || "").includes(projectName)
 );
 
 let live = null;

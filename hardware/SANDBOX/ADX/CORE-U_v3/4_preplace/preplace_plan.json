@@ -55,9 +55,14 @@
       }
     ],
     "card_guide_keepout_x_mm": [
-      3.1,
-      84.9
+      3.0,
+      85.0
     ],
+    "long_edge_keepout_y_mm": [
+      0.508,
+      57.492
+    ],
+    "corner_keepout_spec": "8858 §3.1: 4x 11.0x11.0mm corner blocks with inner R=5.0mm quarter-round fillet (centered on M3 holes)",
     "marker_zones_reserved": [
       {
         "id": "M1",

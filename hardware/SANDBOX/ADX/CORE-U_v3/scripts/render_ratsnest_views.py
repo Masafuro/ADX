@@ -127,21 +127,43 @@ def draw_board_scene(ax, comps_rb, metrics_map, plan_map, net_to_class, mst_by_n
     # Board substrate fill
     ax.add_patch(patches.Rectangle((0, 0), 88.0, 58.0, facecolor="#18222B", edgecolor="#FFEB3B", linewidth=1.6, zorder=1))
 
-    # Card guide keepout bands
-    ax.add_patch(patches.Rectangle((0, 0), 3.1, 58.0, facecolor="#B71C1C", alpha=0.18, edgecolor="none", zorder=2))
-    ax.add_patch(patches.Rectangle((84.9, 0), 3.1, 58.0, facecolor="#B71C1C", alpha=0.18, edgecolor="none", zorder=2))
-    ax.axvline(3.1, color="#EF5350", linestyle=":", linewidth=0.8, alpha=0.7, zorder=2)
-    ax.axvline(84.9, color="#EF5350", linestyle=":", linewidth=0.8, alpha=0.7, zorder=2)
+    # 8858 §3.1 Standard Multi-Layer Prohibited Areas:
+    #   - Card guides (Left X=0..3.0, Right X=85.0..88.0)
+    #   - Long-edge V-cut margins (Y=0..0.508, Y=57.492..58.0)
+    #   - 4x unified 11x11mm corner blocks with inner R=5.0mm quarter-round fillet
+    ax.add_patch(patches.Rectangle((0, 0), 3.0, 58.0, facecolor="#B71C1C", alpha=0.18, edgecolor="none", zorder=2))
+    ax.add_patch(patches.Rectangle((85.0, 0), 3.0, 58.0, facecolor="#B71C1C", alpha=0.18, edgecolor="none", zorder=2))
+    ax.add_patch(patches.Rectangle((0, 0), 88.0, 0.508, facecolor="#B71C1C", alpha=0.22, edgecolor="none", zorder=2))
+    ax.add_patch(patches.Rectangle((0, 57.492), 88.0, 0.508, facecolor="#B71C1C", alpha=0.22, edgecolor="none", zorder=2))
+    ax.axvline(3.0, color="#EF5350", linestyle=":", linewidth=0.8, alpha=0.7, zorder=2)
+    ax.axvline(85.0, color="#EF5350", linestyle=":", linewidth=0.8, alpha=0.7, zorder=2)
 
-    # Optional Marker Zones M1..M4
+    # Optional Marker Zones M1..M4 ([MAY] — not Prohibited Area)
     for mid, mx, my in [("M1", 6.0, 44.0), ("M2", 82.0, 44.0), ("M3", 6.0, 14.0), ("M4", 82.0, 14.0)]:
         ax.add_patch(patches.Rectangle((mx - 3.0, my - 3.0), 6.0, 6.0, facecolor="none", edgecolor="#78909C", linestyle="--", linewidth=0.8, alpha=0.75, zorder=2))
         if xlim[0] <= mx <= xlim[1] and ylim[0] <= my <= ylim[1]:
             ax.text(mx, my, mid, color="#78909C", fontsize=7, ha="center", va="center", clip_on=True, zorder=3)
 
-    # 4x M3 Mounting Holes
+    # 4x M3 Mounting Holes + Unified 11x11mm inner-R5.0mm corner keepouts
+    def corner_poly_pts(corner):
+        pts = []
+        def arc(cx, cy, d0, d1):
+            for i in range(17):
+                rad = math.radians(d0 + (d1 - d0) * i / 16.0)
+                pts.append((cx + 5.0 * math.cos(rad), cy + 5.0 * math.sin(rad)))
+        if corner == "BL":
+            pts += [(0, 0), (11, 0)]; arc(6, 6, 0, 90); pts += [(0, 11)]
+        elif corner == "BR":
+            pts += [(88, 0), (88, 11)]; arc(82, 6, 90, 180); pts += [(77, 0)]
+        elif corner == "TR":
+            pts += [(88, 58), (77, 58)]; arc(82, 52, 180, 270); pts += [(88, 47)]
+        elif corner == "TL":
+            pts += [(0, 58), (0, 47)]; arc(6, 52, 270, 360); pts += [(11, 58)]
+        return pts
+
+    for cname in ("BL", "TL", "BR", "TR"):
+        ax.add_patch(patches.Polygon(corner_poly_pts(cname), closed=True, facecolor="#B71C1C", alpha=0.16, edgecolor="#EF5350", linestyle="--", linewidth=0.9, zorder=2))
     for mx, my in [(6.0, 6.0), (6.0, 52.0), (82.0, 6.0), (82.0, 52.0)]:
-        ax.add_patch(patches.Circle((mx, my), 5.0, facecolor="#B71C1C", alpha=0.14, edgecolor="#EF5350", linestyle="--", linewidth=0.9, zorder=2))
         ax.add_patch(patches.Circle((mx, my), 1.65, facecolor="#0B0F14", edgecolor="#ECEFF1", linewidth=1.2, zorder=4))
 
     # Draw components
@@ -266,7 +288,7 @@ def main():
         Line2D([0], [0], color=CLASS_COLORS["SIG_STD"], lw=1.4, label="SIG_STD (ADX-BUS P01..P11 / UART / UPDI / LED / CC / R304)"),
         patches.Patch(facecolor="#103326", edgecolor="#00E676", ls="--", lw=1.3, label="10x NT* ADX Reducer Pads (BOM-excluded Net-Ties)"),
         patches.Patch(facecolor="#263238", edgecolor="#FFD54F", lw=1.4, label="8858 Mechanical Anchors (CN301, J401, J101, LED501/502)"),
-        patches.Patch(facecolor="#B71C1C", alpha=0.3, edgecolor="#EF5350", ls="--", label="8858 Keepout (M3 R=5mm / Card Guide 3.1mm)"),
+        patches.Patch(facecolor="#B71C1C", alpha=0.3, edgecolor="#EF5350", ls="--", label="8858 §3.1 Prohibited (Card Guide 3mm / V-cut 0.508mm / 4x 11x11 R5 Corners)"),
     ]
     ax.legend(handles=legend_handles, loc="upper left", bbox_to_anchor=(0.0, -0.06), ncol=2,
               facecolor="#161B22", edgecolor="#30363D", labelcolor="#E6EDF3", fontsize=7.6)

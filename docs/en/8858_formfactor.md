@@ -8,7 +8,7 @@ SPDX-License-Identifier: CC-BY-4.0
 [ **English** | [日本語](../ja/8858_formfactor.md) ]
 
 - **Specification Status**: **Official Alpha (`v0.1-alpha`)**
-- **Revision Date**: 2026-11-28
+- **Revision Date**: 2026-12-01
 - **Reference Implementation**: [ADX Reference CARD v1 Specification](../../hardware/CARD/Reference/concept.md) (`v5.0` / `C9039` spec finalized, CAD update pending) / Baseline [`Gerber_PCB1_2026-11-23.zip`](../../hardware/CARD/Reference/data/Gerber_PCB1_2026-11-23.zip) (`v0` mechanical & marker verified)
 - **Design Rationale**: [8858 Form Factor Study (JA)](../../hardware/CARD/Reference/8858ff_plan.md)
 
@@ -52,7 +52,7 @@ Dimensional definitions for mechanical designers (3D CAD, PLC vertical racks, sh
 * **Mounting Hole Pitch:** `76.0 mm × 46.0 mm`
 * **Mounting Hole Edge Margin:** `6.0 mm` from all four corner edges
 * **Clearance Hole Diameter:** `Φ3.30 mm` (NPTH, standard M3 clearance)
-* **Mounting Keep-out (Washer Clearance):** Radius `5.0 mm` (`Φ10.0 mm`, leaving `1.0 mm` solid PCB margin to edges)
+* **Mounting Keep-out (Washer Clearance):** Radius `5.0 mm` (`Φ10.0 mm`, leaving `1.0 mm` solid PCB margin to edges). In PCB CAD, extend each corner keep-out to the outer board edges as an **`11.0 × 11.0 mm` corner block with an inner `R = 5.0 mm` quarter-round fillet** to seal off unusable corner dead-space pockets and prevent floating copper-pour slivers (see §3.1).
 * **I/O Edge Span:** `66.0 mm` (centered on bottom edge, `X = 11.0 mm ~ 77.0 mm`)
 * **Card Guide Keep-out:** `3.0 mm` strip along left and right short edges
 * **Bottom SMD-Only Zone:** Left `X = 3.0 ~ 11.0 mm` and right `X = 77.0 ~ 85.0 mm`, `Y = 11.0 ~ 47.0 mm` (`8.0 mm × 36.0 mm × 2`; no THT lead protrusions permitted)
@@ -84,8 +84,27 @@ Dimensional definitions for PCB designers (KiCad, Altium, EasyEDA Pro, etc.):
   * 20-Pin Bus (PTH): `43 mil` (`1.10 mm`)
 * **20-Pin IDC Header Center:** **`(44.0, 51.0) mm`** / `[1732, 2008] mil` (centered on long edge, `7.0 mm` from top edge; compatible with both SMD and THT vertical box headers; standard shroud lower edge `Y ≈ 46.5 mm`)
 * **Long-Edge Copper Clearance:** `≥ 20 mil` (`0.508 mm`) from top and bottom edges
-* **Short-Edge Card Guide Copper Clearance:** `≥ 3.0 mm` from left and right edges (`3.1 mm` recommended)
+* **Short-Edge Card Guide Copper Clearance:** `≥ 3.0 mm` from left and right edges
 * **Recommended Grid:** `100 mil` or `50 mil`
+
+### 3.1 Standard Multi-Layer Prohibited Area Definition
+
+At the PCB pre-place stage, place the following **8 Multi-Layer `Prohibited Areas`** (prohibiting `COMPONENT / TRACK / FILL / COPPER / PLANE`, locked against accidental drag):
+
+| Region ID | Target | Geometry (`mm`, Origin `(0, 0)`) | Design Intent |
+| :--- | :--- | :--- | :--- |
+| **`ADX_8858_CARD_GUIDE_L`** | Left Card Guide | Rect `X = 0.000–3.000, Y = 0.000–58.000` (`3.000 mm` wide) | Prevent slot-in guide rail contact; automatic pour carve-out |
+| **`ADX_8858_CARD_GUIDE_R`** | Right Card Guide | Rect `X = 85.000–88.000, Y = 0.000–58.000` (`3.000 mm` wide) | Same as above |
+| **`ADX_8858_EDGE_B`** | Bottom V-Cut Margin | Rect `X = 0.000–88.000, Y = 0.000–0.508` (`20 mil`) | Prevent V-cut burr shorts; explicit canvas boundary |
+| **`ADX_8858_EDGE_T`** | Top V-Cut Margin | Rect `X = 0.000–88.000, Y = 57.492–58.000` (`20 mil`) | Same as above |
+| **`ADX_8858_CORNER_BL`** | Bottom-Left M3 Corner | Single polygon covering `[0..11, 0..11]` with inner quadrant rounded at center `(6.0, 6.0)`, `R = 5.0 mm` | `Φ10 mm` washer keep-out + eliminates dead-end corner copper slivers / antennas |
+| **`ADX_8858_CORNER_TL`** | Top-Left M3 Corner | `[0..11, 47..58]`, inner quarter-arc center `(6.0, 52.0)`, `R = 5.0 mm` | Same as above |
+| **`ADX_8858_CORNER_BR`** | Bottom-Right M3 Corner | `[77..88, 0..11]`, inner quarter-arc center `(82.0, 6.0)`, `R = 5.0 mm` | Same as above |
+| **`ADX_8858_CORNER_TR`** | Top-Right M3 Corner | `[77..88, 47..58]`, inner quarter-arc center `(82.0, 52.0)`, `R = 5.0 mm` | Same as above |
+
+> [!NOTE]
+> - Each unified corner polygon is the exact geometric union of `[11×6 outer band] ∪ [6×5 outer band] ∪ [M3 R=5.0 mm circle]`, achieving zero rounding error and minimal visual hatch overlap.
+> - Optional optical marker zones `M1–M4` (§5.1, `[MAY]`) allow and recommend uniform GND copper underneath and are therefore excluded from standard Multi-Layer Prohibited Areas.
 
 ---
 
