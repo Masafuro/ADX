@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "appliedAt": "2026-12-01T14:06:39.450Z",
+  "mode": "live_user_gui",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "pcbUuid": "c7bd38f178d3c92b",
+  "source_sheets_sha256": {
+    "S01_EFUSE_TPS259470": "947bb05eb32c3b0ae894f243104da2fb0f1d0f8c6abb766dda90e011d4c1e36b",
+    "S02_USB_CH342K": "1cc2033025be5b495569560ee8feacae4840938a881d00938918765d2e25b03b",
+    "S03_USB_COM_16P": "d7d6a4625b86488b25b7189dd2ace3e15639a915e985c6a578a3d8d9c7354632",
+    "S04_USB_COM_ESD": "d0714a5f1d911f3fda8241ad4fc30f85dc2f7830108f90cf9ebb1b472f318e87",
+    "S05_USB_COM_DET": "7ec007a28aecfca1fdd064240b78064543781f6885bf65667a03b59985684676",
+    "S06_USB_POW_6P": "e7bf1ff73c85d478351a729423d67ae552abe3bcf472fd85ae8db8252db75c43",
+    "S07_LDO_TPS70933": "bb940db56855d15a165e22a6696ecfae315c923fbac5cfc144af016b88ff96ef",
+    "S08_SENSE_TP181A2": "950adb8d33821aa2da266f5470075a34e0817423a61884098dfd856f1aa3b637",
+    "S09_MCU_ATTINY1616": "b3801f66c4c7c21536b17551ab106aa277a253c6f7a8b42a5711930162778d43",
+    "S10_BUS_IDC20P": "064386a1f6214aa1e1320c5a40f54b4f6452a516c1e79bc8178fb278bf937436",
+    "S11_LED_SYS": "347e512025cb50b6d85108fb16f2cbff918abc4905b92f342af368619a22a110",
+    "S12_LED_DRV_Q501": "a5d9f56e362c9c3979f78e6b01d89dba3f32f1e5e6cfae0232a4f5a2daa33a64",
+    "S13_LED_MCU": "6f1327269d1e27862e67240636e542fe6f962aa18f209364c102a8b0250d3c35",
+    "S14_LED_DRV_Q502": "9fbc152f57993158b1110b5b6ab1ffcff9633b4256d3d2a677e0412523eac7c5"
+  },
+  "result": {
+    "overwriteCfgOk": true,
+    "preservedProhibitCount": 8,
+    "createdRegions": [
+      {
+        "name": "U301_FANOUT",
+        "id": "bfc6b389ef2ac2a5",
+        "box_mm": [
+          41,
+          32.35,
+          46,
+          37.65
+        ],
+        "locked": true
+      },
+      {
+        "name": "U101_FANOUT",
+        "id": "58c9cc5c12a01ebc",
+        "box_mm": [
+          68.9,
+          21.1,
+          72.1,
+          24.5
+        ],
+        "locked": true
+      },
+      {
+        "name": "J101_FANOUT",
+        "id": "d7e4a2ed3d7e51aa",
+        "box_mm": [
+          68.8,
+          6.9,
+          73.2,
+          8.63
+        ],
+        "locked": true
+      }
+    ],
+    "rrBefore": [
+      {
+        "type": "region",
+        "name": "bfc6b389ef2ac2a5",
+        "constraintName": "U301_FANOUT",
+        "Safe Spacing": null,
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Other Spacing": null,
+        "Track": null,
+        "Differential Pair": null,
+        "Via Size": null,
+        "Plane Zone": null,
+        "Copper Zone": null,
+        "Creepage Distance": null,
+        "Height": null
+      },
+      {
+        "type": "region",
+        "name": "58c9cc5c12a01ebc",
+        "constraintName": "U101_FANOUT",
+        "Safe Spacing": null,
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Other Spacing": null,
+        "Track": null,
+        "Differential Pair": null,
+        "Via Size": null,
+        "Plane Zone": null,
+        "Copper Zone": null,
+        "Creepage Distance": null,
+        "Height": null
+      },
+      {
+        "type": "region",
+        "name": "d7e4a2ed3d7e51aa",
+        "constraintName": "J101_FANOUT",
+        "Safe Spacing": null,
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Other Spacing": null,
+        "Track": null,
+        "Differential Pair": null,
+        "Via Size": null,
+        "Plane Zone": null,
+        "Copper Zone": null,
+        "Creepage Distance": null,
+        "Height": null
+      }
+    ],
+    "overwriteRegionOk": true,
+    "rrAfter": [
+      {
+        "type": "region",
+        "name": "bfc6b389ef2ac2a5",
+        "constraintName": "U301_FANOUT",
+        "Safe Spacing": "CLR_SIG_STD",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Other Spacing": null,
+        "Track": null,
+        "Differential Pair": null,
+        "Via Size": null,
+        "Plane Zone": null,
+        "Copper Zone": null,
+        "Creepage Distance": null,
+        "Height": null
+      },
+      {
+        "type": "region",
+        "name": "58c9cc5c12a01ebc",
+        "constraintName": "U101_FANOUT",
+        "Safe Spacing": "CLR_SIG_STD",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Other Spacing": null,
+        "Track": "TRK_U101_FANOUT",
+        "Differential Pair": null,
+        "Via Size": null,
+        "Plane Zone": null,
+        "Copper Zone": null,
+        "Creepage Distance": null,
+        "Height": null
+      },
+      {
+        "type": "region",
+        "name": "d7e4a2ed3d7e51aa",
+        "constraintName": "J101_FANOUT",
+        "Safe Spacing": "CLR_POWER_2A",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Other Spacing": null,
+        "Track": "TRK_J101_FANOUT",
+        "Differential Pair": null,
+        "Via Size": null,
+        "Plane Zone": null,
+        "Copper Zone": null,
+        "Creepage Distance": null,
+        "Height": null
+      }
+    ],
+    "posCtrlDrcCount": 0,
+    "posCtrlDrc": [],
+    "negCtrlAnalogDrcCount": 1,
+    "negCtrlAnalogDrc": [
+      {
+        "cat": "Clearance Error",
+        "sub": "Track to Track",
+        "rule": "CLR_ANALOG_SENSE",
+        "obj1": "Track (ADX_P01_AIN): e16",
+        "obj2": "Track (VBUS_ISENSE): e15",
+        "param": {
+          "minDistance": "9.8mil",
+          "shouldBe": ">= 13.8mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        }
+      }
+    ],
+    "negCtrlPower2aDrcCount": 1,
+    "negCtrlPower2aDrc": [
+      {
+        "cat": "Physical Error",
+        "sub": "Track",
+        "rule": "TRK_POWER_2A",
+        "obj1": "Track (USB_POW_VBUS): e17",
+        "obj2": "",
+        "param": {
+          "width": "31.5mil",
+          "shouldBe": "47.2mil ~ 196.9mil",
+          "obj1": "Object 1",
+          "type": "TrackError"
+        }
+      }
+    ],
+    "finalState": {
+      "totalRegions": 11,
+      "copperTrackCount": 0,
+      "viaCount": 0,
+      "liveNonConnDrcErrorCount": 0,
+      "finalDrc": []
+    }
+  }
+}

@@ -23,9 +23,9 @@ SPDX-License-Identifier: CC-BY-4.0
 | **Phase 2** | `2_pages/S01..S14/` | **設計 AI ＋ 独立監査 AI** → 人間 | **自律連続生成** *(異常時即アンドン)* → **バッチ人間検収** | 14/14 頁が静的検証 0・DRC 0・Netlist 一致・`NT*` BOM 0 件・個別独立 PDF 監査 `FAIL: 0` で `Documented` 到達 → バッチ人間レビュー＆指摘反映 → 全頁 `approval.md` で `Frozen` |
 | **Phase 3** | `3_nets/` | 設計 AI ＋ 独立監査 AI → 人間 | 3 軸レビュー＆ルール注入 | 統合 SCH DRC `strictPass = true`・妥協ゼロ `POWER_2A (min >= 1.20 mm)` ＆ ビア `>= 0.30 mm` 注入・未配線 DRC 0・3-Way Final BOM（`NT*` 0 件）・独立横断監査 `FAIL: 0` → `3_nets/approval.md` `Frozen` |
 | **Phase 4** | `4_preplace/` | **人間 × AI 協働** | 配線ゼロ独立ゲート | 8858 外形/M3/キープアウト・AI 仮置き（`NT*` 入口配置込）↔ 人間 GUI `Lock` → AI `Lock` 尊重再整列・未配線 DRC 0 → `4_preplace/approval.md` `Frozen` |
-| **Phase 5A** | `5_route/` *(前半)* | **人間** | リアルタイム DRC 実配線 | 局所ファンアウト Region Rule 適用・45° 実配線・Top VBUS 放熱ベタ・Bottom ベタ GND・シルク仕上げ → `sync_reducer_pads.mjs` 同期・Live PCB DRC 0 → AI へ完了宣言 |
-| **Phase 5B** | `5_route/` *(後半)* | **設計 AI ＋ 独立監査 AI** → 人間 | バイナリ解析＆敵対監査 | `verify_reducer_pads.py` 全 7 PASS・クリーン UTF-8 CPL・汎用 PCB/DFM 検証全 PASS・独立監査 `FAIL: 0`（目標 `WARN: 0`）→ `5_route/approval.md` `Frozen` |
-| **Phase 6** | *(発注後)* | 人間（AI 支援） | 実機検証＆資産化 | JLCPCB 5 枚 PCBA 発注（CAM 備考に `NT*` Net-Tie 明記）・Bring-Up 実測・総括レポート ＆ 汎用監査スクリプトの `hardware/pbp/tools/` 昇格 |
+| **Phase 5** | **`5_route/`** | **人間 × AI 協働** | **非 GND 全 57 ネット実配線 ＆ `NT*` 同期** | 局所 Region Rule（`U301`/`U101`/`J101_FANOUT`）証明 → 非 GND 全 57 ネット配線完了（Bottom 3 大聖域無傷・極小ジャンパ）→ `sync_reducer_pads.mjs` 10/10 同期・非 GND DRC 0 → `5_route/approval.md` `Frozen` |
+| **Phase 6** | **`6_finish/`** | **人間 × AI ＋ 独立監査 AI** | **GND ベタ・全ビア・放熱・シルク・最終監査＆出図** | Bottom 全面 GND＋Top 放熱/必要ベタ（`Keep Island=No`）・全コンデンサ/リターン/サーマル/スティッチングビア・ティアドロップ・シルク・Live DRC 完全 `0`・`verify_reducer_pads.py` 全 7 PASS・汎用 DFM 検証・独立 PCB 監査 `FAIL: 0`（目標 `WARN: 0`）→ `6_finish/approval.md` `Frozen` |
+| **Phase 7** | *(発注後)* | 人間（AI 支援） | 実機検証＆資産化 | JLCPCB 5 枚 PCBA 発注（CAM 備考に `NT*` Net-Tie 明記）・Bring-Up 実測・総括レポート ＆ 汎用監査スクリプト・PBP v3.1 昇格 |
 
 ---
 
@@ -64,6 +64,6 @@ PBP v3.0 の根幹（R1 アンドン・R3 ロール境界・R9 SHA-256・R10 人
 - [x] **P2-1 / P2-2**: Phase 2 パイプライン整備 ＆ 14 頁自律連続生成・v1.1 `3V3` 強化（全 10 点 `NT*`）・バッチ人間検収 **`Frozen`**（`2_pages/approval.md` `2026/12/01 21:01`）
 - [x] **P3-1 〜 P3-4**: Phase 3 統合・`One Net, One Rule` 注入・3-Way BOM・独立横断監査 **`Frozen`**（`3_nets/approval.md` `2026/12/01 21:37`）
 - [x] **P4-1 〜 P4-3**: Phase 4 協働 Pre-Place（Rev 2・8858 §3.1 禁止帯 8/8・70/70 配置・未配線 DRC 0） **`Frozen`**（`4_preplace/approval.md` `2026/12/01 22:33`）
-- [ ] **P5A-1 〜 P5A-3**: Stage 5A 人間実配線・`sync_reducer_pads.mjs`・Live DRC 0
-- [ ] **P5B-1 〜 P5B-4**: Stage 5B 決定論＆Reducer 監査・独立 PCB/DFM 監査（`FAIL: 0`）・最終 `Frozen`
-- [ ] **P6-1 〜 P6-3**: JLCPCB 発注・実機 Bring-Up・総括＆汎用ツール昇格
+- [ ] **P5-0 〜 P5-3**: Phase 5（`5_route/`）3 局所 Region Rule 証明・非 GND 全 57 ネット配線・`NT*` 10/10 橋接同期・リターンパス確認・`Frozen`（**着手中**）
+- [ ] **P6-1 〜 P6-4**: Phase 6（`6_finish/`）GND ベタ・全ビア・放熱・ティアドロップ・シルク・Live DRC 完全 0・`verify_reducer_pads.py` ＆ 独立 PCB/DFM 監査（`FAIL: 0`）・最終 `Frozen`
+- [ ] **P7-1 〜 P7-3**: JLCPCB 発注・実機 Bring-Up・総括＆PBP 汎用ツール昇格
