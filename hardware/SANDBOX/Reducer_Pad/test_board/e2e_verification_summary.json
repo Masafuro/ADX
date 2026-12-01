@@ -1,0 +1,597 @@
+{
+  "t1_t2": {
+    "prodLibValid": {
+      "devices": 5,
+      "symbols": 2,
+      "footprints": 5,
+      "deviceNames": [
+        "ADX_RED_150_020",
+        "ADX_RED_150_025",
+        "ADX_RED_150_040",
+        "ADX_RED_040_020",
+        "ADX_STAR_TIE_2P"
+      ]
+    },
+    "projUuid": "4a9318e6dec3e7f7a54823dc59f8f9ecf335477a3c25dc0f5d074b999a2a8b9a",
+    "syncDevUsed": {
+      "name": "ADX_RED_150_020_SYNC",
+      "lib": "RED",
+      "uuid": "abd9eb2c34b64979b64076bc394b4fdc"
+    },
+    "manFillId": "d0f5862b0c31e8f6"
+  },
+  "t3_pass1": {
+    "mode": "sync",
+    "project": "Sandbox_ReducerPad_E2E_56839",
+    "sentinelWidthMil": 0.197,
+    "detectedCount": 3,
+    "readyCount": 3,
+    "removedStaleCount": 0,
+    "manualBridgeFillsPreserved": 1,
+    "createdCount": 3,
+    "patchedCount": 3,
+    "persistedManagedCount": 3,
+    "persistedManaged": [
+      {
+        "id": "17066edc49c619c7",
+        "layer": 1,
+        "networkList": [
+          "NET_W1",
+          "NET_T1"
+        ]
+      },
+      {
+        "id": "74b15e11829ee6be",
+        "layer": 1,
+        "networkList": [
+          "NET_W1",
+          "NET_T2"
+        ]
+      },
+      {
+        "id": "59a133295e020ff2",
+        "layer": 2,
+        "networkList": [
+          "NET_W1",
+          "NET_T3"
+        ]
+      }
+    ],
+    "detected": [
+      {
+        "ref": "NT1",
+        "deviceName": "ADX_RED_150_020_SYNC",
+        "footprintName": "ADX_FP_RED_150_020_SYNC",
+        "category": "reducer",
+        "w1Mm": 1.5,
+        "w2Mm": 0.2,
+        "source": "attributes",
+        "compId": "619f61a1928bf060",
+        "layer": 1,
+        "x": 1750,
+        "y": 2200,
+        "rotation": 0,
+        "p1": {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 1,
+          "x": 1725,
+          "y": 2200,
+          "pad": [
+            "RECT",
+            24,
+            59.1,
+            0
+          ]
+        },
+        "p2": {
+          "num": "2",
+          "net": "NET_T1",
+          "layer": 1,
+          "x": 1775,
+          "y": 2200,
+          "pad": [
+            "RECT",
+            16,
+            7.9,
+            0
+          ]
+        },
+        "status": "READY"
+      },
+      {
+        "ref": "NT2",
+        "deviceName": "ADX_RED_150_020_SYNC",
+        "footprintName": "ADX_FP_RED_150_020_SYNC",
+        "category": "reducer",
+        "w1Mm": 1.5,
+        "w2Mm": 0.2,
+        "source": "attributes",
+        "compId": "e797f52449159f87",
+        "layer": 1,
+        "x": 1750,
+        "y": 1700,
+        "rotation": 90,
+        "p1": {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 1,
+          "x": 1750,
+          "y": 1675,
+          "pad": [
+            "RECT",
+            24,
+            59.1,
+            0
+          ]
+        },
+        "p2": {
+          "num": "2",
+          "net": "NET_T2",
+          "layer": 1,
+          "x": 1750,
+          "y": 1725,
+          "pad": [
+            "RECT",
+            16,
+            7.9,
+            0
+          ]
+        },
+        "status": "READY"
+      },
+      {
+        "ref": "NT3",
+        "deviceName": "ADX_RED_150_020_SYNC",
+        "footprintName": "ADX_FP_RED_150_020_SYNC",
+        "category": "reducer",
+        "w1Mm": 1.5,
+        "w2Mm": 0.2,
+        "source": "attributes",
+        "compId": "29f0b44766517a91",
+        "layer": 2,
+        "x": 1750,
+        "y": 1260,
+        "rotation": 180,
+        "p1": {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 2,
+          "x": 1775,
+          "y": 1260,
+          "pad": [
+            "RECT",
+            24,
+            59.1,
+            0
+          ]
+        },
+        "p2": {
+          "num": "2",
+          "net": "NET_T3",
+          "layer": 2,
+          "x": 1725,
+          "y": 1260,
+          "pad": [
+            "RECT",
+            16,
+            7.9,
+            0
+          ]
+        },
+        "status": "READY"
+      }
+    ],
+    "warnings": [],
+    "drcSummary": {
+      "totalErrors": 0,
+      "items": []
+    }
+  },
+  "t4_pass2": {
+    "mode": "sync",
+    "project": "Sandbox_ReducerPad_E2E_56839",
+    "sentinelWidthMil": 0.197,
+    "detectedCount": 3,
+    "readyCount": 3,
+    "removedStaleCount": 3,
+    "manualBridgeFillsPreserved": 1,
+    "createdCount": 3,
+    "patchedCount": 3,
+    "persistedManagedCount": 3,
+    "persistedManaged": [
+      {
+        "id": "1863eae83171345d",
+        "layer": 1,
+        "networkList": [
+          "NET_W1",
+          "NET_T1"
+        ]
+      },
+      {
+        "id": "1d696724fe4b8679",
+        "layer": 1,
+        "networkList": [
+          "NET_W1",
+          "NET_T2"
+        ]
+      },
+      {
+        "id": "9b9ae6edf7330d1f",
+        "layer": 2,
+        "networkList": [
+          "NET_W1",
+          "NET_T3"
+        ]
+      }
+    ],
+    "detected": [
+      {
+        "ref": "NT1",
+        "deviceName": "ADX_RED_150_020_SYNC",
+        "footprintName": "ADX_FP_RED_150_020_SYNC",
+        "category": "reducer",
+        "w1Mm": 1.5,
+        "w2Mm": 0.2,
+        "source": "attributes",
+        "compId": "619f61a1928bf060",
+        "layer": 1,
+        "x": 1760,
+        "y": 2200,
+        "rotation": 0,
+        "p1": {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 1,
+          "x": 1735,
+          "y": 2200,
+          "pad": [
+            "RECT",
+            24,
+            59.1,
+            0
+          ]
+        },
+        "p2": {
+          "num": "2",
+          "net": "NET_T1",
+          "layer": 1,
+          "x": 1785,
+          "y": 2200,
+          "pad": [
+            "RECT",
+            16,
+            7.9,
+            0
+          ]
+        },
+        "status": "READY"
+      },
+      {
+        "ref": "NT2",
+        "deviceName": "ADX_RED_150_020_SYNC",
+        "footprintName": "ADX_FP_RED_150_020_SYNC",
+        "category": "reducer",
+        "w1Mm": 1.5,
+        "w2Mm": 0.2,
+        "source": "attributes",
+        "compId": "e797f52449159f87",
+        "layer": 1,
+        "x": 1750,
+        "y": 1700,
+        "rotation": 90,
+        "p1": {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 1,
+          "x": 1750,
+          "y": 1675,
+          "pad": [
+            "RECT",
+            24,
+            59.1,
+            0
+          ]
+        },
+        "p2": {
+          "num": "2",
+          "net": "NET_T2",
+          "layer": 1,
+          "x": 1750,
+          "y": 1725,
+          "pad": [
+            "RECT",
+            16,
+            7.9,
+            0
+          ]
+        },
+        "status": "READY"
+      },
+      {
+        "ref": "NT3",
+        "deviceName": "ADX_RED_150_020_SYNC",
+        "footprintName": "ADX_FP_RED_150_020_SYNC",
+        "category": "reducer",
+        "w1Mm": 1.5,
+        "w2Mm": 0.2,
+        "source": "attributes",
+        "compId": "29f0b44766517a91",
+        "layer": 2,
+        "x": 1750,
+        "y": 1260,
+        "rotation": 180,
+        "p1": {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 2,
+          "x": 1775,
+          "y": 1260,
+          "pad": [
+            "RECT",
+            24,
+            59.1,
+            0
+          ]
+        },
+        "p2": {
+          "num": "2",
+          "net": "NET_T3",
+          "layer": 2,
+          "x": 1725,
+          "y": 1260,
+          "pad": [
+            "RECT",
+            16,
+            7.9,
+            0
+          ]
+        },
+        "status": "READY"
+      }
+    ],
+    "warnings": [],
+    "drcSummary": {
+      "totalErrors": 0,
+      "items": []
+    }
+  },
+  "t5_auditPass": {
+    "exitCode": 0,
+    "report": {
+      "overall": "PASS",
+      "failCount": 0,
+      "passCount": 7,
+      "checks": [
+        {
+          "id": "CHK-01_ALL_REDUCERS_READY",
+          "status": "PASS",
+          "detail": {
+            "detectedCount": 3,
+            "notReady": []
+          }
+        },
+        {
+          "id": "CHK-02_ALL_BRIDGES_PERSISTED",
+          "status": "PASS",
+          "detail": {
+            "readyCount": 3,
+            "persistedCount": 3,
+            "missing": [],
+            "countMismatch": []
+          }
+        },
+        {
+          "id": "CHK-03_LIVE_PCB_DRC_ZERO",
+          "status": "PASS",
+          "detail": {
+            "totalErrors": 0,
+            "items": []
+          }
+        },
+        {
+          "id": "CHK-04_BOM_EXCLUDES_REDUCERS",
+          "status": "PASS",
+          "detail": {
+            "bomDesignatorCount": 4,
+            "leakedByRef": [],
+            "leakedByName": []
+          }
+        },
+        {
+          "id": "CHK-05_CPL_FILTERED_AND_MATCHES_BOM",
+          "status": "PASS",
+          "detail": {
+            "rawCplRows": 7,
+            "filteredReducers": [
+              "NT1",
+              "NT2",
+              "NT3"
+            ],
+            "cleanCplRows": 4,
+            "cleanCplWritten": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/hardware/SANDBOX/Reducer_Pad/test_board/e2e_cpl_clean.csv",
+            "bomCrossCheck": {
+              "onlyInBom": [],
+              "onlyInCleanCpl": []
+            }
+          }
+        },
+        {
+          "id": "CHK-06_GERBER_MASK_PASTE_ZERO_OPENINGS",
+          "status": "PASS",
+          "detail": {
+            "forbiddenOpeningsAtReducers": []
+          }
+        },
+        {
+          "id": "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY",
+          "status": "PASS",
+          "detail": {
+            "verifiedCount": 3,
+            "verified": [
+              {
+                "layer": "TopCopper",
+                "ref": "NT1",
+                "polyVertices": 5
+              },
+              {
+                "layer": "TopCopper",
+                "ref": "NT2",
+                "polyVertices": 5
+              },
+              {
+                "layer": "BottomCopper",
+                "ref": "NT3",
+                "polyVertices": 5
+              }
+            ],
+            "missing": []
+          }
+        }
+      ],
+      "fails": []
+    }
+  },
+  "t7_negControls": {
+    "negTrackErrs": [
+      {
+        "cat": "Physical Error",
+        "sub": "Track",
+        "rule": "TRK_WIDE",
+        "obj1": "Track (NET_W1): e19",
+        "obj2": ""
+      }
+    ],
+    "negShortErrs": [
+      {
+        "cat": "Clearance Error",
+        "sub": "Track to Track",
+        "rule": "copperThickness1oz",
+        "obj1": "Track (GND): e20",
+        "obj2": "Track (NET_W1): e-1"
+      },
+      {
+        "cat": "Clearance Error",
+        "sub": "Fill Region to Track",
+        "rule": "copperThickness1oz",
+        "obj1": "Track (GND): e20",
+        "obj2": "Fill Region NET_W1: e-1"
+      }
+    ]
+  },
+  "t6_auditFailNegativeControl": {
+    "exitCode": 1,
+    "report": {
+      "overall": "FAIL",
+      "failCount": 2,
+      "passCount": 2,
+      "checks": [
+        {
+          "id": "CHK-01_ALL_REDUCERS_READY",
+          "status": "PASS",
+          "detail": {
+            "detectedCount": 3,
+            "notReady": []
+          }
+        },
+        {
+          "id": "CHK-02_ALL_BRIDGES_PERSISTED",
+          "status": "FAIL",
+          "detail": {
+            "readyCount": 3,
+            "persistedCount": 0,
+            "missing": [
+              {
+                "ref": "NT1",
+                "layer": 1,
+                "nets": [
+                  "NET_T1",
+                  "NET_W1"
+                ]
+              },
+              {
+                "ref": "NT2",
+                "layer": 1,
+                "nets": [
+                  "NET_T2",
+                  "NET_W1"
+                ]
+              },
+              {
+                "ref": "NT3",
+                "layer": 2,
+                "nets": [
+                  "NET_T3",
+                  "NET_W1"
+                ]
+              }
+            ],
+            "countMismatch": [
+              {
+                "readyCount": 3,
+                "persistedManagedCount": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "CHK-06_GERBER_MASK_PASTE_ZERO_OPENINGS",
+          "status": "PASS",
+          "detail": {
+            "forbiddenOpeningsAtReducers": []
+          }
+        },
+        {
+          "id": "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY",
+          "status": "FAIL",
+          "detail": {
+            "verifiedCount": 0,
+            "verified": [],
+            "missing": [
+              {
+                "layer": "TopCopper",
+                "ref": "NT1",
+                "p1Mm": [
+                  44.069,
+                  55.88
+                ],
+                "p2Mm": [
+                  45.339,
+                  55.88
+                ]
+              },
+              {
+                "layer": "TopCopper",
+                "ref": "NT2",
+                "p1Mm": [
+                  44.45,
+                  42.545
+                ],
+                "p2Mm": [
+                  44.45,
+                  43.815
+                ]
+              },
+              {
+                "layer": "BottomCopper",
+                "ref": "NT3",
+                "p1Mm": [
+                  45.085,
+                  32.004
+                ],
+                "p2Mm": [
+                  43.815,
+                  32.004
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "fails": [
+        "CHK-02_ALL_BRIDGES_PERSISTED: {'readyCount': 3, 'persistedCount': 0, 'missing': [{'ref': 'NT1', 'layer': 1, 'nets': ['NET_T1', 'NET_W1']}, {'ref': 'NT2', 'layer': 1, 'nets': ['NET_T2', 'NET_W1']}, {'ref': 'NT3', 'layer': 2, 'nets': ['NET_T3', 'NET_W1']}], 'countMismatch': [{'readyCount': 3, 'persistedManagedCount': 0}]}",
+        "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY: {'verifiedCount': 0, 'verified': [], 'missing': [{'layer': 'TopCopper', 'ref': 'NT1', 'p1Mm': [44.069, 55.88], 'p2Mm': [45.339, 55.88]}, {'layer': 'TopCopper', 'ref': 'NT2', 'p1Mm': [44.45, 42.545], 'p2Mm': [44.45, 43.815]}, {'layer': 'BottomCopper', 'ref': 'NT3', 'p1Mm': [45.085, 32.004], 'p2Mm': [43.815, 32.004]}]}"
+      ]
+    }
+  }
+}

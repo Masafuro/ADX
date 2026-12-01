@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "library_name": "ADX_Reducer_Pad",
+  "uuid_namespace": "8c5d9a1e-4b3f-4c2a-9e81-7a6b5c4d3e2f",
+  "defaults": {
+    "designator_prefix": "NT",
+    "add_into_bom": false,
+    "add_into_pcb": true,
+    "mask_expansion_mil": -3937.008,
+    "classification": ["ADX", "ReducerPad"]
+  },
+  "symbols": [
+    {
+      "id": "ADX_SYM_REDUCER_2P",
+      "kind": "reducer",
+      "description": "ADX Logical Reducer Pad Symbol (Pin1=Wide, Pin2=Thin, BOM excluded)",
+      "pin1_name": "W",
+      "pin2_name": "T"
+    },
+    {
+      "id": "ADX_SYM_STARTIE_2P",
+      "kind": "star_tie",
+      "description": "ADX Logical Star-Tie 2-Pin Net-Tie Symbol (Single-Point Ground/Power Tie, BOM excluded)",
+      "pin1_name": "A",
+      "pin2_name": "B"
+    }
+  ],
+  "devices": [
+    {
+      "name": "ADX_RED_150_020",
+      "display_value": "1.50->0.20mm",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "footprint_name": "ADX_FP_RED_150_020",
+      "category": "reducer",
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T0 (KELVIN_SNS / FINE)",
+      "use_case": "2A power trunk (1.50mm) to Kelvin sense or fine-pitch signal branch (0.20mm)",
+      "geometry_mm": {
+        "wide_width": 1.50,
+        "thin_width": 0.20,
+        "pad1_length": 0.50,
+        "pad2_length": 0.40,
+        "pitch": 1.40
+      }
+    },
+    {
+      "name": "ADX_RED_150_025",
+      "display_value": "1.50->0.25mm",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "footprint_name": "ADX_FP_RED_150_025",
+      "category": "reducer",
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T1 (POWER_BRANCH / STD)",
+      "use_case": "2A power trunk (1.50mm) to voltage divider, LED, or standard branch (0.25mm)",
+      "geometry_mm": {
+        "wide_width": 1.50,
+        "thin_width": 0.25,
+        "pad1_length": 0.50,
+        "pad2_length": 0.40,
+        "pitch": 1.40
+      }
+    },
+    {
+      "name": "ADX_RED_150_040",
+      "display_value": "1.50->0.40mm",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "footprint_name": "ADX_FP_RED_150_040",
+      "category": "reducer",
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T2 (POWER_LOGIC / LDO)",
+      "use_case": "2A power trunk (1.50mm) to LDO input or medium-current branch (0.40mm)",
+      "geometry_mm": {
+        "wide_width": 1.50,
+        "thin_width": 0.40,
+        "pad1_length": 0.50,
+        "pad2_length": 0.40,
+        "pitch": 1.40
+      }
+    },
+    {
+      "name": "ADX_RED_040_020",
+      "display_value": "0.40->0.20mm",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "footprint_name": "ADX_FP_RED_040_020",
+      "category": "reducer",
+      "tier_from": "T2 (POWER_LOGIC)",
+      "tier_to": "T0 (FINE_SIGNAL / PIN)",
+      "use_case": "3V3 logic power trunk (0.40mm) to fine-pitch IC pin or pull-up branch (0.20mm)",
+      "geometry_mm": {
+        "wide_width": 0.40,
+        "thin_width": 0.20,
+        "pad1_length": 0.40,
+        "pad2_length": 0.35,
+        "pitch": 1.00
+      }
+    },
+    {
+      "name": "ADX_STAR_TIE_2P",
+      "display_value": "STAR 0.50mm",
+      "symbol_id": "ADX_SYM_STARTIE_2P",
+      "footprint_name": "ADX_FP_STAR_TIE_2P",
+      "category": "star_tie",
+      "tier_from": "GND / AGND",
+      "tier_to": "DGND / PGND",
+      "use_case": "Single-point star ground/power tie (e.g., AGND <-> DGND) with strict net separation",
+      "geometry_mm": {
+        "wide_width": 0.50,
+        "thin_width": 0.50,
+        "pad1_length": 0.45,
+        "pad2_length": 0.45,
+        "pitch": 1.00
+      }
+    }
+  ]
+}

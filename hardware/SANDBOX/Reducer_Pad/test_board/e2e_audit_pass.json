@@ -1,0 +1,93 @@
+{
+  "overall": "PASS",
+  "failCount": 0,
+  "passCount": 7,
+  "checks": [
+    {
+      "id": "CHK-01_ALL_REDUCERS_READY",
+      "status": "PASS",
+      "detail": {
+        "detectedCount": 3,
+        "notReady": []
+      }
+    },
+    {
+      "id": "CHK-02_ALL_BRIDGES_PERSISTED",
+      "status": "PASS",
+      "detail": {
+        "readyCount": 3,
+        "persistedCount": 3,
+        "missing": [],
+        "countMismatch": []
+      }
+    },
+    {
+      "id": "CHK-03_LIVE_PCB_DRC_ZERO",
+      "status": "PASS",
+      "detail": {
+        "totalErrors": 0,
+        "items": []
+      }
+    },
+    {
+      "id": "CHK-04_BOM_EXCLUDES_REDUCERS",
+      "status": "PASS",
+      "detail": {
+        "bomDesignatorCount": 4,
+        "leakedByRef": [],
+        "leakedByName": []
+      }
+    },
+    {
+      "id": "CHK-05_CPL_FILTERED_AND_MATCHES_BOM",
+      "status": "PASS",
+      "detail": {
+        "rawCplRows": 7,
+        "filteredReducers": [
+          "NT1",
+          "NT2",
+          "NT3"
+        ],
+        "cleanCplRows": 4,
+        "cleanCplWritten": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/hardware/SANDBOX/Reducer_Pad/test_board/e2e_cpl_clean.csv",
+        "bomCrossCheck": {
+          "onlyInBom": [],
+          "onlyInCleanCpl": []
+        }
+      }
+    },
+    {
+      "id": "CHK-06_GERBER_MASK_PASTE_ZERO_OPENINGS",
+      "status": "PASS",
+      "detail": {
+        "forbiddenOpeningsAtReducers": []
+      }
+    },
+    {
+      "id": "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY",
+      "status": "PASS",
+      "detail": {
+        "verifiedCount": 3,
+        "verified": [
+          {
+            "layer": "TopCopper",
+            "ref": "NT1",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT2",
+            "polyVertices": 5
+          },
+          {
+            "layer": "BottomCopper",
+            "ref": "NT3",
+            "polyVertices": 5
+          }
+        ],
+        "missing": []
+      }
+    }
+  ],
+  "fails": []
+}

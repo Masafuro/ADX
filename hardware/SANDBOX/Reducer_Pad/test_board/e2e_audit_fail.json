@@ -1,0 +1,112 @@
+{
+  "overall": "FAIL",
+  "failCount": 2,
+  "passCount": 2,
+  "checks": [
+    {
+      "id": "CHK-01_ALL_REDUCERS_READY",
+      "status": "PASS",
+      "detail": {
+        "detectedCount": 3,
+        "notReady": []
+      }
+    },
+    {
+      "id": "CHK-02_ALL_BRIDGES_PERSISTED",
+      "status": "FAIL",
+      "detail": {
+        "readyCount": 3,
+        "persistedCount": 0,
+        "missing": [
+          {
+            "ref": "NT1",
+            "layer": 1,
+            "nets": [
+              "NET_T1",
+              "NET_W1"
+            ]
+          },
+          {
+            "ref": "NT2",
+            "layer": 1,
+            "nets": [
+              "NET_T2",
+              "NET_W1"
+            ]
+          },
+          {
+            "ref": "NT3",
+            "layer": 2,
+            "nets": [
+              "NET_T3",
+              "NET_W1"
+            ]
+          }
+        ],
+        "countMismatch": [
+          {
+            "readyCount": 3,
+            "persistedManagedCount": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "CHK-06_GERBER_MASK_PASTE_ZERO_OPENINGS",
+      "status": "PASS",
+      "detail": {
+        "forbiddenOpeningsAtReducers": []
+      }
+    },
+    {
+      "id": "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY",
+      "status": "FAIL",
+      "detail": {
+        "verifiedCount": 0,
+        "verified": [],
+        "missing": [
+          {
+            "layer": "TopCopper",
+            "ref": "NT1",
+            "p1Mm": [
+              44.069,
+              55.88
+            ],
+            "p2Mm": [
+              45.339,
+              55.88
+            ]
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT2",
+            "p1Mm": [
+              44.45,
+              42.545
+            ],
+            "p2Mm": [
+              44.45,
+              43.815
+            ]
+          },
+          {
+            "layer": "BottomCopper",
+            "ref": "NT3",
+            "p1Mm": [
+              45.085,
+              32.004
+            ],
+            "p2Mm": [
+              43.815,
+              32.004
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "fails": [
+    "CHK-02_ALL_BRIDGES_PERSISTED: {'readyCount': 3, 'persistedCount': 0, 'missing': [{'ref': 'NT1', 'layer': 1, 'nets': ['NET_T1', 'NET_W1']}, {'ref': 'NT2', 'layer': 1, 'nets': ['NET_T2', 'NET_W1']}, {'ref': 'NT3', 'layer': 2, 'nets': ['NET_T3', 'NET_W1']}], 'countMismatch': [{'readyCount': 3, 'persistedManagedCount': 0}]}",
+    "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY: {'verifiedCount': 0, 'verified': [], 'missing': [{'layer': 'TopCopper', 'ref': 'NT1', 'p1Mm': [44.069, 55.88], 'p2Mm': [45.339, 55.88]}, {'layer': 'TopCopper', 'ref': 'NT2', 'p1Mm': [44.45, 42.545], 'p2Mm': [44.45, 43.815]}, {'layer': 'BottomCopper', 'ref': 'NT3', 'p1Mm': [45.085, 32.004], 'p2Mm': [43.815, 32.004]}]}"
+  ]
+}

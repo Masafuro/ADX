@@ -1,0 +1,111 @@
+{
+  "allProjsCount": 0,
+  "libs": {
+    "system": "0819f05c4eef4c71ace90d822a990e87",
+    "all": [
+      {
+        "name": "RED",
+        "uuid": "RED"
+      }
+    ]
+  },
+  "searches": {
+    "undefined_ADX": [],
+    "lib_RED": [
+      {
+        "uuid": "8a2634290b81439bad6ca77ae81a2984",
+        "libraryUuid": "RED",
+        "classification": [
+          "ADX",
+          "ReducerPad"
+        ],
+        "ordinal": 0,
+        "name": "ADX_RED_150_020_EMBED",
+        "symbolName": "ADX_SYM_REDUCER_2P",
+        "symbolUuid": "f411b57efef2443ab85e2e85a70db4c0",
+        "footprintName": "ADX_FP_RED_150_020_EMBED",
+        "footprintUuid": "e8153d9841084e41b25f5377558d307d",
+        "description": "ADX Logical Reducer Pad 1.50mm -> 0.20mm (Embedded Copper Test)",
+        "otherProperty": {
+          "Add into BOM": "no",
+          "Convert to PCB": "yes",
+          "Designator": "NT?",
+          "Symbol": "f411b57efef2443ab85e2e85a70db4c0",
+          "Footprint": "e8153d9841084e41b25f5377558d307d",
+          "Name": "ADX_RED_150_020_EMBED",
+          "ADX_Type": "ReducerPad",
+          "ADX_Wide_mm": "1.50",
+          "ADX_Thin_mm": "0.20",
+          "SymbolName": {
+            "name": "ADX_SYM_REDUCER_2P",
+            "uuid": "f411b57efef2443ab85e2e85a70db4c0",
+            "source": ""
+          },
+          "FootprintName": {
+            "name": "ADX_FP_RED_150_020_EMBED",
+            "uuid": "e8153d9841084e41b25f5377558d307d",
+            "source": ""
+          }
+        },
+        "symbol": {
+          "name": "ADX_SYM_REDUCER_2P",
+          "uuid": "f411b57efef2443ab85e2e85a70db4c0",
+          "libraryUuid": "RED"
+        },
+        "footprint": {
+          "name": "ADX_FP_RED_150_020_EMBED",
+          "uuid": "e8153d9841084e41b25f5377558d307d",
+          "libraryUuid": "RED"
+        }
+      },
+      {
+        "uuid": "abd9eb2c34b64979b64076bc394b4fdc",
+        "libraryUuid": "RED",
+        "classification": [
+          "ADX",
+          "ReducerPad"
+        ],
+        "ordinal": 1,
+        "name": "ADX_RED_150_020_SYNC",
+        "symbolName": "ADX_SYM_REDUCER_2P",
+        "symbolUuid": "f411b57efef2443ab85e2e85a70db4c0",
+        "footprintName": "ADX_FP_RED_150_020_SYNC",
+        "footprintUuid": "52b5a8c6d928413f9e93ac52adbeecc6",
+        "description": "ADX Logical Reducer Pad 1.50mm -> 0.20mm (Sync Bridge Copper)",
+        "otherProperty": {
+          "Add into BOM": "no",
+          "Convert to PCB": "yes",
+          "Designator": "NT?",
+          "Symbol": "f411b57efef2443ab85e2e85a70db4c0",
+          "Footprint": "52b5a8c6d928413f9e93ac52adbeecc6",
+          "Name": "ADX_RED_150_020_SYNC",
+          "ADX_Type": "ReducerPad",
+          "ADX_Wide_mm": "1.50",
+          "ADX_Thin_mm": "0.20",
+          "SymbolName": {
+            "name": "ADX_SYM_REDUCER_2P",
+            "uuid": "f411b57efef2443ab85e2e85a70db4c0",
+            "source": ""
+          },
+          "FootprintName": {
+            "name": "ADX_FP_RED_150_020_SYNC",
+            "uuid": "52b5a8c6d928413f9e93ac52adbeecc6",
+            "source": ""
+          }
+        },
+        "symbol": {
+          "name": "ADX_SYM_REDUCER_2P",
+          "uuid": "f411b57efef2443ab85e2e85a70db4c0",
+          "libraryUuid": "RED"
+        },
+        "footprint": {
+          "name": "ADX_FP_RED_150_020_SYNC",
+          "uuid": "52b5a8c6d928413f9e93ac52adbeecc6",
+          "libraryUuid": "RED"
+        }
+      }
+    ]
+  },
+  "fpSearch": [],
+  "symSearch": "ERR:{}"
+}

@@ -40,6 +40,14 @@ ADXのハードウェアは、**8858 Form Factor（正式 α 版）**（`88.0 mm
 - **ADX 20ピンバス規格 (SSOT)**: [普遍的バス規格書 (英語・アルファベット)](../docs/spec/ADX_PINOUT.md)（Standard: `ADX-BUS-SPEC-v5.0`）
 - **ADX ピン配置 設計ガイド**: [日本語仕様解説](../docs/ja/ADX_pinout.md) / [English Architecture Guide](../docs/en/ADX_pinout.md)
 
+### 1.4 共通 CAD ライブラリ (`hardware/library/`)
+
+全 Core / CARD ボードで横断的に再利用する標準 CAD ライブラリおよび検証ツール群です（一覧: [library/README.md](library/README.md)）。
+
+| ライブラリ | 概要 | リンク |
+| :--- | :--- | :--- |
+| **ADX Reducer Pad** | EasyEDA Pro で真の `One Net, One Rule` を実現する標準異径接手（`1.50→0.20/0.25/0.40 mm`, `0.40→0.20 mm`）および 1 点接地 `Star-Tie` の `.elibz` ライブラリ ＋ 一括橋接銅同期・断線 FAIL 監査・CPL フィルタ CLI | [README](library/reducer_pad/README.md) / [仕様書](library/reducer_pad/spec/reducer_pad_spec.md) / [`.elibz`](library/reducer_pad/easyeda/adx_reducer_pad.elibz) |
+
 ---
 
 ## 2. 命名規則・グレード分類（無印 vs `PRO`）

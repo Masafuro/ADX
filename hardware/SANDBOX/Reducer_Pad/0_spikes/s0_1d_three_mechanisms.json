@@ -1,0 +1,49 @@
+{
+  "t1": {
+    "devNames": [
+      "Drawing-Symbol_A4"
+    ]
+  },
+  "t2": {
+    "t2SymUpd": false,
+    "t2SymLen": 348,
+    "t2SymHasPin": false,
+    "t2FpUpd": "ERR:{}",
+    "t2FpLen": 350,
+    "t2FpHasPad": false
+  },
+  "t3": {
+    "sym3Open": "OPEN_ERR:{}",
+    "t3SymOps": {
+      "p1": true,
+      "p2": true,
+      "poly": true,
+      "saveRes": false,
+      "docLen": 348,
+      "hasPin": false
+    },
+    "fp3Open": "OPEN_ERR:{}",
+    "t3FpOps": {
+      "err": "Cannot read properties of null (reading 'primitiveId')"
+    }
+  },
+  "extraSigs": {
+    "sym_open": "async openInEditor(t,i,n){return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.LIB_Symbol.openInEditor\",{symbolUuid:t,libraryUuid:i,splitScreenId:n})}",
+    "fp_open": "async openInEditor(t,i,n){return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.LIB_Footprint.openInEditor\",{footprintUuid:t,libraryUuid:i,splitScreenId:n})}",
+    "pad_create": "async create(t,i,n,r,s,a,o,l,u,c,p,m,d,f,y,b,_){try{return await new jr(t,i,n,r,s,a,o,l,u,c,p,m,d,f,y,b,_).create()}catch(E){throw ct(E,\"\\u9519\\u8BEF\\uFF1A\\u65E0\\u6CD5\\u521B\\u5EFA\\u710A\\u76D8\\u56FE\\u5143\\uFF0C\\u53EF\\u80FD\\u662F\\u4F20\\u5165\\u7684\\u53C2\\u6570\\u4E0D\\u6B63\\u786E\\u3002\")}}",
+    "pin_create": "async create(t,i,n,r,s,a,o,l,u){try{return await new Ws(t,i,n,r,s,a,o,l,u).create()}catch(c){throw ct(c,\"\\u9519\\u8BEF\\uFF1A\\u65E0\\u6CD5\\u521B\\u5EFA\\u5F15\\u811A\\u56FE\\u5143\\uFF0C\\u53EF\\u80FD\\u662F\\u4F20\\u5165\\u7684\\u53C2\\u6570\\u4E0D\\u6B63\\u786E\\u3002\")}}",
+    "dmt_saveAll": [
+      "openDocument",
+      "openLibraryDocument",
+      "closeDocument",
+      "getSplitScreenIdByTabId",
+      "getTabsBySplitScreenId",
+      "moveDocumentToSplitScreen",
+      "activateDocument",
+      "tileAllDocumentToSplitScreen",
+      "mergeAllDocumentFromSplitScreen",
+      "waitForDocumentReady",
+      "getDocumentReadyState"
+    ]
+  }
+}

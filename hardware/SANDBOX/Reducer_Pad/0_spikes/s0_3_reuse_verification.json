@@ -1,0 +1,151 @@
+{
+  "step1": {
+    "tag": "42409",
+    "projUuid": "966b448be4290912d23cfa188556be85b7ed077fc5e361bfb13364052ff87e3a",
+    "extracted": {
+      "devices": [
+        {
+          "uuid": "ff84deb951415bacb77b5090bc2f85a9",
+          "title": "ADX_RED_150_020_SYNC",
+          "description": "",
+          "custom_tags": "[\"ADX\", \"ReducerPad\"]",
+          "attributes": {
+            "Add into BOM": "no",
+            "Convert to PCB": "yes",
+            "Designator": "NT?",
+            "Symbol": "8fdae87f24a3549493daf7c2ba45ecdf",
+            "Footprint": "3146ccf00cf15b1294a9928647d6e71d",
+            "Name": "ADX_RED_150_020_SYNC",
+            "ADX_Type": "ReducerPad",
+            "ADX_Wide_mm": "1.50",
+            "ADX_Thin_mm": "0.20",
+            "SymbolName": "{\"name\": \"ADX_SYM_REDUCER_2P\", \"uuid\": \"8fdae87f24a3549493daf7c2ba45ecdf\", \"source\": \"\"}",
+            "FootprintName": "{\"name\": \"ADX_FP_RED_150_020_SYNC\", \"uuid\": \"3146ccf00cf15b1294a9928647d6e71d\", \"source\": \"\"}"
+          },
+          "images": [
+            ""
+          ]
+        },
+        {
+          "uuid": "7c5c5914b1ec50fdaf4c53124b8ff26e",
+          "title": "ADX_RED_150_020_EMBED",
+          "description": "",
+          "custom_tags": "[\"ADX\", \"ReducerPad\"]",
+          "attributes": {
+            "Add into BOM": "no",
+            "Convert to PCB": "yes",
+            "Designator": "NT?",
+            "Symbol": "8fdae87f24a3549493daf7c2ba45ecdf",
+            "Footprint": "80d61186f85d5639832d0add46447cd5",
+            "Name": "ADX_RED_150_020_EMBED",
+            "ADX_Type": "ReducerPad",
+            "ADX_Wide_mm": "1.50",
+            "ADX_Thin_mm": "0.20",
+            "SymbolName": "{\"name\": \"ADX_SYM_REDUCER_2P\", \"uuid\": \"8fdae87f24a3549493daf7c2ba45ecdf\", \"source\": \"\"}",
+            "FootprintName": "{\"name\": \"ADX_FP_RED_150_020_EMBED\", \"uuid\": \"80d61186f85d5639832d0add46447cd5\", \"source\": \"\"}"
+          },
+          "images": [
+            ""
+          ]
+        }
+      ],
+      "symbols": [
+        {
+          "uuid": "8fdae87f24a3549493daf7c2ba45ecdf",
+          "title": "ADX_SYM_REDUCER_2P",
+          "description": "ADX Logical Reducer Pad Symbol (Pin1=Wide, Pin2=Thin)",
+          "custom_tags": "[\"ADX\", \"ReducerPad\"]",
+          "docType": 2
+        }
+      ],
+      "footprints": [
+        {
+          "uuid": "3146ccf00cf15b1294a9928647d6e71d",
+          "title": "ADX_FP_RED_150_020_SYNC",
+          "description": "ADX Reducer Pad Footprint 1.50->0.20mm (Pads only, mask closed)",
+          "custom_tags": "[\"ADX\", \"ReducerPad\"]",
+          "docType": 4
+        },
+        {
+          "uuid": "80d61186f85d5639832d0add46447cd5",
+          "title": "ADX_FP_RED_150_020_EMBED",
+          "description": "ADX Reducer Pad Footprint 1.50->0.20mm (Embedded fill test)",
+          "custom_tags": "[\"ADX\", \"ReducerPad\"]",
+          "docType": 4
+        }
+      ],
+      "panelLibs": [],
+      "simModels": []
+    },
+    "getFp": {
+      "err": "{}"
+    },
+    "foundSync": [],
+    "foundEmbed": [],
+    "allProjDevs": [
+      {
+        "uuid": "457ae7bfa77daa36",
+        "libraryUuid": "966b448be4290912d23cfa188556be85b7ed077fc5e361bfb13364052ff87e3a",
+        "classification": [],
+        "ordinal": 0,
+        "name": "Drawing-Symbol_A4",
+        "symbolName": "Drawing-Symbol_A4",
+        "symbolUuid": "de941e016afee592",
+        "footprintName": "",
+        "footprintUuid": "",
+        "imageUuid": "",
+        "description": "",
+        "otherProperty": {
+          "@Project Name": "Project Name",
+          "@Page Count": "3",
+          "@Update Date": "2021.11.05",
+          "@Create Date": "2021.11.05",
+          "@Schematic Name": "Schematic Name",
+          "@Page No": "1",
+          "@Page Name": "P1",
+          "Company": "EasyEDA.com",
+          "Reviewed": "",
+          "Version": "V1.0",
+          "Page Size": "A4",
+          "Drawn": "",
+          "Name": "",
+          "Description": "",
+          "@Create Time": "",
+          "@Update Time": "",
+          "Border": "1",
+          "Width": "1170",
+          "Height": "825",
+          "Region Start": "1",
+          "X Region Count": "6",
+          "Y Region Count": "4",
+          "Blade Width": "10",
+          "Color": "",
+          "Title Block Position": "3",
+          "Title Block": "1",
+          "@Board Name": "",
+          "Symbol": "de941e016afee592",
+          "SymbolName": {
+            "name": "Drawing-Symbol_A4",
+            "uuid": "de941e016afee592",
+            "source": ""
+          },
+          "FootprintName": {
+            "name": "",
+            "source": "",
+            "uuid": ""
+          }
+        },
+        "symbol": {
+          "name": "Drawing-Symbol_A4",
+          "uuid": "de941e016afee592",
+          "libraryUuid": "966b448be4290912d23cfa188556be85b7ed077fc5e361bfb13364052ff87e3a"
+        }
+      }
+    ],
+    "allProjDevsByUuid": {
+      "err": "{}"
+    },
+    "syncUuidExpected": "ff84deb951415bacb77b5090bc2f85a9",
+    "embedUuidExpected": "7c5c5914b1ec50fdaf4c53124b8ff26e"
+  }
+}

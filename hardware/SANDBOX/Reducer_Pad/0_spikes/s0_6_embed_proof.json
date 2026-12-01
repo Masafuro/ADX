@@ -1,0 +1,363 @@
+{
+  "allLibs": [
+    {
+      "name": "RED",
+      "uuid": "RED"
+    }
+  ],
+  "embedDev": {
+    "name": "ADX_RED_150_020_EMBED",
+    "uuid": "8a2634290b81439bad6ca77ae81a2984",
+    "lib": "RED"
+  },
+  "schDefaults": {
+    "NT1": {
+      "des": "NT?",
+      "bom": true,
+      "pcb": true
+    },
+    "NT2": {
+      "des": "NT?",
+      "bom": true,
+      "pcb": true
+    },
+    "NT3": {
+      "des": "NT?",
+      "bom": true,
+      "pcb": true
+    }
+  },
+  "fillLinesBeforeCount": 0,
+  "fillLinesBeforeSample": [],
+  "drcBeforePatch": [
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_W1): NT1_1",
+      "obj2": "Fill Region : e0e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_T1): NT1_2",
+      "obj2": "Fill Region : e0e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_W1): NT2_1",
+      "obj2": "Fill Region : e1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_T2): NT2_2",
+      "obj2": "Fill Region : e1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_W1): NT3_1",
+      "obj2": "Fill Region : e2e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_T3): NT3_2",
+      "obj2": "Fill Region : e2e5"
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_W1",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_W1): NT2_1",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_W1",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_W1): NT3_1",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_W1",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_W1): NT1_1",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_W1",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_W1): R1_1",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_T1",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_T1): R2_1",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_T1",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_T1): NT1_2",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_T2",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_T2): R3_1",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_T2",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_T2): NT2_2",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_T3",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_T3): R4_1",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "NET_T3",
+      "rule": "Common",
+      "obj1": "SMD Pad (NET_T3): NT3_2",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "GND",
+      "rule": "Common",
+      "obj1": "SMD Pad (GND): R3_2",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "GND",
+      "rule": "Common",
+      "obj1": "SMD Pad (GND): R4_2",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "GND",
+      "rule": "Common",
+      "obj1": "SMD Pad (GND): R2_2",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "GND",
+      "rule": "Common",
+      "obj1": "SMD Pad (GND): R1_2",
+      "obj2": ""
+    }
+  ],
+  "patchedEmbedded": 0,
+  "patchedDetails": [],
+  "drcAfterEmbedPatch": [
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T2): e-1",
+      "obj2": "SMD Pad (GND): R3_2"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T3): e-1",
+      "obj2": "SMD Pad (GND): R4_2"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T2): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T3): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_W1): NT1_1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_T1): NT1_2",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_W1): NT2_1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_T2): NT2_2",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_W1): NT3_1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error in the same footprint",
+      "sub": "Fill Region to SMD Pad",
+      "rule": "copperThickness1oz",
+      "obj1": "SMD Pad (NET_T3): NT3_2",
+      "obj2": "Fill Region : e-1e5"
+    }
+  ],
+  "drcSafetyValve": [
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T2): e-1",
+      "obj2": "SMD Pad (GND): R3_2"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T3): e-1",
+      "obj2": "SMD Pad (GND): R4_2"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T2): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_T3): e-1",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (GND): e19",
+      "obj2": "Fill Region : e-1e5"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (GND): e19",
+      "obj2": "Track (NET_W1): e-1"
+    }
+  ],
+  "drcNegControl": [
+    {
+      "cat": "Physical Error",
+      "sub": "Track",
+      "rule": "TRK_WIDE",
+      "obj1": "Track (NET_W1): e20",
+      "obj2": ""
+    }
+  ],
+  "moveFollowCheck": {
+    "moved": false,
+    "keptBridgeFlag": false,
+    "keptNetList": false
+  },
+  "pcbBomCsv": "No.\tQuantity\tComment\tDesignator\tFootprint\tValue\tManufacturer Part\tManufacturer\tSupplier Part\tSupplier\n1\t3\tADX_RED_150_020_EMBED\tNT1,NT2,NT3\tADX_FP_RED_150_020_EMBED\t\t\t\t\t\n2\t4\t0Ω\tR1,R2,R3,R4\tR0805\t0Ω\t0805W8F0000T5E\tUNI-ROYAL(厚声)\tC17477\tLCSC\n"
+}

@@ -1,0 +1,49 @@
+{
+  "sigs": {
+    "openLibraryDocument": "async openLibraryDocument(t,i,n,r){return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.DMT_EditorControl.openLibraryDocument\",{libraryUuid:t,libraryType:i,uuid:n,splitScreenId:r})}",
+    "sym_copy": "async copy(t,i,n,r,s){return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.LIB_Symbol.copy\",{symbolUuid:t,libraryUuid:i,targetLibraryUuid:n,targetClassification:r,newSymbolName:s})}",
+    "fp_copy": "async copy(t,i,n,r,s){return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.LIB_Footprint.copy\",{footprintUuid:t,libraryUuid:i,targetLibraryUuid:n,targetClassification:r,newFootprintName:s})}",
+    "dev_copy": "async copy(t,i,n,r,s){return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.LIB_Device.copy\",{deviceUuid:t,libraryUuid:i,targetLibraryUuid:n,targetClassification:r,newDeviceName:s})}",
+    "fm_getProjFile": "async getProjectFile(t,i,n){switch(n){case\"epro\":n=\".epro\";break;case\"epro2\":n=\".epro2\"}return await T.extensionApiMessageBus2.rpcCall(\"extensionApi.SYS_FileManager.getProjectFile\",{fileName:t,password:i,fileType:n})}",
+    "fm_impProjFile": "async importProjectByProjectFile(t,i=\"JLCEDA Pro\",n={importOption:\"ImportDocument\",viaSolderMaskExpansion:\"cover\",boardOutlineSource:\"keepout\",schematicObjectStyle:\"system\",associateFootprint:!0,associate3DModel:!0,importFootprintNotesLayer:!0},r,s){if((r==null?void 0:r.operation)===\"Offline Client ",
+    "sys_env": [
+      "isWeb",
+      "isClient",
+      "isEasyEDAProEdition",
+      "isJLCEDAProEdition",
+      "isProPrivateEdition",
+      "isOnlineMode",
+      "isHalfOfflineMode",
+      "isOfflineMode",
+      "getEditorCurrentVersion",
+      "isEditorCurrentVersionGreaterThanOrEqual",
+      "isEditorCurrentVersionLessThanOrEqual",
+      "getEditorCompliedDate",
+      "getUserInfo",
+      "setKeepProjectHasOnlyOneBoard"
+    ]
+  },
+  "envInfo": {
+    "isOnlineMode": false,
+    "isHalfOfflineMode": true,
+    "isOfflineMode": false,
+    "getUserInfo": {
+      "username": "apa226",
+      "nickname": "apa226",
+      "avatar": "",
+      "uuid": "f01fd3ee039d473da22e67e73933e0f6",
+      "customerCode": ""
+    },
+    "getEditorCurrentVersion": "4.1.105"
+  },
+  "projUuid": "1008dbe7a0f2476eb4b9e8e1e4b4b3cfba711ae970a46423fe621712c6544b73",
+  "symUuid": "75f638e890da3681",
+  "fpUuid": "99076f69e4c93a93",
+  "copyFpRes": "ERR:{}",
+  "copyDevRes": "ERR:{}",
+  "projFileMeta": {
+    "name": "deep_probe.epro2",
+    "size": 9644,
+    "type": "zip"
+  }
+}

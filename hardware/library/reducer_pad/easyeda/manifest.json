@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "library_name": "ADX_Reducer_Pad",
+  "elibz_file": "adx_reducer_pad.elibz",
+  "elibz_bytes": 8359,
+  "elibz_sha256": "36a8c1f101bd8273c8ec4fce12d01f4f06f9f9d3124db40f4984a21c4a634448",
+  "symbols": [
+    {
+      "id": "ADX_SYM_REDUCER_2P",
+      "uuid": "c12becb916345c838745b5ced220cb73"
+    },
+    {
+      "id": "ADX_SYM_STARTIE_2P",
+      "uuid": "0da0883965745ff28438bdc957d0b007"
+    }
+  ],
+  "devices": [
+    {
+      "name": "ADX_RED_150_020",
+      "display_value": "1.50->0.20mm",
+      "category": "reducer",
+      "device_uuid": "2584f38801d85526939d1e23dacea880",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "symbol_uuid": "c12becb916345c838745b5ced220cb73",
+      "footprint_name": "ADX_FP_RED_150_020",
+      "footprint_uuid": "6319d485d2ab5e98b4b4203c3daecc4e",
+      "geometry_mm": {
+        "wide_width": 1.5,
+        "thin_width": 0.2,
+        "pad1_length": 0.5,
+        "pad2_length": 0.4,
+        "pitch": 1.4
+      },
+      "raw_pad_gap_mm": 0.95,
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T0 (KELVIN_SNS / FINE)"
+    },
+    {
+      "name": "ADX_RED_150_025",
+      "display_value": "1.50->0.25mm",
+      "category": "reducer",
+      "device_uuid": "bb8096321be1571e854d52e12593de72",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "symbol_uuid": "c12becb916345c838745b5ced220cb73",
+      "footprint_name": "ADX_FP_RED_150_025",
+      "footprint_uuid": "1f9f8e4c028a5fc8abd73288775436ff",
+      "geometry_mm": {
+        "wide_width": 1.5,
+        "thin_width": 0.25,
+        "pad1_length": 0.5,
+        "pad2_length": 0.4,
+        "pitch": 1.4
+      },
+      "raw_pad_gap_mm": 0.95,
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T1 (POWER_BRANCH / STD)"
+    },
+    {
+      "name": "ADX_RED_150_040",
+      "display_value": "1.50->0.40mm",
+      "category": "reducer",
+      "device_uuid": "2cb0c0a53b785d9eac0c03de75aea7bb",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "symbol_uuid": "c12becb916345c838745b5ced220cb73",
+      "footprint_name": "ADX_FP_RED_150_040",
+      "footprint_uuid": "a2389ced6f5c51959ff2702bf44d5c2d",
+      "geometry_mm": {
+        "wide_width": 1.5,
+        "thin_width": 0.4,
+        "pad1_length": 0.5,
+        "pad2_length": 0.4,
+        "pitch": 1.4
+      },
+      "raw_pad_gap_mm": 0.95,
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T2 (POWER_LOGIC / LDO)"
+    },
+    {
+      "name": "ADX_RED_040_020",
+      "display_value": "0.40->0.20mm",
+      "category": "reducer",
+      "device_uuid": "b1789d70160b5e2fac62ce07b7c108ad",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "symbol_uuid": "c12becb916345c838745b5ced220cb73",
+      "footprint_name": "ADX_FP_RED_040_020",
+      "footprint_uuid": "ee3838255b8a54148233e2163d03b239",
+      "geometry_mm": {
+        "wide_width": 0.4,
+        "thin_width": 0.2,
+        "pad1_length": 0.4,
+        "pad2_length": 0.35,
+        "pitch": 1.0
+      },
+      "raw_pad_gap_mm": 0.625,
+      "tier_from": "T2 (POWER_LOGIC)",
+      "tier_to": "T0 (FINE_SIGNAL / PIN)"
+    },
+    {
+      "name": "ADX_STAR_TIE_2P",
+      "display_value": "STAR 0.50mm",
+      "category": "star_tie",
+      "device_uuid": "3d84bf21d2025f38ac03ebbffcbb4daf",
+      "symbol_id": "ADX_SYM_STARTIE_2P",
+      "symbol_uuid": "0da0883965745ff28438bdc957d0b007",
+      "footprint_name": "ADX_FP_STAR_TIE_2P",
+      "footprint_uuid": "5b6e78a62f3050b68d8c1f01b97c1dd6",
+      "geometry_mm": {
+        "wide_width": 0.5,
+        "thin_width": 0.5,
+        "pad1_length": 0.45,
+        "pad2_length": 0.45,
+        "pitch": 1.0
+      },
+      "raw_pad_gap_mm": 0.55,
+      "tier_from": "GND / AGND",
+      "tier_to": "DGND / PGND"
+    }
+  ]
+}

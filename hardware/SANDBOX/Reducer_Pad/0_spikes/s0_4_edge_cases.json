@@ -1,0 +1,295 @@
+{
+  "padInfo": {
+    "NT1": {
+      "layer": 1,
+      "x": 1550,
+      "y": 1850,
+      "rot": 0,
+      "pads": [
+        {
+          "num": "2",
+          "net": "NET_T1",
+          "layer": 1,
+          "x": 1589.4,
+          "y": 1850
+        },
+        {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 1,
+          "x": 1510.6,
+          "y": 1850
+        }
+      ]
+    },
+    "NT2": {
+      "layer": 1,
+      "x": 1550,
+      "y": 1520,
+      "rot": 90,
+      "pads": [
+        {
+          "num": "2",
+          "net": "NET_T2",
+          "layer": 1,
+          "x": 1550,
+          "y": 1559.4
+        },
+        {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 1,
+          "x": 1550,
+          "y": 1480.6
+        }
+      ]
+    },
+    "NT3": {
+      "layer": 2,
+      "x": 1550,
+      "y": 1200,
+      "rot": 180,
+      "pads": [
+        {
+          "num": "2",
+          "net": "NET_T3",
+          "layer": 2,
+          "x": 1510.6,
+          "y": 1200
+        },
+        {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 2,
+          "x": 1589.4,
+          "y": 1200
+        }
+      ]
+    },
+    "R1": {
+      "layer": 1,
+      "x": 1200,
+      "y": 1850,
+      "rot": 0,
+      "pads": [
+        {
+          "num": "2",
+          "net": "GND",
+          "layer": 1,
+          "x": 1239.4,
+          "y": 1850
+        },
+        {
+          "num": "1",
+          "net": "NET_W1",
+          "layer": 1,
+          "x": 1160.6,
+          "y": 1850
+        }
+      ]
+    },
+    "R2": {
+      "layer": 1,
+      "x": 1950,
+      "y": 1850,
+      "rot": 0,
+      "pads": [
+        {
+          "num": "2",
+          "net": "GND",
+          "layer": 1,
+          "x": 1989.4,
+          "y": 1850
+        },
+        {
+          "num": "1",
+          "net": "NET_T1",
+          "layer": 1,
+          "x": 1910.6,
+          "y": 1850
+        }
+      ]
+    },
+    "R3": {
+      "layer": 2,
+      "x": 1950,
+      "y": 1200,
+      "rot": 0,
+      "pads": [
+        {
+          "num": "2",
+          "net": "GND",
+          "layer": 2,
+          "x": 1989.4,
+          "y": 1200
+        },
+        {
+          "num": "1",
+          "net": "NET_T3",
+          "layer": 2,
+          "x": 1910.6,
+          "y": 1200
+        }
+      ]
+    },
+    "R4": {
+      "layer": 1,
+      "x": 1950,
+      "y": 1520,
+      "rot": 0,
+      "pads": [
+        {
+          "num": "2",
+          "net": "GND",
+          "layer": 1,
+          "x": 1989.4,
+          "y": 1520
+        },
+        {
+          "num": "1",
+          "net": "NET_T2",
+          "layer": 1,
+          "x": 1910.6,
+          "y": 1520
+        }
+      ]
+    }
+  },
+  "createdFills": [
+    {
+      "ref": "NT1",
+      "id": "0e1917dfc8636497",
+      "nets": [
+        "NET_W1",
+        "NET_T1"
+      ],
+      "layer": 1
+    },
+    {
+      "ref": "NT2",
+      "id": "f2f24d8f2f2aab90",
+      "nets": [
+        "NET_W1",
+        "NET_T2"
+      ],
+      "layer": 1
+    },
+    {
+      "ref": "NT3",
+      "id": "dcf024d6b7be97f6",
+      "nets": [
+        "NET_W1",
+        "NET_T3"
+      ],
+      "layer": 2
+    }
+  ],
+  "patchedCount": 3,
+  "drcClean": [
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "SMD Pad (GND): R1_2"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "SMD Pad (NET_T2): NT2_2"
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "GND",
+      "rule": "Common",
+      "obj1": "SMD Pad (GND): R2_2",
+      "obj2": ""
+    },
+    {
+      "cat": "Connection Error",
+      "sub": "GND",
+      "rule": "Common",
+      "obj1": "SMD Pad (GND): R1_2",
+      "obj2": ""
+    }
+  ],
+  "drcBottomShort": [
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "SMD Pad (GND): R1_2"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_W1): e-1",
+      "obj2": "SMD Pad (NET_T2): NT2_2"
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (GND): e14",
+      "obj2": "Fill Region NET_W1: e-1"
+    }
+  ],
+  "rulesCheck": {
+    "hasTrkWideAfter": true,
+    "wideClassAfter": {
+      "type": "netClass",
+      "name": "WIDE_CLS",
+      "Safe Spacing": "default",
+      "Copper Safe Spacing": null,
+      "Plane Safe Spacing": null,
+      "Track": "TRK_WIDE",
+      "Blind/Buried Via": "default",
+      "Via Size": "default",
+      "Plane Zone": "default",
+      "Copper Zone": "default",
+      "Solder Mask Expansion": "default",
+      "Paste Mask Expansion": "default",
+      "Net Length Range": "default",
+      "Net Length Tolerance": null,
+      "targetNet": null,
+      "sub": [
+        {
+          "type": "net",
+          "name": "NET_W1",
+          "Safe Spacing": "default",
+          "Copper Safe Spacing": null,
+          "Plane Safe Spacing": null,
+          "Track": "TRK_WIDE",
+          "Net Length Range": "default",
+          "Net Length Tolerance": null,
+          "Blind/Buried Via": "default",
+          "Via Size": "default",
+          "Plane Zone": "default",
+          "Copper Zone": "default",
+          "Solder Mask Expansion": "default",
+          "Paste Mask Expansion": "default",
+          "Creepage Distance": null,
+          "targetNet": null
+        }
+      ],
+      "Creepage Distance": null
+    },
+    "regionCreated": false,
+    "regionRulesBefore": [],
+    "regionRulesAfter": []
+  },
+  "schBomCsv": null,
+  "pcbBomCsv": "No.\tQuantity\tComment\tDesignator\tFootprint\tValue\tManufacturer Part\tManufacturer\tSupplier Part\tSupplier\n1\t4\t0Ω\tR1,R2,R3,R4\tR0805\t0Ω\t0805W8F0000T5E\tUNI-ROYAL(厚声)\tC17477\tLCSC\n",
+  "cplMeta": {
+    "name": "s0_4_cpl",
+    "size": 7296
+  },
+  "gerberMeta": {
+    "name": "s0_4_gerber",
+    "size": 20134
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "mode": "sync",
+  "project": "Sandbox_ReducerPad_E2E_56839",
+  "sentinelWidthMil": 0.197,
+  "detectedCount": 3,
+  "readyCount": 3,
+  "removedStaleCount": 3,
+  "manualBridgeFillsPreserved": 1,
+  "createdCount": 3,
+  "patchedCount": 3,
+  "persistedManagedCount": 3,
+  "persistedManaged": [
+    {
+      "id": "1863eae83171345d",
+      "layer": 1,
+      "networkList": [
+        "NET_W1",
+        "NET_T1"
+      ]
+    },
+    {
+      "id": "1d696724fe4b8679",
+      "layer": 1,
+      "networkList": [
+        "NET_W1",
+        "NET_T2"
+      ]
+    },
+    {
+      "id": "9b9ae6edf7330d1f",
+      "layer": 2,
+      "networkList": [
+        "NET_W1",
+        "NET_T3"
+      ]
+    }
+  ],
+  "detected": [
+    {
+      "ref": "NT1",
+      "deviceName": "ADX_RED_150_020_SYNC",
+      "footprintName": "ADX_FP_RED_150_020_SYNC",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.2,
+      "source": "attributes",
+      "compId": "619f61a1928bf060",
+      "layer": 1,
+      "x": 1760,
+      "y": 2200,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "NET_W1",
+        "layer": 1,
+        "x": 1735,
+        "y": 2200,
+        "pad": [
+          "RECT",
+          24,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "NET_T1",
+        "layer": 1,
+        "x": 1785,
+        "y": 2200,
+        "pad": [
+          "RECT",
+          16,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT2",
+      "deviceName": "ADX_RED_150_020_SYNC",
+      "footprintName": "ADX_FP_RED_150_020_SYNC",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.2,
+      "source": "attributes",
+      "compId": "e797f52449159f87",
+      "layer": 1,
+      "x": 1750,
+      "y": 1700,
+      "rotation": 90,
+      "p1": {
+        "num": "1",
+        "net": "NET_W1",
+        "layer": 1,
+        "x": 1750,
+        "y": 1675,
+        "pad": [
+          "RECT",
+          24,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "NET_T2",
+        "layer": 1,
+        "x": 1750,
+        "y": 1725,
+        "pad": [
+          "RECT",
+          16,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT3",
+      "deviceName": "ADX_RED_150_020_SYNC",
+      "footprintName": "ADX_FP_RED_150_020_SYNC",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.2,
+      "source": "attributes",
+      "compId": "29f0b44766517a91",
+      "layer": 2,
+      "x": 1750,
+      "y": 1260,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "NET_W1",
+        "layer": 2,
+        "x": 1775,
+        "y": 1260,
+        "pad": [
+          "RECT",
+          24,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "NET_T3",
+        "layer": 2,
+        "x": 1725,
+        "y": 1260,
+        "pad": [
+          "RECT",
+          16,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    }
+  ],
+  "warnings": [],
+  "drcSummary": {
+    "totalErrors": 0,
+    "items": []
+  }
+}
