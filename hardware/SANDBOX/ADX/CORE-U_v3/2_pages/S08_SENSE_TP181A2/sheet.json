@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S08",
+    "parent_ref": "U201",
+    "parent_lcsc_id": "C2902350",
+    "parent_mpn": "TP181A2-CR",
+    "status": "Draft"
+  },
+  "page": {
+    "index": 1,
+    "name": "S08_SENSE_TP181A2",
+    "title": "S08: HIGH-SIDE CURRENT & VBUS VOLTAGE SENSE — TP181A2-CR (3M PARENT + NT201..NT204)",
+    "subtitle": "VBUS_EFUSE -> R201 (10mR) -> VBUS_PROT | NT201/202 Kelvin | NT203 VSENSE | NT204 (0.40->0.20mm) 3V3 -> U201.3"
+  },
+  "components": [
+    {
+      "ref": "R201",
+      "lcsc_id": "C2903499",
+      "value": "10mR 1% 1W",
+      "role": "High-side 10mOhm +/-1% 1W 1206 alloy current shunt (Milliohm HoJLR1206, +/-50ppm/C, -55~+155C; Kelvin 4-wire via NT201/NT202)",
+      "x": 460,
+      "y": 665,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "NT201",
+      "reducer_device": "ADX_RED_150_020",
+      "add_into_bom": false,
+      "value": "1.50->0.20mm",
+      "role": "[REDUCER PAD] Kelvin IN+ tap at R201.1 inner edge: VBUS_EFUSE (POWER_2A, Pin 1 Wide) -> VBUS_EFUSE_SNS (ANALOG_SENSE 0.20mm, Pin 2 Thin)",
+      "x": 360,
+      "y": 600,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "NT202",
+      "reducer_device": "ADX_RED_150_020",
+      "add_into_bom": false,
+      "value": "1.50->0.20mm",
+      "role": "[REDUCER PAD] Kelvin IN- tap at R201.2 inner edge: VBUS_PROT (POWER_2A, Pin 1 Wide) -> VBUS_PROT_SNS (ANALOG_SENSE 0.20mm, Pin 2 Thin)",
+      "x": 630,
+      "y": 580,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "U201",
+      "lcsc_id": "C2902350",
+      "value": "TP181A2-CR",
+      "role": "[PARENT] High-side zero-drift current sense amp 100V/V (3PEAK, SC-70-6, VCM -0.3~36V, 42V abs max, +/-100uV Vos, -40~+125C)",
+      "x": 465,
+      "y": 540,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "6", "b": "1" },
+        { "type": "above", "a": "1", "b": "3" }
+      ]
+    },
+    {
+      "ref": "C201",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "TP181A2-CR V+ (3V3) local bypass MLCC on 0.40mm 3V3 trunk right before NT204 (0603, 50V X7R +/-10%, -55~+125C)",
+      "x": 240,
+      "y": 445,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "NT204",
+      "reducer_device": "ADX_RED_040_020",
+      "add_into_bom": false,
+      "value": "0.40->0.20mm",
+      "role": "[REDUCER PAD] 3V3 trunk (0.40mm, C201) -> 3V3_SENSE_V (0.20mm, U201.3 SC-70-6 0.351mm pad) for strict 0.40mm 3V3 One-Net-One-Rule lock",
+      "x": 325,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "NT203",
+      "reducer_device": "ADX_RED_150_025",
+      "add_into_bom": false,
+      "value": "1.50->0.25mm",
+      "role": "[REDUCER PAD] VSENSE divider branch entry: VBUS_PROT (POWER_2A, Pin 1 Wide) -> VBUS_PROT_DIV (POWER_BRANCH 0.25mm, Pin 2 Thin)",
+      "x": 180,
+      "y": 360,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R202",
+      "lcsc_id": "C25804",
+      "value": "10k 1%",
+      "role": "VBUS_PROT 1/2 voltage sense top divider (0603, 10k +/-1%, 100mW, 75V, -55~+155C; 0-6.60V -> 0-3.30V)",
+      "x": 310,
+      "y": 340,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R203",
+      "lcsc_id": "C25804",
+      "value": "10k 1%",
+      "role": "VBUS_PROT 1/2 voltage sense bottom divider (0603, 10k +/-1%, 100mW, 75V, -55~+155C; Rth=5kOhm for ATtiny1616 ADC)",
+      "x": 310,
+      "y": 265,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "C202",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "VBUS_VSENSE RC anti-aliasing filter (fc ~ 318Hz) & ADC S&H reservoir (0603, 50V X7R +/-10%, -55~+125C)",
+      "x": 430,
+      "y": 265,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_VBUS_EFUSE",  "dir": "IN",  "net": "VBUS_EFUSE",  "x": 160, "y": 685, "rot": 0 },
+    { "id": "P_VBUS_ISENSE", "dir": "OUT", "net": "VBUS_ISENSE", "x": 820, "y": 550, "rot": 0 },
+    { "id": "P_VBUS_VSENSE", "dir": "OUT", "net": "VBUS_VSENSE", "x": 640, "y": 295, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_VBUS_PROT_SHUNT", "type": "Power",  "net": "VBUS_PROT", "x": 760, "y": 650, "rot": 0 },
+    { "id": "F_3V3_U201",        "type": "Power",  "net": "3V3",       "x": 185, "y": 505, "rot": 0 },
+    { "id": "F_GND_C201",        "type": "Ground", "net": "GND",       "x": 240, "y": 405, "rot": 0 },
+    { "id": "F_GND_U201",        "type": "Ground", "net": "GND",       "x": 345, "y": 530, "rot": 0 },
+    { "id": "F_VBUS_PROT_DIV",   "type": "Power",  "net": "VBUS_PROT", "x": 140, "y": 385, "rot": 0 },
+    { "id": "F_GND_R203",        "type": "Ground", "net": "GND",       "x": 310, "y": 225, "rot": 0 },
+    { "id": "F_GND_C202",        "type": "Ground", "net": "GND",       "x": 430, "y": 225, "rot": 0 }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "VBUS_EFUSE": [
+      "PORT:P_VBUS_EFUSE", "R201.1", "NT201.1"
+    ],
+    "VBUS_EFUSE_SNS": [
+      "NT201.2", "U201.4"
+    ],
+    "VBUS_PROT": [
+      "R201.2", "NT202.1", "FLAG:F_VBUS_PROT_SHUNT", "FLAG:F_VBUS_PROT_DIV", "NT203.1"
+    ],
+    "VBUS_PROT_SNS": [
+      "NT202.2", "U201.5"
+    ],
+    "VBUS_PROT_DIV": [
+      "NT203.2", "R202.1"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_U201", "C201.1", "NT204.1"
+    ],
+    "3V3_SENSE_V": [
+      "NT204.2", "U201.3"
+    ],
+    "VBUS_ISENSE": [
+      "U201.6", "PORT:P_VBUS_ISENSE"
+    ],
+    "VBUS_VSENSE": [
+      "R202.2", "R203.1", "C202.1", "PORT:P_VBUS_VSENSE"
+    ],
+    "GND": [
+      "C201.2", "U201.1", "U201.2", "R203.2", "C202.2"
+    ]
+  },
+  "wires": [
+    { "net": "VBUS_EFUSE",     "path": ["PORT:P_VBUS_EFUSE", [340, 685]] },
+    { "net": "VBUS_EFUSE",     "path": [[340, 685], "R201.1"] },
+    { "net": "VBUS_EFUSE",     "path": [[340, 685], "NT201.1"] },
+    { "net": "VBUS_EFUSE_SNS", "path": ["NT201.2", [525, 600], [525, 530], "U201.4"] },
+
+    { "net": "VBUS_PROT",      "path": ["R201.2", [460, 620], [630, 620]] },
+    { "net": "VBUS_PROT",      "path": [[630, 620], [760, 620], "FLAG:F_VBUS_PROT_SHUNT"] },
+    { "net": "VBUS_PROT",      "path": [[630, 620], "NT202.1"] },
+    { "net": "VBUS_PROT_SNS",  "path": ["NT202.2", [630, 540], "U201.5"] },
+
+    { "net": "3V3",            "path": ["FLAG:F_3V3_U201", [185, 480], [240, 480]] },
+    { "net": "3V3",            "path": [[240, 480], "C201.1"] },
+    { "net": "3V3",            "path": [[240, 480], "NT204.1"] },
+    { "net": "3V3_SENSE_V",    "path": ["NT204.2", [410, 480], [410, 530], "U201.3"] },
+    { "net": "GND",            "path": ["C201.2", "FLAG:F_GND_C201"] },
+
+    { "net": "GND",            "path": ["U201.1", [345, 550], [345, 540]] },
+    { "net": "GND",            "path": ["U201.2", [345, 540]] },
+    { "net": "GND",            "path": [[345, 540], "FLAG:F_GND_U201"] },
+
+    { "net": "VBUS_ISENSE",    "path": ["U201.6", "PORT:P_VBUS_ISENSE"] },
+
+    { "net": "VBUS_PROT",      "path": ["FLAG:F_VBUS_PROT_DIV", [140, 360], "NT203.1"] },
+    { "net": "VBUS_PROT_DIV",  "path": ["NT203.2", [310, 360], "R202.1"] },
+    { "net": "VBUS_VSENSE",    "path": ["R202.2", [310, 295]] },
+    { "net": "VBUS_VSENSE",    "path": [[310, 295], "R203.1"] },
+    { "net": "VBUS_VSENSE",    "path": [[310, 295], [430, 295]] },
+    { "net": "VBUS_VSENSE",    "path": [[430, 295], "C202.1"] },
+    { "net": "VBUS_VSENSE",    "path": [[430, 295], "PORT:P_VBUS_VSENSE"] },
+    { "net": "GND",            "path": ["R203.2", "FLAG:F_GND_R203"] },
+    { "net": "GND",            "path": ["C202.2", "FLAG:F_GND_C202"] }
+  ],
+  "notes": [
+    { "x": 110, "y": 760, "text": "S08_SENSE_TP181A2 — ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pads)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 738, "text": "Parent: U201 TP181A2-CR (C2902350, SC-70-6, 100V/V) + 5 Passives + NT201/202 (150_020) + NT203 (150_025) + NT204 (040_020), BOM=No", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 370, "y": 710, "text": "PCB MUST: Place NT201/NT202 at R201 inner edges (4-wire Kelvin) | NT204 right after C201 -> U201.3 (0.40mm 3V3 lock)", "size": 8, "color": "#993300", "bold": false },
+    { "x": 705, "y": 580, "text": "Unidirectional (REF=GND): 1.00 V/A (0-3.30A) -> PA7", "size": 8, "color": "#336633", "bold": false },
+    { "x": 490, "y": 335, "text": "VBUS_VSENSE (10k/10k 1% + 100nF via NT203): 0.50 V/V (0-6.60V FS), Rth=5k, fc~318Hz -> PA5", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

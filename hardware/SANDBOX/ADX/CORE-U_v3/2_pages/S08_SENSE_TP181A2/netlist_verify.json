@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "expectedNetCount": 10,
+  "actualNetCount": 10,
+  "actualNetToPins": {
+    "VBUS_EFUSE": [
+      "R201.1",
+      "NT201.1"
+    ],
+    "VBUS_PROT": [
+      "R201.2",
+      "NT202.1",
+      "NT203.1"
+    ],
+    "VBUS_EFUSE_SNS": [
+      "NT201.2",
+      "U201.4"
+    ],
+    "VBUS_PROT_SNS": [
+      "NT202.2",
+      "U201.5"
+    ],
+    "GND": [
+      "U201.1",
+      "U201.2",
+      "C201.2",
+      "R203.2",
+      "C202.2"
+    ],
+    "3V3_SENSE_V": [
+      "U201.3",
+      "NT204.2"
+    ],
+    "VBUS_ISENSE": [
+      "U201.6"
+    ],
+    "3V3": [
+      "C201.1",
+      "NT204.1"
+    ],
+    "VBUS_PROT_DIV": [
+      "NT203.2",
+      "R202.1"
+    ],
+    "VBUS_VSENSE": [
+      "R202.2",
+      "R203.1",
+      "C202.1"
+    ]
+  },
+  "errors": []
+}

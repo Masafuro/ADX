@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "expectedNetCount": 3,
+  "actualNetCount": 3,
+  "actualNetToPins": {
+    "USB_COM_DET": [
+      "Q501.1",
+      "R508.1"
+    ],
+    "GND": [
+      "Q501.2",
+      "R508.2"
+    ],
+    "LED_SYS_B_K": [
+      "Q501.3"
+    ]
+  },
+  "errors": []
+}

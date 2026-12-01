@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S11",
+    "parent_ref": "LED501",
+    "parent_lcsc_id": "C5246356",
+    "parent_mpn": "HVRTB-3433EPX",
+    "status": "Draft"
+  },
+  "page": {
+    "index": 1,
+    "name": "S11_LED_SYS",
+    "title": "S11: SYSTEM STATUS RGB LED — LED501 (3M PARENT + NT501/NT502)",
+    "subtitle": "HVRTB-3433EPX (-40~+110C) | NT502 splits VBUS_PROT -> Green (2.2k+0R) & Blue (1k->Q501) | NT501 splits USB_POW_VBUS -> Red Fault (5.1k+10k)"
+  },
+  "components": [
+    {
+      "ref": "LED501",
+      "lcsc_id": "C5246356",
+      "value": "LED_SYS (HVRTB-3433EPX)",
+      "role": "[PARENT] Automotive 3-color PLCC-6 RGB LED (HONGLITRONIC, AEC-Q102, -40~+110C, IF_max=50mA: T=Green, B=Blue, R=Red)",
+      "x": 580,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "1", "b": "6" },
+        { "type": "above", "a": "6", "b": "5" }
+      ]
+    },
+    {
+      "ref": "NT502",
+      "reducer_device": "ADX_RED_150_025",
+      "add_into_bom": false,
+      "value": "1.50->0.25mm",
+      "role": "[REDUCER PAD] One-Net-One-Rule branch entry: VBUS_PROT (POWER_2A, Pin 1 Wide) -> VBUS_PROT_LED_SYS (POWER_BRANCH 0.25mm, Pin 2 Thin)",
+      "x": 280,
+      "y": 700,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R501",
+      "lcsc_id": "C17477",
+      "value": "0R 0805 (JP_PWR_LED)",
+      "role": "Removable 0805 0-Ohm power-save jumper for LED_SYS Green (DNP for ultra-low-power Mode 1 deep sleep)",
+      "x": 450,
+      "y": 670,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R502",
+      "lcsc_id": "C4190",
+      "value": "2.2k 1%",
+      "role": "LED_SYS Green current limit (0.89mA @4.5V, 1.11mA @5.0V, 7.8mA @19.9V surge << 50mA)",
+      "x": 450,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R503",
+      "lcsc_id": "C21190",
+      "value": "1k 1%",
+      "role": "LED_SYS Blue current limit (1.80mA @4.5V, 2.30mA @5.0V -> Cyan with Green; 17.0mA @19.9V surge << 50mA)",
+      "x": 330,
+      "y": 525,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "NT501",
+      "reducer_device": "ADX_RED_150_025",
+      "add_into_bom": false,
+      "value": "1.50->0.25mm",
+      "role": "[REDUCER PAD] One-Net-One-Rule branch entry: USB_POW_VBUS (POWER_2A, Pin 1 Wide) -> USB_POW_VBUS_LED (POWER_BRANCH 0.25mm, Pin 2 Thin)",
+      "x": 170,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R504",
+      "lcsc_id": "C23186",
+      "value": "5.1k 1%",
+      "role": "LED_SYS Red current limit from upstream USB_POW_VBUS_LED (0.41mA LED @5V OC, 1.94mA total sink <=2mA @12V OVLO)",
+      "x": 220,
+      "y": 440,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "R507",
+      "lcsc_id": "C25804",
+      "value": "10k 1%",
+      "role": "LED_SYS Red parallel bleed resistor (shunts D102 5.1V Zener/eFuse leakage -> 0 ghost-glow @5.5V/+85C)",
+      "x": 500,
+      "y": 355,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_USB_POW_VBUS", "dir": "IN",  "net": "USB_POW_VBUS", "x": 130, "y": 480, "rot": 0 },
+    { "id": "P_LED_SYS_B_K",  "dir": "OUT", "net": "LED_SYS_B_K",  "x": 760, "y": 480, "rot": 0 },
+    { "id": "P_EFUSE_FLT_N",  "dir": "IN",  "net": "EFUSE_FLT_N",  "x": 760, "y": 315, "rot": 180 }
+  ],
+  "net_flags": [
+    { "id": "F_VBUS_SYS",  "type": "Power",  "net": "VBUS_PROT", "x": 240, "y": 720, "rot": 0 },
+    { "id": "F_GND_SYS_G", "type": "Ground", "net": "GND",       "x": 700, "y": 525, "rot": 0 }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "VBUS_PROT": [
+      "FLAG:F_VBUS_SYS", "NT502.1"
+    ],
+    "VBUS_PROT_LED_SYS": [
+      "NT502.2", "R501.1", "R503.1"
+    ],
+    "LED_SYS_G_JP": [
+      "R501.2", "R502.1"
+    ],
+    "LED_SYS_G_A": [
+      "R502.2", "LED501.6"
+    ],
+    "GND": [
+      "LED501.1", "FLAG:F_GND_SYS_G"
+    ],
+    "LED_SYS_B_A": [
+      "R503.2", "LED501.2"
+    ],
+    "LED_SYS_B_K": [
+      "LED501.3", "PORT:P_LED_SYS_B_K"
+    ],
+    "USB_POW_VBUS": [
+      "PORT:P_USB_POW_VBUS", "NT501.1"
+    ],
+    "USB_POW_VBUS_LED": [
+      "NT501.2", "R504.1"
+    ],
+    "LED_SYS_R_A": [
+      "R504.2", "LED501.5", "R507.1"
+    ],
+    "EFUSE_FLT_N": [
+      "LED501.4", "R507.2", "PORT:P_EFUSE_FLT_N"
+    ]
+  },
+  "wires": [
+    { "net": "VBUS_PROT",         "path": ["FLAG:F_VBUS_SYS", [240, 700], "NT502.1"] },
+    { "net": "VBUS_PROT_LED_SYS", "path": ["NT502.2", [330, 700]] },
+    { "net": "VBUS_PROT_LED_SYS", "path": [[330, 700], "R503.1"] },
+    { "net": "VBUS_PROT_LED_SYS", "path": [[330, 700], [450, 700], "R501.1"] },
+    { "net": "LED_SYS_G_JP",      "path": ["R501.2", "R502.1"] },
+    { "net": "LED_SYS_G_A",       "path": ["R502.2", [450, 500], "LED501.6"] },
+    { "net": "GND",               "path": ["LED501.1", [650, 500], [650, 540], [700, 540], "FLAG:F_GND_SYS_G"] },
+
+    { "net": "LED_SYS_B_A",       "path": ["R503.2", [330, 480], "LED501.2"] },
+    { "net": "LED_SYS_B_K",       "path": ["LED501.3", "PORT:P_LED_SYS_B_K"] },
+
+    { "net": "USB_POW_VBUS",      "path": ["PORT:P_USB_POW_VBUS", "NT501.1"] },
+    { "net": "USB_POW_VBUS_LED",  "path": ["NT501.2", [220, 480], "R504.1"] },
+    { "net": "LED_SYS_R_A",       "path": ["R504.2", [220, 400], [470, 400], [470, 460], [500, 460]] },
+    { "net": "LED_SYS_R_A",       "path": [[500, 460], "LED501.5"] },
+    { "net": "LED_SYS_R_A",       "path": [[500, 460], "R507.1"] },
+    { "net": "EFUSE_FLT_N",       "path": ["LED501.4", [630, 460], [630, 315]] },
+    { "net": "EFUSE_FLT_N",       "path": ["R507.2", [500, 315], [630, 315]] },
+    { "net": "EFUSE_FLT_N",       "path": [[630, 315], "PORT:P_EFUSE_FLT_N"] }
+  ],
+  "notes": [
+    { "x": 110, "y": 765, "text": "S11_LED_SYS — ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pads)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 743, "text": "Parent: LED501 HVRTB-3433EPX (C5246356) + 5 Passives + NT501/NT502 (ADX_RED_150_025, BOM=No)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 110, "y": 265, "text": "GREEN=VBUS_PROT (R501 0805 0R JP_PWR_LED) | CYAN=Mode 3 (Q501) | RED=eFuse Fault (R504 5.1k + R507 10k bleed; 12V sink<=2mA)", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

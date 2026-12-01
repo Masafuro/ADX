@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "USB_COM_DP": [
+      "U401.1",
+      "U401.6"
+    ],
+    "GND": [
+      "U401.2",
+      "C401.2"
+    ],
+    "USB_COM_DN": [
+      "U401.3",
+      "U401.4"
+    ],
+    "USB_COM_VBUS": [
+      "U401.5",
+      "C401.1"
+    ]
+  },
+  "errors": []
+}

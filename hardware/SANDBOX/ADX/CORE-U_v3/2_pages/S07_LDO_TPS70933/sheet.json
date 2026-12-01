@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S07",
+    "parent_ref": "U102",
+    "parent_lcsc_id": "C89347",
+    "parent_mpn": "TPS70933DBVR",
+    "status": "Draft"
+  },
+  "page": {
+    "index": 1,
+    "name": "S07_LDO_TPS70933",
+    "title": "S07: 3.3V ULTRA-LOW-IQ LDO — TPS70933DBVR (3M PARENT + NT102)",
+    "subtitle": "VBUS_PROT -> SMF12A (IDC Surge) -> NT102 (1.50->0.40mm) -> VBUS_PROT_LDO -> 4.7uF -> TPS70933DBVR (30V, 150mA, 1uA Iq) -> 4.7uF -> 3V3"
+  },
+  "components": [
+    {
+      "ref": "D103",
+      "lcsc_id": "C178259",
+      "value": "SMF12A",
+      "role": "VBUS_PROT downstream unidirectional TVS directly on 2A trunk (SOD-123FL, Pin1=C->VBUS_PROT, Pin2=A->GND; Mode 1 IDC surge clamp, VC<=19.9V<<30V)",
+      "x": 265,
+      "y": 460,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "NT102",
+      "reducer_device": "ADX_RED_150_040",
+      "add_into_bom": false,
+      "value": "1.50->0.40mm",
+      "role": "[REDUCER PAD] One-Net-One-Rule branch entry: VBUS_PROT (POWER_2A, Pin 1 Wide) -> VBUS_PROT_LDO (POWER_LOGIC 0.40mm, Pin 2 Thin) for LDO input (<=150mA)",
+      "x": 360,
+      "y": 510,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "2", "b": "1" }
+      ]
+    },
+    {
+      "ref": "C104",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "TPS70933 IN (VBUS_PROT_LDO) bulk input MLCC (1206, 4.7uF +/-10% 50V X7R, -55~+125C; suppresses >10V line transients per TI Sec 8.1.1)",
+      "x": 450,
+      "y": 465,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "U102",
+      "lcsc_id": "C89347",
+      "value": "TPS70933DBVR",
+      "role": "[PARENT] 30V 150mA ultra-low-Iq (1uA typ) 3.3V fixed LDO with reverse-current protection (TI, SOT-23-5, -40~+125C Tj)",
+      "x": 630,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "5", "b": "1" },
+        { "type": "above", "a": "1", "b": "3" }
+      ]
+    },
+    {
+      "ref": "C105",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "TPS70933 OUT (3V3) output stability MLCC (1206, 4.7uF +/-10% 50V X7R, -55~+125C; effective ~3.5-4.0uF >> 1.5uF min / << 47uF max)",
+      "x": 770,
+      "y": 465,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [],
+  "net_flags": [
+    { "id": "F_VBUS_PROT", "type": "Power",  "net": "VBUS_PROT", "x": 180, "y": 540, "rot": 0 },
+    { "id": "F_GND_D103",  "type": "Ground", "net": "GND",       "x": 265, "y": 405, "rot": 0 },
+    { "id": "F_GND_C104",  "type": "Ground", "net": "GND",       "x": 450, "y": 405, "rot": 0 },
+    { "id": "F_GND_U102",  "type": "Ground", "net": "GND",       "x": 555, "y": 445, "rot": 0 },
+    { "id": "F_GND_C105",  "type": "Ground", "net": "GND",       "x": 770, "y": 405, "rot": 0 },
+    { "id": "F_3V3_OUT",   "type": "Power",  "net": "3V3",       "x": 870, "y": 540, "rot": 0 }
+  ],
+  "intentional_nc": [
+    { "ref": "U102", "pin": "3", "reason": "TPS70933 EN has 7V Abs Max (6.5V internal Zener) and internal 300nA pull-up; MUST leave floating to enable per TI SBVS186G Sec 7.4 (DO NOT tie to IN)." },
+    { "ref": "U102", "pin": "4", "reason": "TPS70933 Pin 4 is internally N.C. per TI SBVS186G Table 5 (p.4); native EasyEDA N.C. flag applied." }
+  ],
+  "connections": {
+    "VBUS_PROT": [
+      "FLAG:F_VBUS_PROT", "D103.1", "NT102.1"
+    ],
+    "VBUS_PROT_LDO": [
+      "NT102.2", "C104.1", "U102.1"
+    ],
+    "3V3": [
+      "U102.5", "C105.1", "FLAG:F_3V3_OUT"
+    ],
+    "GND": [
+      "D103.2", "C104.2", "U102.2", "C105.2"
+    ]
+  },
+  "wires": [
+    { "net": "VBUS_PROT",     "path": ["FLAG:F_VBUS_PROT", [180, 510], [265, 510]] },
+    { "net": "VBUS_PROT",     "path": [[265, 510], "D103.1"] },
+    { "net": "GND",           "path": ["D103.2", "FLAG:F_GND_D103"] },
+    { "net": "VBUS_PROT",     "path": [[265, 510], "NT102.1"] },
+
+    { "net": "VBUS_PROT_LDO", "path": ["NT102.2", [450, 510]] },
+    { "net": "VBUS_PROT_LDO", "path": [[450, 510], "C104.1"] },
+    { "net": "GND",           "path": ["C104.2", "FLAG:F_GND_C104"] },
+    { "net": "VBUS_PROT_LDO", "path": [[450, 510], "U102.1"] },
+
+    { "net": "GND", "path": ["U102.2", [555, 500], "FLAG:F_GND_U102"] },
+
+    { "net": "3V3", "path": ["U102.5", [770, 510]] },
+    { "net": "3V3", "path": [[770, 510], "C105.1"] },
+    { "net": "GND", "path": ["C105.2", "FLAG:F_GND_C105"] },
+    { "net": "3V3", "path": [[770, 510], [870, 510], "FLAG:F_3V3_OUT"] }
+  ],
+  "notes": [
+    { "x": 110, "y": 760, "text": "S07_LDO_TPS70933 — ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 738, "text": "Parent: U102 TPS70933DBVR (C89347, SOT-23-5, 30V 150mA) + 3 Two-Pin Passives + NT102 (ADX_RED_150_040, BOM=No)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 180, "y": 605, "text": "CRITICAL (TI SBVS186G Sec 7.4): Leave Pin 3 (EN) FLOATING (internal 300nA pull-up, 7V abs max) — DO NOT tie EN to VBUS_PROT_LDO!", "size": 8, "color": "#993300", "bold": false },
+    { "x": 180, "y": 345, "text": "D103 (SMF12A) sits directly on VBUS_PROT 2A trunk; NT102 (ADX_RED_150_040) splits VBUS_PROT_LDO (0.40mm) to C104 & U102 IN", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

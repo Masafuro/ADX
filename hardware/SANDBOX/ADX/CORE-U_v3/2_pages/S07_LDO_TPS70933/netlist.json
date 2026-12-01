@@ -1,0 +1,403 @@
+{
+    "version": "2.0.0",
+    "projectId": "e1c98d109685eb4010ada29b0138efe941c0faded89403e799c2246c70a03b47",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "9122bee29445a0d8",
+                "Footprint": "2c0468d222ae3b29",
+                "PCB Layer": "Default",
+                "Symbol": "0aa847358a3bc8e6",
+                "Designator": "D103",
+                "LCSC Part Name": "单向TVS 12V截止 峰值浪涌电流：10.1A@10/1000us",
+                "Supplier Part": "C178259",
+                "Manufacturer": "晶导微电子",
+                "Manufacturer Part": "SMF12A",
+                "Supplier Footprint": "SOD-123FL",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/SMF12A/189651.html",
+                "Supplier": "LCSC",
+                "3D Model": "858e95e7ed44456bb25fc1e35e1d1bc8|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SOD-123FL_L2.8-W1.8-LS3.7-RD-1",
+                "3D Model Transform": "145.669,70.866,0,0,0,0,0,0.276,0",
+                "Polarity": "Unidirectional",
+                "Reverse Stand-Off Voltage (Vrwm)": "12V",
+                "Clamping Voltage": "19.9V",
+                "Peak Pulse Current (Ipp)": "10.1A@10/1000us",
+                "Peak Pulse Power Dissipation (Ppp)": "200W@10/1000us",
+                "Voltage - Breakdown": "14.7V",
+                "Reverse Leakage Current (Ir)": "2.5uA",
+                "Number of Channels": "1",
+                "Operating Temperature": "-55℃~+150℃",
+                "Type": "TVS",
+                "Name": "={Manufacturer Part}",
+                "Description": "Polarity:Unidirectional Reverse Stand-Off Voltage (Vrwm):12V Clamping Voltage:19.9V Peak Pulse Current (Ipp):10.1A@10/1000us Peak Pulse Power Dissipation (Ppp):200W@10/1000us Voltage - Breakdown:14.7V Reverse Leakage Current (Ir):2.5uA Number of Channels:",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "SMF12A_C178259",
+                "FootprintName": "SOD-123F_L2.8-W1.8-LS3.7-RD"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "C",
+                    "number": "1",
+                    "net": "VBUS_PROT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "9ec5fc44426a9443",
+                "Footprint": "530d31b23ba9a53e",
+                "PCB Layer": "Default",
+                "Designator": "NT102",
+                "Symbol": "fd226970cbc35247",
+                "Name": "1.50->0.40mm",
+                "Value": "1.50->0.40mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.40",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to LDO input or medium-current branch (0.40mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_040",
+                "FootprintName": "ADX_FP_RED_150_040"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "VBUS_PROT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "VBUS_PROT_LDO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Unique ID": "gge3",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "4dd7dcf285babdb1",
+                "Footprint": "09f4039c9d5f27fa",
+                "PCB Layer": "Default",
+                "Symbol": "de231edded0fcc8e",
+                "Designator": "C104",
+                "LCSC Part Name": "4.7uF ±10% 50V",
+                "Supplier Part": "C29823",
+                "Manufacturer": "FH(风华)",
+                "Manufacturer Part": "1206B475K500NT",
+                "Supplier Footprint": "1206",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/1206B475K500NT/30577.html",
+                "Supplier": "LCSC",
+                "3D Model": "c6790e9475e1483991d2c64340b24e96|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+                "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+                "Value": "4.7uF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:4.7uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "DeviceName": "1206B475K500NT",
+                "FootprintName": "C1206"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "VBUS_PROT_LDO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge4": {
+            "props": {
+                "Unique ID": "gge4",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "fd1615c07899957c",
+                "Footprint": "a45a93e83fafac92",
+                "PCB Layer": "Default",
+                "Symbol": "074d3f32c84cdedc",
+                "Designator": "U102",
+                "LCSC Part Name": "3.3V 150mA 30V",
+                "Supplier Part": "C89347",
+                "Manufacturer": "TI(德州仪器)",
+                "Manufacturer Part": "TPS70933DBVR",
+                "Supplier Footprint": "SOT-23-5",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/tps709.pdf",
+                "Supplier": "LCSC",
+                "3D Model": "3168b22659ce4998ae232d44bb704e0a|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+                "3D Model Transform": "114.173,109.636,0,180,0,0,0,0,0",
+                "Output Configuration": "Positive",
+                "Voltage - Supply": "30V",
+                "Output Voltage": "3.3V",
+                "Output Current": "150mA",
+                "Power Supply Rejection Ratio (PSRR)": "80dB@(10Hz)",
+                "Voltage Dropout": "960mV@(150mA)",
+                "standby current": "1.4uA",
+                "Noise": "190uVrms",
+                "Features": "Over Current Protection；Enable control；Thermal shutdown；Reverse-polarity current protection；Input under-voltage protection",
+                "Operating Temperature": "-40℃~+125℃@(Tj)",
+                "Output Type": "Fixed",
+                "Number of Outputs": "1",
+                "Name": "={Manufacturer Part}",
+                "Description": "Output Configuration:Positive Voltage - Supply:30V Output Voltage:3.3V Output Voltage:3.3V Output Current:150mA Power Supply Rejection Ratio (PSRR):80dB@(10Hz) Voltage Dropout:960mV@(150mA) standby current:1.4uA Noise:190uVrms Features:Over Current Protec",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "DeviceName": "TPS70933DBVR",
+                "FootprintName": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "IN",
+                    "number": "1",
+                    "net": "VBUS_PROT_LDO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "GND",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "EN",
+                    "number": "3",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "NC",
+                    "number": "4",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "OUT",
+                    "number": "5",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                }
+            }
+        },
+        "gge5": {
+            "props": {
+                "Unique ID": "gge5",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "4dd7dcf285babdb1",
+                "Footprint": "09f4039c9d5f27fa",
+                "PCB Layer": "Default",
+                "Symbol": "de231edded0fcc8e",
+                "Designator": "C105",
+                "LCSC Part Name": "4.7uF ±10% 50V",
+                "Supplier Part": "C29823",
+                "Manufacturer": "FH(风华)",
+                "Manufacturer Part": "1206B475K500NT",
+                "Supplier Footprint": "1206",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/1206B475K500NT/30577.html",
+                "Supplier": "LCSC",
+                "3D Model": "c6790e9475e1483991d2c64340b24e96|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+                "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+                "Value": "4.7uF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:4.7uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "DeviceName": "1206B475K500NT",
+                "FootprintName": "C1206"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "VBUS_PROT": {
+                "net": "VBUS_PROT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VBUS_PROT_LDO": {
+                "net": "VBUS_PROT_LDO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "3V3": {
+                "net": "3V3",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

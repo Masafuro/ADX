@@ -48,6 +48,14 @@ ADXのハードウェアは、**8858 Form Factor（正式 α 版）**（`88.0 mm
 | :--- | :--- | :--- |
 | **ADX Reducer Pad** | EasyEDA Pro で真の `One Net, One Rule` を実現する標準異径接手（`1.50→0.20/0.25/0.40 mm`, `0.40→0.20 mm`）および 1 点接地 `Star-Tie` の `.elibz` ライブラリ ＋ 一括橋接銅同期・断線 FAIL 監査・CPL フィルタ CLI | [README](library/reducer_pad/README.md) / [仕様書](library/reducer_pad/spec/reducer_pad_spec.md) / [`.elibz`](library/reducer_pad/easyeda/adx_reducer_pad.elibz) |
 
+### 1.5 共通開発標準 (`hardware/pbp/`)
+
+人間マネージャー × AI 設計パートナー × 独立監査 AI が協働して Core / CARD 基板を安全・確実に開発するための標準プロセス（PBP v3.0）です。
+
+| 標準文書 | 概要 | リンク |
+| :--- | :--- | :--- |
+| **ADX PBP 開発標準 (v3.0)** | 3M Parent 回路図凍結、`One Net, One Rule`＋`Reducer Pad`、人間×AI 協働 Pre-Place、Stage 5A 人間実配線 → Stage 5B AI 独立監査バトンタッチ、EasyEDA 実戦ガイドの 5 文書体系 | [README](pbp/README.md) / [現場規約 SSOT](pbp/pbp_rules.md) / [独立監査プレイブック](pbp/pbp_audit_playbook.md) / [EasyEDA ガイド](pbp/pbp_easyeda_guide.md) |
+
 ---
 
 ## 2. 命名規則・グレード分類（無印 vs `PRO`）

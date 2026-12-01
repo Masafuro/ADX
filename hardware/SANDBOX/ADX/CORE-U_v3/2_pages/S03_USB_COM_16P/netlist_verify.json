@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "expectedNetCount": 6,
+  "actualNetCount": 6,
+  "actualNetToPins": {
+    "GND": [
+      "J401.17",
+      "J401.18",
+      "J401.19",
+      "J401.20",
+      "J401.B1",
+      "J401.B12",
+      "J401.A1",
+      "J401.A12",
+      "R401.2",
+      "R402.2"
+    ],
+    "USB_COM_VBUS": [
+      "J401.B4",
+      "J401.B9",
+      "J401.A4",
+      "J401.A9"
+    ],
+    "USB_COM_CC2": [
+      "J401.B5",
+      "R402.1"
+    ],
+    "USB_COM_DP": [
+      "J401.B6",
+      "J401.A6"
+    ],
+    "USB_COM_DN": [
+      "J401.B7",
+      "J401.A7"
+    ],
+    "USB_COM_CC1": [
+      "J401.A5",
+      "R401.1"
+    ]
+  },
+  "errors": []
+}

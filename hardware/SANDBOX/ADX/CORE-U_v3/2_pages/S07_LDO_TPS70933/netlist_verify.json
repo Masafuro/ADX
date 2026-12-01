@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "VBUS_PROT": [
+      "D103.1",
+      "NT102.1"
+    ],
+    "GND": [
+      "D103.2",
+      "C104.2",
+      "U102.2",
+      "C105.2"
+    ],
+    "VBUS_PROT_LDO": [
+      "NT102.2",
+      "C104.1",
+      "U102.1"
+    ],
+    "3V3": [
+      "U102.5",
+      "C105.1"
+    ]
+  },
+  "errors": []
+}
