@@ -1,0 +1,127 @@
+[
+  {
+    "ref": "U404",
+    "lcsc_id": "C7394021",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "0c3b7962f5c42e44",
+    "x": 560,
+    "y": 500,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "0c3b7962f5c42e44-e5",
+        "number": "1",
+        "name": "NC",
+        "x": 520,
+        "y": 500
+      },
+      "2": {
+        "primitiveId": "0c3b7962f5c42e44-e9",
+        "number": "2",
+        "name": "INA",
+        "x": 520,
+        "y": 510
+      },
+      "3": {
+        "primitiveId": "0c3b7962f5c42e44-e13",
+        "number": "3",
+        "name": "GND",
+        "x": 520,
+        "y": 490
+      },
+      "4": {
+        "primitiveId": "0c3b7962f5c42e44-e17",
+        "number": "4",
+        "name": "OUTY",
+        "x": 600,
+        "y": 510
+      },
+      "5": {
+        "primitiveId": "0c3b7962f5c42e44-e21",
+        "number": "5",
+        "name": "VCC",
+        "x": 600,
+        "y": 490
+      }
+    }
+  },
+  {
+    "ref": "R403",
+    "lcsc_id": "C25819",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "e631c94ee276deca",
+    "x": 340,
+    "y": 580,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "e631c94ee276deca-e7",
+        "number": "1",
+        "name": "1",
+        "x": 340,
+        "y": 600
+      },
+      "2": {
+        "primitiveId": "e631c94ee276deca-e3",
+        "number": "2",
+        "name": "2",
+        "x": 340,
+        "y": 560
+      }
+    }
+  },
+  {
+    "ref": "R404",
+    "lcsc_id": "C25819",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "675bc40c5795c4c0",
+    "x": 340,
+    "y": 440,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "675bc40c5795c4c0-e7",
+        "number": "1",
+        "name": "1",
+        "x": 340,
+        "y": 460
+      },
+      "2": {
+        "primitiveId": "675bc40c5795c4c0-e3",
+        "number": "2",
+        "name": "2",
+        "x": 340,
+        "y": 420
+      }
+    }
+  },
+  {
+    "ref": "C407",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "f7b02616e795c206",
+    "x": 760,
+    "y": 390,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "f7b02616e795c206-e1",
+        "number": "1",
+        "name": "1",
+        "x": 760,
+        "y": 410
+      },
+      "2": {
+        "primitiveId": "f7b02616e795c206-e7",
+        "number": "2",
+        "name": "2",
+        "x": 760,
+        "y": 370
+      }
+    }
+  }
+]

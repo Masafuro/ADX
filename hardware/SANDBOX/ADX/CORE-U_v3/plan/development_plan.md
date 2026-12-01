@@ -61,9 +61,9 @@ PBP v3.0 の根幹（R1 アンドン・R3 ロール境界・R9 SHA-256・R10 人
 - [x] **P0-2**: 環境プリフライト（MCP `doctor` OK / `parts.sqlite` OK / **`adx_reducer_pad` 本版 5 デバイス認識済**）
 - [x] **P0-3**: `hardware/CORE-U/rev6/spec.md` v0.7 差分同期
 - [x] **P1-1 / P1-2**: Phase 1 アーキテクチャ契約・14 頁マニフェスト・8 点 `NT*` マップ **`Frozen`**（`1_architecture/approval.md` `2026/12/01 19:37`）
-- [ ] **P2-1 / P2-2**: Phase 2 パイプライン整備 ＆ 14 頁自律連続生成完了（全 14 頁 `Documented` / 独立 PDF 監査 14/14 `FAIL: 0 / CLEARED` / アンドン 0 件）→ **バッチ人間検収・全頁 `Frozen` 待ち**
-- [ ] **P3-1 〜 P3-4**: Phase 3 統合・`One Net, One Rule` 注入・3-Way BOM・独立横断監査・`Frozen`
-- [ ] **P4-1 〜 P4-3**: Phase 4 協働 Pre-Place（配線ゼロ・GUI `Lock`）・`Frozen`
+- [x] **P2-1 / P2-2**: Phase 2 パイプライン整備 ＆ 14 頁自律連続生成・v1.1 `3V3` 強化（全 10 点 `NT*`）・バッチ人間検収 **`Frozen`**（`2_pages/approval.md` `2026/12/01 21:01`）
+- [x] **P3-1 〜 P3-4**: Phase 3 統合・`One Net, One Rule` 注入・3-Way BOM・独立横断監査 **`Frozen`**（`3_nets/approval.md` `2026/12/01 21:37`）
+- [ ] **P4-1 〜 P4-3**: Phase 4 協働 Pre-Place（**Rev 1 `Documented`・70/70 配置・配線 0・未配線 DRC 0 → 人間 GUI `Lock` 協働／`4_preplace/approval.md` 待ち**）
 - [ ] **P5A-1 〜 P5A-3**: Stage 5A 人間実配線・`sync_reducer_pads.mjs`・Live DRC 0
 - [ ] **P5B-1 〜 P5B-4**: Stage 5B 決定論＆Reducer 監査・独立 PCB/DFM 監査（`FAIL: 0`）・最終 `Frozen`
 - [ ] **P6-1 〜 P6-3**: JLCPCB 発注・実機 Bring-Up・総括＆汎用ツール昇格

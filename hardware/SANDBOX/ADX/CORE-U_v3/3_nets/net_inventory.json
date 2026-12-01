@@ -1,0 +1,3464 @@
+{
+  "schema_version": "1.1",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "source_sheets_sha256": {
+    "S01_EFUSE_TPS259470": "947bb05eb32c3b0ae894f243104da2fb0f1d0f8c6abb766dda90e011d4c1e36b",
+    "S02_USB_CH342K": "1cc2033025be5b495569560ee8feacae4840938a881d00938918765d2e25b03b",
+    "S03_USB_COM_16P": "d7d6a4625b86488b25b7189dd2ace3e15639a915e985c6a578a3d8d9c7354632",
+    "S04_USB_COM_ESD": "d0714a5f1d911f3fda8241ad4fc30f85dc2f7830108f90cf9ebb1b472f318e87",
+    "S05_USB_COM_DET": "7ec007a28aecfca1fdd064240b78064543781f6885bf65667a03b59985684676",
+    "S06_USB_POW_6P": "e7bf1ff73c85d478351a729423d67ae552abe3bcf472fd85ae8db8252db75c43",
+    "S07_LDO_TPS70933": "bb940db56855d15a165e22a6696ecfae315c923fbac5cfc144af016b88ff96ef",
+    "S08_SENSE_TP181A2": "950adb8d33821aa2da266f5470075a34e0817423a61884098dfd856f1aa3b637",
+    "S09_MCU_ATTINY1616": "b3801f66c4c7c21536b17551ab106aa277a253c6f7a8b42a5711930162778d43",
+    "S10_BUS_IDC20P": "064386a1f6214aa1e1320c5a40f54b4f6452a516c1e79bc8178fb278bf937436",
+    "S11_LED_SYS": "347e512025cb50b6d85108fb16f2cbff918abc4905b92f342af368619a22a110",
+    "S12_LED_DRV_Q501": "a5d9f56e362c9c3979f78e6b01d89dba3f32f1e5e6cfae0232a4f5a2daa33a64",
+    "S13_LED_MCU": "6f1327269d1e27862e67240636e542fe6f962aa18f209364c102a8b0250d3c35",
+    "S14_LED_DRV_Q502": "9fbc152f57993158b1110b5b6ab1ffcff9633b4256d3d2a677e0412523eac7c5"
+  },
+  "summary": {
+    "total_pages": 14,
+    "total_real_components": 60,
+    "total_reducer_pads": 10,
+    "total_pcb_footprints": 70,
+    "total_nets": 58,
+    "global_flag_nets": 3,
+    "cross_page_port_nets": 26,
+    "intra_page_nets": 29
+  },
+  "nets": [
+    {
+      "net": "3V3",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 5,
+      "pages": [
+        "S02_USB_CH342K",
+        "S05_USB_COM_DET",
+        "S07_LDO_TPS70933",
+        "S08_SENSE_TP181A2",
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 13,
+      "pins": [
+        "C105.1",
+        "C201.1",
+        "C301.1",
+        "C302.1",
+        "C404.1",
+        "C407.1",
+        "NT204.1",
+        "NT301.1",
+        "R301.1",
+        "R302.1",
+        "U102.5",
+        "U402.7",
+        "U404.5"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "1206",
+        "ADX_FP_RED_040_020",
+        "ESSOP-10-150mil",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 7,
+      "pin_details": [
+        {
+          "pin": "C105.1",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C201.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C301.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C302.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C404.1",
+          "page": "S02_USB_CH342K",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C407.1",
+          "page": "S05_USB_COM_DET",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "NT204.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT301.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "R301.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R302.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U102.5",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "TPS70933DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "OUT"
+        },
+        {
+          "pin": "U402.7",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "VIO"
+        },
+        {
+          "pin": "U404.5",
+          "page": "S05_USB_COM_DET",
+          "mpn": "SN74LVC1G17DBVR(UMW)",
+          "package": "SOT-23-5",
+          "pin_name": "VCC"
+        }
+      ]
+    },
+    {
+      "net": "3V3_MCU_VDD",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT301.2",
+        "U301.4"
+      ],
+      "packages": [
+        "ADX_FP_RED_040_020",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT301.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U301.4",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "VDD"
+        }
+      ]
+    },
+    {
+      "net": "3V3_SENSE_V",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_SENSE_TP181A2"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT204.2",
+        "U201.3"
+      ],
+      "packages": [
+        "ADX_FP_RED_040_020",
+        "SC-70-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT204.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U201.3",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "TP181A2-CR",
+          "package": "SC-70-6",
+          "pin_name": "V+"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P01_AIN",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.2",
+        "U301.7"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P01_AIN",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P01_AIN",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.2",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U301.7",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PA6"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P02_CLK",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.4",
+        "U301.2"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P02_CLK",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P02_CLK",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.4",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "4"
+        },
+        {
+          "pin": "U301.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "EXTCLK/PA3"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.6",
+        "U301.5"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P03_DE",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P03_DE",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.6",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "6"
+        },
+        {
+          "pin": "U301.5",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PA4"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.7",
+        "U301.20"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P04_TX",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P04_TX",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.7",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "7"
+        },
+        {
+          "pin": "U301.20",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PA1"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.8",
+        "U301.1"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P05_RX",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P05_RX",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.8",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "8"
+        },
+        {
+          "pin": "U301.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PA2"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.9",
+        "U301.14"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P06_SCL",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P06_SCL",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.9",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "9"
+        },
+        {
+          "pin": "U301.14",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PB0"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.10",
+        "U301.13"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P07_SDA",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P07_SDA",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.10",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "10"
+        },
+        {
+          "pin": "U301.13",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PB1"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.12",
+        "U301.18"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P08_CS",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P08_CS",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.12",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "12"
+        },
+        {
+          "pin": "U301.18",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PC3"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.13",
+        "U301.17"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P09_MOSI",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P09_MOSI",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.13",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "13"
+        },
+        {
+          "pin": "U301.17",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PC2"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.14",
+        "U301.16"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P10_MISO",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P10_MISO",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.14",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "14"
+        },
+        {
+          "pin": "U301.16",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PC1"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "group": "G4_ADX_BUS_V5",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN301.15",
+        "U301.15"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_ADX_P11_SCK",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_BUS_IDC20P",
+          "id": "P_ADX_P11_SCK",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN301.15",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "15"
+        },
+        {
+          "pin": "U301.15",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PC0"
+        }
+      ]
+    },
+    {
+      "net": "CH342_UPDI_TX",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_USB_CH342K"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "D402.1",
+        "U402.8"
+      ],
+      "packages": [
+        "ESSOP-10-150mil",
+        "SOD-323"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "D402.1",
+          "page": "S02_USB_CH342K",
+          "mpn": "BAT54WS-7-F",
+          "package": "SOD-323",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U402.8",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "TXD0"
+        }
+      ]
+    },
+    {
+      "net": "CH342_V3",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_USB_CH342K"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "C403.1",
+        "U402.10"
+      ],
+      "packages": [
+        "0603",
+        "ESSOP-10-150mil"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C403.1",
+          "page": "S02_USB_CH342K",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U402.10",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "V3"
+        }
+      ]
+    },
+    {
+      "net": "EFUSE_DVDT",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_EFUSE_TPS259470"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "C106.1",
+        "U101.7"
+      ],
+      "packages": [
+        "0603",
+        "QFN-10(2x2)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C106.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603B222K500NT",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U101.7",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "DVDT"
+        }
+      ]
+    },
+    {
+      "net": "EFUSE_EN",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_EFUSE_TPS259470"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R103.2",
+        "R104.1",
+        "U101.1"
+      ],
+      "packages": [
+        "0603",
+        "QFN-10(2x2)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R103.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R104.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF2002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U101.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "EN/UVLO"
+        }
+      ]
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_EFUSE_TPS259470",
+        "S11_LED_SYS"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "D102.1",
+        "LED501.4",
+        "R507.2",
+        "U101.3",
+        "U101.4"
+      ],
+      "packages": [
+        "0603",
+        "QFN-10(2x2)",
+        "SMD-6P,3.4x3.3mm",
+        "SOD-123"
+      ],
+      "ports": [
+        {
+          "page": "S01_EFUSE_TPS259470",
+          "id": "P_EFUSE_FLT_N",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_LED_SYS",
+          "id": "P_EFUSE_FLT_N",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "D102.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "MMSZ5231BT1G",
+          "package": "SOD-123",
+          "pin_name": "K"
+        },
+        {
+          "pin": "LED501.4",
+          "page": "S11_LED_SYS",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "R-"
+        },
+        {
+          "pin": "R507.2",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U101.3",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "PG/AUXOFF"
+        },
+        {
+          "pin": "U101.4",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "FLT#/PGTH"
+        }
+      ]
+    },
+    {
+      "net": "EFUSE_ILM",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_EFUSE_TPS259470"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R107.1",
+        "U101.9"
+      ],
+      "packages": [
+        "0603",
+        "QFN-10(2x2)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R107.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF1201T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U101.9",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "ILM"
+        }
+      ]
+    },
+    {
+      "net": "EFUSE_OVLO",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_EFUSE_TPS259470"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R105.2",
+        "R106.1",
+        "U101.2"
+      ],
+      "packages": [
+        "0603",
+        "QFN-10(2x2)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R105.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R106.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF1202T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U101.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "OVLO/OVCSEL"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 13,
+      "pages": [
+        "S01_EFUSE_TPS259470",
+        "S02_USB_CH342K",
+        "S03_USB_COM_16P",
+        "S04_USB_COM_ESD",
+        "S05_USB_COM_DET",
+        "S06_USB_POW_6P",
+        "S07_LDO_TPS70933",
+        "S08_SENSE_TP181A2",
+        "S09_MCU_ATTINY1616",
+        "S10_BUS_IDC20P",
+        "S11_LED_SYS",
+        "S12_LED_DRV_Q501",
+        "S14_LED_DRV_Q502"
+      ],
+      "pin_count": 58,
+      "pins": [
+        "C101.2",
+        "C102.2",
+        "C103.2",
+        "C104.2",
+        "C105.2",
+        "C106.2",
+        "C201.2",
+        "C202.2",
+        "C301.2",
+        "C302.2",
+        "C401.2",
+        "C402.2",
+        "C403.2",
+        "C404.2",
+        "C407.2",
+        "CN301.1",
+        "CN301.11",
+        "CN301.16",
+        "CN301.3",
+        "CN301.5",
+        "D101.2",
+        "D102.2",
+        "D103.2",
+        "J101.7",
+        "J101.A12",
+        "J101.B12",
+        "J401.17",
+        "J401.18",
+        "J401.19",
+        "J401.20",
+        "J401.A1",
+        "J401.A12",
+        "J401.B1",
+        "J401.B12",
+        "LED501.1",
+        "Q501.2",
+        "Q502.2",
+        "R101.2",
+        "R102.2",
+        "R104.2",
+        "R106.2",
+        "R107.2",
+        "R203.2",
+        "R303.2",
+        "R401.2",
+        "R402.2",
+        "R404.2",
+        "R508.2",
+        "U101.8",
+        "U102.2",
+        "U201.1",
+        "U201.2",
+        "U301.21",
+        "U301.3",
+        "U401.2",
+        "U402.11",
+        "U402.3",
+        "U404.3"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "1206",
+        "ESSOP-10-150mil",
+        "Plugin,P=2.54mm",
+        "QFN-10(2x2)",
+        "QFN-20-EP(3x3)",
+        "SC-70-6",
+        "SMD",
+        "SMD-6P,3.4x3.3mm",
+        "SOD-123",
+        "SOD-123FL",
+        "SOT-23",
+        "SOT-23-5",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 49,
+      "pin_details": [
+        {
+          "pin": "C101.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C102.2",
+          "page": "S06_USB_POW_6P",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C103.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C104.2",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C105.2",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C106.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603B222K500NT",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C201.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C202.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C301.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C302.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C401.2",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C402.2",
+          "page": "S02_USB_CH342K",
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C403.2",
+          "page": "S02_USB_CH342K",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C404.2",
+          "page": "S02_USB_CH342K",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C407.2",
+          "page": "S05_USB_COM_DET",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "CN301.1",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "CN301.11",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "11"
+        },
+        {
+          "pin": "CN301.16",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "16"
+        },
+        {
+          "pin": "CN301.3",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "3"
+        },
+        {
+          "pin": "CN301.5",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "5"
+        },
+        {
+          "pin": "D101.2",
+          "page": "S06_USB_POW_6P",
+          "mpn": "SMF12A",
+          "package": "SOD-123FL",
+          "pin_name": "A"
+        },
+        {
+          "pin": "D102.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "MMSZ5231BT1G",
+          "package": "SOD-123",
+          "pin_name": "A"
+        },
+        {
+          "pin": "D103.2",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "SMF12A",
+          "package": "SOD-123FL",
+          "pin_name": "A"
+        },
+        {
+          "pin": "J101.7",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J101.A12",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J101.B12",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J401.17",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J401.18",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J401.19",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J401.20",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J401.A1",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J401.A12",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J401.B1",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J401.B12",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "LED501.1",
+          "page": "S11_LED_SYS",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "T-"
+        },
+        {
+          "pin": "Q501.2",
+          "page": "S12_LED_DRV_Q501",
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "S"
+        },
+        {
+          "pin": "Q502.2",
+          "page": "S14_LED_DRV_Q502",
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "S"
+        },
+        {
+          "pin": "R101.2",
+          "page": "S06_USB_POW_6P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R102.2",
+          "page": "S06_USB_POW_6P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R104.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF2002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R106.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF1202T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R107.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF1201T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R203.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R303.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R401.2",
+          "page": "S03_USB_COM_16P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R402.2",
+          "page": "S03_USB_COM_16P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R404.2",
+          "page": "S05_USB_COM_DET",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R508.2",
+          "page": "S12_LED_DRV_Q501",
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U101.8",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U102.2",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "TPS70933DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U201.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "TP181A2-CR",
+          "package": "SC-70-6",
+          "pin_name": "REF"
+        },
+        {
+          "pin": "U201.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "TP181A2-CR",
+          "package": "SC-70-6",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U301.21",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "EP"
+        },
+        {
+          "pin": "U301.3",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U401.2",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U402.11",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U402.3",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U404.3",
+          "page": "S05_USB_COM_DET",
+          "mpn": "SN74LVC1G17DBVR(UMW)",
+          "package": "SOT-23-5",
+          "pin_name": "GND"
+        }
+      ]
+    },
+    {
+      "net": "LED_MCU_G_A",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S13_LED_MCU"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED502.6",
+        "R506.2"
+      ],
+      "packages": [
+        "0603",
+        "SMD-6P,3.4x3.3mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED502.6",
+          "page": "S13_LED_MCU",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "T+"
+        },
+        {
+          "pin": "R506.2",
+          "page": "S13_LED_MCU",
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_MCU_K",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S13_LED_MCU",
+        "S14_LED_DRV_Q502"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "LED502.1",
+        "LED502.4",
+        "Q502.3"
+      ],
+      "packages": [
+        "SMD-6P,3.4x3.3mm",
+        "SOT-23"
+      ],
+      "ports": [
+        {
+          "page": "S13_LED_MCU",
+          "id": "P_LED_MCU_K",
+          "dir": "OUT"
+        },
+        {
+          "page": "S14_LED_DRV_Q502",
+          "id": "P_LED_MCU_K",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED502.1",
+          "page": "S13_LED_MCU",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "T-"
+        },
+        {
+          "pin": "LED502.4",
+          "page": "S13_LED_MCU",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "R-"
+        },
+        {
+          "pin": "Q502.3",
+          "page": "S14_LED_DRV_Q502",
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "D"
+        }
+      ]
+    },
+    {
+      "net": "LED_MCU_R_A",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S13_LED_MCU"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED502.5",
+        "R505.2"
+      ],
+      "packages": [
+        "0603",
+        "SMD-6P,3.4x3.3mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED502.5",
+          "page": "S13_LED_MCU",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "R+"
+        },
+        {
+          "pin": "R505.2",
+          "page": "S13_LED_MCU",
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_SYS_B_A",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_LED_SYS"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED501.2",
+        "R503.2"
+      ],
+      "packages": [
+        "0603",
+        "SMD-6P,3.4x3.3mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED501.2",
+          "page": "S11_LED_SYS",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "B+"
+        },
+        {
+          "pin": "R503.2",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_SYS_B_K",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S11_LED_SYS",
+        "S12_LED_DRV_Q501"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED501.3",
+        "Q501.3"
+      ],
+      "packages": [
+        "SMD-6P,3.4x3.3mm",
+        "SOT-23"
+      ],
+      "ports": [
+        {
+          "page": "S11_LED_SYS",
+          "id": "P_LED_SYS_B_K",
+          "dir": "OUT"
+        },
+        {
+          "page": "S12_LED_DRV_Q501",
+          "id": "P_LED_SYS_B_K",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED501.3",
+          "page": "S11_LED_SYS",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "B-"
+        },
+        {
+          "pin": "Q501.3",
+          "page": "S12_LED_DRV_Q501",
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "D"
+        }
+      ]
+    },
+    {
+      "net": "LED_SYS_G_A",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_LED_SYS"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED501.6",
+        "R502.2"
+      ],
+      "packages": [
+        "0603",
+        "SMD-6P,3.4x3.3mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED501.6",
+          "page": "S11_LED_SYS",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "T+"
+        },
+        {
+          "pin": "R502.2",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_SYS_G_JP",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_LED_SYS"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R501.2",
+        "R502.1"
+      ],
+      "packages": [
+        "0603",
+        "0805"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R501.2",
+          "page": "S11_LED_SYS",
+          "mpn": "0805W8F0000T5E",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R502.1",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "LED_SYS_R_A",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_LED_SYS"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "LED501.5",
+        "R504.2",
+        "R507.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD-6P,3.4x3.3mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED501.5",
+          "page": "S11_LED_SYS",
+          "mpn": "HVRTB-3433EPX",
+          "package": "SMD-6P,3.4x3.3mm",
+          "pin_name": "R+"
+        },
+        {
+          "pin": "R504.2",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R507.1",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "MCU_LED_PWM",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S09_MCU_ATTINY1616",
+        "S14_LED_DRV_Q502"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R303.1",
+        "R509.1",
+        "U301.10"
+      ],
+      "packages": [
+        "0603",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_MCU_LED_PWM",
+          "dir": "OUT"
+        },
+        {
+          "page": "S14_LED_DRV_Q502",
+          "id": "P_MCU_LED_PWM",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R303.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R509.1",
+          "page": "S14_LED_DRV_Q502",
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U301.10",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PB4"
+        }
+      ]
+    },
+    {
+      "net": "MCU_UPDI",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S02_USB_CH342K",
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "D402.2",
+        "R301.2",
+        "U301.19",
+        "U402.9"
+      ],
+      "packages": [
+        "0603",
+        "ESSOP-10-150mil",
+        "QFN-20-EP(3x3)",
+        "SOD-323"
+      ],
+      "ports": [
+        {
+          "page": "S02_USB_CH342K",
+          "id": "P_MCU_UPDI",
+          "dir": "BI"
+        },
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_MCU_UPDI",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "D402.2",
+          "page": "S02_USB_CH342K",
+          "mpn": "BAT54WS-7-F",
+          "package": "SOD-323",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R301.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U301.19",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PA0/RESET#/UPDI"
+        },
+        {
+          "pin": "U402.9",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "RXD0"
+        }
+      ]
+    },
+    {
+      "net": "MCU_USB_COM_DET",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R304.2",
+        "U301.9"
+      ],
+      "packages": [
+        "0603",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R304.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U301.9",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PB5"
+        }
+      ]
+    },
+    {
+      "net": "MCU_USB_RX",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S02_USB_CH342K",
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R302.2",
+        "U301.11",
+        "U402.5"
+      ],
+      "packages": [
+        "0603",
+        "ESSOP-10-150mil",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S02_USB_CH342K",
+          "id": "P_MCU_USB_RX",
+          "dir": "OUT"
+        },
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_MCU_USB_RX",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R302.2",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U301.11",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PB3/TOSC1"
+        },
+        {
+          "pin": "U402.5",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "TXD1"
+        }
+      ]
+    },
+    {
+      "net": "MCU_USB_TX",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S02_USB_CH342K",
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "U301.12",
+        "U402.6"
+      ],
+      "packages": [
+        "ESSOP-10-150mil",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S02_USB_CH342K",
+          "id": "P_MCU_USB_TX",
+          "dir": "IN"
+        },
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_MCU_USB_TX",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "U301.12",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PB2/TOSC2"
+        },
+        {
+          "pin": "U402.6",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "RXD1"
+        }
+      ]
+    },
+    {
+      "net": "Q502_GATE",
+      "group": "G5_LED_AND_DRIVERS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S14_LED_DRV_Q502"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "Q502.1",
+        "R509.2"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "Q502.1",
+          "page": "S14_LED_DRV_Q502",
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "G"
+        },
+        {
+          "pin": "R509.2",
+          "page": "S14_LED_DRV_Q502",
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_CC1",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_USB_COM_16P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J401.A5",
+        "R401.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J401.A5",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "CC1"
+        },
+        {
+          "pin": "R401.1",
+          "page": "S03_USB_COM_16P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_CC2",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_USB_COM_16P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J401.B5",
+        "R402.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J401.B5",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "CC2"
+        },
+        {
+          "pin": "R402.1",
+          "page": "S03_USB_COM_16P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_DET",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S05_USB_COM_DET",
+        "S09_MCU_ATTINY1616",
+        "S12_LED_DRV_Q501"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "Q501.1",
+        "R304.1",
+        "R508.1",
+        "U404.4"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23",
+        "SOT-23-5"
+      ],
+      "ports": [
+        {
+          "page": "S05_USB_COM_DET",
+          "id": "P_USB_COM_DET",
+          "dir": "OUT"
+        },
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_USB_COM_DET",
+          "dir": "IN"
+        },
+        {
+          "page": "S12_LED_DRV_Q501",
+          "id": "P_USB_COM_DET",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "Q501.1",
+          "page": "S12_LED_DRV_Q501",
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "G"
+        },
+        {
+          "pin": "R304.1",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R508.1",
+          "page": "S12_LED_DRV_Q501",
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U404.4",
+          "page": "S05_USB_COM_DET",
+          "mpn": "SN74LVC1G17DBVR(UMW)",
+          "package": "SOT-23-5",
+          "pin_name": "OUTY"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_DET_IN",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S05_USB_COM_DET"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R403.2",
+        "R404.1",
+        "U404.2"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R403.2",
+          "page": "S05_USB_COM_DET",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R404.1",
+          "page": "S05_USB_COM_DET",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U404.2",
+          "page": "S05_USB_COM_DET",
+          "mpn": "SN74LVC1G17DBVR(UMW)",
+          "package": "SOT-23-5",
+          "pin_name": "INA"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_DN",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S02_USB_CH342K",
+        "S03_USB_COM_16P",
+        "S04_USB_COM_ESD"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "J401.A7",
+        "J401.B7",
+        "U401.3",
+        "U401.4",
+        "U402.2"
+      ],
+      "packages": [
+        "ESSOP-10-150mil",
+        "SMD",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S02_USB_CH342K",
+          "id": "P_USB_COM_DN",
+          "dir": "BI"
+        },
+        {
+          "page": "S03_USB_COM_16P",
+          "id": "P_USB_COM_DN",
+          "dir": "BI"
+        },
+        {
+          "page": "S04_USB_COM_ESD",
+          "id": "P_USB_COM_DN",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J401.A7",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dn1"
+        },
+        {
+          "pin": "J401.B7",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dn2"
+        },
+        {
+          "pin": "U401.3",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO2"
+        },
+        {
+          "pin": "U401.4",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO2"
+        },
+        {
+          "pin": "U402.2",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "UD-"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_DP",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S02_USB_CH342K",
+        "S03_USB_COM_16P",
+        "S04_USB_COM_ESD"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "J401.A6",
+        "J401.B6",
+        "U401.1",
+        "U401.6",
+        "U402.1"
+      ],
+      "packages": [
+        "ESSOP-10-150mil",
+        "SMD",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S02_USB_CH342K",
+          "id": "P_USB_COM_DP",
+          "dir": "BI"
+        },
+        {
+          "page": "S03_USB_COM_16P",
+          "id": "P_USB_COM_DP",
+          "dir": "BI"
+        },
+        {
+          "page": "S04_USB_COM_ESD",
+          "id": "P_USB_COM_DP",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J401.A6",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dp1"
+        },
+        {
+          "pin": "J401.B6",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dp2"
+        },
+        {
+          "pin": "U401.1",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO1"
+        },
+        {
+          "pin": "U401.6",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO1"
+        },
+        {
+          "pin": "U402.1",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "UD+"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "group": "G1_POWER_AND_GND",
+      "scope": "cross_page_port",
+      "page_count": 4,
+      "pages": [
+        "S02_USB_CH342K",
+        "S03_USB_COM_16P",
+        "S04_USB_COM_ESD",
+        "S05_USB_COM_DET"
+      ],
+      "pin_count": 9,
+      "pins": [
+        "C401.1",
+        "C402.1",
+        "J401.A4",
+        "J401.A9",
+        "J401.B4",
+        "J401.B9",
+        "R403.1",
+        "U401.5",
+        "U402.4"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ESSOP-10-150mil",
+        "SMD",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S02_USB_CH342K",
+          "id": "P_USB_COM_VBUS",
+          "dir": "IN"
+        },
+        {
+          "page": "S03_USB_COM_16P",
+          "id": "P_USB_COM_VBUS",
+          "dir": "OUT"
+        },
+        {
+          "page": "S04_USB_COM_ESD",
+          "id": "P_USB_COM_VBUS",
+          "dir": "IN"
+        },
+        {
+          "page": "S05_USB_COM_DET",
+          "id": "P_USB_COM_VBUS",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C401.1",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C402.1",
+          "page": "S02_USB_CH342K",
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "J401.A4",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "J401.A9",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "J401.B4",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "J401.B9",
+          "page": "S03_USB_COM_16P",
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "R403.1",
+          "page": "S05_USB_COM_DET",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U401.5",
+          "page": "S04_USB_COM_ESD",
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "U402.4",
+          "page": "S02_USB_CH342K",
+          "mpn": "CH342K",
+          "package": "ESSOP-10-150mil",
+          "pin_name": "VDD5"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_CC1",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S06_USB_POW_6P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J101.A5",
+        "R101.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J101.A5",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "CC1"
+        },
+        {
+          "pin": "R101.1",
+          "page": "S06_USB_POW_6P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_CC2",
+      "group": "G3_USB_UPDI_AND_CONTROL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S06_USB_POW_6P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J101.B5",
+        "R102.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J101.B5",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "CC2"
+        },
+        {
+          "pin": "R102.1",
+          "page": "S06_USB_POW_6P",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "group": "G1_POWER_AND_GND",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S01_EFUSE_TPS259470",
+        "S06_USB_POW_6P",
+        "S11_LED_SYS"
+      ],
+      "pin_count": 8,
+      "pins": [
+        "C101.1",
+        "C102.1",
+        "D101.1",
+        "J101.A9",
+        "J101.B9",
+        "NT101.1",
+        "NT501.1",
+        "U101.5"
+      ],
+      "packages": [
+        "0603",
+        "1206",
+        "ADX_FP_RED_150_025",
+        "QFN-10(2x2)",
+        "SMD",
+        "SOD-123FL"
+      ],
+      "ports": [
+        {
+          "page": "S01_EFUSE_TPS259470",
+          "id": "P_USB_POW_VBUS",
+          "dir": "IN"
+        },
+        {
+          "page": "S06_USB_POW_6P",
+          "id": "P_USB_POW_VBUS",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_LED_SYS",
+          "id": "P_USB_POW_VBUS",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C101.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C102.1",
+          "page": "S06_USB_POW_6P",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "D101.1",
+          "page": "S06_USB_POW_6P",
+          "mpn": "SMF12A",
+          "package": "SOD-123FL",
+          "pin_name": "C"
+        },
+        {
+          "pin": "J101.A9",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "J101.B9",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "NT101.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT501.1",
+          "page": "S11_LED_SYS",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "W"
+        },
+        {
+          "pin": "U101.5",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "IN"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_DIV",
+      "group": "G1B_REDUCER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_EFUSE_TPS259470"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "NT101.2",
+        "R103.1",
+        "R105.1"
+      ],
+      "packages": [
+        "0603",
+        "ADX_FP_RED_150_025"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT101.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R103.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R105.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "0603WAF4702T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_LED",
+      "group": "G1B_REDUCER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_LED_SYS"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT501.2",
+        "R504.1"
+      ],
+      "packages": [
+        "0603",
+        "ADX_FP_RED_150_025"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT501.2",
+          "page": "S11_LED_SYS",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R504.1",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "group": "G1_POWER_AND_GND",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_EFUSE_TPS259470",
+        "S08_SENSE_TP181A2"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "C103.1",
+        "NT201.1",
+        "R201.1",
+        "U101.6"
+      ],
+      "packages": [
+        "1206",
+        "ADX_FP_RED_150_020",
+        "QFN-10(2x2)"
+      ],
+      "ports": [
+        {
+          "page": "S01_EFUSE_TPS259470",
+          "id": "P_VBUS_EFUSE",
+          "dir": "OUT"
+        },
+        {
+          "page": "S08_SENSE_TP181A2",
+          "id": "P_VBUS_EFUSE",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C103.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "NT201.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_150_020",
+          "package": "ADX_FP_RED_150_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "R201.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "HoJLR1206-1W-10mR-1%",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U101.6",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "OUT"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_EFUSE_SNS",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_SENSE_TP181A2"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT201.2",
+        "U201.4"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_020",
+        "SC-70-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT201.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_150_020",
+          "package": "ADX_FP_RED_150_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U201.4",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "TP181A2-CR",
+          "package": "SC-70-6",
+          "pin_name": "IN+"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_SENSE_TP181A2",
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "U201.6",
+        "U301.8"
+      ],
+      "packages": [
+        "QFN-20-EP(3x3)",
+        "SC-70-6"
+      ],
+      "ports": [
+        {
+          "page": "S08_SENSE_TP181A2",
+          "id": "P_VBUS_ISENSE",
+          "dir": "OUT"
+        },
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_VBUS_ISENSE",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "U201.6",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "TP181A2-CR",
+          "package": "SC-70-6",
+          "pin_name": "OUT"
+        },
+        {
+          "pin": "U301.8",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PA7"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_PROT",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 5,
+      "pages": [
+        "S07_LDO_TPS70933",
+        "S08_SENSE_TP181A2",
+        "S10_BUS_IDC20P",
+        "S11_LED_SYS",
+        "S13_LED_MCU"
+      ],
+      "pin_count": 11,
+      "pins": [
+        "CN301.17",
+        "CN301.18",
+        "CN301.19",
+        "CN301.20",
+        "D103.1",
+        "NT102.1",
+        "NT202.1",
+        "NT203.1",
+        "NT502.1",
+        "NT503.1",
+        "R201.2"
+      ],
+      "packages": [
+        "1206",
+        "ADX_FP_RED_150_020",
+        "ADX_FP_RED_150_025",
+        "ADX_FP_RED_150_040",
+        "Plugin,P=2.54mm",
+        "SOD-123FL"
+      ],
+      "ports": [],
+      "flag_count": 6,
+      "pin_details": [
+        {
+          "pin": "CN301.17",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "17"
+        },
+        {
+          "pin": "CN301.18",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "18"
+        },
+        {
+          "pin": "CN301.19",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "19"
+        },
+        {
+          "pin": "CN301.20",
+          "page": "S10_BUS_IDC20P",
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "20"
+        },
+        {
+          "pin": "D103.1",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "SMF12A",
+          "package": "SOD-123FL",
+          "pin_name": "C"
+        },
+        {
+          "pin": "NT102.1",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT202.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_150_020",
+          "package": "ADX_FP_RED_150_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT203.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT502.1",
+          "page": "S11_LED_SYS",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT503.1",
+          "page": "S13_LED_MCU",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "W"
+        },
+        {
+          "pin": "R201.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "HoJLR1206-1W-10mR-1%",
+          "package": "1206",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_PROT_DIV",
+      "group": "G1B_REDUCER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_SENSE_TP181A2"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT203.2",
+        "R202.1"
+      ],
+      "packages": [
+        "0603",
+        "ADX_FP_RED_150_025"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT203.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R202.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_PROT_LDO",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S07_LDO_TPS70933"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "C104.1",
+        "NT102.2",
+        "U102.1"
+      ],
+      "packages": [
+        "1206",
+        "ADX_FP_RED_150_040",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C104.1",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "NT102.2",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U102.1",
+          "page": "S07_LDO_TPS70933",
+          "mpn": "TPS70933DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_PROT_LED_MCU",
+      "group": "G1B_REDUCER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S13_LED_MCU"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "NT503.2",
+        "R505.1",
+        "R506.1"
+      ],
+      "packages": [
+        "0603",
+        "ADX_FP_RED_150_025"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT503.2",
+          "page": "S13_LED_MCU",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R505.1",
+          "page": "S13_LED_MCU",
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R506.1",
+          "page": "S13_LED_MCU",
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_PROT_LED_SYS",
+      "group": "G1B_REDUCER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_LED_SYS"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "NT502.2",
+        "R501.1",
+        "R503.1"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ADX_FP_RED_150_025"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT502.2",
+          "page": "S11_LED_SYS",
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R501.1",
+          "page": "S11_LED_SYS",
+          "mpn": "0805W8F0000T5E",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R503.1",
+          "page": "S11_LED_SYS",
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_PROT_SNS",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_SENSE_TP181A2"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT202.2",
+        "U201.5"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_020",
+        "SC-70-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT202.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "ADX_RED_150_020",
+          "package": "ADX_FP_RED_150_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U201.5",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "TP181A2-CR",
+          "package": "SC-70-6",
+          "pin_name": "IN-"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "group": "G2_ANALOG_SENSE_AND_PROTECTION",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_SENSE_TP181A2",
+        "S09_MCU_ATTINY1616"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "C202.1",
+        "R202.2",
+        "R203.1",
+        "U301.6"
+      ],
+      "packages": [
+        "0603",
+        "QFN-20-EP(3x3)"
+      ],
+      "ports": [
+        {
+          "page": "S08_SENSE_TP181A2",
+          "id": "P_VBUS_VSENSE",
+          "dir": "OUT"
+        },
+        {
+          "page": "S09_MCU_ATTINY1616",
+          "id": "P_VBUS_VSENSE",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C202.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R202.2",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R203.1",
+          "page": "S08_SENSE_TP181A2",
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U301.6",
+          "page": "S09_MCU_ATTINY1616",
+          "mpn": "ATTINY1616-MNR",
+          "package": "QFN-20-EP(3x3)",
+          "pin_name": "PA5"
+        }
+      ]
+    }
+  ]
+}

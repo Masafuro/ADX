@@ -62,3 +62,10 @@ SPDX-License-Identifier: CC-BY-4.0
 ## `S08_SENSE_TP181A2` — Rev 1.1 `PASS WITH NOTES` (`FAIL: 0 / WARN: 2`)
 - **`NT201`/`NT202` (`150_020`)・`NT203` (`150_025`)・`NT204` (`040_020`) 全 4 点適合**: `bom.csv` 0 件、`NT204` (`3V3 → 3V3_SENSE_V`) 降下 `<= 1.20 µV`・`4,964×` 電流余裕、`19.9V` サージ時 `PA5` 注入 `1.21–1.89 mA << 15 mA` 適合、`placed_pins.json` 鮮度一致。
 - **下流地雷**: `NT201`/`NT202` は `R201` パッド内縁直付け対称ケルビン、`C201 → NT204 → U201.3` 直線 `<= 3 mm` 密着、`U201` 出力 **`C_LOAD <= 1 nF`**（発振厳禁）、**`P2-03 WARN`**（Mode 2 無負荷 `6–7 mA` は `TP181A2-CR` `V_OS`/`V_OL` 不感帯→FW/Bring-Up 確認）、`R201` 実厚最大 `0.90 mm`・`70℃` 折点、`NT201..204` 橋接銅同期＆CPL 除外。
+
+---
+
+## Phase 3 Gate 2 独立横断監査（`3_nets/cross_page_audit.md`）— `PASS WITH NOTES` (`FAIL: 0 / WARN: 3 / PASS: 6`, `CLEARED`)
+- **`WARN-01`（Phase 4 / 5A `J101.A9/B9` 出口窓）**: `J101`（`C52711237`）の `B9`/`A9`（`0.701 mm` パッド）は両隣パッドとの空き幅から `0.15 mm × 2` を引いたトラック出口窓が **`1.1495 mm`**（`POWER_2A min = 1.20 mm` より `0.0505 mm` 狭い）。グローバル `POWER_2A` は絶対緩和せず、Phase 5A で **`J101.A9/B9 → D101.1 → C102.1` を Top 層 Solid Region / Copper Pour で接続**するか、`U101_FANOUT` と併せて局所 **`J101_FANOUT` Region Rule**（`minWidth = 0.70 mm`, パッド端 `<= 0.50 mm`）を設定して対処すること。
+- **`WARN-02`（Phase 5A 差動ペア GUI 確認）**: `pcb_rules_applied.json` の `readbackNetRules` で `USB_COM_DP`/`USB_COM_DN` の差動ペア欄が `"default"` を指している（`default` 自体が `DIFF_USB_COM` と 100% 同一値 `0.20/0.25/0.35 mm`, 間隔 `0.15/0.15/0.20 mm`, 長さ差 `2.00 mm` で実効等価）。Phase 5A 差動配線着手時に EasyEDA GUI 上で `DIFF_USB_COM` 動作を目視確認すること。
+- **`WARN-03`（原価試算・保守的側）**: `bom_lock.md` の 120 枚試算は `120` 個フラット参照で `\$4.9771`/枚としているが、実購入総数 `120 × Qty` 厳密ティア再計算では **`\$4.8647`/枚**（`-\$0.1124`/枚、目標上限 `\$6.50` に対し実残枠 `\$1.6353`/枚）。原価レポート改版時に `lot × Qty` 統一推奨。

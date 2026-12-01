@@ -1,0 +1,515 @@
+{
+  "schema_version": "2.0",
+  "pbp_version": "3.0",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "source_sheets_sha256": {
+    "S01_EFUSE_TPS259470": "947bb05eb32c3b0ae894f243104da2fb0f1d0f8c6abb766dda90e011d4c1e36b",
+    "S02_USB_CH342K": "1cc2033025be5b495569560ee8feacae4840938a881d00938918765d2e25b03b",
+    "S03_USB_COM_16P": "d7d6a4625b86488b25b7189dd2ace3e15639a915e985c6a578a3d8d9c7354632",
+    "S04_USB_COM_ESD": "d0714a5f1d911f3fda8241ad4fc30f85dc2f7830108f90cf9ebb1b472f318e87",
+    "S05_USB_COM_DET": "7ec007a28aecfca1fdd064240b78064543781f6885bf65667a03b59985684676",
+    "S06_USB_POW_6P": "e7bf1ff73c85d478351a729423d67ae552abe3bcf472fd85ae8db8252db75c43",
+    "S07_LDO_TPS70933": "bb940db56855d15a165e22a6696ecfae315c923fbac5cfc144af016b88ff96ef",
+    "S08_SENSE_TP181A2": "950adb8d33821aa2da266f5470075a34e0817423a61884098dfd856f1aa3b637",
+    "S09_MCU_ATTINY1616": "b3801f66c4c7c21536b17551ab106aa277a253c6f7a8b42a5711930162778d43",
+    "S10_BUS_IDC20P": "064386a1f6214aa1e1320c5a40f54b4f6452a516c1e79bc8178fb278bf937436",
+    "S11_LED_SYS": "347e512025cb50b6d85108fb16f2cbff918abc4905b92f342af368619a22a110",
+    "S12_LED_DRV_Q501": "a5d9f56e362c9c3979f78e6b01d89dba3f32f1e5e6cfae0232a4f5a2daa33a64",
+    "S13_LED_MCU": "6f1327269d1e27862e67240636e542fe6f962aa18f209364c102a8b0250d3c35",
+    "S14_LED_DRV_Q502": "9fbc152f57993158b1110b5b6ab1ffcff9633b4256d3d2a677e0412523eac7c5"
+  },
+  "pcb_stackup": {
+    "layers": 2,
+    "material": "FR4-TG155",
+    "thickness_mm": 1.6,
+    "copper_oz": {
+      "top": 1.0,
+      "bottom": 1.0
+    },
+    "surface_finish": "OSP",
+    "layer_plan": {
+      "L1_Top": "Single-side SMD/THT component placement + primary routing + POWER_2A copper pours + 10x NT* Reducer Pad bridges",
+      "L2_Bottom": "Near-continuous solid GND reference plane (minimal short jumpers <5mm only; zero splits under USB_DIFF_FS, ANALOG_SENSE, U101, U301, R201)"
+    }
+  },
+  "board_mechanical_ref": {
+    "form_factor": "8858 (88.0 x 58.0 mm)",
+    "mounting_holes": "4x M3 NPTH Phi3.30mm at (6,6), (6,52), (82,6), (82,52) mm with R=5.0mm keepout (non-electrical per 8858_formfactor.md)",
+    "edge_keepout_mm": {
+      "top_bottom_long_edges": 0.508,
+      "left_right_card_guide": 3.1
+    },
+    "test_points": "None in schematic (OSP board; primary probing via CN301 20P IDC + onboard CH342K UPDI + passive lands)."
+  },
+  "global_drc_defaults_mm": {
+    "min_trace_width": 0.15,
+    "default_trace_width": 0.2,
+    "min_clearance": 0.18,
+    "min_via_od": 0.6,
+    "min_via_drill": 0.3,
+    "copper_to_board_outline": 0.508
+  },
+  "net_classes": [
+    {
+      "name": "GND_PLANE",
+      "color": "#2E7D32",
+      "trace_width_mm": {
+        "min": 0.25,
+        "default": 0.5,
+        "max": 3.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "GND"
+      ],
+      "rationale": "2-layer Bottom near-continuous solid GND reference plane + multi-via stitching under U301.21 (|x|,|y|<=0.42mm, Bottom tented) and U402.11 GND thermal pads (NEVER under U101 HotRod VBUS bars) and wide thermal copper at U102.2 (TPS70933 GND). Pad fanout 0.15mm for 0.40mm QFN pitch."
+    },
+    {
+      "name": "POWER_2A",
+      "color": "#D32F2F",
+      "trace_width_mm": {
+        "min": 1.2,
+        "default": 1.5,
+        "max": 5.0
+      },
+      "via_mm": {
+        "od": 0.7,
+        "drill": 0.35
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "USB_POW_VBUS",
+        "VBUS_EFUSE",
+        "VBUS_PROT"
+      ],
+      "rationale": "TRUE One-Net-One-Rule 2.0A continuous / 2.78A eFuse limit trunk on 1oz 2-layer (min=1.20mm, default=1.50mm + Top copper pour => dT < 8C). All 8 thin branches isolated via NT101..NT503. Only U101.5/6 HotRod pad exit (<=0.50mm from pad edge) uses dedicated U101_FANOUT Region Rule (min=0.30mm) in Phase 4/5."
+    },
+    {
+      "name": "POWER_LOGIC",
+      "color": "#F57C00",
+      "trace_width_mm": {
+        "min": 0.4,
+        "default": 0.4,
+        "max": 1.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "3V3",
+        "VBUS_PROT_LDO",
+        "CH342_V3"
+      ],
+      "rationale": "TRUE One-Net-One-Rule 3.3V logic power trunk (min=0.40mm strict lock; >=1.0A capacity for TPS70933 150mA rated / 200-500mA I_CL & ATtiny1616 GPIO full-drive). Every pad on these nets is >=0.40mm (U102/U402/U404 >=0.559mm, NT102/NT204/NT301=0.40mm). Fine-pitch IC VDD pins U301.4 (0.201mm) & U201.3 (0.351mm) isolated via NT301/NT204."
+    },
+    {
+      "name": "POWER_BRANCH",
+      "color": "#FB8C00",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.25,
+        "max": 1.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "USB_COM_VBUS",
+        "USB_POW_VBUS_DIV",
+        "VBUS_PROT_DIV",
+        "USB_POW_VBUS_LED",
+        "VBUS_PROT_LED_SYS",
+        "VBUS_PROT_LED_MCU"
+      ],
+      "rationale": "Low-current (<15mA) power branches downstream of NT101/NT203/NT501/NT502/NT503 (0.25mm default) plus USB_COM_VBUS (~15mA CH342K self-power, J401 A4/B9/B4/A9 pads are 0.30mm wide)."
+    },
+    {
+      "name": "POWER_3V3_PIN",
+      "color": "#FFB300",
+      "trace_width_mm": {
+        "min": 0.18,
+        "default": 0.2,
+        "max": 0.35
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.18,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "3V3_MCU_VDD",
+        "3V3_SENSE_V"
+      ],
+      "rationale": "Short (~1mm) 0.20mm fine-pitch IC power entry stubs directly downstream of NT301 (C302/C301 -> NT301 -> U301.4 QFN-20 0.201mm pad, 5.3mR/1.06mV@200mA) and NT204 (C201 -> NT204 -> U201.3 SC-70-6 0.351mm pad, <=1.2uV@150uA)."
+    },
+    {
+      "name": "USB_DIFF_FS",
+      "color": "#7B1FA2",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.25,
+        "max": 0.35
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.3,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "USB_COM_DP",
+        "USB_COM_DN"
+      ],
+      "rationale": "USB 2.0 Full-Speed (12 Mbps) symmetric differential pair on 2-layer 1.6mm FR4. Zero stubs straight-through J401->U401->U402, total <=25mm, unbroken Bottom GND. PBP v3.0 R5.1: Via drill upgraded to 0.30mm (0.60mm OD) — zero 0.25mm microdrills."
+    },
+    {
+      "name": "ANALOG_SENSE",
+      "color": "#00838F",
+      "trace_width_mm": {
+        "min": 0.18,
+        "default": 0.2,
+        "max": 0.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.35,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "VBUS_EFUSE_SNS",
+        "VBUS_PROT_SNS",
+        "VBUS_ISENSE",
+        "VBUS_VSENSE"
+      ],
+      "rationale": "True 4-wire Kelvin sense pair downstream of NT201/NT202 (0.20mm symmetric equal-length to U201.4/5) + precision ADC outputs VBUS_ISENSE/VBUS_VSENSE (PA7/PA5). Enforces 0.35mm open-routing isolation from all other nets; pad fanout 0.15mm."
+    },
+    {
+      "name": "HIGH_Z_PROT",
+      "color": "#F9A825",
+      "trace_width_mm": {
+        "min": 0.15,
+        "default": 0.2,
+        "max": 0.4
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "EFUSE_EN",
+        "EFUSE_OVLO",
+        "EFUSE_ILM",
+        "EFUSE_DVDT",
+        "EFUSE_FLT_N",
+        "USB_COM_DET_IN",
+        "MCU_USB_COM_DET"
+      ],
+      "rationale": "10k-100kOhm high-impedance protection, divider, soft-start, and AUD-05 PB5 series protection (MCU_USB_COM_DET) nodes. Place R/C immediately adjacent to U101/U404/U301 pins."
+    },
+    {
+      "name": "SIG_STD",
+      "color": "#1976D2",
+      "trace_width_mm": {
+        "min": 0.15,
+        "default": 0.2,
+        "max": 0.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.18,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "ADX_P01_AIN",
+        "ADX_P02_CLK",
+        "ADX_P03_DE",
+        "ADX_P04_TX",
+        "ADX_P05_RX",
+        "ADX_P06_SCL",
+        "ADX_P07_SDA",
+        "ADX_P08_CS",
+        "ADX_P09_MOSI",
+        "ADX_P10_MISO",
+        "ADX_P11_SCK",
+        "MCU_UPDI",
+        "MCU_USB_TX",
+        "MCU_USB_RX",
+        "CH342_UPDI_TX",
+        "USB_COM_DET",
+        "MCU_LED_PWM",
+        "USB_COM_CC1",
+        "USB_COM_CC2",
+        "USB_POW_CC1",
+        "USB_POW_CC2",
+        "LED_SYS_G_JP",
+        "LED_SYS_G_A",
+        "LED_SYS_B_A",
+        "LED_SYS_B_K",
+        "LED_SYS_R_A",
+        "LED_MCU_R_A",
+        "LED_MCU_G_A",
+        "LED_MCU_K",
+        "Q502_GATE"
+      ],
+      "rationale": "Standard 3.3V digital, ADX-BUS v5.0 I/O, Type-C CC Rd, and LED drive signals. Separate MCU_LED_PWM from ANALOG_SENSE and ADX_P01_AIN (via CLR_030MM override). All via drills >=0.30mm."
+    }
+  ],
+  "differential_pairs": [
+    {
+      "name": "DIFF_USB_COM",
+      "positive": "USB_COM_DP",
+      "negative": "USB_COM_DN",
+      "trace_width_mm": 0.25,
+      "gap_mm": 0.15,
+      "clearance_mm": 0.3,
+      "max_length_mismatch_mm": 2.0,
+      "max_total_length_mm": 25.0,
+      "notes": "USB 2.0 Full-Speed (12 Mbps) on 2-layer 1.6mm FR4. Strict straight-through order J401 -> U401 -> U402, zero stubs, unbroken Bottom GND underneath."
+    }
+  ],
+  "net_by_net_clearances": [
+    {
+      "rule_name": "CLR_USB_DIFF_TO_ALL",
+      "from_class": "USB_DIFF_FS",
+      "to_class": "ALL_OTHER",
+      "clearance_mm": 0.3,
+      "cad_enforcement": "Bound via NetClass USB_DIFF_FS Safe Spacing = CLR_USB_DIFF_FS (0.30mm Track / 0.15mm Pad).",
+      "rationale": "Prevent crosstalk into/from USB_COM D+/D- differential pair."
+    },
+    {
+      "rule_name": "CLR_ANALOG_TO_NOISY",
+      "from_class": "ANALOG_SENSE",
+      "to_nets": [
+        "MCU_LED_PWM",
+        "USB_COM_DP",
+        "USB_COM_DN",
+        "ADX_P02_CLK",
+        "ADX_P11_SCK"
+      ],
+      "clearance_mm": 0.35,
+      "cad_enforcement": "Strictly enforced via NetClass ANALOG_SENSE Safe Spacing = CLR_ANALOG_SENSE (0.35mm Track / 0.15mm Pad vs all nets).",
+      "rationale": "Protect 4-wire Kelvin pair & ADC VBUS_ISENSE/VBUS_VSENSE from PWM, USB, and SPI/clock switching edges."
+    },
+    {
+      "rule_name": "CLR_POWER_2A_TO_SIG",
+      "from_class": "POWER_2A",
+      "to_class": "SIG_STD",
+      "clearance_mm": 0.25,
+      "cad_enforcement": "Bound via NetClass POWER_2A Safe Spacing = CLR_POWER_2A (0.25mm Track / 0.15mm Pad).",
+      "rationale": "Additional electrical/thermal separation between 2A 5V trunk (12V misconnection tolerant upstream) and 3.3V logic signals."
+    },
+    {
+      "rule_name": "CLR_AIN_TO_PWM",
+      "from_nets": [
+        "ADX_P01_AIN"
+      ],
+      "to_nets": [
+        "MCU_LED_PWM",
+        "USB_COM_DP",
+        "USB_COM_DN"
+      ],
+      "clearance_mm": 0.3,
+      "cad_enforcement": "Strictly enforced via per-net Safe Spacing override CLR_030MM (0.30mm Track / 0.15mm Pad) bound on ADX_P01_AIN and MCU_LED_PWM.",
+      "rationale": "Protect ADX-BUS analog input P01 from onboard PWM and USB switching noise."
+    }
+  ],
+  "per_net_clearance_overrides": [
+    {
+      "net": "ADX_P01_AIN",
+      "safe_spacing_rule": "CLR_030MM",
+      "routing_clearance_mm": 0.3,
+      "pad_fanout_clearance_mm": 0.15
+    },
+    {
+      "net": "MCU_LED_PWM",
+      "safe_spacing_rule": "CLR_030MM",
+      "routing_clearance_mm": 0.3,
+      "pad_fanout_clearance_mm": 0.15
+    }
+  ],
+  "region_rules_phase4_5": [
+    {
+      "name": "U101_FANOUT",
+      "target": "U101 (TPS259470ARPWR, HotRod VQFN-10, Pin 5 USB_POW_VBUS / Pin 6 VBUS_EFUSE)",
+      "extent_mm": "<= 0.50 mm from U101 pad edges",
+      "min_trace_width_mm": 0.3,
+      "rationale": "Allows HotRod 0.30mm pad exit into Top-layer 1.50mm+ copper pour while global POWER_2A remains strictly locked at minWidth = 1.20 mm everywhere else."
+    }
+  ],
+  "reducer_pad_rules": [
+    {
+      "ref": "NT101",
+      "device": "ADX_RED_150_025",
+      "wide_net": "USB_POW_VBUS",
+      "thin_net": "USB_POW_VBUS_DIV",
+      "placement": "Adjacent to C101/R103/R105"
+    },
+    {
+      "ref": "NT102",
+      "device": "ADX_RED_150_040",
+      "wide_net": "VBUS_PROT",
+      "thin_net": "VBUS_PROT_LDO",
+      "placement": "Adjacent to D103/C104/U102"
+    },
+    {
+      "ref": "NT201",
+      "device": "ADX_RED_150_020",
+      "wide_net": "VBUS_EFUSE",
+      "thin_net": "VBUS_EFUSE_SNS",
+      "placement": "Directly at R201.1 inner pad edge (true 4-wire Kelvin)"
+    },
+    {
+      "ref": "NT202",
+      "device": "ADX_RED_150_020",
+      "wide_net": "VBUS_PROT",
+      "thin_net": "VBUS_PROT_SNS",
+      "placement": "Directly at R201.2 inner pad edge (true 4-wire Kelvin)"
+    },
+    {
+      "ref": "NT203",
+      "device": "ADX_RED_150_025",
+      "wide_net": "VBUS_PROT",
+      "thin_net": "VBUS_PROT_DIV",
+      "placement": "Adjacent to R202/R203 VSENSE divider"
+    },
+    {
+      "ref": "NT204",
+      "device": "ADX_RED_040_020",
+      "wide_net": "3V3",
+      "thin_net": "3V3_SENSE_V",
+      "placement": "Inline C201.1 -> NT204 -> U201.3 (<=3mm total)"
+    },
+    {
+      "ref": "NT301",
+      "device": "ADX_RED_040_020",
+      "wide_net": "3V3",
+      "thin_net": "3V3_MCU_VDD",
+      "placement": "Inline C302 -> C301 -> NT301 -> ~1mm -> U301.4"
+    },
+    {
+      "ref": "NT501",
+      "device": "ADX_RED_150_025",
+      "wide_net": "USB_POW_VBUS",
+      "thin_net": "USB_POW_VBUS_LED",
+      "placement": "Adjacent to R504 fault LED branch"
+    },
+    {
+      "ref": "NT502",
+      "device": "ADX_RED_150_025",
+      "wide_net": "VBUS_PROT",
+      "thin_net": "VBUS_PROT_LED_SYS",
+      "placement": "Adjacent to R501/R503 LED_SYS branch"
+    },
+    {
+      "ref": "NT503",
+      "device": "ADX_RED_150_025",
+      "wide_net": "VBUS_PROT",
+      "thin_net": "VBUS_PROT_LED_MCU",
+      "placement": "Adjacent to R505/R506 LED_MCU branch"
+    }
+  ],
+  "topology_and_dfm_constraints": [
+    {
+      "id": "TOPO-01",
+      "title": "R201 10mOhm True 4-Wire Kelvin via NT201/NT202",
+      "nets": [
+        "VBUS_EFUSE",
+        "VBUS_EFUSE_SNS",
+        "VBUS_PROT",
+        "VBUS_PROT_SNS"
+      ],
+      "requirement": "Place NT201/NT202 Pin 1 (W) directly at inner edges of R201 (1206) pads with zero shared 2A trunk; route VBUS_EFUSE_SNS/VBUS_PROT_SNS as symmetric 0.20mm pair to U201.4/5."
+    },
+    {
+      "id": "TOPO-02",
+      "title": "USB-COM ESD Straight-Through Flow (Zero Stubs) & 180-deg Orientation Guard",
+      "nets": [
+        "USB_COM_DP",
+        "USB_COM_DN",
+        "USB_COM_VBUS"
+      ],
+      "requirement": "Place U401 (USBLC6-2SC6) immediately behind J401 and route D+/D- straight through pins 1->6 / 3->4 to U402 (CH342K) with zero T-stubs; verify Pin 1 orientation (180-deg flip shorts VBUS-GND). Place C401 right at U401.5 and short GND via at Pin 2."
+    },
+    {
+      "id": "TOPO-03",
+      "title": "2-Layer Bottom GND Plane Continuity",
+      "nets": [
+        "GND"
+      ],
+      "requirement": "Keep Bottom layer as an unbroken GND plane beneath USB_COM_DP/DN, U401, U201/R201, U101, and U301. Any Bottom-layer signal crossover must be <5mm and stitched with flanking GND vias."
+    },
+    {
+      "id": "TOPO-04",
+      "title": "eFuse & TVS Surge Path Ordering",
+      "nets": [
+        "USB_POW_VBUS",
+        "VBUS_PROT",
+        "GND"
+      ],
+      "requirement": "Route J101 -> D101 (SMF12A) -> C102 -> C101 -> U101 (TPS259470) in strict inline order; place D103 (SMF12A) directly on VBUS_PROT trunk before NT102 -> U102 LDO."
+    },
+    {
+      "id": "TOPO-05",
+      "title": "Thermal Pads, HotRod Copper & U102 LDO Dissipation",
+      "nets": [
+        "GND",
+        "USB_POW_VBUS",
+        "VBUS_EFUSE",
+        "3V3",
+        "VBUS_PROT_LDO"
+      ],
+      "requirement": "Thermal GND via arrays ONLY under true GND EPs: U301.21 (QFN-20-EP; >=0.30mm drill, 0.60mm OD within |x|,|y|<=0.42mm, Bottom 100% tented) and U402.11 (SSOP-10-EP). NEVER place GND vias under U101 (HotRod Pin 5/6 VBUS bars; dissipate via Top VBUS copper pours). Maximize GND/IN/OUT copper area around U102 (TPS70933DBVR, +85C thermal limit 85.7mA)."
+    },
+    {
+      "id": "TOPO-06",
+      "title": "3V3 Decoupling & NT301/NT204 Inline Proximity + U201 C_LOAD <= 1nF",
+      "nets": [
+        "3V3",
+        "3V3_MCU_VDD",
+        "3V3_SENSE_V",
+        "VBUS_ISENSE",
+        "CH342_V3"
+      ],
+      "requirement": "Place C302 -> C301 -> NT301 -> ~1mm -> U301.4 and C201 -> NT204 -> U201.3 (<=3mm total) strictly inline. Place C403 right at U402.10. Never exceed C_LOAD <= 1nF on U201.6 VBUS_ISENSE."
+    },
+    {
+      "id": "TOPO-07",
+      "title": "PCBA Critical Landmines (LED501/502 Pin 3 Chamfer, CN301 PBT 220C, MSL, No Ultrasonic, R501 JP_PWR_LED)",
+      "nets": [
+        "VBUS_PROT_LED_SYS",
+        "VBUS_PROT_LED_MCU",
+        "LED_SYS_G_JP"
+      ],
+      "requirement": "LED501/502 (HVRTB-3433EPX): Chamfer is Pin 3 (B-), NOT Pin 1 (reverse-voltage incompatible -> verify CPL 100%); MSL-2; NO ultrasonic cleaning. CN301 (C9039): PBT 220C/10s max -> NO reflow (THT wave/hand solder only), verify PTH drill 1.05-1.10mm & -Y Center Key. U301: MSL-3. R501 (0805 0R): unobstructed Top placement with silkscreen 'JP_PWR_LED'. J101/J401: THT shell legs shorter than 1.6mm PCB -> verify PiP paste fill. C102-C105 max real height 1.90mm (3D 1.30mm), R201 max 0.90mm."
+    },
+    {
+      "id": "TOPO-08",
+      "title": "Reducer Pad Sync & Manufacturing Exclusion (PBP v3.0 R7)",
+      "nets": [
+        "USB_POW_VBUS",
+        "VBUS_EFUSE",
+        "VBUS_PROT",
+        "3V3"
+      ],
+      "requirement": "Run sync_reducer_pads.mjs at Stage 5A completion to generate bridging copper on all 10 NT* pads; verify 0 mask/paste openings and 0 NT* in BOM/clean CPL via verify_reducer_pads.py; add JLCPCB CAM remark confirming NT* bridging copper is intentional Net-Tie."
+    }
+  ]
+}

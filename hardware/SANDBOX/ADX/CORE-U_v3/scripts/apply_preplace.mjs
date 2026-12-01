@@ -1,0 +1,305 @@
+#!/usr/bin/env node
+/**
+ * Phase 4 (4_preplace): Apply 8858 Mechanical Outline, 4x M3 NPTH Holes, and 70-Footprint Pre-Place (CORE-U v3)
+ *
+ * Strictly NO copper routing (0 tracks, 0 vias, 0 copper pours).
+ * Preserves all Phase 3 pcb_Drc rules (9 NetClasses, DIFF_USB_COM, 58 colors, Safe Spacing matrix).
+ * Runs live unrouted PCB DRC (must be 0 non-Connection errors), reads back exact world pad
+ * coordinates of all 70 footprints (60 real + 10 NT* Reducer Pads), exports EasyEDA native PCB PNG,
+ * and writes 4_preplace/preplace_report.json.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const REPO_ROOT = path.resolve(ROOT, "../../../..");
+const MCP_HELPER = path.join(REPO_ROOT, "agent/easyeda/ubuntu/mcp_call.mjs");
+const REF_PATH = path.join(ROOT, "3_nets/integrated/project_ref.json");
+const PLAN_PATH = path.join(ROOT, "4_preplace/preplace_plan.json");
+const OUT_REPORT = path.join(ROOT, "4_preplace/preplace_report.json");
+const OUT_PNG = path.join(ROOT, "4_preplace/preplace_full.png");
+const TMP_DIR = path.join(ROOT, "outputs");
+fs.mkdirSync(TMP_DIR, { recursive: true });
+
+const projectRef = JSON.parse(fs.readFileSync(REF_PATH, "utf8"));
+const plan = JSON.parse(fs.readFileSync(PLAN_PATH, "utf8"));
+
+// R9 Freshness Guard
+if (JSON.stringify(projectRef.source_sheets_sha256) !== JSON.stringify(plan.source_sheets_sha256)) {
+  console.error("ANDON ABORT: source_sheets_sha256 mismatch between project_ref.json and preplace_plan.json!");
+  process.exit(1);
+}
+
+function mcpCall(cmdPath, inputObj = {}) {
+  const stdout = execFileSync("node", [MCP_HELPER, cmdPath, JSON.stringify(inputObj)], {
+    encoding: "utf8",
+    maxBuffer: 40 * 1024 * 1024,
+  });
+  return JSON.parse(stdout);
+}
+
+function mcpInvoke(session, jsBody, inputObj = {}, timeoutMs = 150000) {
+  const tmpFile = path.join(TMP_DIR, `.tmp_preplace_${Date.now()}.js`);
+  fs.writeFileSync(tmpFile, `const INPUT = ${JSON.stringify(inputObj)};\n${jsBody}`, "utf8");
+  try {
+    const stdout = execFileSync(
+      "node",
+      [MCP_HELPER, "invoke", "--session", session, "--file", tmpFile, "--timeout", String(timeoutMs)],
+      { encoding: "utf8", maxBuffer: 40 * 1024 * 1024 }
+    );
+    const parsed = JSON.parse(stdout);
+    if (parsed?.ok === false) {
+      throw new Error(`EasyEDA invoke failed: ${JSON.stringify(parsed)}`);
+    }
+    return parsed?.data?.result ?? parsed?.data ?? parsed;
+  } finally {
+    try { fs.unlinkSync(tmpFile); } catch {}
+  }
+}
+
+const sleepMs = (ms) => new Promise((r) => setTimeout(r, ms));
+
+console.log("[MCP] Opening isolated EasyEDA CLI session...");
+const openResp = mcpCall("open", {});
+const session = openResp?.data?.sessionId || openResp?.data?.session || openResp?.sessionId || openResp?.session;
+if (!session) throw new Error(`Failed to open session: ${JSON.stringify(openResp)}`);
+console.log(`[MCP] Session opened: ${session}`);
+await sleepMs(2500);
+
+try {
+  const res = mcpInvoke(
+    session,
+    `
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    const MM = 1 / 0.0254;
+    const snap = (v) => Math.round(v * 1000) / 1000;
+    const { projectUuid, pcbUuid, plan } = INPUT;
+
+    await eda.dmt_Project.openProject(projectUuid);
+    await sleep(3500);
+    if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
+
+    await eda.dmt_EditorControl.openDocument(pcbUuid);
+    await sleep(3000);
+
+    // 1. Clean any prior Board Outline polylines & standalone NPTH mounting pads (idempotency)
+    const existingPolys = (await eda.pcb_PrimitivePolyline.getAll()) || [];
+    for (const pl of existingPolys) {
+      if (pl.getState_Layer?.() === 11) {
+        try { await eda.pcb_PrimitivePolyline.delete(pl.getState_PrimitiveId()); } catch {}
+      }
+    }
+    const existingPads = (await eda.pcb_PrimitivePad.getAll()) || [];
+    for (const pd of existingPads) {
+      const pnum = String(pd.getState_PadNumber?.() || "");
+      if (pnum.startsWith("MH")) {
+        try { await eda.pcb_PrimitivePad.delete(pd.getState_PrimitiveId()); } catch {}
+      }
+    }
+
+    // 2. Draw exact 8858 Board Outline (88.0 x 58.0 mm, C0 square corners, origin (0,0))
+    const W = snap(plan.mechanical.width_mm * MM);
+    const H = snap(plan.mechanical.height_mm * MM);
+    const outlinePoly = eda.pcb_MathPolygon.createPolygon([0, 0, "L", W, 0, W, H, 0, H, 0, 0]);
+    const outlineCreated = await eda.pcb_PrimitivePolyline.create("", 11, outlinePoly, 10, false);
+
+    // 3. Create 4x M3 NPTH Mounting Holes (Phi 3.30 mm = 129.921 mil) via EasyEDA Pro NPTH Pad (layer 12, metallization=false)
+    const holeResults = [];
+    for (const mh of plan.mechanical.m3_mounting_holes) {
+      const hx = snap(mh.x_mm * MM);
+      const hy = snap(mh.y_mm * MM);
+      const hd = snap(mh.drill_mm * MM);
+      let ok = false;
+      let err = null;
+      let padId = null;
+      try {
+        const hObj = await eda.pcb_PrimitivePad.create(
+          12, mh.name, hx, hy, 0, ["ELLIPSE", hd, hd], "", ["ROUND", hd], 0, 0, 0, false
+        );
+        if (hObj) {
+          padId = hObj.getState_PrimitiveId();
+          try { await eda.pcb_PrimitivePad.modify(padId, { metallization: false, plated: false }); } catch {}
+          ok = true;
+        }
+      } catch (e) {
+        err = String(e?.message || e);
+      }
+      holeResults.push({ name: mh.name, x_mm: mh.x_mm, y_mm: mh.y_mm, drill_mm: mh.drill_mm, ok, padId, err });
+    }
+
+    // 4. Place all 70 footprints on Top Layer (layer = 1)
+    const allComps = (await eda.pcb_PrimitiveComponent.getAll()) || [];
+    const compByDes = {};
+    for (const c of allComps) {
+      compByDes[c.getState_Designator()] = c;
+    }
+
+    const placeResults = [];
+    for (const p of plan.placements) {
+      const c = compByDes[p.ref];
+      if (!c) {
+        placeResults.push({ ref: p.ref, ok: false, err: "Component not found on PCB" });
+        continue;
+      }
+      const cid = c.getState_PrimitiveId();
+      const tx = snap(p.x * MM);
+      const ty = snap(p.y * MM);
+      const modOk = await eda.pcb_PrimitiveComponent.modify(cid, {
+        x: tx,
+        y: ty,
+        rotation: p.rot,
+        layer: 1,
+      });
+      placeResults.push({ ref: p.ref, ok: Boolean(modOk), x_mm: p.x, y_mm: p.y, rot: p.rot, lock: p.lock });
+    }
+
+    // Save PCB document
+    await eda.pcb_Document.save();
+    await sleep(1500);
+
+    // 5. Verify zero copper routing & Phase 3 rule preservation
+    const copperLines = ((await eda.pcb_PrimitiveLine?.getAll?.()) || []).filter((l) => [1, 2].includes(l.getState_Layer?.()));
+    const vias = (await eda.pcb_PrimitiveVia?.getAll?.()) || [];
+    const readbackClasses = (await eda.pcb_Drc.getAllNetClasses()) || [];
+    const readbackDiffs = (await eda.pcb_Drc.getAllDifferentialPairs()) || [];
+
+    // 6. Live Unrouted PCB DRC Check (must be 0 non-Connection errors!)
+    const liveDrcRaw = await eda.pcb_Drc.check(true, false, true);
+    const nonConnDrcErrors = [];
+    let unroutedCount = 0;
+    for (const cat of (liveDrcRaw || [])) {
+      if (cat.name === "Connection Error") {
+        for (const sub of (cat.list || [])) unroutedCount += (sub.list || []).length;
+        continue;
+      }
+      for (const sub of (cat.list || [])) {
+        for (const item of (sub.list || [])) {
+          nonConnDrcErrors.push({
+            cat: cat.name,
+            sub: sub.name,
+            rule: item.ruleName,
+            obj1: (item.obj1?.typeName || "") + " " + (item.obj1?.suffix || ""),
+            obj2: item.obj2 ? ((item.obj2.typeName || "") + " " + (item.obj2.suffix || "")) : "",
+            param: item.explanation?.param || null,
+          });
+        }
+      }
+    }
+
+    // 7. Read back exact world positions of all 70 footprints and all pads
+    const placedReadback = [];
+    for (const c of (await eda.pcb_PrimitiveComponent.getAll()) || []) {
+      const cid = c.getState_PrimitiveId();
+      const des = c.getState_Designator();
+      const cx = +(c.getState_X() * 0.0254).toFixed(3);
+      const cy = +(c.getState_Y() * 0.0254).toFixed(3);
+      const crot = c.getState_Rotation();
+      const pins = (await eda.pcb_PrimitiveComponent.getAllPinsByPrimitiveId(cid)) || [];
+      const padList = pins.map((pin) => ({
+        num: String(pin.getState_PadNumber()),
+        net: pin.getState_Net?.() || "",
+        x_mm: +(pin.getState_X() * 0.0254).toFixed(3),
+        y_mm: +(pin.getState_Y() * 0.0254).toFixed(3),
+        layer: pin.getState_Layer?.(),
+      }));
+      placedReadback.push({ ref: des, x_mm: cx, y_mm: cy, rot: crot, layer: c.getState_Layer(), pads: padList });
+    }
+    placedReadback.sort((a, b) => a.ref.localeCompare(b.ref, undefined, { numeric: true }));
+
+    // 8. Export EasyEDA native PCB view PNG
+    const toB64 = async (fileObj) => {
+      const buf = await fileObj.arrayBuffer();
+      const bytes = new Uint8Array(buf);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i += 8192) {
+        bin += String.fromCharCode(...bytes.subarray(i, i + 8192));
+      }
+      return btoa(bin);
+    };
+    let pngBase64 = null;
+    let pngMethod = null;
+    try {
+      if (eda.dmt_EditorControl?.zoomToRegion) {
+        await eda.dmt_EditorControl.zoomToRegion(-180, 3650, 2450, -180);
+      } else {
+        await eda.dmt_EditorControl.zoomToAllPrimitives?.();
+      }
+      await sleep(900);
+      if (eda.pcb_ManufactureData?.get2DImageFile) {
+        const imgFile = await eda.pcb_ManufactureData.get2DImageFile("preplace_full");
+        if (imgFile) { pngBase64 = await toB64(imgFile); pngMethod = "pcb_ManufactureData.get2DImageFile"; }
+      }
+      if (!pngBase64 && eda.dmt_EditorControl?.getCurrentRenderedAreaImage) {
+        const imgFile = await eda.dmt_EditorControl.getCurrentRenderedAreaImage();
+        if (imgFile) { pngBase64 = await toB64(imgFile); pngMethod = "dmt_EditorControl.getCurrentRenderedAreaImage"; }
+      }
+      if (!pngBase64 && eda.pcb_ManufactureData?.getPngFile) {
+        const imgFile = await eda.pcb_ManufactureData.getPngFile("preplace_full");
+        if (imgFile) { pngBase64 = await toB64(imgFile); pngMethod = "pcb_ManufactureData.getPngFile"; }
+      }
+    } catch (e) {
+      pngMethod = "ERR: " + String(e?.message || e);
+    }
+
+    return {
+      outlineOk: Boolean(outlineCreated),
+      holeResults,
+      placedCount: placeResults.filter((x) => x.ok).length,
+      placeErrors: placeResults.filter((x) => !x.ok),
+      copperTrackCount: copperLines.length,
+      viaCount: vias.length,
+      preservedNetClassCount: readbackClasses.length,
+      preservedDiffPairCount: readbackDiffs.length,
+      unroutedAirwireCount: unroutedCount,
+      liveNonConnDrcErrorCount: nonConnDrcErrors.length,
+      liveNonConnDrcErrors: nonConnDrcErrors,
+      pngMethod,
+      pngBase64,
+      placedReadback,
+    };
+    `,
+    {
+      projectUuid: projectRef.projectUuid,
+      pcbUuid: projectRef.pcbUuid,
+      plan,
+    }
+  );
+
+  if (res.pngBase64) {
+    fs.writeFileSync(OUT_PNG, Buffer.from(res.pngBase64, "base64"));
+    delete res.pngBase64;
+    console.log(`Wrote ${OUT_PNG} (via ${res.pngMethod})`);
+  } else {
+    console.log(`Warning: PNG export returned none (${res.pngMethod})`);
+  }
+
+  const report = {
+    schema_version: "1.1",
+    appliedAt: new Date().toISOString(),
+    project: projectRef.project,
+    projectUuid: projectRef.projectUuid,
+    pcbUuid: projectRef.pcbUuid,
+    source_sheets_sha256: projectRef.source_sheets_sha256,
+    result: res,
+  };
+  fs.writeFileSync(OUT_REPORT, JSON.stringify(report, null, 2) + "\n", "utf8");
+
+  console.log("=== PHASE 4 PRE-PLACE SUMMARY (CORE-U v3) ===");
+  console.log(`outlineOk=${res.outlineOk} | M3 holes=${res.holeResults.filter((h) => h.ok).length}/4 | placed=${res.placedCount}/70`);
+  console.log(`No-Routing check: copperTracks=${res.copperTrackCount}, vias=${res.viaCount}`);
+  console.log(`Phase 3 rules preserved: NetClasses=${res.preservedNetClassCount}/9, DiffPairs=${res.preservedDiffPairCount}/1`);
+  console.log(`Unrouted airwires: ${res.unroutedAirwireCount}`);
+  console.log(`Live Non-Connection PCB DRC Errors: ${res.liveNonConnDrcErrorCount}`);
+  if (res.liveNonConnDrcErrorCount > 0) {
+    console.log("DRC ERRORS:", JSON.stringify(res.liveNonConnDrcErrors.slice(0, 15), null, 2));
+  }
+} finally {
+  console.log(`[MCP] Closing & destroying CLI session ${session}...`);
+  try {
+    mcpCall("session.close", { session, destroy: true });
+    console.log("[MCP] Session closed cleanly.");
+  } catch (e) {
+    console.error("[MCP] Warning: session.close failed:", e.message);
+  }
+}
