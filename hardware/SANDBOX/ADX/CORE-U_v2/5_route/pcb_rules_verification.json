@@ -1,0 +1,257 @@
+{
+  "schema_version": "2.0",
+  "overall": "PASS",
+  "passCount": 10,
+  "failCount": 0,
+  "gerberFiles": [
+    "Drill_NPTH_Through.DRL",
+    "Drill_PTH_Through.DRL",
+    "Drill_PTH_Through_Via.DRL",
+    "FlyingProbeTesting.json",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_DocumentLayer.GDL",
+    "Gerber_DrillDrawingLayer.GDD",
+    "Gerber_TopLayer.GTL",
+    "Gerber_TopPasteMaskLayer.GTP",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "How-to-order-PCB.txt"
+  ],
+  "l2Jumpers": [
+    {
+      "net": "ADX_P07_SDA",
+      "len_mm": 4.7,
+      "segs": 2
+    },
+    {
+      "net": "MCU_USB_RX",
+      "len_mm": 4.55,
+      "segs": 1
+    },
+    {
+      "net": "MCU_USB_TX",
+      "len_mm": 4.55,
+      "segs": 1
+    },
+    {
+      "net": "ADX_P03_DE",
+      "len_mm": 4.41,
+      "segs": 1
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "len_mm": 4.32,
+      "segs": 2
+    },
+    {
+      "net": "USB_COM_DP",
+      "len_mm": 4.05,
+      "segs": 2
+    },
+    {
+      "net": "LED_SYS_R_A",
+      "len_mm": 3.9,
+      "segs": 1
+    },
+    {
+      "net": "MCU_UPDI",
+      "len_mm": 3.8,
+      "segs": 1
+    },
+    {
+      "net": "VBUS_PROT",
+      "len_mm": 3.6,
+      "segs": 1
+    },
+    {
+      "net": "3V3",
+      "len_mm": 3.6,
+      "segs": 1
+    },
+    {
+      "net": "3V3",
+      "len_mm": 3.55,
+      "segs": 1
+    },
+    {
+      "net": "3V3",
+      "len_mm": 3.55,
+      "segs": 1
+    },
+    {
+      "net": "USB_POW_CC2",
+      "len_mm": 3.52,
+      "segs": 2
+    },
+    {
+      "net": "MCU_LED_PWM",
+      "len_mm": 3.45,
+      "segs": 1
+    },
+    {
+      "net": "3V3",
+      "len_mm": 3.2,
+      "segs": 1
+    },
+    {
+      "net": "USB_COM_DET",
+      "len_mm": 3.15,
+      "segs": 1
+    },
+    {
+      "net": "3V3",
+      "len_mm": 3.1,
+      "segs": 1
+    },
+    {
+      "net": "USB_POW_CC1",
+      "len_mm": 3.07,
+      "segs": 2
+    },
+    {
+      "net": "USB_COM_CC2",
+      "len_mm": 2.83,
+      "segs": 2
+    },
+    {
+      "net": "3V3",
+      "len_mm": 2.6,
+      "segs": 1
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "len_mm": 2.5,
+      "segs": 1
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "len_mm": 2.4,
+      "segs": 1
+    },
+    {
+      "net": "MCU_UPDI",
+      "len_mm": 2.4,
+      "segs": 1
+    },
+    {
+      "net": "ADX_P02_CLK",
+      "len_mm": 2.4,
+      "segs": 1
+    },
+    {
+      "net": "3V3",
+      "len_mm": 2.4,
+      "segs": 1
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "len_mm": 2.3,
+      "segs": 1
+    },
+    {
+      "net": "USB_COM_DET",
+      "len_mm": 2.2,
+      "segs": 1
+    },
+    {
+      "net": "3V3",
+      "len_mm": 2.2,
+      "segs": 1
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "len_mm": 2.15,
+      "segs": 1
+    },
+    {
+      "net": "MCU_LED_PWM",
+      "len_mm": 2.1,
+      "segs": 1
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "len_mm": 2.0,
+      "segs": 1
+    },
+    {
+      "net": "LED_MCU_K",
+      "len_mm": 2.0,
+      "segs": 1
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "len_mm": 1.98,
+      "segs": 1
+    },
+    {
+      "net": "MCU_UPDI",
+      "len_mm": 1.9,
+      "segs": 1
+    }
+  ],
+  "checks": [
+    {
+      "id": "CHK-01",
+      "name": "Strict 0/45/90-deg copper routing (all segments)",
+      "status": "PASS",
+      "detail": "471 tracks checked; non-45deg count = 0"
+    },
+    {
+      "id": "CHK-02",
+      "name": "Human-Locked 5 components immutable (0.000mm drift)",
+      "status": "PASS",
+      "detail": "Verified ['CN301', 'J401', 'J101', 'LED501', 'LED502']; max drift = 0.000 mm"
+    },
+    {
+      "id": "CHK-03",
+      "name": "POWER_2A branch_rules & TOPO-05 (1.50mm trunks, U101 exit<=0.65mm, Top VBUS pours)",
+      "status": "PASS",
+      "detail": "trunks={'USB_POW_VBUS': {'wide_segs': 7, 'wide_len_mm': 10.88}, 'VBUS_EFUSE': {'wide_segs': 4, 'wide_len_mm': 6.83}, 'VBUS_PROT': {'wide_segs': 8, 'wide_len_mm': 29.96}}, U101_0.30mm_exits=[0.6, 0.65] (sum=1.25mm<=1.35mm), topPours=['GND_BOT', 'VBUS_IN_TOP', 'VBUS_EFUSE_TOP', 'VBUS_PROT_TOP']"
+    },
+    {
+      "id": "CHK-04",
+      "name": "USB_DIFF_FS (TOPO-02: A/B/Total mismatch <=2.0mm, <=25mm, 0 micro-drills)",
+      "status": "PASS",
+      "detail": "A_mis=1.32mm, B_mis=0.48mm (B6=15.48,B7=15.96), Tot_mis=1.72mm (DP=17.68,DN=15.96), drills<0.30mm=0"
+    },
+    {
+      "id": "CHK-05",
+      "name": "AUD-12 Thermal Via Compliance (U101=0, U301<=0.42mm, U402=4)",
+      "status": "PASS",
+      "detail": "U101_under=0, U301_EP=2 (max |dx|,|dy|=0.35mm), U402_EP=4"
+    },
+    {
+      "id": "CHK-06",
+      "name": "TOPO-03 Bottom L2 Continuity (ALL jumpers < 5.0mm, ZERO under U301/U201/R201)",
+      "status": "PASS",
+      "detail": "jumpers=34, max_len=4.70mm, over_5mm=[], protected_hits=[]"
+    },
+    {
+      "id": "CHK-07",
+      "name": "8858 Keepouts (Card Guide 3.1mm, Edge >=0.508mm, M3 R>=5.0mm, M1-M4)",
+      "status": "PASS",
+      "detail": "GND_BOT X=[3.10..84.90], Y=[0.55..57.45], min_M3_dist=5.20mm, via_violations=0"
+    },
+    {
+      "id": "CHK-08",
+      "name": "Live EasyEDA Pro PCB DRC == 0 (strict + verbose)",
+      "status": "PASS",
+      "detail": "drcStrictPass=True, totalErrors=0 (conn=0, nonConn=0)"
+    },
+    {
+      "id": "CHK-09",
+      "name": "Gerber ZIP (15 files, Top VBUS G36 pours>=3, 4x M3 NPTH) + CPL 59/59 + BOM SHA-256",
+      "status": "PASS",
+      "detail": "files=15, GTL_G36=4, M3_NPTH=4(3.29999), CPL=59/59, bom_sha=True"
+    },
+    {
+      "id": "CHK-10",
+      "name": "R8 SHA-256 Chain Integrity (2_pages == 3_nets == 4_preplace == 5_route)",
+      "status": "PASS",
+      "detail": "14/14 sheet.json hashes identical across Phase 2/3/4/5 (mismatches=0)"
+    }
+  ]
+}

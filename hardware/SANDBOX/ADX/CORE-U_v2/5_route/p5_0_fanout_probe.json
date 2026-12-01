@@ -1,0 +1,257 @@
+{
+  "edaKeys": [
+    "pcb_Drc",
+    "pcb_PrimitivePour",
+    "pcb_PrimitivePoured",
+    "pcb_PrimitiveRegion",
+    "pcb_PrimitiveVia",
+    "sch_Drc",
+    "sch_SourceDrc"
+  ],
+  "regionPrimKeys": [
+    "pcb_Primitive",
+    "pcb_PrimitiveArc",
+    "pcb_PrimitiveAttribute",
+    "pcb_PrimitiveComponent",
+    "pcb_PrimitiveFill",
+    "pcb_PrimitiveDimension",
+    "pcb_PrimitiveImage",
+    "pcb_PrimitiveLine",
+    "pcb_PrimitiveObject",
+    "pcb_PrimitivePad",
+    "pcb_PrimitivePolyline",
+    "pcb_PrimitivePour",
+    "pcb_PrimitivePoured",
+    "pcb_PrimitiveRegion",
+    "pcb_PrimitiveString",
+    "pcb_PrimitiveVia"
+  ],
+  "drcMethods": [
+    "check",
+    "getRealTimeDrcStatus",
+    "startRealTimeDrc",
+    "stopRealTimeDrc",
+    "getCurrentRuleConfigurationName",
+    "getCurrentRuleConfiguration",
+    "getRuleConfiguration",
+    "getAllRuleConfigurations",
+    "saveRuleConfiguration",
+    "renameRuleConfiguration",
+    "deleteRuleConfiguration",
+    "getDefaultRuleConfigurationName",
+    "setAsDefaultRuleConfiguration",
+    "overwriteCurrentRuleConfiguration",
+    "getNetRules",
+    "overwriteNetRules",
+    "getNetByNetRules",
+    "overwriteNetByNetRules",
+    "getRegionRules",
+    "overwriteRegionRules",
+    "createNetClass",
+    "deleteNetClass",
+    "modifyNetClassName",
+    "addNetToNetClass",
+    "removeNetFromNetClass",
+    "getAllNetClasses",
+    "createDifferentialPair",
+    "deleteDifferentialPair",
+    "modifyDifferentialPairName",
+    "modifyDifferentialPairPositiveNet",
+    "modifyDifferentialPairNegativeNet",
+    "getAllDifferentialPairs",
+    "createEqualLengthNetGroup",
+    "deleteEqualLengthNetGroup",
+    "modifyEqualLengthNetGroupName",
+    "addNetToEqualLengthNetGroup",
+    "removeNetFromEqualLengthNetGroup",
+    "getAllEqualLengthNetGroups",
+    "createPadPairGroup",
+    "deletePadPairGroup",
+    "modifyPadPairGroupName",
+    "addPadPairToPadPairGroup",
+    "removePadPairFromPadPairGroup",
+    "getAllPadPairGroups",
+    "getPadPairGroupMinWireLength",
+    "getDrcResult",
+    "checkDetailed"
+  ],
+  "regionObjMethods": {
+    "pcb_PrimitiveFill": [
+      "create",
+      "delete",
+      "modify",
+      "get",
+      "getAllPrimitiveId",
+      "getAll"
+    ],
+    "pcb_PrimitivePolyline": [
+      "create",
+      "delete",
+      "modify",
+      "get",
+      "getAllPrimitiveId",
+      "getAll"
+    ],
+    "pcb_PrimitivePour": [
+      "create",
+      "delete",
+      "modify",
+      "get",
+      "getAllPrimitiveId",
+      "getAll",
+      "rebuildAllCopperRegions",
+      "rebuildCopperRegionsByLayer",
+      "rebuildPlaneCopperRegions",
+      "rebuildCopperRegionsByIds"
+    ],
+    "pcb_PrimitivePoured": [
+      "create",
+      "delete",
+      "modify",
+      "get",
+      "getAllPrimitiveId",
+      "getAll"
+    ],
+    "pcb_PrimitiveRegion": [
+      "create",
+      "delete",
+      "modify",
+      "get",
+      "getAllPrimitiveId",
+      "getAll"
+    ]
+  },
+  "regionRulesBefore": [],
+  "u301Center_mm": [
+    42,
+    34.5
+  ],
+  "p6_mm": [
+    41.199,
+    33.094
+  ],
+  "p7_mm": [
+    41.6,
+    33.094
+  ],
+  "p8_mm": [
+    41.999,
+    33.094
+  ],
+  "drcWithoutRegion": [
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e2",
+      "obj2": "Track (ADX_P01_AIN): e1",
+      "param": {
+        "minDistance": "0.234mm",
+        "shouldBe": ">= 0.35mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e2",
+      "obj2": "Track (ADX_P01_AIN): e0",
+      "param": {
+        "minDistance": "0.234mm",
+        "shouldBe": ">= 0.35mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e3",
+      "obj2": "Track (ADX_P01_AIN): e1",
+      "param": {
+        "minDistance": "0.234mm",
+        "shouldBe": ">= 0.35mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e3",
+      "obj2": "Track (ADX_P01_AIN): e0",
+      "param": {
+        "minDistance": "0.234mm",
+        "shouldBe": ">= 0.35mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e3",
+      "obj2": "SMD Pad (USB_COM_DET): U301_9",
+      "param": {
+        "minDistance": "0.135mm",
+        "shouldBe": ">= 0.15mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    }
+  ],
+  "drcStaggeredTip": [
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e5",
+      "obj2": "Track (ADX_P01_AIN): e4",
+      "param": {
+        "minDistance": "0.234mm",
+        "shouldBe": ">= 0.35mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "CLR_030MM",
+      "obj1": "Track (ADX_P01_AIN): e4",
+      "obj2": "SMD Pad (VBUS_VSENSE): U301_6",
+      "param": {
+        "minDistance": "0.114mm",
+        "shouldBe": ">= 0.15mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e5",
+      "obj2": "SMD Pad (USB_COM_DET): U301_9",
+      "param": {
+        "minDistance": "0.099mm",
+        "shouldBe": ">= 0.15mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    }
+  ]
+}

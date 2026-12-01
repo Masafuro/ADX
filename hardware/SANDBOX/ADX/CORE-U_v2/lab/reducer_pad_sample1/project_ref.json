@@ -1,0 +1,348 @@
+{
+  "projectName": "Sandbox_Lab_ReducerPad_Sample1",
+  "projectUuid": "328e87b2b666cc60b52f8bf5a1f3815150ed6aafe15bc672e7c6824229a0e300",
+  "projectFilePath": "C:/Users/apa22/Documents/EasyEDA-Pro/projects/Sandbox_Lab_ReducerPad_Sample1.eprj3",
+  "pcbUuid": "1468b316556ff2b6",
+  "padsTransformed": 6,
+  "padModDebug": [
+    {
+      "ref": "NT201",
+      "num": "2",
+      "pid": "0bf8ee0d02403af9e12",
+      "origPad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "origExp": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": -3937,
+        "bottomPasteMask": -3937
+      },
+      "newPad": [
+        "RECT",
+        16,
+        10,
+        0
+      ],
+      "newExp": [
+        -3937.008,
+        -3937.008
+      ],
+      "ok": true,
+      "modRet": "ok"
+    },
+    {
+      "ref": "NT201",
+      "num": "1",
+      "pid": "0bf8ee0d02403af9e13",
+      "origPad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "origExp": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": -3937,
+        "bottomPasteMask": -3937
+      },
+      "newPad": [
+        "RECT",
+        24,
+        59.055,
+        0
+      ],
+      "newExp": [
+        -3937.008,
+        -3937.008
+      ],
+      "ok": true,
+      "modRet": "ok"
+    },
+    {
+      "ref": "NT202",
+      "num": "2",
+      "pid": "b006a4d891fccd3ce12",
+      "origPad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "origExp": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": -3937,
+        "bottomPasteMask": -3937
+      },
+      "newPad": [
+        "RECT",
+        16,
+        10,
+        0
+      ],
+      "newExp": [
+        -3937.008,
+        -3937.008
+      ],
+      "ok": true,
+      "modRet": "ok"
+    },
+    {
+      "ref": "NT202",
+      "num": "1",
+      "pid": "b006a4d891fccd3ce13",
+      "origPad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "origExp": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": -3937,
+        "bottomPasteMask": -3937
+      },
+      "newPad": [
+        "RECT",
+        24,
+        59.055,
+        0
+      ],
+      "newExp": [
+        -3937.008,
+        -3937.008
+      ],
+      "ok": true,
+      "modRet": "ok"
+    },
+    {
+      "ref": "NT203",
+      "num": "2",
+      "pid": "e09cf373c2e77abde12",
+      "origPad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "origExp": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": -3937,
+        "bottomPasteMask": -3937
+      },
+      "newPad": [
+        "RECT",
+        16,
+        10,
+        0
+      ],
+      "newExp": [
+        -3937.008,
+        -3937.008
+      ],
+      "ok": true,
+      "modRet": "ok"
+    },
+    {
+      "ref": "NT203",
+      "num": "1",
+      "pid": "e09cf373c2e77abde13",
+      "origPad": [
+        "RECT",
+        44.6,
+        54.2,
+        0
+      ],
+      "origExp": {
+        "topSolderMask": 2,
+        "bottomSolderMask": 2,
+        "topPasteMask": -3937,
+        "bottomPasteMask": -3937
+      },
+      "newPad": [
+        "RECT",
+        24,
+        59.055,
+        0
+      ],
+      "newExp": [
+        -3937.008,
+        -3937.008
+      ],
+      "ok": true,
+      "modRet": "ok"
+    }
+  ],
+  "patchedBridgeFills": 3,
+  "pcbMfgMethods": [
+    "getGerberFile",
+    "get3DFile",
+    "get3DShellFile",
+    "getPickAndPlaceFile",
+    "getFlyingProbeTestFile",
+    "getBomTemplates",
+    "uploadBomTemplateFile",
+    "getBomTemplateFile",
+    "deleteBomTemplate",
+    "getBomFile",
+    "getTestPointFile",
+    "getNetlistFile",
+    "getDxfFile",
+    "getPdfFile",
+    "getIpcD356AFile",
+    "getIpc2581CFile",
+    "getOpenDatabaseDoublePlusFile",
+    "getInteractiveBomFile",
+    "getDsnFile",
+    "getAutoRouteJsonFile",
+    "getAutoRouteJsonFileForJRouter",
+    "getAutoLayoutJsonFile",
+    "getAltiumDesignerFile",
+    "getPadsFile",
+    "getPcbInfoFile",
+    "getIdxFile",
+    "placeComponentsOrder",
+    "placeSmtComponentsOrder",
+    "placePcbOrder",
+    "place3DShellOrder",
+    "getManufactureData"
+  ],
+  "pcbPins": {
+    "C201": {
+      "1": {
+        "net": "3V3",
+        "x": 1850,
+        "y": 1207.6
+      },
+      "2": {
+        "net": "GND",
+        "x": 1850,
+        "y": 1152.4
+      }
+    },
+    "C202": {
+      "1": {
+        "net": "VBUS_VSENSE",
+        "x": 1320,
+        "y": 1287.6
+      },
+      "2": {
+        "net": "GND",
+        "x": 1320,
+        "y": 1232.4
+      }
+    },
+    "NT201": {
+      "1": {
+        "net": "VBUS_EFUSE",
+        "x": 1710,
+        "y": 1419.4
+      },
+      "2": {
+        "net": "VBUS_EFUSE_SNS",
+        "x": 1710,
+        "y": 1340.6
+      }
+    },
+    "NT202": {
+      "1": {
+        "net": "VBUS_PROT",
+        "x": 1530,
+        "y": 1419.4
+      },
+      "2": {
+        "net": "VBUS_PROT_SNS",
+        "x": 1530,
+        "y": 1340.6
+      }
+    },
+    "NT203": {
+      "1": {
+        "net": "VBUS_PROT",
+        "x": 1379.4,
+        "y": 1550
+      },
+      "2": {
+        "net": "VBUS_PROT_DIV",
+        "x": 1300.6,
+        "y": 1550
+      }
+    },
+    "R201": {
+      "1": {
+        "net": "VBUS_EFUSE",
+        "x": 1678.2,
+        "y": 1550
+      },
+      "2": {
+        "net": "VBUS_PROT",
+        "x": 1561.8,
+        "y": 1550
+      }
+    },
+    "R202": {
+      "1": {
+        "net": "VBUS_PROT_DIV",
+        "x": 1209.7,
+        "y": 1550
+      },
+      "2": {
+        "net": "VBUS_VSENSE",
+        "x": 1150.3,
+        "y": 1550
+      }
+    },
+    "R203": {
+      "1": {
+        "net": "VBUS_VSENSE",
+        "x": 1150.3,
+        "y": 1320
+      },
+      "2": {
+        "net": "GND",
+        "x": 1209.7,
+        "y": 1320
+      }
+    },
+    "U201": {
+      "1": {
+        "net": "GND",
+        "x": 1594.4,
+        "y": 1142.6
+      },
+      "2": {
+        "net": "GND",
+        "x": 1620,
+        "y": 1142.6
+      },
+      "3": {
+        "net": "3V3",
+        "x": 1645.6,
+        "y": 1142.6
+      },
+      "4": {
+        "net": "VBUS_EFUSE_SNS",
+        "x": 1645.6,
+        "y": 1217.4
+      },
+      "5": {
+        "net": "VBUS_PROT_SNS",
+        "x": 1620,
+        "y": 1217.4
+      },
+      "6": {
+        "net": "VBUS_ISENSE",
+        "x": 1594.4,
+        "y": 1217.4
+      }
+    }
+  },
+  "createdAt": "2026-12-01T01:20:43.487Z"
+}

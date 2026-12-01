@@ -1,0 +1,702 @@
+{
+  "ok": true,
+  "projUuid": "9071447b21ab4c663c4761ed505b0392ca1a2977deaea8df0ec3c05f2e84828f",
+  "pcbUuid": "bd302b1915b55b2d",
+  "shErr": null,
+  "fillErr": null,
+  "shortSymbolPins": {
+    "1": {
+      "x": 290,
+      "y": 550
+    },
+    "2": {
+      "x": 310,
+      "y": 550
+    }
+  },
+  "pcbNets": [
+    "[object Object]",
+    "[object Object]",
+    "[object Object]",
+    "[object Object]"
+  ],
+  "compPins": {
+    "R1": [
+      {
+        "num": "2",
+        "net": "NET_THIN",
+        "x": 1679.7,
+        "y": 1600
+      },
+      {
+        "num": "1",
+        "net": "NET_WIDE",
+        "x": 1620.3,
+        "y": 1600
+      }
+    ],
+    "R2": [
+      {
+        "num": "2",
+        "net": "NET_WIDE",
+        "x": 1329.7,
+        "y": 1600
+      },
+      {
+        "num": "1",
+        "net": "GND",
+        "x": 1270.3,
+        "y": 1600
+      }
+    ],
+    "R3": [
+      {
+        "num": "2",
+        "net": "GND",
+        "x": 2029.7,
+        "y": 1600
+      },
+      {
+        "num": "1",
+        "net": "NET_THIN",
+        "x": 1970.3,
+        "y": 1600
+      }
+    ],
+    "R4": [
+      {
+        "num": "2",
+        "net": "NET_S1",
+        "x": 1329.7,
+        "y": 1300
+      },
+      {
+        "num": "1",
+        "net": "GND",
+        "x": 1270.3,
+        "y": 1300
+      }
+    ],
+    "R5": [
+      {
+        "num": "2",
+        "net": "GND",
+        "x": 2029.7,
+        "y": 1300
+      },
+      {
+        "num": "1",
+        "net": "NET_S1",
+        "x": 1970.3,
+        "y": 1300
+      }
+    ]
+  },
+  "drcBaseline": [
+    {
+      "name": "Clearance Error",
+      "list": [
+        {
+          "name": "Fill Region to Track",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Fill Region to Track",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "Track",
+                "suffix": "(NET_THIN): e1"
+              },
+              "obj2": {
+                "typeName": "Fill Region",
+                "suffix": "(NET_WIDE): e0"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err2",
+                  "position": {
+                    "x": 167.97,
+                    "y": 160
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "64b8e0a1e5e13cbc",
+                  "obj1Type": "Track",
+                  "obj2": "5fb4ea2dea3ffa4b",
+                  "obj2Type": "Fill Region",
+                  "minDistance": 0,
+                  "clearance": 0.59843,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": "(NET_THIN): e1",
+                  "obj2Suffix": "(NET_WIDE): e0"
+                }
+              },
+              "objs": [
+                "64b8e0a1e5e13cbc",
+                "5fb4ea2dea3ffa4b"
+              ],
+              "globalIndex": "err2",
+              "pos": {
+                "x": 167.97,
+                "y": 160
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Fill Region to Track"
+            }
+          ],
+          "count": 1,
+          "title": [
+            "Fill Region",
+            "to",
+            "Track",
+            "(1)"
+          ],
+          "visible": true
+        },
+        {
+          "name": "Fill Region to SMD Pad",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Clearance Error",
+              "errorObjType": "Fill Region to SMD Pad",
+              "ruleName": "copperThickness1oz",
+              "ruleTypeName": "Safe Spacing",
+              "obj1": {
+                "typeName": "SMD Pad",
+                "suffix": "(NET_THIN): R1_2"
+              },
+              "obj2": {
+                "typeName": "Fill Region",
+                "suffix": "(NET_WIDE): e0"
+              },
+              "layer": "Top Layer",
+              "explanation": {
+                "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+                "param": {
+                  "minDistance": "0mil",
+                  "shouldBe": ">= 6mil",
+                  "obj1": "Object 1",
+                  "obj2": "object 2",
+                  "type": "ClearanceError"
+                },
+                "errData": {
+                  "globalIndex": "err3",
+                  "position": {
+                    "x": 166.37845000000002,
+                    "y": 161.2
+                  },
+                  "name": "copperThickness1oz",
+                  "obj1": "74a5c8420cbe406ae7",
+                  "obj1Type": "SMD Pad",
+                  "obj2": "5fb4ea2dea3ffa4b",
+                  "obj2Type": "Fill Region",
+                  "minDistance": 0,
+                  "clearance": 0.59843,
+                  "errorType": "Safe Spacing",
+                  "isInSameComponent": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "obj1Suffix": "(NET_THIN): R1_2",
+                  "obj2Suffix": "(NET_WIDE): e0"
+                }
+              },
+              "objs": [
+                "74a5c8420cbe406ae7",
+                "5fb4ea2dea3ffa4b"
+              ],
+              "globalIndex": "err3",
+              "pos": {
+                "x": 166.37845000000002,
+                "y": 161.2
+              },
+              "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Fill Region to SMD Pad"
+            }
+          ],
+          "count": 1,
+          "title": [
+            "Fill Region",
+            "to",
+            "SMD Pad",
+            "(1)"
+          ],
+          "visible": true
+        }
+      ],
+      "visible": true,
+      "count": 2,
+      "title": [
+        "Clearance Error",
+        "(2)"
+      ]
+    },
+    {
+      "name": "Connection Error",
+      "list": [
+        {
+          "name": "GND",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "SMD Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "SMD Pad",
+                "suffix": "(GND): R2_1"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err4",
+                  "position": {
+                    "x": 127.03399999999999,
+                    "y": 160
+                  },
+                  "name": "Common",
+                  "obj1": "674f2429e3c83296e8",
+                  "obj1Type": "SMD Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): R2_1"
+                }
+              },
+              "objs": [
+                "674f2429e3c83296e8"
+              ],
+              "globalIndex": "err4",
+              "pos": {
+                "x": 127.03399999999999,
+                "y": 160
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "SMD Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "SMD Pad",
+                "suffix": "(GND): R4_1"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err5",
+                  "position": {
+                    "x": 127.03399999999999,
+                    "y": 130
+                  },
+                  "name": "Common",
+                  "obj1": "82d0a3c3f960f23ce8",
+                  "obj1Type": "SMD Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): R4_1"
+                }
+              },
+              "objs": [
+                "82d0a3c3f960f23ce8"
+              ],
+              "globalIndex": "err5",
+              "pos": {
+                "x": 127.03399999999999,
+                "y": 130
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "SMD Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "SMD Pad",
+                "suffix": "(GND): R3_2"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err6",
+                  "position": {
+                    "x": 202.96599999999998,
+                    "y": 160
+                  },
+                  "name": "Common",
+                  "obj1": "7426f78ea554efa6e7",
+                  "obj1Type": "SMD Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): R3_2"
+                }
+              },
+              "objs": [
+                "7426f78ea554efa6e7"
+              ],
+              "globalIndex": "err6",
+              "pos": {
+                "x": 202.96599999999998,
+                "y": 160
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "SMD Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "SMD Pad",
+                "suffix": "(GND): R5_2"
+              },
+              "isFree": false,
+              "net": "GND",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err7",
+                  "position": {
+                    "x": 202.96599999999998,
+                    "y": 130
+                  },
+                  "name": "Common",
+                  "obj1": "1eb7ee6d0302f99de7",
+                  "obj1Type": "SMD Pad",
+                  "net": "GND",
+                  "isFree": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(GND): R5_2"
+                }
+              },
+              "objs": [
+                "1eb7ee6d0302f99de7"
+              ],
+              "globalIndex": "err7",
+              "pos": {
+                "x": 202.96599999999998,
+                "y": 130
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+            }
+          ],
+          "doNotTranslate": true,
+          "count": 4,
+          "title": "GND (4)",
+          "visible": true
+        },
+        {
+          "name": "NET_S1",
+          "list": [
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "SMD Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "SMD Pad",
+                "suffix": "(NET_S1): R5_1"
+              },
+              "isFree": false,
+              "net": "NET_S1",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err8",
+                  "position": {
+                    "x": 197.034,
+                    "y": 130
+                  },
+                  "name": "Common",
+                  "obj1": "1eb7ee6d0302f99de8",
+                  "obj1Type": "SMD Pad",
+                  "net": "NET_S1",
+                  "isFree": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(NET_S1): R5_1"
+                }
+              },
+              "objs": [
+                "1eb7ee6d0302f99de8"
+              ],
+              "globalIndex": "err8",
+              "pos": {
+                "x": 197.034,
+                "y": 130
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|NET_S1"
+            },
+            {
+              "visible": true,
+              "errorType": "Connection Error",
+              "errorObjType": "SMD Pad",
+              "ruleName": "Common",
+              "obj1": {
+                "typeName": "SMD Pad",
+                "suffix": "(NET_S1): R4_2"
+              },
+              "isFree": false,
+              "net": "NET_S1",
+              "explanation": {
+                "str": "{obj1} is disconnected from other objects of the same network",
+                "param": {
+                  "obj1": "Object 1",
+                  "type": "ConnectError"
+                },
+                "errData": {
+                  "globalIndex": "err9",
+                  "position": {
+                    "x": 132.966,
+                    "y": 130
+                  },
+                  "name": "Common",
+                  "obj1": "82d0a3c3f960f23ce7",
+                  "obj1Type": "SMD Pad",
+                  "net": "NET_S1",
+                  "isFree": false,
+                  "layerIds": [
+                    1
+                  ],
+                  "errorType": "No Connection",
+                  "obj1Suffix": "(NET_S1): R4_2"
+                }
+              },
+              "objs": [
+                "82d0a3c3f960f23ce7"
+              ],
+              "globalIndex": "err9",
+              "pos": {
+                "x": 132.966,
+                "y": 130
+              },
+              "parentId": "DRCTab|_|Errors|_|Connection Error|_|NET_S1"
+            }
+          ],
+          "doNotTranslate": true,
+          "count": 2,
+          "title": "NET_S1 (2)",
+          "visible": true
+        }
+      ],
+      "visible": true,
+      "count": 6,
+      "title": [
+        "Connection Error",
+        "(6)"
+      ]
+    }
+  ],
+  "drcDetailed": {
+    "state": "failed",
+    "totalCount": 8,
+    "failedItems": 0,
+    "violations": [
+      {
+        "ruleName": "copperThickness1oz",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1679.7,
+          "y": 1600
+        },
+        "obj1": "64b8e0a1e5e13cbc",
+        "obj1Type": "Track",
+        "obj2": "5fb4ea2dea3ffa4b",
+        "obj2Type": "Fill Region",
+        "explanation": "copperThickness1oz",
+        "minDistance": 0,
+        "clearance": 0.59843,
+        "globalIndex": "err10"
+      },
+      {
+        "ruleName": "copperThickness1oz",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1663.7845000000002,
+          "y": 1612
+        },
+        "obj1": "74a5c8420cbe406ae7",
+        "obj1Type": "SMD Pad",
+        "obj2": "5fb4ea2dea3ffa4b",
+        "obj2Type": "Fill Region",
+        "explanation": "copperThickness1oz",
+        "minDistance": 0,
+        "clearance": 0.59843,
+        "globalIndex": "err11"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1270.34,
+          "y": 1600
+        },
+        "obj1": "674f2429e3c83296e8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err12"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1270.34,
+          "y": 1300
+        },
+        "obj1": "82d0a3c3f960f23ce8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err13"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 2029.6599999999999,
+          "y": 1600
+        },
+        "obj1": "7426f78ea554efa6e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err14"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 2029.6599999999999,
+          "y": 1300
+        },
+        "obj1": "1eb7ee6d0302f99de7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err15"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1970.34,
+          "y": 1300
+        },
+        "obj1": "1eb7ee6d0302f99de8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err16"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1329.66,
+          "y": 1300
+        },
+        "obj1": "82d0a3c3f960f23ce7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err17"
+      }
+    ],
+    "checkedAt": 1796086449067
+  },
+  "fillLines": [
+    "{\"type\":\"PRIMITIVE\",\"ticket\":121,\"id\":\"[\\\"PRIMITIVE\\\",\\\"FILLREGIEN\\\"]\"}||{\"display\":true,\"pick\":true,\"transparency\":0.3}|",
+    "{\"type\":\"PRIMITIVE\",\"ticket\":123,\"id\":\"[\\\"PRIMITIVE\\\",\\\"COPPERFILLED\\\"]\"}||{\"display\":false,\"pick\":false}|",
+    "{\"type\":\"FILL\",\"ticket\":159,\"id\":\"5fb4ea2dea3ffa4b\"}||{\"partitionId\":\"\",\"groupId\":0,\"netName\":\"NET_WIDE\",\"layerId\":1,\"width\":0.2,\"fillStyle\":\"SOLID\",\"path\":[[1620.3,1588,\"L\",1620.3,1612,1679.7,1612,1679.7,1588,1620.3,1588]],\"locked\":false,\"zIndex\":-1,\"isBridgingCopper\":false,\"networkList\":[],\"preNet\":\"\",\"refs\":[null]}|"
+  ],
+  "ruleLines": [
+    "{\"type\":\"RULE_TEMPLATE\",\"ticket\":76,\"id\":\"RULE_TEMPLATE\"}||{\"name\":\"自定义配置1\"}|",
+    "{\"type\":\"RULE\",\"ticket\":77,\"id\":\"[\\\"RULE\\\",\\\"SAFE\\\",\\\"copperThickness1oz\\\"]\"}||{\"ruleState\":\"DEFAULT\",\"ruleContext\":{\"unit\":\"mm\",\"isForAll\":\"ALL\",\"safeSpacing\":[{\"layerId\":1,\"isOpen\":true,\"content\":[[4.0157],[5.9843,5.9843],[5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[10,10,10,10,10,10,10,10],[11.811,6,6,6,6,6,6,10,6],[6,6,6,6,6,6,6,10,11.811,6],[6,6,6,6,6,6,6,10,6,6,6],[11.8,11.8,11.8,11.8,11.8,11.8,11.8,10,11.8,11.8,11.8],[6.929,6.929,6.929,6.929,6.929,6.929,6.929,10,6.929,6.929,6.929,6.929]],\"columnNames\":[]}]}}|",
+    "{\"type\":\"RULE\",\"ticket\":78,\"id\":\"[\\\"RULE\\\",\\\"SAFE\\\",\\\"copperThickness2oz\\\"]\"}||{\"ruleState\":\"NORMAL\",\"ruleContext\":{\"unit\":\"mm\",\"isForAll\":\"ALL\",\"safeSpacing\":[{\"layerId\":1,\"isOpen\":true,\"content\":[[7.9921],[5.9843,5.9843],[5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[10,10,10,10,10,10,10,10],[11.811,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,10,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,10,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,5.9843,10,5.9843,5.9843,5.9843],[11.811,11.811,11.811,11.811,11.811,11.811,11.811,10,11.811,11.811,11.811],[6.929,6.929,6.929,6.929,6.929,6.929,6.929,10,6.929,6.929,6.929,6.929]],\"columnNames\":[]}]}}|",
+    "{\"type\":\"RULE\",\"ticket\":79,\"id\":\"[\\\"RULE\\\",\\\"OTHER\\\",\\\"otherClearance\\\"]\"}||{\"ruleState\":\"DEFAULT\",\"ruleContext\":{\"unit\":\"mm\",\"deviceClearance\":0,\"thru2SmdClearance\":0,\"holeClearance\":11.811}}|",
+    "{\"type\":\"RULE\",\"ticket\":80,\"id\":\"[\\\"RULE\\\",\\\"CREEPAGE\\\",\\\"creepage\\\"]\"}||{\"ruleState\":\"DEFAULT\",\"ruleContext\":{\"unit\":\"mm\",\"creepageDistance\":0,\"ignoreLayer\":true}}|",
+    "{\"type\":\"RULE\",\"ticket\":81,\"id\":\"[\\\"RULE\\\",\\\"TRACK\\\",\\\"copperThickness1oz\\\"]\"}||{\"ruleState\":\"DEFAULT\",\"ruleContext\":{\"unit\":\"mm\",\"track\":{\"isOpen\":true,\"content\":[{\"layerId\":1,\"stroMin\":5,\"stroDef\":10,\"stroMax\":100}]}}}|",
+    "{\"type\":\"RULE\",\"ticket\":82,\"id\":\"[\\\"RULE\\\",\\\"TRACK\\\",\\\"copperThickness2oz\\\"]\"}||{\"ruleState\":\"NORMAL\",\"ruleContext\":{\"unit\":\"mm\",\"track\":{\"isOpen\":true,\"content\":[{\"layerId\":1,\"stroMin\":7.9921,\"stroDef\":10,\"stroMax\":100}]}}}|",
+    "{\"type\":\"RULE\",\"ticket\":83,\"id\":\"[\\\"RULE\\\",\\\"TRACK\\\",\\\"TRK_WIDE\\\"]\"}||{\"ruleState\":\"NORMAL\",\"ruleContext\":{\"unit\":\"mm\",\"track\":{\"isOpen\":true,\"content\":[{\"layerId\":1,\"stroMin\":47.2441,\"stroDef\":59.0551,\"stroMax\":118.1102}]}}}|",
+    "{\"type\":\"RULE\",\"ticket\":84,\"id\":\"[\\\"RULE\\\",\\\"TRACK\\\",\\\"TRK_THIN\\\"]\"}||{\"ruleState\":\"NORMAL\",\"ruleContext\":{\"unit\":\"mm\",\"track\":{\"isOpen\":true,\"content\":[{\"layerId\":1,\"stroMin\":5.9055,\"stroDef\":7.874,\"stroMax\":13.7795}]}}}|",
+    "{\"type\":\"RULE\",\"ticket\":85,\"id\":\"[\\\"RULE\\\",\\\"NET_LENGTH\\\",\\\"netLength\\\"]\"}||{\"ruleState\":\"DEFAULT\",\"ruleContext\":{\"unit\":\"mm\",\"netLenMin\":0,\"netLenMax\":0}}|"
+  ],
+  "padLines": [],
+  "totalDocLines": 190
+}

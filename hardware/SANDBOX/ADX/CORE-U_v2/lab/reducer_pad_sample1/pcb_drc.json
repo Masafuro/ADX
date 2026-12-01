@@ -1,0 +1,19 @@
+{
+  "cleanErrorsCount": 0,
+  "cleanErrors": [],
+  "negativeControl_TRK_POWER_2A_caught": [
+    {
+      "cat": "Physical Error",
+      "sub": "Track",
+      "rule": "TRK_POWER_2A",
+      "obj1": "Track (VBUS_EFUSE): e34",
+      "obj2": "",
+      "param": {
+        "width": "7.9mil",
+        "shouldBe": "47.2mil ~ 118.1mil",
+        "obj1": "Object 1",
+        "type": "TrackError"
+      }
+    }
+  ]
+}

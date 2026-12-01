@@ -1,0 +1,65 @@
+{
+  "regId": "1dc3248bbdcc0af3",
+  "regionBox_mm": [
+    39.35,
+    31.85,
+    44.65,
+    37.15
+  ],
+  "rrBefore": [
+    {
+      "type": "region",
+      "name": "1dc3248bbdcc0af3",
+      "constraintName": "U301_FANOUT",
+      "Safe Spacing": null,
+      "Copper Safe Spacing": null,
+      "Plane Safe Spacing": null,
+      "Other Spacing": null,
+      "Track": null,
+      "Differential Pair": null,
+      "Via Size": null,
+      "Plane Zone": null,
+      "Copper Zone": null,
+      "Creepage Distance": null,
+      "Height": null
+    }
+  ],
+  "overwriteRegionOk": true,
+  "rrAfter": [
+    {
+      "type": "region",
+      "name": "1dc3248bbdcc0af3",
+      "constraintName": "U301_FANOUT",
+      "Safe Spacing": "CLR_SIG_STD",
+      "Copper Safe Spacing": null,
+      "Plane Safe Spacing": null,
+      "Other Spacing": null,
+      "Track": null,
+      "Differential Pair": null,
+      "Via Size": null,
+      "Plane Zone": null,
+      "Copper Zone": null,
+      "Creepage Distance": null,
+      "Height": null
+    }
+  ],
+  "posCtrlDrcCount": 0,
+  "posCtrlDrc": [],
+  "negCtrlDrcCount": 1,
+  "negCtrlDrc": [
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_ANALOG_SENSE",
+      "obj1": "Track (VBUS_ISENSE): e20",
+      "obj2": "Track (ADX_P01_AIN): e21",
+      "param": {
+        "minDistance": "0.25mm",
+        "shouldBe": ">= 0.35mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "stage": "P5-2_all_signals_rev4",
+  "appliedAt": "2026-12-01T05:13:57.894Z",
+  "trackOk": 262,
+  "viaOk": 54,
+  "nonGndUnroutedCount": 0,
+  "nonGndUnrouted": [],
+  "gndUnrouted": 100,
+  "nonConnErrorCount": 3,
+  "nonConnErrors": [
+    {
+      "cat": "Clearance Error",
+      "sub": "Copper Region(Filled) to Track",
+      "rule": "CLR_GND_PLANE",
+      "obj1": "Copper Region(Filled) -",
+      "obj2": "Track (3V3): e-1",
+      "param": {
+        "minDistance": "0mm",
+        "shouldBe": ">= 0.25mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Copper Region(Filled) to Via",
+      "rule": "CLR_GND_PLANE",
+      "obj1": "Copper Region(Filled) -",
+      "obj2": "Via (3V3): e-1",
+      "param": {
+        "minDistance": "0mm",
+        "shouldBe": ">= 0.25mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Copper Region(Filled) to Hole",
+      "rule": "CLR_GND_PLANE",
+      "obj1": "Copper Region(Filled) -",
+      "obj2": "Hole (3V3): e-1",
+      "param": {
+        "minDistance": "0mm",
+        "shouldBe": ">= 0.25mm",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    }
+  ]
+}

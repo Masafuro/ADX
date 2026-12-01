@@ -1,0 +1,71 @@
+{
+  "patchedCount": 1,
+  "setSrcOk": true,
+  "fillAfter": [
+    "{\"type\":\"FILL\",\"ticket\":159,\"id\":\"5fb4ea2dea3ffa4b\"}||{\"partitionId\":\"\",\"groupId\":0,\"netName\":\"\",\"layerId\":1,\"width\":0.2,\"fillStyle\":\"SOLID\",\"path\":[[1620.3,1588,\"L\",1620.3,1612,1679.7,1612,1679.7,1588,1620.3,1588]],\"locked\":false,\"zIndex\":-1,\"isBridgingCopper\":true,\"networkList\":[\"NET_WIDE\",\"NET_THIN\"],\"preNet\":\"\",\"refs\":null}|"
+  ],
+  "drcB1ClearanceCount": 0,
+  "drcB1Clearance": [],
+  "drcB2ThirdNetShortCount": 2,
+  "drcB2": [
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (NET_WIDE): e-1",
+      "obj2": "Track (GND): e2",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 4mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Fill Region to Track",
+      "rule": "copperThickness1oz",
+      "obj1": "Track (GND): e2",
+      "obj2": "Fill Region NET_WIDE: e-1",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    }
+  ],
+  "drcB3RuleEnforcementCount": 2,
+  "drcB3": [
+    {
+      "cat": "Physical Error",
+      "sub": "Track",
+      "rule": "TRK_WIDE",
+      "obj1": "Track (NET_WIDE): e3",
+      "obj2": "",
+      "param": {
+        "width": "7.9mil",
+        "shouldBe": "47.2mil ~ 118.1mil",
+        "obj1": "Object 1",
+        "type": "TrackError"
+      }
+    },
+    {
+      "cat": "Physical Error",
+      "sub": "Track",
+      "rule": "TRK_THIN",
+      "obj1": "Track (NET_THIN): e4",
+      "obj2": "",
+      "param": {
+        "width": "39.4mil",
+        "shouldBe": "5.9mil ~ 13.8mil",
+        "obj1": "Object 1",
+        "type": "TrackError"
+      }
+    }
+  ],
+  "drcCleanFinalCount": 0,
+  "drcCleanFinal": []
+}

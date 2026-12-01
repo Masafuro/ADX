@@ -1,0 +1,21 @@
+{
+  "files": [
+    "FlyingProbeTesting.json",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_DocumentLayer.GDL",
+    "Gerber_DrillDrawingLayer.GDD",
+    "Gerber_TopLayer.GTL",
+    "Gerber_TopPasteMaskLayer.GTP",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "How-to-order-PCB.txt"
+  ],
+  "gtl_G36_copper_regions": 3,
+  "gts_solder_mask_openings_D03": 16,
+  "gtp_paste_mask_openings_D03": 10,
+  "expected_real_smd_pads": 16,
+  "reducer_pads_mask_covered": true
+}

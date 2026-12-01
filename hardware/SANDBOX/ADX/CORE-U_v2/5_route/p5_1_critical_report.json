@@ -1,0 +1,1754 @@
+{
+  "schema_version": "1.0",
+  "stage": "P5-1_critical_rev3",
+  "appliedAt": "2026-12-01T05:13:36.959Z",
+  "source_sheets_sha256": {
+    "S01_EFUSE_TPS259470": "eabd2467720cb4866da677e04a83361c72c6b0773c20d9c4926f50c8d4ec2241",
+    "S02_USB_CH342K": "d624e802d88636dde5c54cd6a5b6b218e88cd1bd51743d6a04aa6bfc0983b14b",
+    "S03_USB_COM_16P": "a5ce176c0340ff3ac571eaa582129a336e4c747022421042544506544b12c7d3",
+    "S04_USB_COM_ESD": "f4fc515502f2c58fc07a8d8a2e5f61a78245e964ce9233ed89293e8881b50afd",
+    "S05_USB_COM_DET": "b0adcc42f08564bc5ade260289124a3b0af50acc31a90af87f6d485b918dddb9",
+    "S06_USB_POW_6P": "753502b7c36cb2da0b3afc2f4db5a8fc8883fb6f0af17fdc21ea355ac6fe5539",
+    "S07_LDO_TPS70933": "858f39c2973aedb9c8c95ce457ff7865d726500ce749bd43cbcc69f45e8b9abe",
+    "S08_SENSE_TP181A2": "fa86cf6b9723a56d1329c97956d16a0249c0f77c2b7da9bd547b2d6caa85a10c",
+    "S09_MCU_ATTINY1616": "a598fb23387f1f6566f80f8518203a01f42d0ea268853d0c666e0c33d0f45364",
+    "S10_BUS_IDC20P": "2edafd194de8a2f3ecb4f63d38c720c6c1b488a77d6e24698a3484f43cd78a6f",
+    "S11_LED_SYS": "9f5c21f40c605da36e1e636be559aa8133b60a1106264a705b49a42086f179ba",
+    "S12_LED_DRV_Q501": "a86e1b5033bc444b0c9a10e2fed37ae13cd483d17ee02e3885bb5c7f88834996",
+    "S13_LED_MCU": "d0d1b51f8ef8d493d25357e1f8e9d8c52fc598946b41951f6dc1c6bfbcd52ec7",
+    "S14_LED_DRV_Q502": "41fdffc52fbc8c18f486b15ebf527e1178fc82ad39ea4d524a321645127d443a"
+  },
+  "smdAdjustments": [
+    {
+      "ref": "R103",
+      "x": 56.6,
+      "y": 24.4,
+      "rot": 0,
+      "reason": "Align VBUS left (X=55.85) & EFUSE_EN right toward R104/U101.1 (0 crossing)"
+    },
+    {
+      "ref": "R104",
+      "x": 60.2,
+      "y": 24.8,
+      "rot": 90,
+      "reason": "Vertical EN divider (pad1 bot=EN at Y=24.05, pad2 top=GND)"
+    },
+    {
+      "ref": "R105",
+      "x": 56.6,
+      "y": 22.2,
+      "rot": 0,
+      "reason": "Align VBUS left (X=55.85) & EFUSE_OVLO right toward R106/U101.2 (0 crossing)"
+    },
+    {
+      "ref": "R106",
+      "x": 60.2,
+      "y": 21.4,
+      "rot": 270,
+      "reason": "Vertical OVLO divider (pad1 top=OVLO at Y=22.15, pad2 bot=GND)"
+    },
+    {
+      "ref": "D102",
+      "x": 59,
+      "y": 18.6,
+      "rot": 180,
+      "reason": "Clearance >= 1.0mm below R106.2"
+    }
+  ],
+  "usbDiffLength_mm": {
+    "dp_A_p2p": 11.88,
+    "dn_A_p2p": 13.2,
+    "A_mismatch": 1.32,
+    "dp_total": 17.68,
+    "dn_total": 15.96,
+    "total_mismatch": 1.72
+  },
+  "tracks": [
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 23.749,
+      "y1": 8.948,
+      "x2": 23.749,
+      "y2": 9.85,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 23.749,
+      "y1": 9.85,
+      "x2": 23.05,
+      "y2": 10.55,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 23.05,
+      "y1": 10.55,
+      "x2": 23.05,
+      "y2": 13.051,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 23.05,
+      "y1": 13.051,
+      "x2": 23.05,
+      "y2": 15.349,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 23.05,
+      "y1": 15.349,
+      "x2": 23.05,
+      "y2": 18,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 23.05,
+      "y1": 18,
+      "x2": 23.5,
+      "y2": 18.45,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 23.5,
+      "y1": 18.45,
+      "x2": 23.5,
+      "y2": 20.35,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 24.75,
+      "y1": 8.948,
+      "x2": 24.75,
+      "y2": 7.2,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 2,
+      "width_mm": 0.25,
+      "x1": 24.75,
+      "y1": 7.2,
+      "x2": 23.05,
+      "y2": 8.9,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DP",
+      "layer": 2,
+      "width_mm": 0.25,
+      "x1": 23.05,
+      "y1": 8.9,
+      "x2": 23.05,
+      "y2": 10.55,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 23.249,
+      "y1": 8.948,
+      "x2": 23.249,
+      "y2": 8.15,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 23.249,
+      "y1": 8.15,
+      "x2": 23.45,
+      "y2": 7.95,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 23.45,
+      "y1": 7.95,
+      "x2": 24.05,
+      "y2": 7.95,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 24.05,
+      "y1": 7.95,
+      "x2": 24.249,
+      "y2": 8.15,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 24.249,
+      "y1": 8.15,
+      "x2": 24.249,
+      "y2": 8.948,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.249,
+      "y1": 8.948,
+      "x2": 24.249,
+      "y2": 10.1,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.249,
+      "y1": 10.1,
+      "x2": 24.95,
+      "y2": 10.8,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.95,
+      "y1": 10.8,
+      "x2": 24.95,
+      "y2": 13.051,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.95,
+      "y1": 13.051,
+      "x2": 24.95,
+      "y2": 15.349,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.95,
+      "y1": 15.349,
+      "x2": 24.95,
+      "y2": 16.5,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.95,
+      "y1": 16.5,
+      "x2": 25.7,
+      "y2": 17.25,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 25.7,
+      "y1": 17.25,
+      "x2": 26.05,
+      "y2": 17.25,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 26.05,
+      "y1": 17.25,
+      "x2": 26.05,
+      "y2": 17.55,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 26.05,
+      "y1": 17.55,
+      "x2": 25.7,
+      "y2": 17.55,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 25.7,
+      "y1": 17.55,
+      "x2": 24.95,
+      "y2": 18.3,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.95,
+      "y1": 18.3,
+      "x2": 24.5,
+      "y2": 18.75,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_COM_DN",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 24.5,
+      "y1": 18.75,
+      "x2": 24.501,
+      "y2": 20.35,
+      "role": "diff_pair"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.85,
+      "x1": 62.499,
+      "y1": 7.526,
+      "x2": 62.499,
+      "y2": 9.2,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.85,
+      "x1": 62.499,
+      "y1": 9.2,
+      "x2": 62.85,
+      "y2": 9.55,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.85,
+      "x1": 65.499,
+      "y1": 7.526,
+      "x2": 65.499,
+      "y2": 8.8,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.85,
+      "x1": 65.499,
+      "y1": 8.8,
+      "x2": 64.75,
+      "y2": 9.55,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.85,
+      "x1": 64.75,
+      "y1": 9.55,
+      "x2": 62.85,
+      "y2": 9.55,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 62.85,
+      "y1": 9.55,
+      "x2": 62.85,
+      "y2": 13,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 62.85,
+      "y1": 13,
+      "x2": 62.908,
+      "y2": 13.058,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 62.908,
+      "y1": 13.058,
+      "x2": 62.908,
+      "y2": 15.999,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 1.5,
+      "x1": 62.908,
+      "y1": 15.999,
+      "x2": 62.55,
+      "y2": 16.358,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 1.5,
+      "x1": 62.55,
+      "y1": 16.358,
+      "x2": 62.55,
+      "y2": 19.336,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 1.5,
+      "x1": 62.55,
+      "y1": 19.336,
+      "x2": 63.2,
+      "y2": 19.986,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.5,
+      "x1": 62.55,
+      "y1": 18.801,
+      "x2": 63.101,
+      "y2": 18.801,
+      "role": "trunk_tap"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.6,
+      "x1": 63.2,
+      "y1": 19.986,
+      "x2": 63.764,
+      "y2": 20.55,
+      "role": "trunk_flare"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 63.764,
+      "y1": 20.55,
+      "x2": 63.764,
+      "y2": 21.15,
+      "role": "trunk_entry"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 62.85,
+      "y1": 13,
+      "x2": 56.154,
+      "y2": 13,
+      "role": "branch"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 56.154,
+      "y1": 13,
+      "x2": 55.846,
+      "y2": 13.308,
+      "role": "branch"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 55.846,
+      "y1": 13.308,
+      "x2": 55.847,
+      "y2": 22.2,
+      "role": "branch"
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 55.847,
+      "y1": 22.2,
+      "x2": 55.847,
+      "y2": 24.399,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 64.265,
+      "y1": 23.25,
+      "x2": 64.265,
+      "y2": 23.9,
+      "role": "trunk_entry"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 0.6,
+      "x1": 64.265,
+      "y1": 23.9,
+      "x2": 64.75,
+      "y2": 24.385,
+      "role": "trunk_flare"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 64.75,
+      "y1": 24.385,
+      "x2": 65.207,
+      "y2": 24.842,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 65.207,
+      "y1": 24.842,
+      "x2": 65.207,
+      "y2": 27,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 65.207,
+      "y1": 27,
+      "x2": 65.207,
+      "y2": 29.314,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 65.207,
+      "y1": 29.314,
+      "x2": 64,
+      "y2": 30.521,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 64,
+      "y1": 30.521,
+      "x2": 63.721,
+      "y2": 30.8,
+      "role": "kelvin"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 63.721,
+      "y1": 30.8,
+      "x2": 63.4,
+      "y2": 30.8,
+      "role": "kelvin"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 63.4,
+      "y1": 30.8,
+      "x2": 62.849,
+      "y2": 31.351,
+      "role": "kelvin"
+    },
+    {
+      "net": "VBUS_EFUSE",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 62.849,
+      "y1": 31.351,
+      "x2": 59.949,
+      "y2": 31.351,
+      "role": "kelvin"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 64,
+      "y1": 33.48,
+      "x2": 64,
+      "y2": 37.85,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 64,
+      "y1": 37.85,
+      "x2": 62.85,
+      "y2": 38.999,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 62.85,
+      "y1": 38.999,
+      "x2": 62.85,
+      "y2": 42.31,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 62.85,
+      "y1": 42.31,
+      "x2": 55.43,
+      "y2": 49.731,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 55.43,
+      "y1": 49.731,
+      "x2": 55.43,
+      "y2": 52.271,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 55.43,
+      "y1": 52.271,
+      "x2": 52.89,
+      "y2": 52.271,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 52.89,
+      "y1": 52.271,
+      "x2": 52.89,
+      "y2": 49.731,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 1.6,
+      "x1": 52.89,
+      "y1": 49.731,
+      "x2": 55.43,
+      "y2": 49.731,
+      "role": "trunk_2a"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 64,
+      "y1": 33.48,
+      "x2": 63.32,
+      "y2": 32.8,
+      "role": "kelvin"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 63.32,
+      "y1": 32.8,
+      "x2": 62.519,
+      "y2": 31.999,
+      "role": "kelvin"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 62.519,
+      "y1": 31.999,
+      "x2": 59.949,
+      "y2": 31.999,
+      "role": "kelvin"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 62.85,
+      "y1": 38.999,
+      "x2": 64.55,
+      "y2": 40.7,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 64.55,
+      "y1": 40.7,
+      "x2": 68.91,
+      "y2": 40.7,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 68.91,
+      "y1": 40.7,
+      "x2": 70.607,
+      "y2": 38.999,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 70.607,
+      "y1": 38.999,
+      "x2": 72,
+      "y2": 40.393,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 72,
+      "y1": 40.393,
+      "x2": 75.2,
+      "y2": 40.393,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 75.2,
+      "y1": 40.393,
+      "x2": 75.6,
+      "y2": 39.993,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 75.6,
+      "y1": 39.993,
+      "x2": 75.6,
+      "y2": 34.451,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 75.6,
+      "y1": 34.451,
+      "x2": 75.2,
+      "y2": 34.051,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.4,
+      "x1": 75.2,
+      "y1": 34.051,
+      "x2": 73.5,
+      "y2": 34.051,
+      "role": "branch_ldo"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 62.85,
+      "y1": 38.999,
+      "x2": 61.35,
+      "y2": 37.5,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 61.35,
+      "y1": 37.5,
+      "x2": 60.85,
+      "y2": 37,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 60.85,
+      "y1": 37,
+      "x2": 59.352,
+      "y2": 37,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 62.85,
+      "y1": 38.999,
+      "x2": 62.25,
+      "y2": 38.4,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 62.25,
+      "y1": 38.4,
+      "x2": 51.8,
+      "y2": 38.4,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 51.8,
+      "y1": 38.4,
+      "x2": 51.2,
+      "y2": 37.8,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 51.2,
+      "y1": 37.8,
+      "x2": 51.2,
+      "y2": 33.1,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 2,
+      "width_mm": 0.35,
+      "x1": 51.2,
+      "y1": 33.1,
+      "x2": 51.2,
+      "y2": 29.5,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 51.2,
+      "y1": 29.5,
+      "x2": 53,
+      "y2": 27.7,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 53,
+      "y1": 27.7,
+      "x2": 53,
+      "y2": 20.1,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 53,
+      "y1": 20.1,
+      "x2": 52.7,
+      "y2": 19.8,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 52.7,
+      "y1": 19.8,
+      "x2": 46.3,
+      "y2": 19.8,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.35,
+      "x1": 46.3,
+      "y1": 19.8,
+      "x2": 44,
+      "y2": 17.501,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 44,
+      "y1": 17.501,
+      "x2": 42,
+      "y2": 17.501,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 42,
+      "y1": 17.501,
+      "x2": 39.601,
+      "y2": 15.102,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 39.601,
+      "y1": 15.102,
+      "x2": 39.601,
+      "y2": 10.554,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 53,
+      "y1": 20.1,
+      "x2": 53,
+      "y2": 8.55,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 53,
+      "y1": 8.55,
+      "x2": 55.552,
+      "y2": 5.999,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_PROT",
+      "layer": 1,
+      "width_mm": 0.3,
+      "x1": 55.552,
+      "y1": 5.999,
+      "x2": 55.552,
+      "y2": 3.8,
+      "role": "branch"
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "layer": 1,
+      "width_mm": 0.18,
+      "x1": 41.999,
+      "y1": 33.094,
+      "x2": 41.999,
+      "y2": 32.644,
+      "role": "analog_fanout"
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "layer": 1,
+      "width_mm": 0.18,
+      "x1": 41.999,
+      "y1": 32.644,
+      "x2": 42.65,
+      "y2": 31.993,
+      "role": "analog_fanout"
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 42.65,
+      "y1": 31.993,
+      "x2": 56.3,
+      "y2": 31.993,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 56.3,
+      "y1": 31.993,
+      "x2": 58.05,
+      "y2": 33.743,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 58.05,
+      "y1": 33.743,
+      "x2": 59.549,
+      "y2": 33.743,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 59.549,
+      "y1": 33.743,
+      "x2": 59.949,
+      "y2": 33.343,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_ISENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 59.949,
+      "y1": 33.343,
+      "x2": 59.949,
+      "y2": 32.649,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.18,
+      "x1": 41.199,
+      "y1": 33.094,
+      "x2": 41.199,
+      "y2": 32.644,
+      "role": "analog_fanout"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.18,
+      "x1": 41.199,
+      "y1": 32.644,
+      "x2": 40.55,
+      "y2": 31.995,
+      "role": "analog_fanout"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.18,
+      "x1": 40.55,
+      "y1": 31.995,
+      "x2": 40.55,
+      "y2": 31.1,
+      "role": "analog_fanout"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 2,
+      "width_mm": 0.25,
+      "x1": 40.55,
+      "y1": 31.1,
+      "x2": 42.55,
+      "y2": 31.1,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 42.55,
+      "y1": 31.1,
+      "x2": 52.6,
+      "y2": 31.1,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 2,
+      "width_mm": 0.25,
+      "x1": 52.6,
+      "y1": 31.1,
+      "x2": 52.6,
+      "y2": 33.4,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 52.6,
+      "y1": 33.4,
+      "x2": 52.6,
+      "y2": 34.5,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 52.6,
+      "y1": 34.5,
+      "x2": 54.05,
+      "y2": 35.95,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 54.05,
+      "y1": 35.95,
+      "x2": 55.9,
+      "y2": 35.95,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 55.9,
+      "y1": 35.95,
+      "x2": 55.9,
+      "y2": 34.801,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 55.9,
+      "y1": 35.95,
+      "x2": 55.954,
+      "y2": 36.004,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 55.954,
+      "y1": 36.004,
+      "x2": 55.954,
+      "y2": 37,
+      "role": "analog"
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "layer": 1,
+      "width_mm": 0.25,
+      "x1": 55.954,
+      "y1": 37,
+      "x2": 57.846,
+      "y2": 37,
+      "role": "analog"
+    },
+    {
+      "net": "EFUSE_EN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 57.353,
+      "y1": 24.399,
+      "x2": 59.85,
+      "y2": 24.4,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_EN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 59.85,
+      "y1": 24.4,
+      "x2": 60.2,
+      "y2": 24.05,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_EN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 60.2,
+      "y1": 24.05,
+      "x2": 62.136,
+      "y2": 24.05,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_EN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 62.136,
+      "y1": 24.05,
+      "x2": 63.086,
+      "y2": 23.099,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_OVLO",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 63.096,
+      "y1": 22.426,
+      "x2": 61.6,
+      "y2": 22.426,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_OVLO",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 61.6,
+      "y1": 22.426,
+      "x2": 61.324,
+      "y2": 22.15,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_OVLO",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 61.324,
+      "y1": 22.15,
+      "x2": 60.201,
+      "y2": 22.154,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_OVLO",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 60.201,
+      "y1": 22.154,
+      "x2": 60.155,
+      "y2": 22.2,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_OVLO",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 60.155,
+      "y1": 22.2,
+      "x2": 57.353,
+      "y2": 22.2,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_ILM",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 64.905,
+      "y1": 22.426,
+      "x2": 67.074,
+      "y2": 22.426,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_ILM",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 67.074,
+      "y1": 22.426,
+      "x2": 67.648,
+      "y2": 23,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_DVDT",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 64.915,
+      "y1": 21.3,
+      "x2": 67.201,
+      "y2": 21.3,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_DVDT",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 67.201,
+      "y1": 21.3,
+      "x2": 67.701,
+      "y2": 20.8,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 63.094,
+      "y1": 21.976,
+      "x2": 63.094,
+      "y2": 21.3,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 63.094,
+      "y1": 21.3,
+      "x2": 61.75,
+      "y2": 21.3,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 61.75,
+      "y1": 21.3,
+      "x2": 61.35,
+      "y2": 20.9,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 61.35,
+      "y1": 20.9,
+      "x2": 61.35,
+      "y2": 19.257,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 61.35,
+      "y1": 19.257,
+      "x2": 60.693,
+      "y2": 18.6,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 60.693,
+      "y1": 18.6,
+      "x2": 60.693,
+      "y2": 17.2,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 60.693,
+      "y1": 17.2,
+      "x2": 60.293,
+      "y2": 16.8,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 60.293,
+      "y1": 16.8,
+      "x2": 58.2,
+      "y2": 16.8,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 58.2,
+      "y1": 16.8,
+      "x2": 57.8,
+      "y2": 16.4,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 57.8,
+      "y1": 16.4,
+      "x2": 57.8,
+      "y2": 14.3,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 2,
+      "width_mm": 0.2,
+      "x1": 57.8,
+      "y1": 14.3,
+      "x2": 57.8,
+      "y2": 11.8,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 57.8,
+      "y1": 11.8,
+      "x2": 57.2,
+      "y2": 11.2,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 2,
+      "width_mm": 0.2,
+      "x1": 57.2,
+      "y1": 11.2,
+      "x2": 55.8,
+      "y2": 9.8,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 55.8,
+      "y1": 9.8,
+      "x2": 54.2,
+      "y2": 9.8,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 2,
+      "width_mm": 0.2,
+      "x1": 54.2,
+      "y1": 9.8,
+      "x2": 51.8,
+      "y2": 9.8,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 51.8,
+      "y1": 9.8,
+      "x2": 50.2,
+      "y2": 8.2,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 50.2,
+      "y1": 8.2,
+      "x2": 45,
+      "y2": 8.2,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 45,
+      "y1": 8.2,
+      "x2": 42.053,
+      "y2": 5.253,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 42.053,
+      "y1": 5.253,
+      "x2": 41.801,
+      "y2": 5.253,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 41.801,
+      "y1": 5.253,
+      "x2": 40.8,
+      "y2": 5.253,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 40.8,
+      "y1": 5.253,
+      "x2": 40.2,
+      "y2": 4.653,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 40.2,
+      "y1": 4.653,
+      "x2": 40.2,
+      "y2": 3.801,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 40.2,
+      "y1": 3.801,
+      "x2": 39.8,
+      "y2": 3.401,
+      "role": "high_z"
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 39.8,
+      "y1": 3.401,
+      "x2": 38.999,
+      "y2": 3.401,
+      "role": "high_z"
+    },
+    {
+      "net": "USB_COM_DET_IN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 31.953,
+      "y1": 17.201,
+      "x2": 33.155,
+      "y2": 15.999,
+      "role": "high_z"
+    },
+    {
+      "net": "USB_COM_DET_IN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 33.155,
+      "y1": 15.999,
+      "x2": 33.899,
+      "y2": 15.999,
+      "role": "high_z"
+    },
+    {
+      "net": "USB_COM_DET_IN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 33.899,
+      "y1": 15.999,
+      "x2": 32.951,
+      "y2": 15.999,
+      "role": "high_z"
+    },
+    {
+      "net": "USB_COM_DET_IN",
+      "layer": 1,
+      "width_mm": 0.2,
+      "x1": 32.951,
+      "y1": 15.999,
+      "x2": 31.953,
+      "y2": 15.001,
+      "role": "high_z"
+    }
+  ],
+  "vias": [
+    {
+      "net": "USB_COM_DP",
+      "x": 24.75,
+      "y": 7.2,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "USB_COM_DP",
+      "x": 23.05,
+      "y": 10.55,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "VBUS_PROT",
+      "x": 51.2,
+      "y": 33.1,
+      "drill_mm": 0.35,
+      "od_mm": 0.7
+    },
+    {
+      "net": "VBUS_PROT",
+      "x": 51.2,
+      "y": 29.5,
+      "drill_mm": 0.35,
+      "od_mm": 0.7
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "x": 40.55,
+      "y": 31.1,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "x": 42.55,
+      "y": 31.1,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "x": 52.6,
+      "y": 31.1,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "VBUS_VSENSE",
+      "x": 52.6,
+      "y": 33.4,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "x": 57.8,
+      "y": 14.3,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "x": 57.8,
+      "y": 11.8,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "x": 57.2,
+      "y": 11.2,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "x": 55.8,
+      "y": 9.8,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "x": 54.2,
+      "y": 9.8,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    },
+    {
+      "net": "EFUSE_FLT_N",
+      "x": 51.8,
+      "y": 9.8,
+      "drill_mm": 0.3,
+      "od_mm": 0.55
+    }
+  ],
+  "drc": {
+    "totalUnrouted": 100,
+    "critUnroutedCount": 0,
+    "critUnrouted": [],
+    "nonConnErrorCount": 2,
+    "nonConnErrors": [
+      {
+        "cat": "Clearance Error",
+        "sub": "Track to Track",
+        "rule": "CLR_POWER_LOGIC",
+        "obj1": "Track (MCU_USB_TX): e-1",
+        "obj2": "Track (3V3): e-1",
+        "param": {
+          "minDistance": "0.16mm",
+          "shouldBe": ">= 0.2mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        }
+      },
+      {
+        "cat": "Clearance Error",
+        "sub": "Track to Via",
+        "rule": "CLR_POWER_LOGIC",
+        "obj1": "Track (MCU_USB_TX): e-1",
+        "obj2": "Via (3V3): e-1",
+        "param": {
+          "minDistance": "0.06mm",
+          "shouldBe": ">= 0.2mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        }
+      }
+    ]
+  }
+}

@@ -15,6 +15,7 @@
  *   node scripts/build_schematic.mjs --masses design/masses/p1_power_protect.json [--new-project] [--no-drc]
  */
 
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
@@ -32,8 +33,11 @@ const args = process.argv.slice(2);
 const massFiles = [];
 let forceNewProject = false;
 let skipDrc = false;
+let skipPng = false;
+let auditOnly = false;
 let projectBaseName = "Sandbox_ADX_CORE_U_v2";
 let projectBaseSlug = "sandbox-adx-core-u-v2";
+let customOutDir = null;
 
 for (let i = 0; i < args.length; i++) {
   if (args[i] === "--masses") {
@@ -44,24 +48,42 @@ for (let i = 0; i < args.length; i++) {
     forceNewProject = true;
   } else if (args[i] === "--no-drc") {
     skipDrc = true;
+  } else if (args[i] === "--no-png") {
+    skipPng = true;
+  } else if (args[i] === "--audit-only") {
+    auditOnly = true;
   } else if (args[i] === "--project-name") {
     projectBaseName = args[++i];
   } else if (args[i] === "--project-slug") {
     projectBaseSlug = args[++i];
+  } else if (args[i] === "--out-dir") {
+    customOutDir = path.resolve(ROOT, args[++i]);
+    fs.mkdirSync(customOutDir, { recursive: true });
   }
 }
 
 if (massFiles.length === 0) {
-  console.error("Usage: node scripts/build_schematic.mjs --masses <mass1.json> [mass2.json ...] [--new-project] [--no-drc]");
+  console.error("Usage: node scripts/build_schematic.mjs --masses <mass1.json> [mass2.json ...] [--new-project] [--no-drc] [--out-dir <dir>]");
   process.exit(2);
 }
 
 // 1. Load mass definitions & verify EVERY part against Our Basic Parts DB (SQLite SSOT)
-const masses = massFiles.map((f) => ({
-  file: f,
-  data: JSON.parse(fs.readFileSync(f, "utf8")),
-}));
-masses.sort((a, b) => a.data.page.index - b.data.page.index);
+const masses = massFiles.map((f) => {
+  const rawBuf = fs.readFileSync(f);
+  return {
+    file: f,
+    sha256: crypto.createHash("sha256").update(rawBuf).digest("hex"),
+    data: JSON.parse(rawBuf.toString("utf8")),
+  };
+});
+masses.sort((a, b) => {
+  const idxDiff = (a.data.page.index || 0) - (b.data.page.index || 0);
+  if (idxDiff !== 0) return idxDiff;
+  const idA = String(a.data.pbp_meta?.page_id || a.data.page.name);
+  const idB = String(b.data.pbp_meta?.page_id || b.data.page.name);
+  return idA.localeCompare(idB);
+});
+const sourceSheetsSha256 = Object.fromEntries(masses.map((m) => [m.data.page.name, m.sha256]));
 
 const allLcscIds = [...new Set(masses.flatMap((m) => m.data.components.map((c) => c.lcsc_id)))];
 const dbLookupPy = `
@@ -195,7 +217,10 @@ if (isSinglePageBuild && projectBaseName === "Sandbox_ADX_CORE_U_v2") {
 }
 
 let state = null;
-if (!forceNewProject && fs.existsSync(effectiveStatePath)) {
+const customRefPath = customOutDir ? path.join(customOutDir, "project_ref.json") : null;
+if (!forceNewProject && customRefPath && fs.existsSync(customRefPath)) {
+  state = JSON.parse(fs.readFileSync(customRefPath, "utf8"));
+} else if (!forceNewProject && fs.existsSync(effectiveStatePath)) {
   state = JSON.parse(fs.readFileSync(effectiveStatePath, "utf8"));
 }
 
@@ -393,7 +418,7 @@ try {
     schCompMethods: ensureRes.schCompMethods,
   }, null, 2));
 
-  // Persist project state
+  // Persist project state (cache in outputs/, plus project_ref.json with R8 source_sheets_sha256 in customOutDir)
   const newState = {
     projectUuid: ensureRes.projectUuid,
     projectName: ensureRes.projectName,
@@ -404,14 +429,39 @@ try {
     updatedAt: new Date().toISOString(),
   };
   fs.writeFileSync(effectiveStatePath, JSON.stringify(newState, null, 2) + "\n", "utf8");
+  if (customOutDir) {
+    fs.writeFileSync(
+      path.join(customOutDir, "project_ref.json"),
+      JSON.stringify({ ...newState, source_sheets_sha256: sourceSheetsSha256 }, null, 2) + "\n",
+      "utf8"
+    );
+  }
 
   // 3. Build each requested schematic mass page cleanly
   const pageReports = [];
   const pageDirByName = {};
   for (const { file: massFile, data: mass } of masses) {
+    pageDirByName[mass.page.name] = path.dirname(massFile);
+  }
+  if (auditOnly) {
+    const firstPageName = masses[0].data.page.name;
+    const firstPageUuid = ensureRes.pageMap[firstPageName];
+    console.log(`\n[AUDIT-ONLY] Skipping page rebuild; opening schematic page ${firstPageName} (${firstPageUuid})...`);
+    mcpInvoke(
+      session,
+      `
+      const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+      await eda.dmt_EditorControl.openDocument(INPUT.pageUuid);
+      await sleep(2000);
+      if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
+      return { opened: INPUT.pageUuid };
+      `,
+      { pageUuid: firstPageUuid },
+      60000
+    );
+  } else for (const { file: massFile, data: mass } of masses) {
     const pageName = mass.page.name;
     const pageDir = path.dirname(massFile);
-    pageDirByName[pageName] = pageDir;
     const pageUuid = ensureRes.pageMap[pageName];
     console.log(`\n=== Building ${pageName} (${mass.components.length} components) -> ${pageDir} ===`);
 
@@ -521,11 +571,21 @@ try {
 
     // Build pin lookup table from actual measured EasyEDA coordinates
     const placedByRef = Object.fromEntries(placeRes.placed.map((c) => [c.ref, c]));
-    fs.writeFileSync(
-      path.join(pageDir, "placed_pins.json"),
-      JSON.stringify(placeRes.placed, null, 2) + "\n",
-      "utf8"
-    );
+    if (customOutDir) {
+      const ppDir = path.join(customOutDir, "placed_pins");
+      fs.mkdirSync(ppDir, { recursive: true });
+      fs.writeFileSync(
+        path.join(ppDir, `${pageName}.json`),
+        JSON.stringify(placeRes.placed, null, 2) + "\n",
+        "utf8"
+      );
+    } else {
+      fs.writeFileSync(
+        path.join(pageDir, "placed_pins.json"),
+        JSON.stringify(placeRes.placed, null, 2) + "\n",
+        "utf8"
+      );
+    }
 
     // Step B: Place NetFlags, NetPorts, Notes, and Wires (with ZERO ONENETNAME rule)
     // Determine which nets have a Flag or Port
@@ -821,35 +881,41 @@ try {
   }
 
   // 3b. Export clean PNG(s) ONCE BEFORE running SCH DRC (auto-handles single PNG or multi-page ZIP!)
-  console.log("\n[PNG] Exporting clean pre-DRC schematic PNG(s)...");
-  const pngRes = mcpInvoke(
-    session,
-    `
-    function toB64(blob) {
-      if (!blob) return null;
-      return new Promise((res, rej) => {
-        const fr = new FileReader();
-        fr.onload = () => res(String(fr.result).split(",")[1] || "");
-        fr.onerror = (e) => rej(e);
-        fr.readAsDataURL(blob);
-      });
-    }
-    const png = await eda.sch_ManufactureData.getPngFile("core_u_v2_sch", { width: 2200 });
-    return png ? { name: png.name, size: png.size, b64: await toB64(png) } : null;
-    `,
-    {},
-    120000
-  );
-  if (pngRes?.b64) {
-    const buf = Buffer.from(pngRes.b64, "base64");
-    const isZip = buf.length >= 2 && buf[0] === 0x50 && buf[1] === 0x4b;
-    if (isZip) {
-      const zipPath = path.join(OUT_DIR, "sch_all_pages.zip");
-      fs.writeFileSync(zipPath, buf);
-      const unzipPy = `
+  if (skipPng) {
+    console.log("\n[PNG] Skipping schematic PNG export (--no-png).");
+  } else {
+    console.log("\n[PNG] Exporting clean pre-DRC schematic PNG(s)...");
+    const pngRes = mcpInvoke(
+      session,
+      `
+      function toB64(blob) {
+        if (!blob) return null;
+        return new Promise((res, rej) => {
+          const fr = new FileReader();
+          fr.onload = () => res(String(fr.result).split(",")[1] || "");
+          fr.onerror = (e) => rej(e);
+          fr.readAsDataURL(blob);
+        });
+      }
+      const png = await eda.sch_ManufactureData.getPngFile("core_u_v2_sch", { width: 2200 });
+      return png ? { name: png.name, size: png.size, b64: await toB64(png) } : null;
+      `,
+      {},
+      120000
+    );
+    if (pngRes?.b64) {
+      const buf = Buffer.from(pngRes.b64, "base64");
+      const isZip = buf.length >= 2 && buf[0] === 0x50 && buf[1] === 0x4b;
+      if (isZip) {
+        const zipPath = path.join(OUT_DIR, "sch_all_pages.zip");
+        fs.writeFileSync(zipPath, buf);
+        const pngTargetDir = customOutDir ? path.join(customOutDir, "pngs") : "";
+        if (pngTargetDir) fs.mkdirSync(pngTargetDir, { recursive: true });
+        const unzipPy = `
 import zipfile, pathlib, sys, json
 zpath = pathlib.Path(sys.argv[1])
 dir_map = json.loads(sys.argv[2])
+isolated_dir = sys.argv[3]
 with zipfile.ZipFile(zpath) as z:
     for entry in sorted(z.namelist()):
         data = z.read(entry)
@@ -859,21 +925,24 @@ with zipfile.ZipFile(zpath) as z:
                 matched = pname
                 break
         if matched:
-            outp = pathlib.Path(dir_map[matched]) / "schematic.png"
+            outp = (pathlib.Path(isolated_dir) / f"{matched}.png") if isolated_dir else (pathlib.Path(dir_map[matched]) / "schematic.png")
             outp.write_bytes(data)
             print(f"[PNG] Extracted {outp} ({len(data)} bytes) from {entry}")
         else:
             print(f"[PNG] Extra zip entry: {entry} ({len(data)} bytes)")
 `;
-      const uout = execFileSync("python3", ["-c", unzipPy, zipPath, JSON.stringify(pageDirByName)], { encoding: "utf8" });
-      process.stdout.write(uout);
+        const uout = execFileSync("python3", ["-c", unzipPy, zipPath, JSON.stringify(pageDirByName), pngTargetDir], { encoding: "utf8" });
+        process.stdout.write(uout);
+      } else {
+        const singlePath = customOutDir
+          ? path.join(customOutDir, `${masses[0].data.page.name}.png`)
+          : path.join(pageDirByName[masses[0].data.page.name], "schematic.png");
+        fs.writeFileSync(singlePath, buf);
+        console.log(`[PNG] Wrote ${singlePath} (${buf.length} bytes)`);
+      }
     } else {
-      const singlePath = path.join(pageDirByName[masses[0].data.page.name], "schematic.png");
-      fs.writeFileSync(singlePath, buf);
-      console.log(`[PNG] Wrote ${singlePath} (${buf.length} bytes)`);
+      console.warn("[PNG] Warning: getPngFile returned empty");
     }
-  } else {
-    console.warn("[PNG] Warning: getPngFile returned empty");
   }
 
   // 4. Mandatory settle wait + Unified SCH DRC + Netlist + BOM export & SSOT verification
@@ -916,7 +985,7 @@ with zipfile.ZipFile(zpath) as z:
       120000
     );
 
-    const auditOutDir = masses.length === 1 ? pageDirByName[masses[0].data.page.name] : OUT_DIR;
+    const auditOutDir = customOutDir || (masses.length === 1 ? pageDirByName[masses[0].data.page.name] : OUT_DIR);
     const drcPath = path.join(auditOutDir, masses.length === 1 ? "drc.json" : "sch_drc_report.json");
     fs.writeFileSync(drcPath, JSON.stringify({ strictPass: auditRes.strictPass, verbose: auditRes.verbose }, null, 2) + "\n", "utf8");
     const nlPath = path.join(auditOutDir, masses.length === 1 ? "netlist.json" : "sch_netlist_easyeda.json");

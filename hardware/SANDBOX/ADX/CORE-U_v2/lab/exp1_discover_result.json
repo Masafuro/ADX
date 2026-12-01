@@ -1,0 +1,219 @@
+{
+  "deviceSearch": {
+    "Net-Tie": [],
+    "NetTie": [],
+    "SolderBridge": [],
+    "Short": [
+      {
+        "name": "TF_SHORT",
+        "uuid": "77b06cfcb4824dd4a0f791e1d4aa5f56",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C9900005183",
+        "fp": "TF-SMD_TF_SHORT"
+      },
+      {
+        "name": "A3988short",
+        "uuid": "217aafad66644e9ab088ae9a36f7daf9",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C9900005732",
+        "fp": "QFN-36_L6.0-W6.0-P0.50-EP4.2"
+      },
+      {
+        "name": "908-161A2021S10110",
+        "uuid": "733460d56d3a42499cc1ee2b58aeac68",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C42595",
+        "fp": "USB-A-SMD_AF-SMT-SHORT"
+      },
+      {
+        "name": "906-562A1014D10200",
+        "uuid": "0e01b0b34dfc4e15b0c6f2ba38cce42a",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C42684",
+        "fp": "USB-A-TH_AF-SIDE-SHORT-VB"
+      },
+      {
+        "name": "Short-Symbol",
+        "uuid": "2638d1cf62784ae09402c03377e083d2",
+        "lib": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    ],
+    "短接": [
+      {
+        "name": "短接头",
+        "uuid": "1ee19f0a0c364f44807798cd5c1f23da",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C9900008939",
+        "fp": "HDR-TH_2P-P2.54-V-M"
+      },
+      {
+        "name": "D3088-97",
+        "uuid": "8caf73ff92d2423c9cd9c48bfb22ae6c",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C20864260",
+        "fp": "CONN-TH_D3088-XX"
+      },
+      {
+        "name": "999-11-113-10-000000",
+        "uuid": "6447f447f2774fb39a7ed52c36385edd",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C20714897",
+        "fp": "CONN-TH_999-11-113-10-000000"
+      },
+      {
+        "name": "D3080-46",
+        "uuid": "c63bbccfbeb948cfa11389b88a2cb3d3",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C21390275",
+        "fp": "CONN-TH_D3080-46"
+      },
+      {
+        "name": "HC-JP254-1-60-OP-B-G0",
+        "uuid": "5a4ba77f4eec4670a3d46289c26262bc",
+        "lib": "0819f05c4eef4c71ace90d822a990e87",
+        "supplierId": "C5380291",
+        "fp": "FL_001"
+      }
+    ]
+  },
+  "fpSearch": {
+    "Net-Tie": [],
+    "NetTie": [],
+    "SolderBridge": [],
+    "Short": [
+      {
+        "name": "TF-SMD_TF_SHORT",
+        "uuid": "98eb7fd5717c400ca2bac5ef482ed616",
+        "lib": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      {
+        "name": "LED-SMD_3P-L4.0-W3.0_APD-SHORT",
+        "uuid": "31e1f15cb50b4093b12ec3aa641d4769",
+        "lib": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      {
+        "name": "USB-TH_USB-2.0-A-DUAL-13.5-SHORT",
+        "uuid": "15c2d431e0414f6ca2a39badea24131c",
+        "lib": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      {
+        "name": "RJ45-TH_RJ45-2X3-NOLED-SHORT",
+        "uuid": "2f7d9a14839341ac854158f5c3f91a49",
+        "lib": "0819f05c4eef4c71ace90d822a990e87"
+      },
+      {
+        "name": "USB-A-SMD_AF-SMT-SHORT",
+        "uuid": "a62d9ac49334467995db1961bfe80225",
+        "lib": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    ],
+    "短接": []
+  },
+  "apiProbe": {
+    "pcb_Document": [
+      "importChanges",
+      "importAutoRouteJsonFile",
+      "importAutoRouteSesFile",
+      "importAutoLayoutJsonFile",
+      "save",
+      "getCalculatingRatlineStatus",
+      "startCalculatingRatline",
+      "stopCalculatingRatline",
+      "convertCanvasOriginToDataOrigin",
+      "convertDataOriginToCanvasOrigin",
+      "getCanvasOrigin",
+      "setCanvasOrigin",
+      "navigateToCoordinates",
+      "navigateToRegion",
+      "getPrimitiveAtPoint",
+      "getPrimitivesInRegion",
+      "getRatlines",
+      "zoomToBoardOutline",
+      "getCurrentFilterConfiguration",
+      "clearRouting",
+      "autoRouting",
+      "autoLayout",
+      "startAutoRouting",
+      "startAutoLayout",
+      "getAutoJobStatus",
+      "cancelAutoJob",
+      "getAutoJobLog",
+      "beginCommandGroup",
+      "commitCommandGroup",
+      "rollbackCommandGroup",
+      "undoLastCommandGroup",
+      "redoLastCommandGroup",
+      "fanout",
+      "getAutoRoutingUserConfig"
+    ],
+    "sch_Document": [
+      "importChanges",
+      "save",
+      "navigateToCoordinates",
+      "navigateToRegion",
+      "getPrimitiveAtPoint",
+      "getPrimitivesInRegion",
+      "getCurrentFilterConfiguration",
+      "autoRouting",
+      "autoLayout",
+      "getElementsInRegion",
+      "renderRegion"
+    ],
+    "sch_PrimitiveComponent": [
+      "setNetFlagComponentUuid_Power",
+      "setNetFlagComponentUuid_Ground",
+      "setNetFlagComponentUuid_AnalogGround",
+      "setNetFlagComponentUuid_ProtectGround",
+      "setNetPortComponentUuid_IN",
+      "setNetPortComponentUuid_OUT",
+      "setNetPortComponentUuid_BI",
+      "create",
+      "createNetFlag",
+      "createNetPort",
+      "createShortCircuitFlag",
+      "createCbbSymbol"
+    ],
+    "sys_FileManager": [
+      "getProjectFile",
+      "getDocumentFile",
+      "getSchematicFile",
+      "getDocumentSource",
+      "getDocumentFootprintSources",
+      "setDocumentSource",
+      "getProjectFileByProjectUuid",
+      "getDeviceFileByDeviceUuid",
+      "getSymbolFileBySymbolUuid",
+      "getFootprintFileByFootprintUuid",
+      "getCbbFileByCbbUuid",
+      "getPanelLibraryFileByPanelLibraryUuid",
+      "importProjectByProjectFile",
+      "extractProjectInfo",
+      "extractLibInfo",
+      "importLibrary",
+      "importLibraryByProjectUuid"
+    ],
+    "dmt_Pcb": [
+      "createPcb",
+      "modifyPcbName",
+      "copyPcb",
+      "getPcbInfo",
+      "getAllPcbsInfo",
+      "getCurrentPcbInfo",
+      "deletePcb"
+    ],
+    "createShortSig": "async createShortCircuitFlag(t,i,n,r){let s=\"short_symbol\";this.shortCircuitFlagComponentUuid.uuid||await this.initUuid();let a=this.shortCircuitFlagComponentUuid;return await new ms(s,a,t,i,\"\",n,r).create()}",
+    "shortUuidProp": {
+      "uuid": "",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+    }
+  },
+  "sampleFpSource": {
+    "query": "Short",
+    "fp": {
+      "name": "TF-SMD_TF_SHORT",
+      "uuid": "98eb7fd5717c400ca2bac5ef482ed616",
+      "lib": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "sourcePreview": "{\"type\":\"DOCHEAD\"}||{\"docType\":\"FOOTPRINT\",\"client\":\"79119b0c4d35fbe1\",\"uuid\":\"98eb7fd5717c400ca2bac5ef482ed616\",\"updateTime\":1796086052296,\"version\":\"1796086052296\",\"editVersion\":\"4.1.105\",\"user\":{}}|\n{\"type\":\"LAYER\",\"ticket\":1,\"id\":\"[\\\"LAYER\\\",1]\",\"client\":\"ba1979a03b23dd77\"}||{\"layerType\":\"TOP\",\"layerName\":\"Top Layer\",\"use\":true,\"show\":true,\"locked\":false,\"activeColor\":\"#FF0000\",\"activateTransparency\":1,\"inactiveColor\":\"#7F0000\",\"inactiveTransparency\":1}|\n{\"type\":\"LAYER\",\"ticket\":2,\"id\":\"[\\\"LAYER\\\",2]\",\"client\":\"ba1979a03b23dd77\"}||{\"layerType\":\"BOTTOM\",\"layerName\":\"Bottom Layer\",\"use\":true,\"show\":true,\"locked\":false,\"activeColor\":\"#0000FF\",\"activateTransparency\":1,\"inactiveColor\":\"#00007F\",\"inactiveTransparency\":1}|\n{\"type\":\"LAYER\",\"ticket\":3,\"id\":\"[\\\"LAYER\\\",3]\",\"client\":\"ba1979a03b23dd77\"}||{\"layerType\":\"TOP_SILK\",\"layerName\":\"Top Silkscreen Layer\",\"use\":true,\"show\":true,\"locked\":false,\"activeColor\":\"#FFCC00\",\"activateTransparency\":1,\"inactiveColor\":\"#7F6600\",\"inactiveTransparency\":1}|\n{\"type\":\"LAYER\",\"ticket\":4,\"id\":\"[\\\"LAYER\\\",4]\",\"client\":\"ba1979a03b23dd77\"}||{\"layerType\":\"BOT_SILK\",\"layerName\":\"Bottom Silkscreen Layer\",\"use\":true,\"show\":true,\"locked\":false,\"activeColor\":\"#66CC33\",\"activateTransparency\":1,\"inactiveColor\":\"#336619\",\"inactiveTransparency\":1}|\n{\"type\":\"LAYER\",\"ticket\":5,\"id\":\"[\\\"LAYER\\\",7]\",\"client\":\"ba1979a03b23dd77\"}||{\"layerType\":\"TOP_PASTE_MASK\",\"layerName\":\"Top Paste Mask Layer\",\"use\":true,\"show\":true,\"locked\":false,\"activeColor\":\"#808080\",\"activateTransparency\":1,\"inactiveColor\":\"#404040\",\"inactiveTransparency\":1}|\n{\"type\":\"LAYER\",\"ticket\":6,\"id\":\"[\\\"LAYER\\\",8]\",\"client\":\"ba1979a03b23dd77\"}||{\"layerType\":\"BOT_PASTE_MASK\",\"layerName\":\"Bottom Paste Mask Layer\",\"use\":true,\"show\":true,\"locked\":false,\"activeColor\":\"#800000\",\"activateTransparency\":1,\"inactiveColor\":\"#400000\",\"inactiveTransparency\":1}|\n{\"type\":\"LAYER\",\"ticket\":7,\"id\":\"[\\\"LAYER\\\",5]\",\"client\":\"ba1979a03b23dd77\"}||{\"layerType\":\"TOP_SOLDER_MASK\",\"layerName\":\"Top Solder Mask Layer\""
+  }
+}

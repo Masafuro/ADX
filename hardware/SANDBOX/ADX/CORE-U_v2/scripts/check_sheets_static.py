@@ -10,6 +10,7 @@ Verifies BEFORE touching EasyEDA Pro:
 """
 
 import glob
+import hashlib
 import json
 import pathlib
 import sqlite3
@@ -37,19 +38,22 @@ def rot_pt(dx, dy, rot, mirror=False):
 def main():
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
-    files = sorted(glob.glob(str(ROOT / "pages/*/sheet.json")))
+    files = sorted(glob.glob(str(ROOT / "2_pages/*/sheet.json")))
     if not files:
-        print("No page sheet.json files found.")
+        print("No page sheet.json files found under 2_pages/.")
         sys.exit(1)
 
     total_errors = 0
     all_ports = {}
     all_refs = set()
+    current_hashes = {}
     total_comps = 0
     total_nc = 0
 
     for mf in files:
-        m = json.loads(pathlib.Path(mf).read_text(encoding="utf-8"))
+        raw_bytes = pathlib.Path(mf).read_bytes()
+        m = json.loads(raw_bytes.decode("utf-8"))
+        current_hashes[m["page"]["name"]] = hashlib.sha256(raw_bytes).hexdigest()
         pts = {}
         for c in m["components"]:
             if c["ref"] in all_refs:
@@ -184,6 +188,39 @@ def main():
             total_errors += 1
         tag = "OK" if ok else ("ERR" if strict_cross_page else "OPEN_WIP")
         print(f"  [{tag:8s}] {net:16s} -> {', '.join(f'{pg}({d})' for pg, d in entries)}")
+
+    # R8 Phase-to-Phase Hash Staleness Check (3_nets/ vs 2_pages/)
+    check_fresh = ("--check-fresh" in sys.argv)
+    phase3_artifacts = [
+        ROOT / "3_nets" / "integrated" / "project_ref.json",
+        ROOT / "3_nets" / "net_inventory.json",
+        ROOT / "3_nets" / "net_rules.json",
+    ]
+    checked_any = False
+    for art in phase3_artifacts:
+        if not art.exists():
+            continue
+        if not checked_any:
+            print("\n=== R8 HASH STALENESS CHECK (3_nets/ vs 2_pages/) ===")
+            checked_any = True
+        data = json.loads(art.read_text(encoding="utf-8"))
+        recorded = data.get("source_sheets_sha256")
+        rel = art.relative_to(ROOT)
+        if not isinstance(recorded, dict):
+            print(f"  [NO_HASH ] {rel} (missing source_sheets_sha256)")
+            if check_fresh:
+                total_errors += 1
+            continue
+        mismatches = []
+        for k in sorted(set(current_hashes) | set(recorded)):
+            if current_hashes.get(k) != recorded.get(k):
+                mismatches.append(k)
+        if not mismatches:
+            print(f"  [FRESH   ] {rel} ({len(current_hashes)} sheets exact SHA-256 match)")
+        else:
+            print(f"  [STALE   ] {rel} -> changed/missing sheets: {', '.join(mismatches)}")
+            if check_fresh:
+                total_errors += 1
 
     sys.exit(0 if total_errors == 0 else 1)
 

@@ -1,0 +1,52 @@
+{
+  "enumHits": [
+    {
+      "k": 8,
+      "rrCount": 0,
+      "rawLn": "{\"type\":\"REGION\",\"ticket\":289,\"id\":\"fe63ccd58bb966e7\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"width\":0.2,\"prohibitType\":[\"PLANE\"],\"path\":[[1551.181,1255.906,\"L\",1551.181,1460.63,1755.906,1460.63,1755.906,1255.906,1551.181,1255.906]],\"locked\":false,\"name\":\"PROHIBIT\",\"regionType\":\"PROHIBIT\"}|"
+    },
+    {
+      "k": 9,
+      "rrCount": 1,
+      "rawLn": "{\"type\":\"RULE_SELECTOR\",\"ticket\":218,\"id\":\"[\\\"RULE_SELECTOR\\\",[\\\"REGION\\\",\\\"55475227ff60334e\\\"]]\"}||{\"ruleOrder\":2,\"ruleKeyValue\":{},\"copperValue\":{},\"innerPlaneValue\":{},\"parent\":null}|"
+    }
+  ],
+  "patchHits": [
+    {
+      "rtype": "RULE",
+      "regCount": 2,
+      "rrCount": 0,
+      "rr": []
+    },
+    {
+      "rtype": "RULE_AREA",
+      "regCount": 2,
+      "rrCount": 0,
+      "rr": []
+    },
+    {
+      "rtype": "REGION_RULE",
+      "regCount": 2,
+      "rrCount": 0,
+      "rr": []
+    },
+    {
+      "rtype": "DRC",
+      "regCount": 2,
+      "rrCount": 0,
+      "rr": []
+    },
+    {
+      "rtype": "ROOM",
+      "regCount": 2,
+      "rrCount": 0,
+      "rr": []
+    },
+    {
+      "rtype": "SPECIAL",
+      "regCount": 2,
+      "rrCount": 0,
+      "rr": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "r1Modified": true,
+  "schBomCsv": "No.\tQuantity\tComment\tDesignator\tFootprint\tValue\tManufacturer Part\tManufacturer\tSupplier Part\tSupplier\n1\t4\t10kΩ\tR2,R3,R4,R5\tR0603\t10kΩ\t0603WAF1002T5E\tUNI-ROYAL(厚声)\tC25804\tLCSC\n",
+  "pcbBomCsv": "No.\tQuantity\tComment\tDesignator\tFootprint\tValue\tManufacturer Part\tManufacturer\tSupplier Part\tSupplier\n1\t4\t10kΩ\tR2,R3,R4,R5\tR0603\t10kΩ\t0603WAF1002T5E\tUNI-ROYAL(厚声)\tC25804\tLCSC\n",
+  "pcbComps": [
+    {
+      "ref": "R1",
+      "addIntoBom": false
+    },
+    {
+      "ref": "R2",
+      "addIntoBom": true
+    },
+    {
+      "ref": "R3",
+      "addIntoBom": true
+    },
+    {
+      "ref": "R4",
+      "addIntoBom": true
+    },
+    {
+      "ref": "R5",
+      "addIntoBom": true
+    }
+  ],
+  "fillLinesAfterImport": [
+    "{\"type\":\"FILL\",\"ticket\":159,\"id\":\"5fb4ea2dea3ffa4b\"}||{\"partitionId\":\"\",\"groupId\":0,\"netName\":\"\",\"layerId\":1,\"width\":0.2,\"fillStyle\":\"SOLID\",\"path\":[[1620.3,1588,\"L\",1620.3,1612,1679.7,1612,1679.7,1588,1620.3,1588]],\"locked\":false,\"zIndex\":-1,\"isBridgingCopper\":true,\"networkList\":[\"NET_WIDE\",\"NET_THIN\"],\"preNet\":\"\",\"refs\":null}|"
+  ],
+  "nonConnErrs": [],
+  "gerberSize": 14364,
+  "gerberErr": null,
+  "gerberSummary": {
+    "files": [
+      "FlyingProbeTesting.json",
+      "Gerber_BoardOutlineLayer.GKO",
+      "Gerber_BottomLayer.GBL",
+      "Gerber_BottomSilkscreenLayer.GBO",
+      "Gerber_BottomSolderMaskLayer.GBS",
+      "Gerber_DrillDrawingLayer.GDD",
+      "Gerber_TopLayer.GTL",
+      "Gerber_TopPasteMaskLayer.GTP",
+      "Gerber_TopSilkscreenLayer.GTO",
+      "Gerber_TopSolderMaskLayer.GTS",
+      "How-to-order-PCB.txt"
+    ],
+    "gtl_file": [
+      "Gerber_TopLayer.GTL"
+    ],
+    "g36_region_count": 1,
+    "region_samples": [
+      "G36*\nG01X4115562Y4033520D02*\nG01X4115562Y4094480D01*\nG01X4266438Y4094480D01*\nG01X4266438Y4033520D01*\nG01X4115562Y4033520D01*\nG37*"
+    ]
+  }
+}
