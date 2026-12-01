@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # Phase 5: `5_route/` — 実配線・Bottom ベタ GND・PCB DRC 0・製造データ層
 
-- **状態**: `Audited`（[freeze_ledger.md](../plan/freeze_ledger.md) — EasyEDA Live PCB DRC `0` 件・決定論検証 `10/10 PASS`・独立再監査 Rev 2 **`PASS WITH NOTES` (`FAIL: 0`)** 完了、人間最終検収 `5_route/approval.md` 待ち）
+- **状態**: `Closed (Sandbox Experiment Complete)`（`2026-12-01` / [freeze_ledger.md](../plan/freeze_ledger.md) — EasyEDA Live PCB DRC `0` 件・決定論検証 `10/10 PASS`・独立再監査 Rev 2 [pcb_audit.md](pcb_audit.md) **`PASS WITH NOTES` (`FAIL: 0`)** 完走のうえ、本サンドボックス実験を総括クローズ：[core_u_v2_pbp_experiment_summary.md](../report/core_u_v2_pbp_experiment_summary.md)）
 - **運用規約（SSOT）**: [PBP_development_rules.md](../plan/PBP_development_rules.md)（R1, R6, R7, R8, R9）
 - **引き渡し前提**:
   - `4_preplace/` 凍結済統合 `.eprj3`（`8858` 外形 `88.0×58.0 mm`・四隅 M3 NPTH `Φ3.30 mm`・人間 `Lock` 5 部品 `CN301, J401, J101, LED501, LED502`・全 59 部品配置最小ギャップ `1.04 mm`・未配線 DRC `0` 件・Phase 3 全 PCB ルール維持）

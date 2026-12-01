@@ -38,14 +38,15 @@ SPDX-License-Identifier: CC-BY-4.0
 | :-: | :--- | :--- | :-: | :-: | :--- |
 | **Phase 3** | [`3_nets/`](../3_nets/) | 全ネット横断レビュー（命名・漏れ・`net_rules.json` 配線ルール定義・EasyEDA `pcb_Drc` 注入・統合 DRC 0・横断監査・BOM ロック） | **`Frozen`** | `2026-12-01` | 統合 SCH DRC `strictPass=true`・47/47 ネット一致・3-Way Final BOM 確定（59 点 / 30 品番 / 120 枚 `$4.9744`/枚）・Pad/Track 分離ルール再注入＆ライブ PCB DRC 0 件実証・独立横断監査 Rev 2 **`PASS WITH NOTES` (`FAIL: 0`)** 完了（承認書: [approval.md](../3_nets/approval.md) / `masafuro` `2026/12/01 11:17`） |
 | **Phase 4** | [`4_preplace/`](../4_preplace/) | 機構ロック（`8858` 外形・M3 穴・`CN301`/I/O 固定）＋ 全 59 部品荒配置（Pre-Place）＆ ラッツネスト（青い線）合意（配線ゼロ） | **`Frozen`** | `2026-12-01` | AI 仮置き→人間 GUI 微調整＆5 点 `Lock`（`CN301`/`J401`/`J101`/`LED501`/`LED502`）→AI `Lock` 尊重 Rev 2 再配置（全 1,711 ペア最小ギャップ `1.04 mm`・配線 0・未配線 PCB DRC 0 件・Phase 3 ルール 100% 維持）完了（承認書: [approval.md](../4_preplace/approval.md) / `masafuro` `2026/12/01 12:32`、記録: [phase4_collaborative_preplace_report.md](../report/phase4_collaborative_preplace_report.md)） |
-| **Phase 5** | [`5_route/`](../5_route/) | 実配線・一般 SMD 微調整・Bottom ベタ GND・ビア・シルク整形・PCB DRC 0・Gerber/CPL 製造データ・独立監査 | **`Audited`** | — | 全 47/47 ネット 45° 実配線完了（471 トラック・131 ビア・Top VBUS 銅箔ベタ 3 種＋Bottom ベタ GND・0.25mm ドリル 0 件）・Live EasyEDA PCB DRC **`0` 件**・決定論検証 `10/10 PASS`・Rev 1 監査 3 FAIL を完全是正し Rev 2 独立再監査 **`PASS WITH NOTES` (`FAIL: 0`, `WARN: 2`)** 完了（[pcb_audit.md](../5_route/pcb_audit.md)・[manufacturing/](../5_route/manufacturing/)・人間 `5_route/approval.md` 待ち） |
+| **Phase 5** | [`5_route/`](../5_route/) | 実配線・一般 SMD 微調整・Bottom ベタ GND・ビア・シルク整形・PCB DRC 0・Gerber/CPL 製造データ・独立監査 | **`Closed (Sandbox Complete)`** | `2026-12-01` | 全 47/47 ネット 45° 実配線完了（471 トラック・131 ビア・Top VBUS 銅箔ベタ 3 領域＋Bottom ベタ GND・0.25mm ドリル 0 件）・Live EasyEDA PCB DRC **`0` 件**・決定論検証 `10/10 PASS`・Rev 1 監査 3 FAIL を完全是正し Rev 2 独立再監査 **`PASS WITH NOTES` (`FAIL: 0`, `WARN: 2`)** 完了（[pcb_audit.md](../5_route/pcb_audit.md)・[manufacturing/](../5_route/manufacturing/)）。本サンドボックス実験の検証目的を完遂したため、製造出図凍結（`approval.md`）は行わず実験完了クローズ（総括: [core_u_v2_pbp_experiment_summary.md](../report/core_u_v2_pbp_experiment_summary.md) / `masafuro`） |
 
 ---
 
-## 3. 解凍（Unfreeze）・構造移行履歴
+## 3. 解凍（Unfreeze）・構造移行・クローズ履歴
 
 | 日付 | 区分 | 対象 | 理由・内容 | 承認者 |
 | :---: | :-: | :--- | :--- | :---: |
 | `2026-11-30` | **構造移行** | `architecture/ → 1_architecture/`<br>`pages/ → 2_pages/`<br>`3_nets/`, `4_pcb/` 新設 | PBP Development Rules v2.0 承認に伴うナンバリング工程ディレクトリ構造への移行。凍結済 14 頁の `approval.md`（旧パス `pages/SXX_...` 記載）および `README.md` は歴史的証跡として一切無改変のまま維持。 | `masafuro` |
 | `2026-11-30` | **Class-A 解凍** | `S01_EFUSE_TPS259470`, `S06_USB_POW_6P`, `S11_LED_SYS`<br>`S05_USB_COM_DET`, `S09_MCU_ATTINY1616`, `S12_LED_DRV_Q501` | Phase 3 `P3-2`（軸 A：全ネット命名レビュー）による軽量リワーク：① `USB_VBUS → USB_POW_VBUS`（3 頁）、② `USB_COM_EN → USB_COM_DET`（3 頁）。電気的結線・部品・定数変更はゼロ。再描画・PNG 目視・Netlist 一致確認後、6 頁へ `Rev 2` 追記承認を実施。 | `masafuro` |
 | `2026-12-01` | **工程分割** | `4_pcb/ → 4_preplace/ + 5_route/` | 配線前の荒配置・ラッツネスト（青い線）合意を独立ゲート化するため、空の予約枠 `4_pcb/` を Phase 4 `4_preplace/`（機構ロック＋荒配置・配線ゼロ）と Phase 5 `5_route/`（実配線・微調整・DRC 0・Gerber/CPL）へ分割。凍結済 `2_pages/`・`3_nets/` は無改変。 | `masafuro` |
+| `2026-12-01` | **実験クローズ** | `ADX CORE-U v2` サンドボックス全体（Phase 1〜5） | Phase 1〜5 一気通貫実証（Live PCB DRC `0`・独立再監査 Rev 2 `FAIL: 0`・Gerber/CPL/BOM 出力）を完走し、次世代 PBP 方針（One Net, One Rule＋Reducer Pad → 協働 Pre-Place → 人間配線バトンタッチ → AI 完了レビュー）を [core_u_v2_pbp_experiment_summary.md](../report/core_u_v2_pbp_experiment_summary.md) へ総括して本プロジェクトをクローズ。 | `masafuro` |
