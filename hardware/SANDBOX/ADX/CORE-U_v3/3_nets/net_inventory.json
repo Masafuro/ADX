@@ -3,12 +3,12 @@
   "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
   "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
   "source_sheets_sha256": {
-    "S01_EFUSE_TPS259470": "947bb05eb32c3b0ae894f243104da2fb0f1d0f8c6abb766dda90e011d4c1e36b",
+    "S01_EFUSE_TPS259470": "25f6a94bc85874b57625f683438d509333a1d29bf1ec3c0b974916d5a42631cf",
     "S02_USB_CH342K": "1cc2033025be5b495569560ee8feacae4840938a881d00938918765d2e25b03b",
     "S03_USB_COM_16P": "d7d6a4625b86488b25b7189dd2ace3e15639a915e985c6a578a3d8d9c7354632",
     "S04_USB_COM_ESD": "d0714a5f1d911f3fda8241ad4fc30f85dc2f7830108f90cf9ebb1b472f318e87",
     "S05_USB_COM_DET": "7ec007a28aecfca1fdd064240b78064543781f6885bf65667a03b59985684676",
-    "S06_USB_POW_6P": "e7bf1ff73c85d478351a729423d67ae552abe3bcf472fd85ae8db8252db75c43",
+    "S06_USB_POW_6P": "6fbd818e935c56da7a48b2f46e400cbb906b3040968af56e3fbb5479ae272b02",
     "S07_LDO_TPS70933": "bb940db56855d15a165e22a6696ecfae315c923fbac5cfc144af016b88ff96ef",
     "S08_SENSE_TP181A2": "950adb8d33821aa2da266f5470075a34e0817423a61884098dfd856f1aa3b637",
     "S09_MCU_ATTINY1616": "b3801f66c4c7c21536b17551ab106aa277a253c6f7a8b42a5711930162778d43",
@@ -21,12 +21,12 @@
   "summary": {
     "total_pages": 14,
     "total_real_components": 60,
-    "total_reducer_pads": 10,
-    "total_pcb_footprints": 70,
-    "total_nets": 58,
+    "total_reducer_pads": 14,
+    "total_pcb_footprints": 74,
+    "total_nets": 62,
     "global_flag_nets": 3,
     "cross_page_port_nets": 26,
-    "intra_page_nets": 29
+    "intra_page_nets": 33
   },
   "nets": [
     {
@@ -2754,18 +2754,18 @@
         "C101.1",
         "C102.1",
         "D101.1",
-        "J101.A9",
-        "J101.B9",
         "NT101.1",
-        "NT501.1",
-        "U101.5"
+        "NT103.1",
+        "NT104.1",
+        "NT105.1",
+        "NT501.1"
       ],
       "packages": [
         "0603",
         "1206",
         "ADX_FP_RED_150_025",
-        "QFN-10(2x2)",
-        "SMD",
+        "ADX_FP_RED_150_030",
+        "ADX_FP_RED_150_070",
         "SOD-123FL"
       ],
       "ports": [
@@ -2809,24 +2809,31 @@
           "pin_name": "C"
         },
         {
-          "pin": "J101.A9",
-          "page": "S06_USB_POW_6P",
-          "mpn": "HH 6P TYPE-C (Y026X)",
-          "package": "SMD",
-          "pin_name": "VBUS"
-        },
-        {
-          "pin": "J101.B9",
-          "page": "S06_USB_POW_6P",
-          "mpn": "HH 6P TYPE-C (Y026X)",
-          "package": "SMD",
-          "pin_name": "VBUS"
-        },
-        {
           "pin": "NT101.1",
           "page": "S01_EFUSE_TPS259470",
           "mpn": "ADX_RED_150_025",
           "package": "ADX_FP_RED_150_025",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT103.1",
+          "page": "S06_USB_POW_6P",
+          "mpn": "ADX_RED_150_070",
+          "package": "ADX_FP_RED_150_070",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT104.1",
+          "page": "S06_USB_POW_6P",
+          "mpn": "ADX_RED_150_070",
+          "package": "ADX_FP_RED_150_070",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT105.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "ADX_RED_150_030",
+          "package": "ADX_FP_RED_150_030",
           "pin_name": "W"
         },
         {
@@ -2835,13 +2842,78 @@
           "mpn": "ADX_RED_150_025",
           "package": "ADX_FP_RED_150_025",
           "pin_name": "W"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_A9",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S06_USB_POW_6P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J101.A9",
+        "NT103.2"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_070",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J101.A9",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "VBUS"
         },
         {
-          "pin": "U101.5",
-          "page": "S01_EFUSE_TPS259470",
-          "mpn": "TPS259470ARPWR",
-          "package": "QFN-10(2x2)",
-          "pin_name": "IN"
+          "pin": "NT103.2",
+          "page": "S06_USB_POW_6P",
+          "mpn": "ADX_RED_150_070",
+          "package": "ADX_FP_RED_150_070",
+          "pin_name": "T"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_B9",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S06_USB_POW_6P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J101.B9",
+        "NT104.2"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_070",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J101.B9",
+          "page": "S06_USB_POW_6P",
+          "mpn": "HH 6P TYPE-C (Y026X)",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "NT104.2",
+          "page": "S06_USB_POW_6P",
+          "mpn": "ADX_RED_150_070",
+          "package": "ADX_FP_RED_150_070",
+          "pin_name": "T"
         }
       ]
     },
@@ -2926,6 +2998,42 @@
       ]
     },
     {
+      "net": "USB_POW_VBUS_U101",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_EFUSE_TPS259470"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT105.2",
+        "U101.5"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_030",
+        "QFN-10(2x2)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT105.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "ADX_RED_150_030",
+          "package": "ADX_FP_RED_150_030",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U101.5",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "IN"
+        }
+      ]
+    },
+    {
       "net": "VBUS_EFUSE",
       "group": "G1_POWER_AND_GND",
       "scope": "cross_page_port",
@@ -2937,14 +3045,14 @@
       "pin_count": 4,
       "pins": [
         "C103.1",
+        "NT106.1",
         "NT201.1",
-        "R201.1",
-        "U101.6"
+        "R201.1"
       ],
       "packages": [
         "1206",
         "ADX_FP_RED_150_020",
-        "QFN-10(2x2)"
+        "ADX_FP_RED_150_030"
       ],
       "ports": [
         {
@@ -2968,6 +3076,13 @@
           "pin_name": "1"
         },
         {
+          "pin": "NT106.1",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "ADX_RED_150_030",
+          "package": "ADX_FP_RED_150_030",
+          "pin_name": "W"
+        },
+        {
           "pin": "NT201.1",
           "page": "S08_SENSE_TP181A2",
           "mpn": "ADX_RED_150_020",
@@ -2980,13 +3095,6 @@
           "mpn": "HoJLR1206-1W-10mR-1%",
           "package": "1206",
           "pin_name": "1"
-        },
-        {
-          "pin": "U101.6",
-          "page": "S01_EFUSE_TPS259470",
-          "mpn": "TPS259470ARPWR",
-          "package": "QFN-10(2x2)",
-          "pin_name": "OUT"
         }
       ]
     },
@@ -3023,6 +3131,42 @@
           "mpn": "TP181A2-CR",
           "package": "SC-70-6",
           "pin_name": "IN+"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_EFUSE_U101",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_EFUSE_TPS259470"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT106.2",
+        "U101.6"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_030",
+        "QFN-10(2x2)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT106.2",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "ADX_RED_150_030",
+          "package": "ADX_FP_RED_150_030",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U101.6",
+          "page": "S01_EFUSE_TPS259470",
+          "mpn": "TPS259470ARPWR",
+          "package": "QFN-10(2x2)",
+          "pin_name": "OUT"
         }
       ]
     },

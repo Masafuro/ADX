@@ -42,7 +42,7 @@
                 "Description": "FET Type:Integrated FET Number of Lines:1 Threshold Voltage:- Threshold Voltage:- Trigger Current:500mA~6A Trigger Current:500mA~6A Voltage Rating:2.7V~23V Voltage Rating:2.7V~23V Reset Voltage:- Mounting Type:Surface Mount Peak Output Current(Source):- P",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I2",
+                "Channel ID": "$1I72",
                 "DeviceName": "TPS259470ARPWR",
                 "FootprintName": "VQFN-10_L2.0-W2.0-P0.45-TL"
             },
@@ -94,7 +94,7 @@
                 "5": {
                     "name": "IN",
                     "number": "5",
-                    "net": "USB_POW_VBUS",
+                    "net": "USB_POW_VBUS_U101",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -104,7 +104,7 @@
                 "6": {
                     "name": "OUT",
                     "number": "6",
-                    "net": "VBUS_EFUSE",
+                    "net": "VBUS_EFUSE_U101",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -182,7 +182,7 @@
                 "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I3",
+                "Channel ID": "$1I73",
                 "DeviceName": "CC0603KRX7R9BB104",
                 "FootprintName": "C0603"
             },
@@ -233,7 +233,7 @@
                 "Description": "2A power trunk (1.50mm) to voltage divider, LED, or standard branch (0.25mm) | BOM=No | Sync Bridge Copper",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I4",
+                "Channel ID": "$1I74",
                 "Manufacturer": "",
                 "Manufacturer Part": "",
                 "Supplier": "",
@@ -300,7 +300,7 @@
                 "Description": "Type:Thick Film Resistor Resistance:47kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I5",
+                "Channel ID": "$1I75",
                 "DeviceName": "0603WAF4702T5E",
                 "FootprintName": "R0603"
             },
@@ -363,7 +363,7 @@
                 "Description": "Type:Thick Film Resistor Resistance:20kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I6",
+                "Channel ID": "$1I76",
                 "DeviceName": "0603WAF2002T5E",
                 "FootprintName": "R0603"
             },
@@ -426,7 +426,7 @@
                 "Description": "Type:Thick Film Resistor Resistance:47kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I7",
+                "Channel ID": "$1I77",
                 "DeviceName": "0603WAF4702T5E",
                 "FootprintName": "R0603"
             },
@@ -489,7 +489,7 @@
                 "Description": "Type:Thick Film Resistor Resistance:12kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I8",
+                "Channel ID": "$1I78",
                 "DeviceName": "0603WAF1202T5E",
                 "FootprintName": "R0603"
             },
@@ -554,7 +554,7 @@
                 "Description": "Diode Configuration:1 Independent Zener Voltage(Nom):5.1V Reverse Leakage Current (Ir):5uA Zener Voltage(Range):4.85V~5.36V Zener Voltage(Range):4.85V~5.36V Pd - Power Dissipation:500mW Impedance(Zzt):17Ω Impedance(Zzk):1.6kΩ Operating Junction Temperatur",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I9",
+                "Channel ID": "$1I79",
                 "DeviceName": "MMSZ5231BT1G",
                 "FootprintName": "SOD-123_L2.8-W1.8-LS3.7-RD"
             },
@@ -617,7 +617,7 @@
                 "Description": "Type:Thick Film Resistor Resistance:1.2kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I10",
+                "Channel ID": "$1I80",
                 "DeviceName": "0603WAF1201T5E",
                 "FootprintName": "R0603"
             },
@@ -677,7 +677,7 @@
                 "Description": "Capacitance:2.2nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I11",
+                "Channel ID": "$1I81",
                 "DeviceName": "0603B222K500NT",
                 "FootprintName": "C0603"
             },
@@ -711,6 +711,116 @@
         "gge11": {
             "props": {
                 "Unique ID": "gge11",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "0a47befa5c14149b",
+                "Footprint": "0f8978a98ea2776e",
+                "PCB Layer": "Default",
+                "Designator": "NT105",
+                "Symbol": "81ad73987e8824be",
+                "Name": "1.50->0.30mm",
+                "Value": "1.50->0.30mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.30",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to HotRod QFN or compact 0.30mm high-current IC pin (0.30mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I82",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_030",
+                "FootprintName": "ADX_FP_RED_150_030"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "USB_POW_VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "USB_POW_VBUS_U101",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge12": {
+            "props": {
+                "Unique ID": "gge12",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "0a47befa5c14149b",
+                "Footprint": "0f8978a98ea2776e",
+                "PCB Layer": "Default",
+                "Designator": "NT106",
+                "Symbol": "81ad73987e8824be",
+                "Name": "1.50->0.30mm",
+                "Value": "1.50->0.30mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.30",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to HotRod QFN or compact 0.30mm high-current IC pin (0.30mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I83",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_030",
+                "FootprintName": "ADX_FP_RED_150_030"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "VBUS_EFUSE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "VBUS_EFUSE_U101",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge13": {
+            "props": {
+                "Unique ID": "gge13",
                 "Add into BOM": "yes",
                 "Convert to PCB": "yes",
                 "Device": "ac8813fb2a474afc",
@@ -737,7 +847,7 @@
                 "Description": "Capacitance:4.7uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I12",
+                "Channel ID": "$1I84",
                 "DeviceName": "1206B475K500NT",
                 "FootprintName": "C1206"
             },
@@ -803,6 +913,12 @@
                     "TrackPhysics": ""
                 }
             },
+            "USB_POW_VBUS_U101": {
+                "net": "USB_POW_VBUS_U101",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
             "GND": {
                 "net": "GND",
                 "ruleMap": {
@@ -841,6 +957,12 @@
             },
             "EFUSE_DVDT": {
                 "net": "EFUSE_DVDT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VBUS_EFUSE_U101": {
+                "net": "VBUS_EFUSE_U101",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }

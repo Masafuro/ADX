@@ -23,7 +23,7 @@ OUT_PATH = NETS_DIR / "net_rules.json"
 def main():
     inv = json.loads(INV_PATH.read_text("utf-8"))
     all_nets = {n["net"] for n in inv["nets"]}
-    assert len(all_nets) == 58, f"Expected 58 nets, got {len(all_nets)}"
+    assert len(all_nets) == 62, f"Expected 62 nets, got {len(all_nets)}"
 
     net_classes = [
         {
@@ -44,7 +44,27 @@ def main():
             "routing_clearance_mm": 0.25,
             "pad_fanout_clearance_mm": 0.15,
             "nets": ["USB_POW_VBUS", "VBUS_EFUSE", "VBUS_PROT"],
-            "rationale": "TRUE One-Net-One-Rule 2.0A continuous / 2.78A eFuse limit trunk on 1oz 2-layer (min=1.20mm, default=1.50mm + Top copper pour => dT < 8C). All 8 thin branches isolated via NT101..NT503. Only U101.5/6 HotRod pad exit (<=0.50mm from pad edge) uses dedicated U101_FANOUT Region Rule (min=0.30mm) in Phase 4/5."
+            "rationale": "TRUE One-Net-One-Rule 2.0A continuous / 2.78A eFuse limit trunk on 1oz 2-layer (min=1.20mm, default=1.50mm + Top copper pour => dT < 8C). ZERO Constraint Regions: all 8 thin branches isolated via NT101/NT102/NT201..203/NT501..503 AND all 4 narrow high-current pin exits isolated via NT103/NT104 (J101.A9/B9) & NT105/NT106 (U101.5/6)."
+        },
+        {
+            "name": "POWER_1A_PIN",
+            "color": "#E53935",
+            "trace_width_mm": {"min": 0.60, "default": 0.70, "max": 1.10},
+            "via_mm": {"od": 0.70, "drill": 0.35},
+            "routing_clearance_mm": 0.20,
+            "pad_fanout_clearance_mm": 0.15,
+            "nets": ["USB_POW_VBUS_A9", "USB_POW_VBUS_B9"],
+            "rationale": "Short (~0.9mm) 0.70mm parallel ~1.0A entry traces between J101.A9/B9 (0.701mm pad, 1.15mm exit window) and NT103/NT104 (ADX_RED_150_070). Matches pad width 1:1 with ~1.7A 1oz capacity each."
+        },
+        {
+            "name": "POWER_U101_PIN",
+            "color": "#FF5722",
+            "trace_width_mm": {"min": 0.30, "default": 0.30, "max": 0.50},
+            "via_mm": {"od": 0.60, "drill": 0.30},
+            "routing_clearance_mm": 0.18,
+            "pad_fanout_clearance_mm": 0.15,
+            "nets": ["USB_POW_VBUS_U101", "VBUS_EFUSE_U101"],
+            "rationale": "Ultra-short (~0.4mm) 0.30mm direct HotRod pin stubs between U101.5/6 (0.300x2.400mm VBUS bars, 0.198mm gap) and NT105/NT106 (ADX_RED_150_030). Total stub+taper resistance 1.61mOhm @85C (3.2mV / 6.5mW @2A, dT < 0.3C) with ZERO Constraint Regions."
         },
         {
             "name": "POWER_LOGIC",
@@ -188,7 +208,7 @@ def main():
             "copper_oz": {"top": 1.0, "bottom": 1.0},
             "surface_finish": "OSP",
             "layer_plan": {
-                "L1_Top": "Single-side SMD/THT component placement + primary routing + POWER_2A copper pours + 10x NT* Reducer Pad bridges",
+                "L1_Top": "Single-side SMD/THT component placement + primary routing + POWER_2A copper pours + 14x NT* Reducer Pad bridges (ZERO Constraint Regions)",
                 "L2_Bottom": "Near-continuous solid GND reference plane (minimal short jumpers <5mm only; zero splits under USB_DIFF_FS, ANALOG_SENSE, U101, U301, R201)"
             }
         },
@@ -258,26 +278,22 @@ def main():
             {"net": "ADX_P01_AIN", "safe_spacing_rule": "CLR_030MM", "routing_clearance_mm": 0.30, "pad_fanout_clearance_mm": 0.15},
             {"net": "MCU_LED_PWM", "safe_spacing_rule": "CLR_030MM", "routing_clearance_mm": 0.30, "pad_fanout_clearance_mm": 0.15}
         ],
-        "region_rules_phase4_5": [
-            {
-                "name": "U101_FANOUT",
-                "target": "U101 (TPS259470ARPWR, HotRod VQFN-10, Pin 5 USB_POW_VBUS / Pin 6 VBUS_EFUSE)",
-                "extent_mm": "<= 0.50 mm from U101 pad edges",
-                "min_trace_width_mm": 0.30,
-                "rationale": "Allows HotRod 0.30mm pad exit into Top-layer 1.50mm+ copper pour while global POWER_2A remains strictly locked at minWidth = 1.20 mm everywhere else."
-            }
-        ],
+        "region_rules_phase4_5": [],
         "reducer_pad_rules": [
-            {"ref": "NT101", "device": "ADX_RED_150_025", "wide_net": "USB_POW_VBUS", "thin_net": "USB_POW_VBUS_DIV", "placement": "Adjacent to C101/R103/R105"},
-            {"ref": "NT102", "device": "ADX_RED_150_040", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_LDO",    "placement": "Adjacent to D103/C104/U102"},
-            {"ref": "NT201", "device": "ADX_RED_150_020", "wide_net": "VBUS_EFUSE",   "thin_net": "VBUS_EFUSE_SNS",   "placement": "Directly at R201.1 inner pad edge (true 4-wire Kelvin)"},
-            {"ref": "NT202", "device": "ADX_RED_150_020", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_SNS",    "placement": "Directly at R201.2 inner pad edge (true 4-wire Kelvin)"},
-            {"ref": "NT203", "device": "ADX_RED_150_025", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_DIV",    "placement": "Adjacent to R202/R203 VSENSE divider"},
-            {"ref": "NT204", "device": "ADX_RED_040_020", "wide_net": "3V3",          "thin_net": "3V3_SENSE_V",      "placement": "Inline C201.1 -> NT204 -> U201.3 (<=3mm total)"},
-            {"ref": "NT301", "device": "ADX_RED_040_020", "wide_net": "3V3",          "thin_net": "3V3_MCU_VDD",      "placement": "Inline C302 -> C301 -> NT301 -> ~1mm -> U301.4"},
-            {"ref": "NT501", "device": "ADX_RED_150_025", "wide_net": "USB_POW_VBUS", "thin_net": "USB_POW_VBUS_LED", "placement": "Adjacent to R504 fault LED branch"},
-            {"ref": "NT502", "device": "ADX_RED_150_025", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_LED_SYS","placement": "Adjacent to R501/R503 LED_SYS branch"},
-            {"ref": "NT503", "device": "ADX_RED_150_025", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_LED_MCU","placement": "Adjacent to R505/R506 LED_MCU branch"}
+            {"ref": "NT101", "device": "ADX_RED_150_025", "wide_net": "USB_POW_VBUS", "thin_net": "USB_POW_VBUS_DIV",  "placement": "Adjacent to C101/R103/R105"},
+            {"ref": "NT102", "device": "ADX_RED_150_040", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_LDO",     "placement": "Adjacent to D103/C104/U102"},
+            {"ref": "NT103", "device": "ADX_RED_150_070", "wide_net": "USB_POW_VBUS", "thin_net": "USB_POW_VBUS_A9",   "placement": "Directly above J101.A9 (~0.9mm stub, 0.70mm width)"},
+            {"ref": "NT104", "device": "ADX_RED_150_070", "wide_net": "USB_POW_VBUS", "thin_net": "USB_POW_VBUS_B9",   "placement": "Directly above J101.B9 (~0.9mm stub, 0.70mm width)"},
+            {"ref": "NT105", "device": "ADX_RED_150_030", "wide_net": "USB_POW_VBUS", "thin_net": "USB_POW_VBUS_U101", "placement": "Directly below U101.5 (-Y, ~0.4mm stub, 0.30mm width)"},
+            {"ref": "NT106", "device": "ADX_RED_150_030", "wide_net": "VBUS_EFUSE",   "thin_net": "VBUS_EFUSE_U101",   "placement": "Directly above U101.6 (+Y, ~0.4mm stub, 0.30mm width)"},
+            {"ref": "NT201", "device": "ADX_RED_150_020", "wide_net": "VBUS_EFUSE",   "thin_net": "VBUS_EFUSE_SNS",    "placement": "Directly at R201.1 inner pad edge (true 4-wire Kelvin)"},
+            {"ref": "NT202", "device": "ADX_RED_150_020", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_SNS",     "placement": "Directly at R201.2 inner pad edge (true 4-wire Kelvin)"},
+            {"ref": "NT203", "device": "ADX_RED_150_025", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_DIV",     "placement": "Adjacent to R202/R203 VSENSE divider"},
+            {"ref": "NT204", "device": "ADX_RED_040_020", "wide_net": "3V3",          "thin_net": "3V3_SENSE_V",       "placement": "Inline C201.1 -> NT204 -> U201.3 (<=3mm total)"},
+            {"ref": "NT301", "device": "ADX_RED_040_020", "wide_net": "3V3",          "thin_net": "3V3_MCU_VDD",       "placement": "Inline C302 -> C301 -> NT301 -> ~1mm -> U301.4"},
+            {"ref": "NT501", "device": "ADX_RED_150_025", "wide_net": "USB_POW_VBUS", "thin_net": "USB_POW_VBUS_LED",  "placement": "Adjacent to R504 fault LED branch"},
+            {"ref": "NT502", "device": "ADX_RED_150_025", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_LED_SYS", "placement": "Adjacent to R501/R503 LED_SYS branch"},
+            {"ref": "NT503", "device": "ADX_RED_150_025", "wide_net": "VBUS_PROT",    "thin_net": "VBUS_PROT_LED_MCU", "placement": "Adjacent to R505/R506 LED_MCU branch"}
         ],
         "topology_and_dfm_constraints": [
             {
@@ -326,13 +342,13 @@ def main():
                 "id": "TOPO-08",
                 "title": "Reducer Pad Sync & Manufacturing Exclusion (PBP v3.0 R7)",
                 "nets": ["USB_POW_VBUS", "VBUS_EFUSE", "VBUS_PROT", "3V3"],
-                "requirement": "Run sync_reducer_pads.mjs at Stage 5A completion to generate bridging copper on all 10 NT* pads; verify 0 mask/paste openings and 0 NT* in BOM/clean CPL via verify_reducer_pads.py; add JLCPCB CAM remark confirming NT* bridging copper is intentional Net-Tie."
+                "requirement": "Run sync_reducer_pads.mjs at Stage 5A completion to generate bridging copper on all 14 NT* pads; verify 0 mask/paste openings and 0 NT* in BOM/clean CPL via verify_reducer_pads.py; add JLCPCB CAM remark confirming NT* bridging copper is intentional Net-Tie."
             }
         ]
     }
 
     OUT_PATH.write_text(json.dumps(rules, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Wrote {OUT_PATH} (58/58 nets covered across {len(net_classes)} NetClasses, true One-Net-One-Rule + >=0.30mm via drill)")
+    print(f"Wrote {OUT_PATH} (62/62 nets covered across {len(net_classes)} NetClasses, true One-Net-One-Rule + >=0.30mm via drill + 0 Constraint Regions)")
 
 
 if __name__ == "__main__":

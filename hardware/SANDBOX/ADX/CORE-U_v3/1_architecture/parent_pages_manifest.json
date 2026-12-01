@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "project": "ADX CORE-U v3 (PBP v3.0)",
   "pbp_version": "3.0+batch_phase2_experiment",
   "target_spec": "hardware/CORE-U/rev6/spec.md (v0.7)",
@@ -15,7 +15,7 @@
   "parts_db": "hardware/SANDBOX/ADX/CORE-U/parts_db/parts.sqlite",
   "reducer_pad_library": "hardware/library/reducer_pad/easyeda/adx_reducer_pad.elibz",
   "deltas_from_v2": [
-    "Added 10 ADX Reducer Pads (NT101..NT503, addIntoBom=false): 8 isolating thin branches from POWER_2A trunks (1.50->0.20/0.25/0.40mm) + 2 isolating fine-pitch IC VDD pins from 3V3 POWER_LOGIC trunk (NT204, NT301: 0.40->0.20mm) for strict 0.40mm 3V3 lock",
+    "Added 14 ADX Reducer Pads (NT101..NT106, NT201..NT204, NT301, NT501..NT503, addIntoBom=false): 8 isolating thin branches from POWER_2A trunks (1.50->0.20/0.25/0.40mm), 4 isolating high-current narrow pad exits from POWER_2A (NT103/NT104 150_070 on J101.A9/B9; NT105/NT106 150_030 on U101.5/6) for ZERO Constraint Regions, and 2 isolating fine-pitch IC VDD pins from 3V3 POWER_LOGIC trunk (NT204, NT301: 0.40->0.20mm) for strict 0.40mm 3V3 lock",
     "AUD-05 closed: Added R304 (10k 1%, C25804) series protection on ATtiny1616 PB5 (USB_COM_DET -> MCU_USB_COM_DET)",
     "AUD-07 closed: Changed S05 R404 from 100k (C25803) to 47k (C25819) so 12V surge clamp <= 6.144V < 7.0V abs max",
     "AUD-08 closed: Synchronized hardware/CORE-U/rev6/spec.md to v0.7",
@@ -23,24 +23,28 @@
     "Unified all NetClass minimum via drill >= 0.30 mm from Phase 3"
   ],
   "reducer_pads": [
-    { "ref": "NT101", "page_id": "S01", "device": "ADX_RED_150_025", "pin1_wide_net": "USB_POW_VBUS", "pin2_thin_net": "USB_POW_VBUS_DIV", "branch_targets": ["R103.1", "R105.1"] },
-    { "ref": "NT102", "page_id": "S07", "device": "ADX_RED_150_040", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_LDO",    "branch_targets": ["C104.1", "U102.1"] },
-    { "ref": "NT201", "page_id": "S08", "device": "ADX_RED_150_020", "pin1_wide_net": "VBUS_EFUSE",   "pin2_thin_net": "VBUS_EFUSE_SNS",   "branch_targets": ["U201.4"] },
-    { "ref": "NT202", "page_id": "S08", "device": "ADX_RED_150_020", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_SNS",    "branch_targets": ["U201.5"] },
-    { "ref": "NT203", "page_id": "S08", "device": "ADX_RED_150_025", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_DIV",    "branch_targets": ["R202.1"] },
-    { "ref": "NT204", "page_id": "S08", "device": "ADX_RED_040_020", "pin1_wide_net": "3V3",          "pin2_thin_net": "3V3_SENSE_V",      "branch_targets": ["U201.3"] },
-    { "ref": "NT301", "page_id": "S09", "device": "ADX_RED_040_020", "pin1_wide_net": "3V3",          "pin2_thin_net": "3V3_MCU_VDD",      "branch_targets": ["U301.4"] },
-    { "ref": "NT501", "page_id": "S11", "device": "ADX_RED_150_025", "pin1_wide_net": "USB_POW_VBUS", "pin2_thin_net": "USB_POW_VBUS_LED", "branch_targets": ["R504.1"] },
-    { "ref": "NT502", "page_id": "S11", "device": "ADX_RED_150_025", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_LED_SYS","branch_targets": ["R501.1", "R503.1"] },
-    { "ref": "NT503", "page_id": "S13", "device": "ADX_RED_150_025", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_LED_MCU","branch_targets": ["R505.1", "R506.1"] }
+    { "ref": "NT101", "page_id": "S01", "device": "ADX_RED_150_025", "pin1_wide_net": "USB_POW_VBUS", "pin2_thin_net": "USB_POW_VBUS_DIV",  "branch_targets": ["R103.1", "R105.1"] },
+    { "ref": "NT102", "page_id": "S07", "device": "ADX_RED_150_040", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_LDO",     "branch_targets": ["C104.1", "U102.1"] },
+    { "ref": "NT103", "page_id": "S06", "device": "ADX_RED_150_070", "pin1_wide_net": "USB_POW_VBUS", "pin2_thin_net": "USB_POW_VBUS_A9",   "branch_targets": ["J101.A9"] },
+    { "ref": "NT104", "page_id": "S06", "device": "ADX_RED_150_070", "pin1_wide_net": "USB_POW_VBUS", "pin2_thin_net": "USB_POW_VBUS_B9",   "branch_targets": ["J101.B9"] },
+    { "ref": "NT105", "page_id": "S01", "device": "ADX_RED_150_030", "pin1_wide_net": "USB_POW_VBUS", "pin2_thin_net": "USB_POW_VBUS_U101", "branch_targets": ["U101.5"] },
+    { "ref": "NT106", "page_id": "S01", "device": "ADX_RED_150_030", "pin1_wide_net": "VBUS_EFUSE",   "pin2_thin_net": "VBUS_EFUSE_U101",   "branch_targets": ["U101.6"] },
+    { "ref": "NT201", "page_id": "S08", "device": "ADX_RED_150_020", "pin1_wide_net": "VBUS_EFUSE",   "pin2_thin_net": "VBUS_EFUSE_SNS",    "branch_targets": ["U201.4"] },
+    { "ref": "NT202", "page_id": "S08", "device": "ADX_RED_150_020", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_SNS",     "branch_targets": ["U201.5"] },
+    { "ref": "NT203", "page_id": "S08", "device": "ADX_RED_150_025", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_DIV",     "branch_targets": ["R202.1"] },
+    { "ref": "NT204", "page_id": "S08", "device": "ADX_RED_040_020", "pin1_wide_net": "3V3",          "pin2_thin_net": "3V3_SENSE_V",       "branch_targets": ["U201.3"] },
+    { "ref": "NT301", "page_id": "S09", "device": "ADX_RED_040_020", "pin1_wide_net": "3V3",          "pin2_thin_net": "3V3_MCU_VDD",       "branch_targets": ["U301.4"] },
+    { "ref": "NT501", "page_id": "S11", "device": "ADX_RED_150_025", "pin1_wide_net": "USB_POW_VBUS", "pin2_thin_net": "USB_POW_VBUS_LED",  "branch_targets": ["R504.1"] },
+    { "ref": "NT502", "page_id": "S11", "device": "ADX_RED_150_025", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_LED_SYS", "branch_targets": ["R501.1", "R503.1"] },
+    { "ref": "NT503", "page_id": "S13", "device": "ADX_RED_150_025", "pin1_wide_net": "VBUS_PROT",    "pin2_thin_net": "VBUS_PROT_LED_MCU", "branch_targets": ["R505.1", "R506.1"] }
   ],
   "pages": [
-    { "page_id": "S01", "name": "S01_EFUSE_TPS259470", "parent_ref": "U101", "parent_lcsc_id": "C3662799", "parent_mpn": "TPS259470ARPWR", "real_components": 10, "reducer_pads": ["NT101"] },
+    { "page_id": "S01", "name": "S01_EFUSE_TPS259470", "parent_ref": "U101", "parent_lcsc_id": "C3662799", "parent_mpn": "TPS259470ARPWR", "real_components": 10, "reducer_pads": ["NT101", "NT105", "NT106"] },
     { "page_id": "S02", "name": "S02_USB_CH342K",      "parent_ref": "U402", "parent_lcsc_id": "C2826608", "parent_mpn": "CH342K",         "real_components": 5,  "reducer_pads": [] },
     { "page_id": "S03", "name": "S03_USB_COM_16P",     "parent_ref": "J401", "parent_lcsc_id": "C36936538","parent_mpn": "UC09-0B16F00P11","real_components": 3,  "reducer_pads": [] },
     { "page_id": "S04", "name": "S04_USB_COM_ESD",     "parent_ref": "U401", "parent_lcsc_id": "C2827654", "parent_mpn": "USBLC6-2SC6",    "real_components": 2,  "reducer_pads": [] },
     { "page_id": "S05", "name": "S05_USB_COM_DET",     "parent_ref": "U404", "parent_lcsc_id": "C7394021", "parent_mpn": "SN74LVC1G17DBVR(UMW)", "real_components": 4, "reducer_pads": [] },
-    { "page_id": "S06", "name": "S06_USB_POW_6P",      "parent_ref": "J101", "parent_lcsc_id": "C52711237","parent_mpn": "HH 6P TYPE-C (Y026X)", "real_components": 5, "reducer_pads": [] },
+    { "page_id": "S06", "name": "S06_USB_POW_6P",      "parent_ref": "J101", "parent_lcsc_id": "C52711237","parent_mpn": "HH 6P TYPE-C (Y026X)", "real_components": 5, "reducer_pads": ["NT103", "NT104"] },
     { "page_id": "S07", "name": "S07_LDO_TPS70933",    "parent_ref": "U102", "parent_lcsc_id": "C89347",   "parent_mpn": "TPS70933DBVR",   "real_components": 4,  "reducer_pads": ["NT102"] },
     { "page_id": "S08", "name": "S08_SENSE_TP181A2",   "parent_ref": "U201", "parent_lcsc_id": "C2902350", "parent_mpn": "TP181A2-CR",     "real_components": 6,  "reducer_pads": ["NT201", "NT202", "NT203", "NT204"] },
     { "page_id": "S09", "name": "S09_MCU_ATTINY1616",  "parent_ref": "U301", "parent_lcsc_id": "C507118",  "parent_mpn": "ATTINY1616-MNR", "real_components": 7,  "reducer_pads": ["NT301"] },
@@ -54,7 +58,7 @@
     "pages": 14,
     "real_components": 60,
     "unique_lcsc_parts": 30,
-    "reducer_pads": 10,
-    "nets_expected": 58
+    "reducer_pads": 14,
+    "nets_expected": 62
   }
 }

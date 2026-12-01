@@ -11,8 +11,8 @@
   "page": {
     "index": 1,
     "name": "S06_USB_POW_6P",
-    "title": "S06: USB-POW 6P TYPE-C & INPUT PROTECTION — HH 6P TYPE-C (3M PARENT)",
-    "subtitle": "5V 2A Power-Only Type-C (THT 4-Leg Shell, LCP, -40~+85C) | Independent 5.1k CC1/CC2 | SMF12A Unidirectional TVS (12V Safe, Vc<=19.9V) | 4.7uF Bulk"
+    "title": "S06: USB-POW 6P TYPE-C & INPUT PROTECTION — HH 6P TYPE-C (3M PARENT + NT103/NT104)",
+    "subtitle": "5V 2A Power-Only Type-C | NT103/NT104 (1.50->0.70mm) Isolate J101.A9/B9 for True One-Net-One-Rule | Independent 5.1k CC1/CC2 | SMF12A TVS | 4.7uF Bulk"
   },
   "components": [
     {
@@ -56,6 +56,34 @@
       ]
     },
     {
+      "ref": "NT103",
+      "reducer_device": "ADX_RED_150_070",
+      "add_into_bom": false,
+      "value": "1.50->0.70mm",
+      "role": "[REDUCER PAD] One-Net-One-Rule pin exit: USB_POW_VBUS (POWER_2A, Pin 1 Wide 1.50mm) <-> USB_POW_VBUS_A9 (POWER_1A_PIN, Pin 2 Thin 0.70mm) to J101.A9 (~1A parallel)",
+      "x": 520,
+      "y": 425,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "1", "b": "2" }
+      ]
+    },
+    {
+      "ref": "NT104",
+      "reducer_device": "ADX_RED_150_070",
+      "add_into_bom": false,
+      "value": "1.50->0.70mm",
+      "role": "[REDUCER PAD] One-Net-One-Rule pin exit: USB_POW_VBUS (POWER_2A, Pin 1 Wide 1.50mm) <-> USB_POW_VBUS_B9 (POWER_1A_PIN, Pin 2 Thin 0.70mm) to J101.B9 (~1A parallel)",
+      "x": 520,
+      "y": 510,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [
+        { "type": "right_of", "a": "1", "b": "2" }
+      ]
+    },
+    {
       "ref": "D101",
       "lcsc_id": "C178259",
       "value": "SMF12A",
@@ -95,8 +123,14 @@
   ],
   "intentional_nc": [],
   "connections": {
+    "USB_POW_VBUS_A9": [
+      "J101.A9", "NT103.2"
+    ],
+    "USB_POW_VBUS_B9": [
+      "J101.B9", "NT104.2"
+    ],
     "USB_POW_VBUS": [
-      "J101.A9", "J101.B9", "D101.1", "C102.1", "PORT:P_USB_POW_VBUS"
+      "NT103.1", "NT104.1", "D101.1", "C102.1", "PORT:P_USB_POW_VBUS"
     ],
     "USB_POW_CC1": [
       "J101.A5", "R101.1"
@@ -124,20 +158,23 @@
     { "net": "GND", "path": ["J101.A12", [460, 490]] },
     { "net": "GND", "path": [[460, 490], "FLAG:F_GND_J101"] },
 
-    { "net": "USB_POW_VBUS", "path": ["J101.B9", [560, 510]] },
-    { "net": "USB_POW_VBUS", "path": ["J101.A9", [355, 480], [355, 425], [560, 425], [560, 510]] },
-    { "net": "USB_POW_VBUS", "path": [[560, 510], [640, 510]] },
-    { "net": "USB_POW_VBUS", "path": [[640, 510], "D101.1"] },
-    { "net": "GND",          "path": ["D101.2", "FLAG:F_GND_D101"] },
-    { "net": "USB_POW_VBUS", "path": [[640, 510], [760, 510]] },
-    { "net": "USB_POW_VBUS", "path": [[760, 510], "C102.1"] },
-    { "net": "GND",          "path": ["C102.2", "FLAG:F_GND_C102"] },
-    { "net": "USB_POW_VBUS", "path": [[760, 510], "PORT:P_USB_POW_VBUS"] }
+    { "net": "USB_POW_VBUS_B9", "path": ["J101.B9", "NT104.2"] },
+    { "net": "USB_POW_VBUS_A9", "path": ["J101.A9", [355, 480], [355, 425], "NT103.2"] },
+    { "net": "USB_POW_VBUS",    "path": ["NT104.1", [560, 510]] },
+    { "net": "USB_POW_VBUS",    "path": ["NT103.1", [560, 425], [560, 510]] },
+    { "net": "USB_POW_VBUS",    "path": [[560, 510], [640, 510]] },
+    { "net": "USB_POW_VBUS",    "path": [[640, 510], "D101.1"] },
+    { "net": "GND",             "path": ["D101.2", "FLAG:F_GND_D101"] },
+    { "net": "USB_POW_VBUS",    "path": [[640, 510], [760, 510]] },
+    { "net": "USB_POW_VBUS",    "path": [[760, 510], "C102.1"] },
+    { "net": "GND",             "path": ["C102.2", "FLAG:F_GND_C102"] },
+    { "net": "USB_POW_VBUS",    "path": [[760, 510], "PORT:P_USB_POW_VBUS"] }
   ],
   "notes": [
-    { "x": 110, "y": 760, "text": "S06_USB_POW_6P — ADX CORE-U v3 (PBP v3.0 / 3M Parent)", "size": 14, "color": "#113388", "bold": true },
-    { "x": 110, "y": 738, "text": "Parent: J101 HH 6P TYPE-C (Y026X) (C52711237, 6P+4 THT Shell) + 4 Two-Pin Passives | 5V 2A Power Input & 12V-Safe TVS", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 110, "y": 760, "text": "S06_USB_POW_6P — ADX CORE-U v3 (PBP v3.0 / 3M Parent + NT103/NT104)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 738, "text": "Parent: J101 HH 6P TYPE-C (C52711237, 6P+4 THT Shell) + 4 Passives + NT103/NT104 (ADX_RED_150_070, BOM=No)", "size": 10, "color": "#2255AA", "bold": true },
     { "x": 180, "y": 690, "text": "SMF12A (VRWM=12V, VBR>=13.3V, VC<=19.9V): survives 12V misconnection while S01 TPS259470 OVLO (5.90V) cuts off load; clamps negative V", "size": 8, "color": "#336633", "bold": false },
+    { "x": 180, "y": 265, "text": "NT103/NT104 (1.50->0.70mm) isolate J101.A9/B9 (0.701mm pad, ~1A each) from POWER_2A (min 1.20mm) — 0 Constraint Regions", "size": 8, "color": "#8800AA", "bold": false },
     { "x": 180, "y": 245, "text": "USB-C UFP Rd: independent 5.1k 1% on CC1(A5) & CC2(B5) | Bulk Cin: C102(4.7uF) + S01 C101(100nF) = 4.8uF << 10uF USB-IF max", "size": 8, "color": "#336633", "bold": false }
   ]
 }

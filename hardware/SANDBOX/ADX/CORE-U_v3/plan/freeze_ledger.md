@@ -15,7 +15,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | Phase | 対象 | 状態 | 凍結日 | 備考 |
 | :-: | :--- | :-: | :-: | :--- |
 | **Phase 0** | 骨格・環境確認・`spec.md` v0.7 同期 | **`Frozen`** | `2026-12-01` | MCP `doctor` OK / `parts.sqlite` OK / `adx_reducer_pad` 本版 5 デバイス認識済 / `rev6/spec.md` v0.7 同期済 |
-| **Phase 1** | [`1_architecture/`](../1_architecture/)（14 頁マニフェスト・10 点 `NT*` マップ・`AUD-05/07` 差分・NetPort 契約） | **`Frozen`** | `2026-12-01` | 人間承認済（[1_architecture/approval.md](../1_architecture/approval.md) / v1.1 `3V3` `NT204`/`NT301` 改訂は [2_pages/approval.md](../2_pages/approval.md) にて一括承認） |
+| **Phase 1** | [`1_architecture/`](../1_architecture/)（14 頁マニフェスト・14 点 `NT*` マップ・`AUD-05/07` 差分・NetPort 契約） | **`Unfrozen (v1.2)`** | — | `masafuro` 指示（2026-12-01）により v1.2 解凍：`J101.A9/B9`（`NT103/104`）・`U101.5/6`（`NT105/106`）の 4 点 `NT*` 追加（計 14 点、Constraint Region 0 化） |
 
 ---
 
@@ -26,12 +26,12 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | Page ID | ページフォルダ | 親部品（Ref / MPN / LCSC） | 搭載 `NT*` / v3 差分 | 状態 | 独立 PDF 監査 | `sheet.json` SHA-256 (先頭 8) | 凍結日 |
 | :-: | :--- | :--- | :--- | :-: | :-: | :-: | :-: |
-| **`S01`** | [`S01_EFUSE_TPS259470`](../2_pages/S01_EFUSE_TPS259470/) | `U101` `TPS259470ARPWR` (`C3662799`) | **`NT101`** (`150_025`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `947bb05e` | `2026-12-01` |
+| **`S01`** | [`S01_EFUSE_TPS259470`](../2_pages/S01_EFUSE_TPS259470/) | `U101` `TPS259470ARPWR` (`C3662799`) | **`NT101`** (`150_025`), **`NT105/106`** (`150_030`) | **`Audited (v1.2)`** | `PASS WITH NOTES` (`F:0/W:2`, Rev 1.2) | `25f6a94b` | — |
 | **`S02`** | [`S02_USB_CH342K`](../2_pages/S02_USB_CH342K/) | `U402` `CH342K` (`C2826608`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`) | `1cc20330` | `2026-12-01` |
 | **`S03`** | [`S03_USB_COM_16P`](../2_pages/S03_USB_COM_16P/) | `J401` `UC09-0B16F00P11` (`C36936538`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`) | `d7d6a462` | `2026-12-01` |
 | **`S04`** | [`S04_USB_COM_ESD`](../2_pages/S04_USB_COM_ESD/) | `U401` `USBLC6-2SC6` (`C2827654`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `d0714a5f` | `2026-12-01` |
 | **`S05`** | [`S05_USB_COM_DET`](../2_pages/S05_USB_COM_DET/) | `U404` `SN74LVC1G17DBVR(UMW)` (`C7394021`) | **`AUD-07` 解消** (`47k/47k`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`) | `7ec007a2` | `2026-12-01` |
-| **`S06`** | [`S06_USB_POW_6P`](../2_pages/S06_USB_POW_6P/) | `J101` `HH 6P TYPE-C (Y026X)` (`C52711237`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:3`) | `e7bf1ff7` | `2026-12-01` |
+| **`S06`** | [`S06_USB_POW_6P`](../2_pages/S06_USB_POW_6P/) | `J101` `HH 6P TYPE-C (Y026X)` (`C52711237`) | **`NT103/104`** (`150_070`) | **`Audited (v1.2)`** | `PASS WITH NOTES` (`F:0/W:3`, Rev 1.2) | `6fbd818e` | — |
 | **`S07`** | [`S07_LDO_TPS70933`](../2_pages/S07_LDO_TPS70933/) | `U102` `TPS70933DBVR` (`C89347`) | **`NT102`** (`150_040`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `bb940db5` | `2026-12-01` |
 | **`S08`** | [`S08_SENSE_TP181A2`](../2_pages/S08_SENSE_TP181A2/) | `U201` `TP181A2-CR` (`C2902350`) | **`NT201/202`** (`150_020`), **`NT203`** (`150_025`), **`NT204`** (`040_020`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`, Rev 1.1) | `950adb8d` | `2026-12-01` |
 | **`S09`** | [`S09_MCU_ATTINY1616`](../2_pages/S09_MCU_ATTINY1616/) | `U301` `ATTINY1616-MNR` (`C507118`) | **`NT301`** (`040_020`) ＋ **`AUD-05` 解消** (`R304 10kΩ`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`, Rev 1.1) | `b3801f66` | `2026-12-01` |
@@ -47,9 +47,9 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | Phase | フォルダ | スコープ | 状態 | 凍結日 | 備考 |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| **Phase 3** | [`3_nets/`](../3_nets/) | 統合 SCH DRC 0・`One Net, One Rule` ルール注入・3-Way BOM・独立横断監査 | **`Frozen`** | `2026-12-01` | 人間承認済（[3_nets/approval.md](../3_nets/approval.md) `2026/12/01 21:37`）。統合 SCH DRC `strictPass=true`・9 NetClass/58 ネット注入（未配線 DRC 0）・4 点 BOM 整合（`NT*` 0 件）・Gate 2 独立監査 `PASS WITH NOTES` (`F:0/W:3/P:6`, `CLEARED`) |
-| **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Frozen`** | `2026-12-01` | 人間承認済（[4_preplace/approval.md](../4_preplace/approval.md) `2026/12/01 22:33`）。Rev 2 協働配置（人間ロック 5 点 `0.000 mm` 保全・8858 §3.1 禁止帯 8/8 保全・70/70 配置・配線 0・未配線 DRC `0`・総 MST `744 mm`） |
-| **Phase 5** | [`5_route/`](../5_route/) | 非 GND 全 57 ネット配線・`NT*` 10/10 橋接同期（案 β：Constraint Region 0・Bottom 3 大聖域保全） | **`In Progress`** | — | **Step 0 完了（案 β）**：Constraint Region 全削除・8858 禁止帯 8/8 保全・`POWER_2A`/`POWER_LOGIC` 厳格維持 → 人間実配線（Block A 骨格）開始可 |
+| **Phase 3** | [`3_nets/`](../3_nets/) | 統合 SCH DRC 0・`One Net, One Rule` ルール注入・3-Way BOM・独立横断監査 | **`Audited (v1.2)`** | — | v1.2 更新・Gate 2 独立再監査 **`PASS WITH NOTES` (`F:0/W:2/P:7`, `CLEARED`)** 完了：14 `NT*` / 62 ネット / 11 NetClasses / Constraint Region 0 / `NT*` BOM 0 件 / 旧 `WARN-01` 閉合 / R9 14/14 `[FRESH]` |
+| **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Ready (v1.2)`** | — | 74/74 配置完了（人間ロック 5 点 `0.000 mm` 全ロック保全・8858 §3.1 禁止帯 8/8 保全・配線 0・未配線 DRC `0`・**全 62 ネット×244 パッド出口ブロッカー `0`**） |
+| **Phase 5** | [`5_route/`](../5_route/) | 非 GND 全 61 ネット配線・`NT*` 14/14 橋接同期（Constraint Region 0・Bottom 3 大聖域保全） | **`Ready to Resume`** | — | **v1.2 適用完了**：`J101.A9/B9` (`NT103/104`)・`U101.5/6` (`NT105/106`) 設置済 → 全 62 ネット出口ブロッカー `0` で人間実配線再開可 |
 | **Phase 6** | `6_finish/` | GND ベタ・全ビア（コンデンサ/リターン/サーマル/スティッチング）・放熱・ティアドロップ・シルク・最終決定論＆独立 PCB/DFM 監査（`FAIL: 0`）・製造出図 | `Open` | — | Phase 5 凍結後に着手 |
 
 ---
@@ -66,3 +66,4 @@ SPDX-License-Identifier: CC-BY-4.0
 | `2026-12-01` | **Phase 3 到達** | `3_nets/` | 14 頁統合（`Sandbox_ADX_CORE_U_v3_INTEGRATED`）・SCH DRC `strictPass=true`・9 NetClass/58 ネット注入（未配線 DRC 0）・4 点 BOM 整合（60 実部品 / 30 品番、`NT*` 0 件）・Gate 2 独立横断監査 **`FAIL: 0 / WARN: 3 (CLEARED)`** 完了。人間検収（`3_nets/approval.md`）へ提出。 | — |
 | `2026-12-01` | **Phase 3 凍結** | `3_nets/` | [3_nets/approval.md](../3_nets/approval.md)（`2026/12/01 21:37`）にて承認・`Frozen` 確定。Phase 4（`4_preplace/`）へ移行。 | `masafuro` |
 | `2026-12-01` | **Phase 4 凍結** | `4_preplace/` | [4_preplace/approval.md](../4_preplace/approval.md)（`2026/12/01 22:33`）にて Rev 2 協働配置（人間ロック 5 点保全・8858 §3.1 禁止帯 8/8 厳密化・70/70 配置・未配線 DRC `0`）を承認・`Frozen` 確定。 | `masafuro` |
+| `2026-12-01` | **v1.2 解凍（Reducer Pad 4 点追加）** | `1_architecture/`, `S01`, `S06`, `3_nets/`, `4_preplace/` | Phase 5 実配線にて全 58 ネット×233 パッドを全数監査した結果、出口幅不足ブロッカーは **`J101.A9/B9`（`0.701 mm`, 出口 `1.15 mm`）** と **`U101.5/6`（`0.300 mm`, 出口 `0.56–0.60 mm`）** のちょうど 4 パッドのみと特定。Constraint Region を全廃し真の `One Net, One Rule` を貫徹するため、`adx_reducer_pad.elibz` v1.1.0 へ `ADX_RED_150_070`・`ADX_RED_150_030` を追加の上、`S06` に `NT103/NT104`、`S01` に `NT105/NT106` を設置する v1.2 改訂を実施（他 12 頁 `S02..S05, S07..S14` は無変更・`Frozen` 維持）。 | `masafuro` |

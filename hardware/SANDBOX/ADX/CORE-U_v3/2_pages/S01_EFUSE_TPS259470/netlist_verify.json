@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "expectedNetCount": 9,
-  "actualNetCount": 9,
+  "expectedNetCount": 11,
+  "actualNetCount": 11,
   "actualNetToPins": {
     "EFUSE_EN": [
       "U101.1",
@@ -18,14 +18,13 @@
       "U101.4",
       "D102.1"
     ],
-    "USB_POW_VBUS": [
+    "USB_POW_VBUS_U101": [
       "U101.5",
-      "C101.1",
-      "NT101.1"
+      "NT105.2"
     ],
-    "VBUS_EFUSE": [
+    "VBUS_EFUSE_U101": [
       "U101.6",
-      "C103.1"
+      "NT106.2"
     ],
     "EFUSE_DVDT": [
       "U101.7",
@@ -45,10 +44,19 @@
       "U101.9",
       "R107.1"
     ],
+    "USB_POW_VBUS": [
+      "C101.1",
+      "NT101.1",
+      "NT105.1"
+    ],
     "USB_POW_VBUS_DIV": [
       "NT101.2",
       "R103.1",
       "R105.1"
+    ],
+    "VBUS_EFUSE": [
+      "NT106.1",
+      "C103.1"
     ]
   },
   "errors": []

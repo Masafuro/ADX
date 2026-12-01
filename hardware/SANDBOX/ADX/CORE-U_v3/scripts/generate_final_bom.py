@@ -73,7 +73,7 @@ def main():
             ssot_by_lcsc[lid]["pages"].add(pname.split("_")[0])
             ssot_by_lcsc[lid]["values"].add(c.get("value", ""))
 
-    assert len(nt_refs) == 10, f"Expected 10 NT* reducer pads, got {len(nt_refs)}: {nt_refs}"
+    assert len(nt_refs) == 14, f"Expected 14 NT* reducer pads, got {len(nt_refs)}: {nt_refs}"
 
     # Assert 100% 2-way match between EasyEDA BOM and 14 sheet.json real components
     assert set(eda_rows.keys()) == set(ssot_by_lcsc.keys()), (
@@ -210,7 +210,7 @@ def main():
         "- **対象プロジェクト**: `Sandbox_ADX_CORE_U_v3_INTEGRATED`（全 14 頁 `Frozen`・R9 `[FRESH]`）",
         "- **3-Way 突合結果**: **100% 一致（不一致 0 件・`NT*` BOM 混入 0 件）**",
         f"  1. EasyEDA Pro 統合 BOM（[sch_bom_easyeda.csv](integrated/sch_bom_easyeda.csv)）：**{total_comps} 実部品・{total_unique} 品番**（`NT*` 混入 `0` 件確認済）",
-        f"  2. 宣言的 SSOT（`2_pages/S01..S14/sheet.json`）：**{total_comps} 実部品・{total_unique} 品番** ＋ **10 点 `NT*` Reducer Pad**（全点 `add_into_bom=false`：`{', '.join(sorted(nt_refs))}`）",
+        f"  2. 宣言的 SSOT（`2_pages/S01..S14/sheet.json`）：**{total_comps} 実部品・{total_unique} 品番** ＋ **{len(nt_refs)} 点 `NT*` Reducer Pad**（全点 `add_into_bom=false`：`{', '.join(sorted(nt_refs))}`）",
         f"  3. 部品データベース（`parts.sqlite`）：**{total_unique}/{total_unique} 品番** 登録済・EasyEDA UUID 紐付け済",
         "- **確定 BOM CSV**: [final_bom.csv](final_bom.csv)",
         "",
@@ -220,7 +220,7 @@ def main():
         "",
         "| 項目 | **試作 5 枚** | **試作 10 枚** | **量産 120 枚（目標基準）** | 備考 |",
         "| :--- | :---: | :---: | :---: | :--- |",
-        f"| **総実部品点数 / ユニーク品番** | {total_comps} 点 / {total_unique} 品番 | {total_comps} 点 / {total_unique} 品番 | {total_comps} 点 / {total_unique} 品番 | Basic {basic_cnt} 品番 / **Extended {ext_cnt} 品番**（`+10 NT*` は基板銅箔・`\$0`） |",
+        f"| **総実部品点数 / ユニーク品番** | {total_comps} 点 / {total_unique} 品番 | {total_comps} 点 / {total_unique} 品番 | {total_comps} 点 / {total_unique} 品番 | Basic {basic_cnt} 品番 / **Extended {ext_cnt} 品番**（`+{len(nt_refs)} NT*` は基板銅箔・`\$0`） |",
         f"| **部品単価合計（1 枚あたり）** | `${parts_5:.4f}` | `${parts_10:.4f}` | **`${parts_100:.4f}`** | DB 価格ティア実引（v2 比 `+R304` 1 点のみ、ユニーク品番増 0） |",
         f"| **Extended フィーダ固定費** | `${ext_fee_total:.2f}` (`${ext_fee_total/5:.2f}`/枚) | `${ext_fee_total:.2f}` (`${ext_fee_total/10:.2f}`/枚) | `${ext_fee_total:.2f}` (**`${ext_fee_total/120:.4f}`**/枚) | {ext_cnt} 品番 × `$3.00` |",
         f"| **部品＋フィーダ小計 / 枚** | `${unit_5:.4f}` | `${unit_10:.4f}` | **`${unit_120:.4f}`** | 目標製造原価上限 `$6.50` に対する残枠 **`${6.50 - unit_120:.4f}`**/枚 |",
@@ -242,13 +242,13 @@ def main():
     lines.append("---")
     lines.append("")
     lines.append("## 3. DB スナップショット ＆ 製造注意事項（発注前チェックリスト）")
-    lines.append("- **`NT*` Reducer Pad 10 点（BOM/CPL 完全除外）**: `NT101, NT102, NT201, NT202, NT203, NT204, NT301, NT501, NT502, NT503` は基板銅箔の論理接続デバイスであり、BOM・クリーン CPL から完全除外される。JLCPCB 発注備考に「`NT*` 橋接銅は意図的な Net-Tie 短絡である」旨を記載すること。")
+    lines.append(f"- **`NT*` Reducer Pad {len(nt_refs)} 点（BOM/CPL 完全除外）**: `{', '.join(sorted(nt_refs))}` は基板銅箔の論理接続デバイスであり、BOM・クリーン CPL から完全除外される。JLCPCB 発注備考に「全 {len(nt_refs)} 点の `NT*` 橋接銅は意図的な Net-Tie 短絡である」旨を記載すること。")
     lines.append("- **PCBA 重要地雷**: `CN301 (C9039)` は PBT `+220℃/10s` のためリフロー厳禁（THT 後付け専用）、`LED501/502 (C5246356)` は Pin 3 面取り＆逆耐圧非対応＆MSL-2＆超音波洗浄厳禁、`U301 (C507118)` は MSL-3。")
     lines.append("- **発注直前在庫確認**: `parts.sqlite` の在庫数・単価はスナップショット値のため、PCBA 発注直前に JLCPCB 画面上で全 30 品番のリアルタイム在庫を確認すること。")
     lines.append("")
     (NETS_DIR / "bom_lock.md").write_text("\n".join(lines), encoding="utf-8")
 
-    print(f"[BOM LOCK PASS] {total_comps} real comps / {total_unique} unique parts ({basic_cnt} Basic, {ext_cnt} Extended) | 10 NT* excluded (0 leaks)")
+    print(f"[BOM LOCK PASS] {total_comps} real comps / {total_unique} unique parts ({basic_cnt} Basic, {ext_cnt} Extended) | {len(nt_refs)} NT* excluded (0 leaks)")
     print(f"  120pc parts+ext = ${unit_120:.4f}/unit (margin vs $6.50 cap = ${6.50 - unit_120:.4f}/unit)")
     print(f"  5pc proto parts+ext = ${unit_5:.4f}/unit (incl. ${ext_fee_total:.0f} ext fee)")
     print(f"  10pc proto parts+ext = ${unit_10:.4f}/unit (incl. ${ext_fee_total:.0f} ext fee)")

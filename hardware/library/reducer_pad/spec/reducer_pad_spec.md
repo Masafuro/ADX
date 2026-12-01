@@ -3,9 +3,9 @@ Copyright (c) 2026 ADX Project Contributors
 SPDX-License-Identifier: CC-BY-4.0
 -->
 
-# ADX Reducer Pad ライブラリ標準仕様書（SSOT v1.0）
+# ADX Reducer Pad ライブラリ標準仕様書（SSOT v1.1）
 
-- **版数**: `v1.0`（2026-12-01）
+- **版数**: `v1.1`（2026-12-01：`ADX_RED_150_030`・`ADX_RED_150_070` 追加、全 7 種）
 - **機械可読カタログ（SSOT）**: [catalog.json](catalog.json)
 - **採用方式**: **選択肢 A（`SYNC` 型 `.elibz` ライブラリ ＋ 一括同期 CLI `sync_reducer_pads.mjs` ＋ 未橋接 `FAIL` 監査 `verify_reducer_pads.py`）**
 - **技術検証アーカイブ**: [phase0_spike_report.md](../../../SANDBOX/Reducer_Pad/0_spikes/phase0_spike_report.md)
@@ -28,13 +28,15 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ## 2. 標準ラインナップ（呼び径カタログ）
 
-全 5 種を標準棚として提供する。UUID は `catalog.json` の名前空間から `uuid5` で決定論的に生成するため、再ビルドしても同一 UUID が維持される。
+全 7 種を標準棚として提供する。UUID は `catalog.json` の名前空間から `uuid5` で決定論的に生成するため、再ビルドしても既存デバイスの UUID は完全維持される。
 
 | Device Name | Footprint Name | Symbol | Wide 側幅 `W1` (Pin 1) | Thin 側幅 `W2` (Pin 2) | パッド長 `L1 / L2` | 中心間 `Pitch` | 生パッド間隙間 | 主な用途 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | **`ADX_RED_150_020`** | `ADX_FP_RED_150_020` | `ADX_SYM_REDUCER_2P` | `1.50 mm` | `0.20 mm` | `0.50 / 0.40 mm` | `1.40 mm` | `0.95 mm` | 2A 幹線 → ケルビン計測・微細ピン |
 | **`ADX_RED_150_025`** | `ADX_FP_RED_150_025` | `ADX_SYM_REDUCER_2P` | `1.50 mm` | `0.25 mm` | `0.50 / 0.40 mm` | `1.40 mm` | `0.95 mm` | 2A 幹線 → 電圧分圧・LED・標準支線 |
+| **`ADX_RED_150_030`** | `ADX_FP_RED_150_030` | `ADX_SYM_REDUCER_2P` | `1.50 mm` | `0.30 mm` | `0.50 / 0.40 mm` | `1.40 mm` | `0.95 mm` | 2A 幹線 → HotRod QFN 等の `0.30 mm` 大電流 IC ピン直結 |
 | **`ADX_RED_150_040`** | `ADX_FP_RED_150_040` | `ADX_SYM_REDUCER_2P` | `1.50 mm` | `0.40 mm` | `0.50 / 0.40 mm` | `1.40 mm` | `0.95 mm` | 2A 幹線 → LDO 入力・中電流分岐 |
+| **`ADX_RED_150_070`** | `ADX_FP_RED_150_070` | `ADX_SYM_REDUCER_2P` | `1.50 mm` | `0.70 mm` | `0.50 / 0.40 mm` | `1.40 mm` | `0.95 mm` | 2A 幹線 → Type-C VBUS（`0.70 mm` 並列 1A ピン）引出し |
 | **`ADX_RED_040_020`** | `ADX_FP_RED_040_020` | `ADX_SYM_REDUCER_2P` | `0.40 mm` | `0.20 mm` | `0.40 / 0.35 mm` | `1.00 mm` | `0.625 mm` | `3V3` 幹線 → 細信号・狭小ピン |
 | **`ADX_STAR_TIE_2P`** | `ADX_FP_STAR_TIE_2P` | `ADX_SYM_STARTIE_2P` | `0.50 mm` | `0.50 mm` | `0.45 / 0.45 mm` | `1.00 mm` | `0.55 mm` | `AGND ↔ DGND` 1 点接地・スター結線 |
 

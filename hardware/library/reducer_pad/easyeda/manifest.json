@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "library_name": "ADX_Reducer_Pad",
   "elibz_file": "adx_reducer_pad.elibz",
-  "elibz_bytes": 8359,
-  "elibz_sha256": "36a8c1f101bd8273c8ec4fce12d01f4f06f9f9d3124db40f4984a21c4a634448",
+  "elibz_bytes": 10943,
+  "elibz_sha256": "76cc94e4f976197208d904702f11b0acbdfe599880359d59a77415ddbe6f05dd",
   "symbols": [
     {
       "id": "ADX_SYM_REDUCER_2P",
@@ -74,6 +74,46 @@
       "raw_pad_gap_mm": 0.95,
       "tier_from": "T3 (POWER_2A)",
       "tier_to": "T2 (POWER_LOGIC / LDO)"
+    },
+    {
+      "name": "ADX_RED_150_030",
+      "display_value": "1.50->0.30mm",
+      "category": "reducer",
+      "device_uuid": "dda40592122f5e418cc708bf5982635b",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "symbol_uuid": "c12becb916345c838745b5ced220cb73",
+      "footprint_name": "ADX_FP_RED_150_030",
+      "footprint_uuid": "2820a78668165b64b60e6b371056b220",
+      "geometry_mm": {
+        "wide_width": 1.5,
+        "thin_width": 0.3,
+        "pad1_length": 0.5,
+        "pad2_length": 0.4,
+        "pitch": 1.4
+      },
+      "raw_pad_gap_mm": 0.95,
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T2P (POWER_IC_PIN / HOTROD_030)"
+    },
+    {
+      "name": "ADX_RED_150_070",
+      "display_value": "1.50->0.70mm",
+      "category": "reducer",
+      "device_uuid": "a162ffeb274959429cfe458718a79b23",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "symbol_uuid": "c12becb916345c838745b5ced220cb73",
+      "footprint_name": "ADX_FP_RED_150_070",
+      "footprint_uuid": "3d7b0e3f0601599a9c04afe1847c676a",
+      "geometry_mm": {
+        "wide_width": 1.5,
+        "thin_width": 0.7,
+        "pad1_length": 0.5,
+        "pad2_length": 0.4,
+        "pitch": 1.4
+      },
+      "raw_pad_gap_mm": 0.95,
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T2H (POWER_1A_PIN / TYPEC_VBUS)"
     },
     {
       "name": "ADX_RED_040_020",

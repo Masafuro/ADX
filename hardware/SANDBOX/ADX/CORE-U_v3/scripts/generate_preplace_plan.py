@@ -119,10 +119,10 @@ def main():
         # === ZONE 3: RIGHT-SIDE 2A POWER TRUNK (ALIGNED ABOVE LOCKED J101 @ X=71.0) ===
         {"ref": "R101",   "x": 66.50, "y": 10.40, "rot": 180, "zone": "POWER_2A",    "lock": "soft", "note": "USB_POW_CC1 5.1k Rd cleanly above J101 left"},
         {"ref": "R102",   "x": 75.50, "y": 10.40, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "USB_POW_CC2 5.1k Rd cleanly above J101 right (clear of BR corner)"},
-        {"ref": "D101",   "x": 71.00, "y": 13.60, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-04 SMF12A upstream TVS inline above locked J101"},
-        {"ref": "C102",   "x": 71.00, "y": 16.60, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-04 4.7uF 1206 upstream bulk cap inline after D101"},
-        {"ref": "C101",   "x": 70.30, "y": 19.40, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-04 100nF HF decoupling directly before U101.5"},
-        {"ref": "U101",   "x": 70.50, "y": 22.80, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TPS259470A HotRod VQFN-10 (NO GND vias under U101! U101_FANOUT <=0.50mm)"},
+        {"ref": "D101",   "x": 71.00, "y": 12.80, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-04 SMF12A upstream TVS inline above locked J101 + NT103/NT104"},
+        {"ref": "C102",   "x": 71.00, "y": 15.50, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-04 4.7uF 1206 upstream bulk cap inline after D101"},
+        {"ref": "C101",   "x": 70.30, "y": 17.90, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-04 100nF HF decoupling directly before NT105 -> U101.5"},
+        {"ref": "U101",   "x": 70.50, "y": 22.80, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TPS259470A HotRod VQFN-10 (NO GND vias under U101! NT105/106 0.40mm stubs, 0 Constraint Regions)"},
         {"ref": "R103",   "x": 66.70, "y": 24.60, "rot":   0, "zone": "HIGH_Z_PROT", "lock": "soft", "note": "TOPO-06 47k EN upper divider right next to U101.1 (fed from NT101)"},
         {"ref": "R104",   "x": 63.10, "y": 24.60, "rot": 180, "zone": "HIGH_Z_PROT", "lock": "soft", "note": "TOPO-06 20k EN lower divider right next to R103"},
         {"ref": "R105",   "x": 66.70, "y": 22.40, "rot":   0, "zone": "HIGH_Z_PROT", "lock": "soft", "note": "TOPO-06 47k OVLO upper divider right next to U101.2 (fed from NT101)"},
@@ -130,7 +130,7 @@ def main():
         {"ref": "D102",   "x": 63.50, "y": 19.80, "rot": 180, "zone": "HIGH_Z_PROT", "lock": "soft", "note": "5.1V Zener clamping EFUSE_FLT_N straight above LED501.4"},
         {"ref": "R107",   "x": 74.90, "y": 23.60, "rot":   0, "zone": "HIGH_Z_PROT", "lock": "soft", "note": "TOPO-06 1.2k ILM resistor right next to U101.9"},
         {"ref": "C106",   "x": 74.90, "y": 21.40, "rot":   0, "zone": "HIGH_Z_PROT", "lock": "soft", "note": "TOPO-06 2.2nF DVDT cap right next to U101.7"},
-        {"ref": "C103",   "x": 72.50, "y": 27.60, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "4.7uF 1206 eFuse output cap right above U101.6"},
+        {"ref": "C103",   "x": 72.50, "y": 28.00, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "4.7uF 1206 eFuse output cap directly above NT106 -> U101.6"},
         {"ref": "R201",   "x": 70.00, "y": 32.60, "rot":  90, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-01 10mOhm 1206 shunt (pad1 bot=VBUS_EFUSE, pad2 top=VBUS_PROT)"},
         {"ref": "D103",   "x": 70.00, "y": 39.20, "rot":   0, "zone": "POWER_2A",    "lock": "soft", "note": "TOPO-04 SMF12A downstream VBUS_PROT TVS right before CN301/NT102/NT502/NT503"},
 
@@ -152,9 +152,13 @@ def main():
         {"ref": "R302",   "x": 37.50, "y": 26.60, "rot":   0, "zone": "MCU_CORE",    "lock": "soft", "note": "100k MCU_USB_RX pull-up between U402.5 and U301.11"},
         {"ref": "R304",   "x": 43.90, "y": 29.00, "rot":  90, "zone": "MCU_CORE",    "lock": "soft", "note": "AUD-05 10k series protection right below U301.9 (PB5 / MCU_USB_COM_DET)"},
 
-        # === ZONE 6: 10x ADX REDUCER PADS (BOM-EXCLUDED NT* — INLINE AT TRUNK ENTRY POINTS) ===
+        # === ZONE 6: 14x ADX REDUCER PADS (BOM-EXCLUDED NT* — INLINE AT TRUNK ENTRY POINTS) ===
         {"ref": "NT101",  "x": 66.40, "y": 16.80, "rot": 180, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_025: P1(R)=USB_POW_VBUS @C102.1 -> P2(L)=USB_POW_VBUS_DIV -> R103/R105"},
         {"ref": "NT102",  "x": 74.40, "y": 41.60, "rot":   0, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_040: P1(L)=VBUS_PROT after D103 -> P2(R)=VBUS_PROT_LDO -> C104/U102"},
+        {"ref": "NT103",  "x": 72.70, "y":  9.95, "rot": 270, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_070: P2(B)=USB_POW_VBUS_A9 @J101.A9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> D101"},
+        {"ref": "NT104",  "x": 69.30, "y":  9.95, "rot": 270, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_070: P2(B)=USB_POW_VBUS_B9 @J101.B9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> D101"},
+        {"ref": "NT105",  "x": 70.27, "y": 20.30, "rot":  90, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_030: P1(B)=USB_POW_VBUS @C101 -> P2(T)=USB_POW_VBUS_U101 -> 0.40mm stub -> U101.5"},
+        {"ref": "NT106",  "x": 70.76, "y": 25.30, "rot": 270, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_030: P2(B)=VBUS_EFUSE_U101 -> 0.40mm stub -> U101.6 | P1(T)=VBUS_EFUSE -> C103"},
         {"ref": "NT201",  "x": 67.10, "y": 31.10, "rot": 180, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_020 Kelvin+: P1(R)=VBUS_EFUSE @R201.1 inner -> P2(L)=VBUS_EFUSE_SNS -> U201.4"},
         {"ref": "NT202",  "x": 67.10, "y": 34.10, "rot": 180, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_020 Kelvin-: P1(R)=VBUS_PROT @R201.2 inner -> P2(L)=VBUS_PROT_SNS -> U201.5"},
         {"ref": "NT203",  "x": 65.50, "y": 39.20, "rot": 180, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_025: P1(R)=VBUS_PROT @D103.1 -> P2(L)=VBUS_PROT_DIV -> R202"},
@@ -165,13 +169,13 @@ def main():
         {"ref": "NT502",  "x": 61.50, "y": 43.50, "rot": 270, "zone": "REDUCER_PAD", "lock": "soft", "note": "150_025 (swapped right for LED501@58.5!): P1(T)=VBUS_PROT -> P2(B)=VBUS_PROT_LED_SYS"},
     ]
 
-    # 1. Completeness Check (70/70)
+    # 1. Completeness Check (74/74)
     placed_refs = [p["ref"] for p in placements]
     assert len(placed_refs) == len(set(placed_refs)), "Duplicate designator in placements!"
     missing = set(comp_map.keys()) - set(placed_refs)
     extra = set(placed_refs) - set(comp_map.keys())
     assert not missing and not extra, f"Mismatch: missing={missing}, extra={extra}"
-    assert len(placements) == 70, f"Expected 70 footprints, got {len(placements)}"
+    assert len(placements) == 74, f"Expected 74 footprints, got {len(placements)}"
 
     # 2. Geometric Keepout & Collision Checks (8858 §3.1 exact)
     m3_holes = [(6.0, 6.0), (6.0, 52.0), (82.0, 6.0), (82.0, 52.0)]
@@ -212,7 +216,8 @@ def main():
             if rect_overlap(bb, mrect, margin=0.0):
                 errors.append(f"MARKER_ZONE_VIOLATION: {ref} {bb} overlaps {mname} {mrect}")
 
-    # Pairwise collision check (courtyard margin >= 0.75 mm everywhere!)
+    # Pairwise collision check (courtyard margin >= 0.75 mm everywhere; copper-only HotRod pin stubs NT105/106 <-> U101 >= 0.35 mm!)
+    COPPER_STUB_PAIRS = {frozenset(("NT105", "U101")), frozenset(("NT106", "U101"))}
     refs = list(bboxes.keys())
     min_gap_pair = (999.0, None, None)
     for i in range(len(refs)):
@@ -221,11 +226,12 @@ def main():
             gx = max(b[0] - a[2], a[0] - b[2], 0.0)
             gy = max(b[1] - a[3], a[1] - b[3], 0.0)
             gap = math.hypot(gx, gy)
-            if gap < min_gap_pair[0]:
+            req_margin = 0.35 if frozenset((refs[i], refs[j])) in COPPER_STUB_PAIRS else 0.75
+            if req_margin == 0.75 and gap < min_gap_pair[0]:
                 min_gap_pair = (gap, refs[i], refs[j])
-            if rect_overlap(a, b, margin=0.75):
+            if rect_overlap(a, b, margin=req_margin):
                 errors.append(
-                    f"COLLISION(<0.75mm): {refs[i]} {tuple(round(v, 2) for v in a)} <-> "
+                    f"COLLISION(<{req_margin:.2f}mm): {refs[i]} {tuple(round(v, 2) for v in a)} <-> "
                     f"{refs[j]} {tuple(round(v, 2) for v in b)} (gap={gap:.2f}mm)"
                 )
 

@@ -15,13 +15,15 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ---
 
-## 標準 5 ラインナップ（`easyeda/adx_reducer_pad.elibz`）
+## 標準 7 ラインナップ（`easyeda/adx_reducer_pad.elibz` v1.1.0）
 
 | Device Name | Symbol | 用途 | Pin 1 (Wide) | Pin 2 (Thin) | 中心間 Pitch | BOM |
 | :--- | :--- | :--- | :---: | :---: | :---: | :-: |
 | **`ADX_RED_150_020`** | `ADX_SYM_REDUCER_2P` | 2A 幹線 → ケルビン計測・微細ピン | `1.50 mm` | `0.20 mm` | `1.40 mm` | No |
 | **`ADX_RED_150_025`** | `ADX_SYM_REDUCER_2P` | 2A 幹線 → 分圧・LED・標準支線 | `1.50 mm` | `0.25 mm` | `1.40 mm` | No |
+| **`ADX_RED_150_030`** | `ADX_SYM_REDUCER_2P` | 2A 幹線 → HotRod QFN 等 `0.30 mm` 大電流 IC ピン | `1.50 mm` | `0.30 mm` | `1.40 mm` | No |
 | **`ADX_RED_150_040`** | `ADX_SYM_REDUCER_2P` | 2A 幹線 → LDO 入力・中電流分岐 | `1.50 mm` | `0.40 mm` | `1.40 mm` | No |
+| **`ADX_RED_150_070`** | `ADX_SYM_REDUCER_2P` | 2A 幹線 → Type-C VBUS（`0.70 mm` 並列 1A ピン） | `1.50 mm` | `0.70 mm` | `1.40 mm` | No |
 | **`ADX_RED_040_020`** | `ADX_SYM_REDUCER_2P` | `3V3` 幹線 → 細信号・狭小ピン | `0.40 mm` | `0.20 mm` | `1.00 mm` | No |
 | **`ADX_STAR_TIE_2P`** | `ADX_SYM_STARTIE_2P` | `AGND ↔ DGND` 1 点接地・スター結線 | `0.50 mm` | `0.50 mm` | `1.00 mm` | No |
 

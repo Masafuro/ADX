@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "library_name": "ADX_Reducer_Pad",
   "uuid_namespace": "8c5d9a1e-4b3f-4c2a-9e81-7a6b5c4d3e2f",
   "defaults": {
@@ -72,6 +72,40 @@
       "geometry_mm": {
         "wide_width": 1.50,
         "thin_width": 0.40,
+        "pad1_length": 0.50,
+        "pad2_length": 0.40,
+        "pitch": 1.40
+      }
+    },
+    {
+      "name": "ADX_RED_150_030",
+      "display_value": "1.50->0.30mm",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "footprint_name": "ADX_FP_RED_150_030",
+      "category": "reducer",
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T2P (POWER_IC_PIN / HOTROD_030)",
+      "use_case": "2A power trunk (1.50mm) to HotRod QFN or compact 0.30mm high-current IC pin (0.30mm)",
+      "geometry_mm": {
+        "wide_width": 1.50,
+        "thin_width": 0.30,
+        "pad1_length": 0.50,
+        "pad2_length": 0.40,
+        "pitch": 1.40
+      }
+    },
+    {
+      "name": "ADX_RED_150_070",
+      "display_value": "1.50->0.70mm",
+      "symbol_id": "ADX_SYM_REDUCER_2P",
+      "footprint_name": "ADX_FP_RED_150_070",
+      "category": "reducer",
+      "tier_from": "T3 (POWER_2A)",
+      "tier_to": "T2H (POWER_1A_PIN / TYPEC_VBUS)",
+      "use_case": "2A power trunk (1.50mm) to Type-C VBUS or 1A parallel connector pin (0.70mm)",
+      "geometry_mm": {
+        "wide_width": 1.50,
+        "thin_width": 0.70,
         "pad1_length": 0.50,
         "pad2_length": 0.40,
         "pitch": 1.40

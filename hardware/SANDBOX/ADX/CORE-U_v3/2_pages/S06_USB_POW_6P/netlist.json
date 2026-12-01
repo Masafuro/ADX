@@ -38,7 +38,7 @@
                 "Description": "Connector Type:Type-C Gender:Female Mounting Type:Surface Mount, Right Angle Number of Contacts:6P Number of Ports:1 Current Rating-Power:3A Voltage Rating:20V Connect-Disconnect Life:3,000 Cycles Length:6.8mm Detection color:Black Operating Temperature:-",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I2",
+                "Channel ID": "$1I14",
                 "DeviceName": "HH 6P TYPE-C (Y026X)",
                 "FootprintName": "TYPE-C-SMD_TYPE-C-6P"
             },
@@ -70,7 +70,7 @@
                 "B9": {
                     "name": "VBUS",
                     "number": "B9",
-                    "net": "USB_POW_VBUS",
+                    "net": "USB_POW_VBUS_B9",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -100,7 +100,7 @@
                 "A9": {
                     "name": "VBUS",
                     "number": "A9",
-                    "net": "USB_POW_VBUS",
+                    "net": "USB_POW_VBUS_A9",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -151,7 +151,7 @@
                 "Description": "Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I3",
+                "Channel ID": "$1I15",
                 "DeviceName": "0603WAF5101T5E",
                 "FootprintName": "R0603"
             },
@@ -214,7 +214,7 @@
                 "Description": "Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I4",
+                "Channel ID": "$1I16",
                 "DeviceName": "0603WAF5101T5E",
                 "FootprintName": "R0603"
             },
@@ -248,6 +248,116 @@
         "gge4": {
             "props": {
                 "Unique ID": "gge4",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "9fcff9e10c57a056",
+                "Footprint": "ca511ea72bc8486c",
+                "PCB Layer": "Default",
+                "Designator": "NT103",
+                "Symbol": "0e54708612bd54be",
+                "Name": "1.50->0.70mm",
+                "Value": "1.50->0.70mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.70",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to Type-C VBUS or 1A parallel connector pin (0.70mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I17",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_070",
+                "FootprintName": "ADX_FP_RED_150_070"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "USB_POW_VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "USB_POW_VBUS_A9",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge5": {
+            "props": {
+                "Unique ID": "gge5",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "9fcff9e10c57a056",
+                "Footprint": "ca511ea72bc8486c",
+                "PCB Layer": "Default",
+                "Designator": "NT104",
+                "Symbol": "0e54708612bd54be",
+                "Name": "1.50->0.70mm",
+                "Value": "1.50->0.70mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.70",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to Type-C VBUS or 1A parallel connector pin (0.70mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I18",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_070",
+                "FootprintName": "ADX_FP_RED_150_070"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "USB_POW_VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "USB_POW_VBUS_B9",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge6": {
+            "props": {
+                "Unique ID": "gge6",
                 "Add into BOM": "yes",
                 "Convert to PCB": "yes",
                 "Device": "c314934c7656bf06",
@@ -280,7 +390,7 @@
                 "Description": "Polarity:Unidirectional Reverse Stand-Off Voltage (Vrwm):12V Clamping Voltage:19.9V Peak Pulse Current (Ipp):10.1A@10/1000us Peak Pulse Power Dissipation (Ppp):200W@10/1000us Voltage - Breakdown:14.7V Reverse Leakage Current (Ir):2.5uA Number of Channels:",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I5",
+                "Channel ID": "$1I19",
                 "DeviceName": "SMF12A_C178259",
                 "FootprintName": "SOD-123F_L2.8-W1.8-LS3.7-RD"
             },
@@ -311,9 +421,9 @@
                 }
             }
         },
-        "gge5": {
+        "gge7": {
             "props": {
-                "Unique ID": "gge5",
+                "Unique ID": "gge7",
                 "Add into BOM": "yes",
                 "Convert to PCB": "yes",
                 "Device": "3ef5353385a15910",
@@ -340,7 +450,7 @@
                 "Description": "Capacitance:4.7uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
                 "Reuse Block": "",
                 "Group ID": "",
-                "Channel ID": "$1I6",
+                "Channel ID": "$1I20",
                 "DeviceName": "1206B475K500NT",
                 "FootprintName": "C1206"
             },
@@ -414,6 +524,18 @@
             },
             "USB_POW_CC1": {
                 "net": "USB_POW_CC1",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "USB_POW_VBUS_B9": {
+                "net": "USB_POW_VBUS_B9",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "USB_POW_VBUS_A9": {
+                "net": "USB_POW_VBUS_A9",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }

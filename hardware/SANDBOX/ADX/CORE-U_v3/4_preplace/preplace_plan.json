@@ -4,12 +4,12 @@
   "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
   "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
   "source_sheets_sha256": {
-    "S01_EFUSE_TPS259470": "947bb05eb32c3b0ae894f243104da2fb0f1d0f8c6abb766dda90e011d4c1e36b",
+    "S01_EFUSE_TPS259470": "25f6a94bc85874b57625f683438d509333a1d29bf1ec3c0b974916d5a42631cf",
     "S02_USB_CH342K": "1cc2033025be5b495569560ee8feacae4840938a881d00938918765d2e25b03b",
     "S03_USB_COM_16P": "d7d6a4625b86488b25b7189dd2ace3e15639a915e985c6a578a3d8d9c7354632",
     "S04_USB_COM_ESD": "d0714a5f1d911f3fda8241ad4fc30f85dc2f7830108f90cf9ebb1b472f318e87",
     "S05_USB_COM_DET": "7ec007a28aecfca1fdd064240b78064543781f6885bf65667a03b59985684676",
-    "S06_USB_POW_6P": "e7bf1ff73c85d478351a729423d67ae552abe3bcf472fd85ae8db8252db75c43",
+    "S06_USB_POW_6P": "6fbd818e935c56da7a48b2f46e400cbb906b3040968af56e3fbb5479ae272b02",
     "S07_LDO_TPS70933": "bb940db56855d15a165e22a6696ecfae315c923fbac5cfc144af016b88ff96ef",
     "S08_SENSE_TP181A2": "950adb8d33821aa2da266f5470075a34e0817423a61884098dfd856f1aa3b637",
     "S09_MCU_ATTINY1616": "b3801f66c4c7c21536b17551ab106aa277a253c6f7a8b42a5711930162778d43",
@@ -386,16 +386,16 @@
     {
       "ref": "D101",
       "x": 71.0,
-      "y": 13.6,
+      "y": 12.8,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TOPO-04 SMF12A upstream TVS inline above locked J101"
+      "note": "TOPO-04 SMF12A upstream TVS inline above locked J101 + NT103/NT104"
     },
     {
       "ref": "C102",
       "x": 71.0,
-      "y": 16.6,
+      "y": 15.5,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
@@ -404,11 +404,11 @@
     {
       "ref": "C101",
       "x": 70.3,
-      "y": 19.4,
+      "y": 17.9,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TOPO-04 100nF HF decoupling directly before U101.5"
+      "note": "TOPO-04 100nF HF decoupling directly before NT105 -> U101.5"
     },
     {
       "ref": "U101",
@@ -417,7 +417,7 @@
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TPS259470A HotRod VQFN-10 (NO GND vias under U101! U101_FANOUT <=0.50mm)"
+      "note": "TPS259470A HotRod VQFN-10 (NO GND vias under U101! NT105/106 0.40mm stubs, 0 Constraint Regions)"
     },
     {
       "ref": "R103",
@@ -485,11 +485,11 @@
     {
       "ref": "C103",
       "x": 72.5,
-      "y": 27.6,
+      "y": 28.0,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "4.7uF 1206 eFuse output cap right above U101.6"
+      "note": "4.7uF 1206 eFuse output cap directly above NT106 -> U101.6"
     },
     {
       "ref": "R201",
@@ -652,6 +652,42 @@
       "zone": "REDUCER_PAD",
       "lock": "soft",
       "note": "150_040: P1(L)=VBUS_PROT after D103 -> P2(R)=VBUS_PROT_LDO -> C104/U102"
+    },
+    {
+      "ref": "NT103",
+      "x": 72.7,
+      "y": 9.95,
+      "rot": 270,
+      "zone": "REDUCER_PAD",
+      "lock": "soft",
+      "note": "150_070: P2(B)=USB_POW_VBUS_A9 @J101.A9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> D101"
+    },
+    {
+      "ref": "NT104",
+      "x": 69.3,
+      "y": 9.95,
+      "rot": 270,
+      "zone": "REDUCER_PAD",
+      "lock": "soft",
+      "note": "150_070: P2(B)=USB_POW_VBUS_B9 @J101.B9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> D101"
+    },
+    {
+      "ref": "NT105",
+      "x": 70.27,
+      "y": 20.3,
+      "rot": 90,
+      "zone": "REDUCER_PAD",
+      "lock": "soft",
+      "note": "150_030: P1(B)=USB_POW_VBUS @C101 -> P2(T)=USB_POW_VBUS_U101 -> 0.40mm stub -> U101.5"
+    },
+    {
+      "ref": "NT106",
+      "x": 70.76,
+      "y": 25.3,
+      "rot": 270,
+      "zone": "REDUCER_PAD",
+      "lock": "soft",
+      "note": "150_030: P2(B)=VBUS_EFUSE_U101 -> 0.40mm stub -> U101.6 | P1(T)=VBUS_EFUSE -> C103"
     },
     {
       "ref": "NT201",

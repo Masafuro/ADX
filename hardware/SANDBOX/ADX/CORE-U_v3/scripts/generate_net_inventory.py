@@ -102,7 +102,11 @@ def main():
             net_pages.setdefault(f["net"], set()).add(pname)
 
     def classify_group(net: str) -> str:
-        if net in ("GND", "VBUS_PROT", "3V3", "USB_POW_VBUS", "USB_COM_VBUS", "VBUS_EFUSE", "VBUS_PROT_LDO", "3V3_MCU_VDD", "3V3_SENSE_V"):
+        if net in (
+            "GND", "VBUS_PROT", "3V3", "USB_POW_VBUS", "USB_COM_VBUS", "VBUS_EFUSE",
+            "VBUS_PROT_LDO", "3V3_MCU_VDD", "3V3_SENSE_V",
+            "USB_POW_VBUS_A9", "USB_POW_VBUS_B9", "USB_POW_VBUS_U101", "VBUS_EFUSE_U101"
+        ):
             return "G1_POWER_AND_GND"
         if net in ("USB_POW_VBUS_DIV", "VBUS_PROT_DIV", "USB_POW_VBUS_LED", "VBUS_PROT_LED_SYS", "VBUS_PROT_LED_MCU"):
             return "G1B_REDUCER_BRANCHES"
