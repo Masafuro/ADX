@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # Phase 4: `4_preplace/` — 8858 機構ロック ＆ 70 フットプリント協働 Pre-Place（配線ゼロゲート）
 
-- **状態**: **`Documented`（Rev 2 協働再整列適用済：人間ロック 5 点 0.000 mm 保全・8858 §3.1 禁止帯 8/8 保全・DRC 0 → 人間検討中／`4_preplace/approval.md` 未発行）**
+- **状態**: **`Frozen`**（凍結日 `2026-12-01`・承認書: [approval.md](approval.md) / `masafuro` `2026/12/01 22:33`）
 - **適用規約（SSOT）**: [hardware/pbp/pbp_rules.md](../../../../pbp/pbp_rules.md)（v3.0：R1 アンドン・R4 配線ゼロ独立ゲート・R9 SHA-256・R10 人間承認）
 - **対象 EasyEDA プロジェクト**: `Sandbox_ADX_CORE_U_v3_INTEGRATED`（UUID: `f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52`）
 - **スコープ厳守**:
