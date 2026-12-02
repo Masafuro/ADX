@@ -32,20 +32,20 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### P0：2A 電力幹線 ＆ 大電流ピン出口（7 本 — Top `[1]` 限定・手配線推奨）
 
-- [ ] **#01 `USB_POW_VBUS_A9`** (`POWER_1A_PIN`, `0.70 mm`, Top限定) — `J0601.A9 → N_NT0601.2`（`N_NT0602` と対称最短） | 実績:
-- [ ] **#02 `USB_POW_VBUS_B9`** (`POWER_1A_PIN`, `0.70 mm`, Top限定) — `J0601.B9 → N_NT0602.2`（`N_NT0601` と対称最短） | 実績:
-- [ ] **#03 `USB_POW_VBUS_U101`** (`POWER_U101_PIN`, `0.30 mm`, Top限定) — `N_NT0101.2 → U0101.5`（`<= 0.40 mm` 一直線スタブ厳守） | 実績:
-- [ ] **#04 `VBUS_EFUSE_U101`** (`POWER_U101_PIN`, `0.30 mm`, Top限定) — `U0101.6 → N_NT0102.2`（`<= 0.40 mm` 一直線スタブ厳守） | 実績:
-- [ ] **#05 `USB_POW_VBUS`** (`POWER_2A`, `1.50 mm`, Top限定) — `N_NT0601/N_NT0602 → N_D0601 → C0601 → N_C0101 → N_NT0101` 直列＋`NT1101`/`NT0103` 分岐 | 実績:
-- [ ] **#06 `VBUS_EFUSE`** (`POWER_2A`, `1.50 mm`, Top限定) — `N_NT0102 → N_C0102 → R0801.1`＋`R0801.1` 内縁から `K_NT0801.1` 独立引出し | 実績:
-- [ ] **#07 `VBUS_PROT`** (`POWER_2A`, `1.50 mm`, Top限定) — `R0801.2 → D0701 → CN1001.17-20` 直列＋`R0801.2` 内縁 `K_NT0802.1`＋`NT0701/NT0804/NT1102/NT1301` | 実績:
+- [x] **#01 `USB_POW_VBUS_A9`** (`POWER_1A_PIN`, `0.70 mm`, Top限定) — `J0601.A9 → N_NT0601.2`（`N_NT0602` と対称最短） | 実績:
+- [x] **#02 `USB_POW_VBUS_B9`** (`POWER_1A_PIN`, `0.70 mm`, Top限定) — `J0601.B9 → N_NT0602.2`（`N_NT0601` と対称最短） | 実績:
+- [x] **#03 `USB_POW_VBUS_U101`** (`POWER_U101_PIN`, `0.30 mm`, Top限定) — `N_NT0101.2 → U0101.5`（`<= 0.40 mm` 一直線スタブ厳守） | 実績:
+- [x] **#04 `VBUS_EFUSE_U101`** (`POWER_U101_PIN`, `0.30 mm`, Top限定) — `U0101.6 → N_NT0102.2`（`<= 0.40 mm` 一直線スタブ厳守） | 実績:
+- [x] **#05 `USB_POW_VBUS`** (`POWER_2A`, `1.50 mm`, Top限定) — `N_NT0601/N_NT0602 → N_D0601 → C0601 → N_C0101 → N_NT0101` 直列＋`NT1101`/`NT0103` 分岐 | 実績:
+- [x] **#06 `VBUS_EFUSE`** (`POWER_2A`, `1.50 mm`, Top限定) — `N_NT0102 → N_C0102 → R0801.1`＋`R0801.1` 内縁から `K_NT0801.1` 独立引出し | 実績:
+- [x] **#07 `VBUS_PROT`** (`POWER_2A`, `1.50 mm`, Top限定) — `R0801.2 → D0701 → CN1001.17-20` 直列＋`R0801.2` 内縁 `K_NT0802.1`＋`NT0701/NT0804/NT1102/NT1301` | 実績:
 
 ### P1：USB 差動対 ＆ 4 線ケルビン（4 本 — Top `[1]` 限定・手配線必須・Bottom 聖域 ①②）
 
-- [ ] **#08 `USB_COM_DP`** (`USB_DIFF_FS`, `0.25 mm / gap 0.15 mm`, Top限定) — `J0301.A6/B6 → U0401.1 → U0401.6 → U0201.1` 直進・スタブ 0 | 実績:
-- [ ] **#09 `USB_COM_DN`** (`USB_DIFF_FS`, `0.25 mm / gap 0.15 mm`, Top限定) — `J0301.A7/B7 → U0401.3 → U0401.4 → U0201.2` 直進・等長差 `<= 2 mm` | 実績:
-- [ ] **#10 `VBUS_EFUSE_SNS`** (`ANALOG_SENSE`, `0.20 mm`, Top限定) — `K_NT0801.2 → U0801.4`（`VBUS_PROT_SNS` と対称・等長並走） | 実績:
-- [ ] **#11 `VBUS_PROT_SNS`** (`ANALOG_SENSE`, `0.20 mm`, Top限定) — `K_NT0802.2 → U0801.5`（`VBUS_EFUSE_SNS` と対称・等長並走） | 実績:
+- [x] **#08 `USB_COM_DP`** (`USB_DIFF_FS`, `0.25 mm / gap 0.15 mm`, Top限定) — `J0301.A6/B6 → U0401.1 → U0401.6 → U0201.1` 直進・スタブ 0 | 実績:
+- [x] **#09 `USB_COM_DN`** (`USB_DIFF_FS`, `0.25 mm / gap 0.15 mm`, Top限定) — `J0301.A7/B7 → U0401.3 → U0401.4 → U0201.2` 直進・等長差 `<= 2 mm` | 実績:
+- [x] **#10 `VBUS_EFUSE_SNS`** (`ANALOG_SENSE`, `0.20 mm`, Top限定) — `K_NT0801.2 → U0801.4`（`VBUS_PROT_SNS` と対称・等長並走） | 実績:
+- [x] **#11 `VBUS_PROT_SNS`** (`ANALOG_SENSE`, `0.20 mm`, Top限定) — `K_NT0802.2 → U0801.5`（`VBUS_EFUSE_SNS` と対称・等長並走） | 実績:
 
 ### P2：精密アナログ・狭小 IC 電源・高 Z 保護直近（12 本 — Top `[1]` 優先）
 
