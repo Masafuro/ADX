@@ -1,0 +1,809 @@
+{
+  "schema_version": "1.0",
+  "phase": "Phase 5A (Non-GND Routing + NT* Bridge Sync Complete)",
+  "revision": "v1.3",
+  "verifiedAt": "2026-12-02T09:33:48.520Z",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "pcbUuid": "c7bd38f178d3c92b",
+  "source_sheets_sha256": {
+    "S01_EFUSE_TPS259470": "fbc1dfbad639c076d247acdcd5e5d60d5386ad4aa9f53355b3102f3c10e374fe",
+    "S02_USB_CH342K": "70adc869df776709c640501e4818b53b313831e26c4991988cfd08d932fb4990",
+    "S03_USB_COM_16P": "4fb45f901075708e2f64361af2c1109a041af3e0e260438c684fbfea43d4dc86",
+    "S04_USB_COM_ESD": "62253ebb91bad7e5a77b480114e93b29ec996aaff55ceacb4ae046738aa27d17",
+    "S05_USB_COM_DET": "7990362902f31952accfac18ea72b7e2981ab4e77086d076ede57127570393ba",
+    "S06_USB_POW_6P": "fd59089d11f8f25ee023cfc5f60cf445a93c6583a44532eeb59417f51b493d46",
+    "S07_LDO_TPS70933": "9682f8632086928ed2b2bb61bf70d773dbe9764db5dbc284d1de03f1b5a0a57d",
+    "S08_SENSE_TP181A2": "a6e533bff767a58ca99678ea2c684dc30ad6bc07725a4f3d1a02abcd5f5424f5",
+    "S09_MCU_ATTINY1616": "6eadcfd9681f3f88e009a0f9d89ff75862f2b2dba01ef925f0b282d5accbace2",
+    "S10_BUS_IDC20P": "f2b34c27bdb71b851121480c7b2999f85d8a950a5aaab8c93bc7fb71fdc43e8b",
+    "S11_LED_SYS": "72fd4c484a59ba6f3b16cd5babaf6b0945aad8379ed5a3a97a8e18653af12f66",
+    "S12_LED_DRV_Q501": "dc868f591021526d823534486c14c58b55ff80be2ce8412ade88d9095d39fa43",
+    "S13_LED_MCU": "8f4cf7cfda35a8913d59d7cbda5699725158790775dbf6645c709d560246cf1a",
+    "S14_LED_DRV_Q502": "e0bcffaa5b2258643a28ada120cb88326472872445976f7ccd25437bf886eade"
+  },
+  "r9_freshness": {
+    "status": "FRESH",
+    "checkedPages": 14,
+    "stalePages": []
+  },
+  "summary": {
+    "routedNonGndNetCount": 61,
+    "expectedNonGndNetCount": 61,
+    "nonGndUnroutedCount": 0,
+    "gndUnroutedPadCount": 61,
+    "nonConnectionDrcCount": 0,
+    "totalTracks": 450,
+    "l1Tracks": 396,
+    "l2Tracks": 54,
+    "totalLength_mm": 809.327,
+    "l1Length_mm": 672.215,
+    "l2Length_mm": 137.112,
+    "l1LengthRatio_pct": 83.059,
+    "totalVias": 49,
+    "minViaDrill_mm": 0.3,
+    "minViaOd_mm": 0.599,
+    "reducerPadsDetected": 14,
+    "reducerPadsPersisted": 14,
+    "prohibitedRegionCount": 8,
+    "constraintRegionCount": 0
+  },
+  "gates": {
+    "all61NonGndRouted": true,
+    "zeroNonConnectionDrc": true,
+    "all14ReducerPadsPersisted": true,
+    "all5HumanLocksIntact": true,
+    "zeroBottomSanctuaryIntrusions": true,
+    "allViasStandardDrillGe030": true,
+    "usbDiffSkewLe2mm": true,
+    "kelvinSymmetryLe05mm": true,
+    "r9FreshnessPass": true
+  },
+  "humanLocks": [
+    {
+      "ref": "CN1001",
+      "expected": {
+        "x": 44,
+        "y": 51
+      },
+      "actual": {
+        "x": 44,
+        "y": 51,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "J0301",
+      "expected": {
+        "x": 31,
+        "y": 6.57
+      },
+      "actual": {
+        "x": 31,
+        "y": 6.57,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "J0601",
+      "expected": {
+        "x": 71,
+        "y": 5.5
+      },
+      "actual": {
+        "x": 71,
+        "y": 5.5,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "LED1101",
+      "expected": {
+        "x": 58.5,
+        "y": 4.5
+      },
+      "actual": {
+        "x": 58.5,
+        "y": 4.5,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "LED1301",
+      "expected": {
+        "x": 43.5,
+        "y": 4.5
+      },
+      "actual": {
+        "x": 43.5,
+        "y": 4.5,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    }
+  ],
+  "bottomSanctuaries": {
+    "U0101_bottom": {
+      "box": [
+        68.5,
+        71.5,
+        27,
+        30
+      ],
+      "unplannedIntrusions": 0
+    },
+    "U0901_EP_bottom": {
+      "box": [
+        42.6,
+        44.4,
+        34.1,
+        35.9
+      ],
+      "unplannedIntrusions": 0
+    },
+    "R0801_U0801_kelvin_bottom": {
+      "box": [
+        60,
+        67.5,
+        34.5,
+        39
+      ],
+      "unplannedIntrusions": 0
+    },
+    "USB_COM_DP_DN_main_bottom": {
+      "box": [
+        29.6,
+        32.4,
+        9.5,
+        24
+      ],
+      "unplannedIntrusions": 0,
+      "approvedOrthogonalDcBridge": {
+        "net": "USB_COM_VBUS",
+        "segmentCount": 2,
+        "totalLen_mm": 3.251,
+        "note": "P3 #26 approved symmetric 90-deg orthogonal DC bridge exiting U0401.5 (physically between U0401.4 DN and U0401.6 DP); zero signal tracks cross under USB_COM_DP/DN."
+      }
+    }
+  },
+  "criticalMetrics": {
+    "usbDiffPair": {
+      "USB_COM_DP_mm": 21.936,
+      "USB_COM_DN_mm": 21.341,
+      "delta_mm": 0.595,
+      "limit_mm": 2
+    },
+    "kelvinSensePair": {
+      "VBUS_EFUSE_SNS_mm": 2.402,
+      "VBUS_PROT_SNS_mm": 2.384,
+      "delta_mm": 0.018
+    }
+  },
+  "perNet": {
+    "VBUS_PROT": {
+      "l1_segs": 24,
+      "l2_segs": 1,
+      "l1_len_mm": 58.433,
+      "l2_len_mm": 2.54,
+      "total_len_mm": 60.973,
+      "vias": 0,
+      "min_w_mm": 1.2,
+      "max_w_mm": 1.5
+    },
+    "VBUS_EFUSE": {
+      "l1_segs": 7,
+      "l2_segs": 0,
+      "l1_len_mm": 9.119,
+      "l2_len_mm": 0,
+      "total_len_mm": 9.119,
+      "vias": 0,
+      "min_w_mm": 1.2,
+      "max_w_mm": 1.2
+    },
+    "VBUS_EFUSE_U101": {
+      "l1_segs": 2,
+      "l2_segs": 0,
+      "l1_len_mm": 2.077,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.077,
+      "vias": 0,
+      "min_w_mm": 0.3,
+      "max_w_mm": 0.3
+    },
+    "USB_POW_VBUS_U101": {
+      "l1_segs": 2,
+      "l2_segs": 0,
+      "l1_len_mm": 2.027,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.027,
+      "vias": 0,
+      "min_w_mm": 0.3,
+      "max_w_mm": 0.3
+    },
+    "USB_POW_VBUS": {
+      "l1_segs": 12,
+      "l2_segs": 0,
+      "l1_len_mm": 16.902,
+      "l2_len_mm": 0,
+      "total_len_mm": 16.902,
+      "vias": 0,
+      "min_w_mm": 1.2,
+      "max_w_mm": 1.2
+    },
+    "USB_POW_VBUS_B9": {
+      "l1_segs": 1,
+      "l2_segs": 0,
+      "l1_len_mm": 3.8,
+      "l2_len_mm": 0,
+      "total_len_mm": 3.8,
+      "vias": 0,
+      "min_w_mm": 0.7,
+      "max_w_mm": 0.7
+    },
+    "USB_POW_VBUS_A9": {
+      "l1_segs": 1,
+      "l2_segs": 0,
+      "l1_len_mm": 1.8,
+      "l2_len_mm": 0,
+      "total_len_mm": 1.8,
+      "vias": 0,
+      "min_w_mm": 0.7,
+      "max_w_mm": 0.7
+    },
+    "USB_COM_DN": {
+      "l1_segs": 13,
+      "l2_segs": 1,
+      "l1_len_mm": 19.325,
+      "l2_len_mm": 2.016,
+      "total_len_mm": 21.341,
+      "vias": 2,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "USB_COM_DP": {
+      "l1_segs": 16,
+      "l2_segs": 0,
+      "l1_len_mm": 21.936,
+      "l2_len_mm": 0,
+      "total_len_mm": 21.936,
+      "vias": 0,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "VBUS_PROT_SNS": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.384,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.384,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "VBUS_EFUSE_SNS": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.402,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.402,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "VBUS_ISENSE": {
+      "l1_segs": 12,
+      "l2_segs": 4,
+      "l1_len_mm": 15.797,
+      "l2_len_mm": 6.563,
+      "total_len_mm": 22.36,
+      "vias": 4,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "VBUS_VSENSE": {
+      "l1_segs": 8,
+      "l2_segs": 2,
+      "l1_len_mm": 5.936,
+      "l2_len_mm": 4.256,
+      "total_len_mm": 10.192,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "VBUS_PROT_DIV": {
+      "l1_segs": 2,
+      "l2_segs": 0,
+      "l1_len_mm": 1.684,
+      "l2_len_mm": 0,
+      "total_len_mm": 1.684,
+      "vias": 0,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "ADX_P01_AIN": {
+      "l1_segs": 8,
+      "l2_segs": 0,
+      "l1_len_mm": 27.384,
+      "l2_len_mm": 0,
+      "total_len_mm": 27.384,
+      "vias": 0,
+      "min_w_mm": 0.179,
+      "max_w_mm": 0.2
+    },
+    "3V3_MCU_VDD": {
+      "l1_segs": 1,
+      "l2_segs": 0,
+      "l1_len_mm": 0.885,
+      "l2_len_mm": 0,
+      "total_len_mm": 0.885,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "3V3_SENSE_V": {
+      "l1_segs": 2,
+      "l2_segs": 0,
+      "l1_len_mm": 0.842,
+      "l2_len_mm": 0,
+      "total_len_mm": 0.842,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "CH342_V3": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.761,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.761,
+      "vias": 0,
+      "min_w_mm": 0.4,
+      "max_w_mm": 0.4
+    },
+    "EFUSE_EN": {
+      "l1_segs": 5,
+      "l2_segs": 0,
+      "l1_len_mm": 5.046,
+      "l2_len_mm": 0,
+      "total_len_mm": 5.046,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "EFUSE_OVLO": {
+      "l1_segs": 6,
+      "l2_segs": 0,
+      "l1_len_mm": 6.731,
+      "l2_len_mm": 0,
+      "total_len_mm": 6.731,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "EFUSE_ILM": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.292,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.292,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "EFUSE_DVDT": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.273,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.273,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "USB_COM_DET_IN": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 5.373,
+      "l2_len_mm": 0,
+      "total_len_mm": 5.373,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "MCU_USB_COM_DET": {
+      "l1_segs": 5,
+      "l2_segs": 0,
+      "l1_len_mm": 4.316,
+      "l2_len_mm": 0,
+      "total_len_mm": 4.316,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "VBUS_PROT_LDO": {
+      "l1_segs": 4,
+      "l2_segs": 0,
+      "l1_len_mm": 5.174,
+      "l2_len_mm": 0,
+      "total_len_mm": 5.174,
+      "vias": 0,
+      "min_w_mm": 0.4,
+      "max_w_mm": 0.4
+    },
+    "USB_COM_VBUS": {
+      "l1_segs": 25,
+      "l2_segs": 4,
+      "l1_len_mm": 34.122,
+      "l2_len_mm": 3.816,
+      "total_len_mm": 37.938,
+      "vias": 3,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "3V3": {
+      "l1_segs": 28,
+      "l2_segs": 6,
+      "l1_len_mm": 52.143,
+      "l2_len_mm": 17.841,
+      "total_len_mm": 69.984,
+      "vias": 5,
+      "min_w_mm": 0.4,
+      "max_w_mm": 0.4
+    },
+    "ADX_P02_CLK": {
+      "l1_segs": 6,
+      "l2_segs": 0,
+      "l1_len_mm": 20.25,
+      "l2_len_mm": 0,
+      "total_len_mm": 20.25,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P03_DE": {
+      "l1_segs": 6,
+      "l2_segs": 2,
+      "l1_len_mm": 17.239,
+      "l2_len_mm": 5.028,
+      "total_len_mm": 22.267,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P04_TX": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 14.363,
+      "l2_len_mm": 0,
+      "total_len_mm": 14.363,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P05_RX": {
+      "l1_segs": 5,
+      "l2_segs": 2,
+      "l1_len_mm": 11.765,
+      "l2_len_mm": 6.022,
+      "total_len_mm": 17.787,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P08_CS": {
+      "l1_segs": 6,
+      "l2_segs": 0,
+      "l1_len_mm": 17.648,
+      "l2_len_mm": 0,
+      "total_len_mm": 17.648,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P09_MOSI": {
+      "l1_segs": 5,
+      "l2_segs": 0,
+      "l1_len_mm": 14.943,
+      "l2_len_mm": 0,
+      "total_len_mm": 14.943,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P10_MISO": {
+      "l1_segs": 6,
+      "l2_segs": 0,
+      "l1_len_mm": 18.369,
+      "l2_len_mm": 0,
+      "total_len_mm": 18.369,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P11_SCK": {
+      "l1_segs": 7,
+      "l2_segs": 0,
+      "l1_len_mm": 16.421,
+      "l2_len_mm": 0,
+      "total_len_mm": 16.421,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P07_SDA": {
+      "l1_segs": 4,
+      "l2_segs": 3,
+      "l1_len_mm": 8.383,
+      "l2_len_mm": 11.886,
+      "total_len_mm": 20.269,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "ADX_P06_SCL": {
+      "l1_segs": 4,
+      "l2_segs": 2,
+      "l1_len_mm": 5.996,
+      "l2_len_mm": 10.607,
+      "total_len_mm": 16.603,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "CH342_UPDI_TX": {
+      "l1_segs": 2,
+      "l2_segs": 0,
+      "l1_len_mm": 3.755,
+      "l2_len_mm": 0,
+      "total_len_mm": 3.755,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "MCU_UPDI": {
+      "l1_segs": 10,
+      "l2_segs": 5,
+      "l1_len_mm": 19.117,
+      "l2_len_mm": 11.842,
+      "total_len_mm": 30.959,
+      "vias": 3,
+      "min_w_mm": 0.18,
+      "max_w_mm": 0.2
+    },
+    "MCU_USB_TX": {
+      "l1_segs": 7,
+      "l2_segs": 4,
+      "l1_len_mm": 7.105,
+      "l2_len_mm": 15.787,
+      "total_len_mm": 22.892,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "MCU_USB_RX": {
+      "l1_segs": 9,
+      "l2_segs": 4,
+      "l1_len_mm": 11.715,
+      "l2_len_mm": 12.798,
+      "total_len_mm": 24.513,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "USB_COM_DET": {
+      "l1_segs": 12,
+      "l2_segs": 2,
+      "l1_len_mm": 27.613,
+      "l2_len_mm": 3.399,
+      "total_len_mm": 31.012,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "EFUSE_FLT_N": {
+      "l1_segs": 16,
+      "l2_segs": 0,
+      "l1_len_mm": 34.718,
+      "l2_len_mm": 0,
+      "total_len_mm": 34.718,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "Q502_GATE": {
+      "l1_segs": 5,
+      "l2_segs": 0,
+      "l1_len_mm": 5.093,
+      "l2_len_mm": 0,
+      "total_len_mm": 5.093,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "MCU_LED_PWM": {
+      "l1_segs": 8,
+      "l2_segs": 4,
+      "l1_len_mm": 15.066,
+      "l2_len_mm": 8.402,
+      "total_len_mm": 23.468,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_MCU_K": {
+      "l1_segs": 10,
+      "l2_segs": 0,
+      "l1_len_mm": 10.487,
+      "l2_len_mm": 0,
+      "total_len_mm": 10.487,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_MCU_G_A": {
+      "l1_segs": 2,
+      "l2_segs": 0,
+      "l1_len_mm": 2.461,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.461,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_MCU_R_A": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.335,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.335,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_SYS_B_K": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.051,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.051,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_SYS_B_A": {
+      "l1_segs": 5,
+      "l2_segs": 0,
+      "l1_len_mm": 6.619,
+      "l2_len_mm": 0,
+      "total_len_mm": 6.619,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_SYS_G_JP": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 2.621,
+      "l2_len_mm": 0,
+      "total_len_mm": 2.621,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_SYS_G_A": {
+      "l1_segs": 3,
+      "l2_segs": 0,
+      "l1_len_mm": 4.294,
+      "l2_len_mm": 0,
+      "total_len_mm": 4.294,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "LED_SYS_R_A": {
+      "l1_segs": 7,
+      "l2_segs": 0,
+      "l1_len_mm": 12.267,
+      "l2_len_mm": 0,
+      "total_len_mm": 12.267,
+      "vias": 0,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "VBUS_PROT_LED_SYS": {
+      "l1_segs": 4,
+      "l2_segs": 0,
+      "l1_len_mm": 6.704,
+      "l2_len_mm": 0,
+      "total_len_mm": 6.704,
+      "vias": 0,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "VBUS_PROT_LED_MCU": {
+      "l1_segs": 6,
+      "l2_segs": 1,
+      "l1_len_mm": 10.676,
+      "l2_len_mm": 2,
+      "total_len_mm": 12.676,
+      "vias": 2,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "USB_POW_VBUS_DIV": {
+      "l1_segs": 7,
+      "l2_segs": 2,
+      "l1_len_mm": 10.744,
+      "l2_len_mm": 2.517,
+      "total_len_mm": 13.261,
+      "vias": 2,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "USB_POW_VBUS_LED": {
+      "l1_segs": 4,
+      "l2_segs": 1,
+      "l1_len_mm": 4.889,
+      "l2_len_mm": 1.792,
+      "total_len_mm": 6.681,
+      "vias": 2,
+      "min_w_mm": 0.25,
+      "max_w_mm": 0.25
+    },
+    "USB_COM_CC1": {
+      "l1_segs": 4,
+      "l2_segs": 1,
+      "l1_len_mm": 3.482,
+      "l2_len_mm": 1.9,
+      "total_len_mm": 5.382,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "USB_COM_CC2": {
+      "l1_segs": 4,
+      "l2_segs": 1,
+      "l1_len_mm": 3.283,
+      "l2_len_mm": 1.9,
+      "total_len_mm": 5.183,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "USB_POW_CC1": {
+      "l1_segs": 4,
+      "l2_segs": 1,
+      "l1_len_mm": 3.389,
+      "l2_len_mm": 2.1,
+      "total_len_mm": 5.489,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    },
+    "USB_POW_CC2": {
+      "l1_segs": 4,
+      "l2_segs": 1,
+      "l1_len_mm": 3.39,
+      "l2_len_mm": 2.1,
+      "total_len_mm": 5.49,
+      "vias": 2,
+      "min_w_mm": 0.2,
+      "max_w_mm": 0.2
+    }
+  },
+  "overallPass": true
+}

@@ -1,0 +1,706 @@
+{
+  "mode": "sync",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "detectedCount": 14,
+  "readyCount": 14,
+  "removedStaleCount": 14,
+  "manualBridgeFillsPreserved": 0,
+  "createdCount": 14,
+  "patchedCount": 14,
+  "persistedManagedCount": 14,
+  "persistedManaged": [
+    {
+      "id": "85c188a0b31b6094",
+      "layer": 1,
+      "networkList": [
+        "3V3",
+        "3V3_MCU_VDD"
+      ]
+    },
+    {
+      "id": "31e612c08270d1af",
+      "layer": 1,
+      "networkList": [
+        "VBUS_PROT",
+        "VBUS_PROT_DIV"
+      ]
+    },
+    {
+      "id": "a582e2e57f428321",
+      "layer": 1,
+      "networkList": [
+        "VBUS_PROT",
+        "VBUS_PROT_LDO"
+      ]
+    },
+    {
+      "id": "6bce0f3f5ae54a1e",
+      "layer": 1,
+      "networkList": [
+        "VBUS_PROT",
+        "VBUS_PROT_LED_SYS"
+      ]
+    },
+    {
+      "id": "77739bad81690572",
+      "layer": 1,
+      "networkList": [
+        "VBUS_PROT",
+        "VBUS_PROT_LED_MCU"
+      ]
+    },
+    {
+      "id": "072bd068d05acca7",
+      "layer": 1,
+      "networkList": [
+        "USB_POW_VBUS",
+        "USB_POW_VBUS_B9"
+      ]
+    },
+    {
+      "id": "8310904505b962e1",
+      "layer": 1,
+      "networkList": [
+        "VBUS_EFUSE",
+        "VBUS_EFUSE_U101"
+      ]
+    },
+    {
+      "id": "5d0e5909c37fbec3",
+      "layer": 1,
+      "networkList": [
+        "USB_POW_VBUS",
+        "USB_POW_VBUS_U101"
+      ]
+    },
+    {
+      "id": "837b66847a58ca43",
+      "layer": 1,
+      "networkList": [
+        "USB_POW_VBUS",
+        "USB_POW_VBUS_A9"
+      ]
+    },
+    {
+      "id": "4294726227e2516a",
+      "layer": 1,
+      "networkList": [
+        "USB_POW_VBUS",
+        "USB_POW_VBUS_LED"
+      ]
+    },
+    {
+      "id": "2115fd33fafe2387",
+      "layer": 1,
+      "networkList": [
+        "USB_POW_VBUS",
+        "USB_POW_VBUS_DIV"
+      ]
+    },
+    {
+      "id": "97c58b969e24e6fd",
+      "layer": 1,
+      "networkList": [
+        "3V3",
+        "3V3_SENSE_V"
+      ]
+    },
+    {
+      "id": "c2918e1f055341f7",
+      "layer": 1,
+      "networkList": [
+        "VBUS_EFUSE",
+        "VBUS_EFUSE_SNS"
+      ]
+    },
+    {
+      "id": "3001e276fcab6f6c",
+      "layer": 1,
+      "networkList": [
+        "VBUS_PROT",
+        "VBUS_PROT_SNS"
+      ]
+    }
+  ],
+  "detected": [
+    {
+      "ref": "N_NT0901",
+      "deviceName": "0.40->0.20mm",
+      "footprintName": "ADX_FP_RED_040_020",
+      "category": "reducer",
+      "w1Mm": 0.4,
+      "w2Mm": 0.2,
+      "source": "catalog",
+      "compId": "d56db4b7c032ff5a",
+      "layer": 1,
+      "x": 1602.677,
+      "y": 1362.205,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "3V3",
+        "layer": 1,
+        "x": 1583,
+        "y": 1362.2,
+        "pad": [
+          "RECT",
+          15.7,
+          15.7,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "3V3_MCU_VDD",
+        "layer": 1,
+        "x": 1622.4,
+        "y": 1362.2,
+        "pad": [
+          "RECT",
+          13.8,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT0804",
+      "deviceName": "1.50->0.25mm",
+      "footprintName": "ADX_FP_RED_150_025",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.25,
+      "source": "catalog",
+      "compId": "a3c4d41fb9512426",
+      "layer": 1,
+      "x": 2106.299,
+      "y": 1182.087,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "VBUS_PROT",
+        "layer": 1,
+        "x": 2133.9,
+        "y": 1182.1,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_PROT_DIV",
+        "layer": 1,
+        "x": 2078.7,
+        "y": 1182.1,
+        "pad": [
+          "RECT",
+          15.7,
+          9.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT0701",
+      "deviceName": "1.50->0.40mm",
+      "footprintName": "ADX_FP_RED_150_040",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.4,
+      "source": "catalog",
+      "compId": "b4392d973cc08cf8",
+      "layer": 1,
+      "x": 2106.299,
+      "y": 1615.158,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "VBUS_PROT",
+        "layer": 1,
+        "x": 2133.9,
+        "y": 1615.2,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_PROT_LDO",
+        "layer": 1,
+        "x": 2078.7,
+        "y": 1615.2,
+        "pad": [
+          "RECT",
+          15.7,
+          15.7,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT1102",
+      "deviceName": "1.50->0.25mm",
+      "footprintName": "ADX_FP_RED_150_025",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.25,
+      "source": "catalog",
+      "compId": "8d8c2592adcd51c6",
+      "layer": 1,
+      "x": 2224.41,
+      "y": 689.961,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "VBUS_PROT",
+        "layer": 1,
+        "x": 2196.9,
+        "y": 690,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_PROT_LED_SYS",
+        "layer": 1,
+        "x": 2252,
+        "y": 690,
+        "pad": [
+          "RECT",
+          15.7,
+          9.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT1301",
+      "deviceName": "1.50->0.25mm",
+      "footprintName": "ADX_FP_RED_150_025",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.25,
+      "source": "catalog",
+      "compId": "d5d06f27838ef27d",
+      "layer": 1,
+      "x": 2106.299,
+      "y": 532.481,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "VBUS_PROT",
+        "layer": 1,
+        "x": 2133.9,
+        "y": 532.5,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_PROT_LED_MCU",
+        "layer": 1,
+        "x": 2078.7,
+        "y": 532.5,
+        "pad": [
+          "RECT",
+          15.7,
+          9.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "N_NT0602",
+      "deviceName": "1.50->0.70mm",
+      "footprintName": "ADX_FP_RED_150_070",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.7,
+      "source": "catalog",
+      "compId": "d5ef9ebeeb94666c",
+      "layer": 1,
+      "x": 2736.221,
+      "y": 473.425,
+      "rotation": -90,
+      "p1": {
+        "num": "1",
+        "net": "USB_POW_VBUS",
+        "layer": 1,
+        "x": 2736.2,
+        "y": 501,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "USB_POW_VBUS_B9",
+        "layer": 1,
+        "x": 2736.2,
+        "y": 445.9,
+        "pad": [
+          "RECT",
+          15.7,
+          27.6,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "N_NT0102",
+      "deviceName": "1.50->0.30mm",
+      "footprintName": "ADX_FP_RED_150_030",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.3,
+      "source": "catalog",
+      "compId": "45059e9d3442d6f0",
+      "layer": 1,
+      "x": 2766.142,
+      "y": 1232.283,
+      "rotation": -90,
+      "p1": {
+        "num": "1",
+        "net": "VBUS_EFUSE",
+        "layer": 1,
+        "x": 2766.1,
+        "y": 1259.8,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_EFUSE_U101",
+        "layer": 1,
+        "x": 2766.1,
+        "y": 1204.7,
+        "pad": [
+          "RECT",
+          15.7,
+          11.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "N_NT0101",
+      "deviceName": "1.50->0.30mm",
+      "footprintName": "ADX_FP_RED_150_030",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.3,
+      "source": "catalog",
+      "compId": "90c8ca7940b25ae4",
+      "layer": 1,
+      "x": 2746.85,
+      "y": 1015.748,
+      "rotation": 90,
+      "p1": {
+        "num": "1",
+        "net": "USB_POW_VBUS",
+        "layer": 1,
+        "x": 2746.9,
+        "y": 988.2,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "USB_POW_VBUS_U101",
+        "layer": 1,
+        "x": 2746.9,
+        "y": 1043.3,
+        "pad": [
+          "RECT",
+          15.7,
+          11.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "N_NT0601",
+      "deviceName": "1.50->0.70mm",
+      "footprintName": "ADX_FP_RED_150_070",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.7,
+      "source": "catalog",
+      "compId": "7eb6e3bbd0093b7d",
+      "layer": 1,
+      "x": 2854.331,
+      "y": 394.685,
+      "rotation": -90,
+      "p1": {
+        "num": "1",
+        "net": "USB_POW_VBUS",
+        "layer": 1,
+        "x": 2854.3,
+        "y": 422.2,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "USB_POW_VBUS_A9",
+        "layer": 1,
+        "x": 2854.3,
+        "y": 367.1,
+        "pad": [
+          "RECT",
+          15.7,
+          27.6,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT1101",
+      "deviceName": "1.50->0.25mm",
+      "footprintName": "ADX_FP_RED_150_025",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.25,
+      "source": "catalog",
+      "compId": "54fb5dedcc729198",
+      "layer": 1,
+      "x": 2716.536,
+      "y": 650.591,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "USB_POW_VBUS",
+        "layer": 1,
+        "x": 2744.1,
+        "y": 650.6,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "USB_POW_VBUS_LED",
+        "layer": 1,
+        "x": 2689,
+        "y": 650.6,
+        "pad": [
+          "RECT",
+          15.7,
+          9.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT0103",
+      "deviceName": "1.50->0.25mm",
+      "footprintName": "ADX_FP_RED_150_025",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.25,
+      "source": "catalog",
+      "compId": "2d27bf038cef69c1",
+      "layer": 1,
+      "x": 2716.536,
+      "y": 729.331,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "USB_POW_VBUS",
+        "layer": 1,
+        "x": 2744.1,
+        "y": 729.3,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "USB_POW_VBUS_DIV",
+        "layer": 1,
+        "x": 2689,
+        "y": 729.3,
+        "pad": [
+          "RECT",
+          15.7,
+          9.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "N_NT0803",
+      "deviceName": "0.40->0.20mm",
+      "footprintName": "ADX_FP_RED_040_020",
+      "category": "reducer",
+      "w1Mm": 0.4,
+      "w2Mm": 0.2,
+      "source": "catalog",
+      "compId": "b1db487a37832a53",
+      "layer": 1,
+      "x": 2210.935,
+      "y": 1387.264,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "3V3",
+        "layer": 1,
+        "x": 2191.3,
+        "y": 1387.3,
+        "pad": [
+          "RECT",
+          15.7,
+          15.7,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "3V3_SENSE_V",
+        "layer": 1,
+        "x": 2230.6,
+        "y": 1387.3,
+        "pad": [
+          "RECT",
+          13.8,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "K_NT0801",
+      "deviceName": "1.50->0.20mm",
+      "footprintName": "ADX_FP_RED_150_020",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.2,
+      "source": "catalog",
+      "compId": "97e7940b5adb166e",
+      "layer": 1,
+      "x": 2440.945,
+      "y": 1339.567,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "VBUS_EFUSE",
+        "layer": 1,
+        "x": 2468.5,
+        "y": 1339.6,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_EFUSE_SNS",
+        "layer": 1,
+        "x": 2413.4,
+        "y": 1339.6,
+        "pad": [
+          "RECT",
+          15.7,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "K_NT0802",
+      "deviceName": "1.50->0.20mm",
+      "footprintName": "ADX_FP_RED_150_020",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.2,
+      "source": "catalog",
+      "compId": "7f5dbeeff8c829d9",
+      "layer": 1,
+      "x": 2440.945,
+      "y": 1457.677,
+      "rotation": 180,
+      "p1": {
+        "num": "1",
+        "net": "VBUS_PROT",
+        "layer": 1,
+        "x": 2468.5,
+        "y": 1457.7,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_PROT_SNS",
+        "layer": 1,
+        "x": 2413.4,
+        "y": 1457.7,
+        "pad": [
+          "RECT",
+          15.7,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    }
+  ],
+  "warnings": [],
+  "drcSummary": {
+    "totalErrors": 0,
+    "items": []
+  }
+}

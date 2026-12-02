@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "phase": "Phase 5A (Non-GND Routing + NT* Bridge Sync Complete)",
+  "checkedAt": "2026-12-02T09:33:48.520Z",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "pcbUuid": "c7bd38f178d3c92b",
+  "totalDrcErrors": 61,
+  "nonConnectionDrcCount": 0,
+  "nonConnectionErrors": [],
+  "connectionUnroutedByNet": {
+    "GND": 61
+  },
+  "nonGndUnroutedNets": [],
+  "nonGndUnroutedCount": 0,
+  "gndUnroutedPadCount": 61,
+  "phase5GatePass": true
+}

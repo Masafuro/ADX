@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "phase": "Phase 6 (Electrical Finish — Copper, GND Pours & Vias Complete)",
+  "revision": "v1.3",
+  "verifiedAt": "2026-12-02T10:14:55.306Z",
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "pcbUuid": "c7bd38f178d3c92b",
+  "source_sheets_sha256": {
+    "S01_EFUSE_TPS259470": "fbc1dfbad639c076d247acdcd5e5d60d5386ad4aa9f53355b3102f3c10e374fe",
+    "S02_USB_CH342K": "70adc869df776709c640501e4818b53b313831e26c4991988cfd08d932fb4990",
+    "S03_USB_COM_16P": "4fb45f901075708e2f64361af2c1109a041af3e0e260438c684fbfea43d4dc86",
+    "S04_USB_COM_ESD": "62253ebb91bad7e5a77b480114e93b29ec996aaff55ceacb4ae046738aa27d17",
+    "S05_USB_COM_DET": "7990362902f31952accfac18ea72b7e2981ab4e77086d076ede57127570393ba",
+    "S06_USB_POW_6P": "fd59089d11f8f25ee023cfc5f60cf445a93c6583a44532eeb59417f51b493d46",
+    "S07_LDO_TPS70933": "9682f8632086928ed2b2bb61bf70d773dbe9764db5dbc284d1de03f1b5a0a57d",
+    "S08_SENSE_TP181A2": "a6e533bff767a58ca99678ea2c684dc30ad6bc07725a4f3d1a02abcd5f5424f5",
+    "S09_MCU_ATTINY1616": "6eadcfd9681f3f88e009a0f9d89ff75862f2b2dba01ef925f0b282d5accbace2",
+    "S10_BUS_IDC20P": "f2b34c27bdb71b851121480c7b2999f85d8a950a5aaab8c93bc7fb71fdc43e8b",
+    "S11_LED_SYS": "72fd4c484a59ba6f3b16cd5babaf6b0945aad8379ed5a3a97a8e18653af12f66",
+    "S12_LED_DRV_Q501": "dc868f591021526d823534486c14c58b55ff80be2ce8412ade88d9095d39fa43",
+    "S13_LED_MCU": "8f4cf7cfda35a8913d59d7cbda5699725158790775dbf6645c709d560246cf1a",
+    "S14_LED_DRV_Q502": "e0bcffaa5b2258643a28ada120cb88326472872445976f7ccd25437bf886eade"
+  },
+  "r9_freshness": {
+    "status": "FRESH",
+    "checkedPages": 14,
+    "stalePages": []
+  },
+  "phase6_copper_lock_sha256": "1c21f18bc605f3384975fd7e3414a36c94a94755b7bf601c729460858c5a334c",
+  "summary": {
+    "totalNetsConnected": "62 / 62",
+    "totalDrcErrors": 0,
+    "nonConnectionDrcCount": 0,
+    "unroutedNetCount": 0,
+    "topGndPourPresent": true,
+    "bottomGndPourPresent": true,
+    "gndPourCount": 2,
+    "totalTracks": 503,
+    "signalTracks": 450,
+    "gndDogboneTracks": 53,
+    "totalVias": 149,
+    "signalVias": 49,
+    "gndVias": 100,
+    "minViaDrill_mm": 0.3,
+    "minViaOd_mm": 0.599,
+    "reducerPadsDetected": 14,
+    "reducerPadsPersisted": 14,
+    "prohibitedRegionCount": 8,
+    "constraintRegionCount": 0
+  },
+  "gates": {
+    "totalDrcErrorsZero": true,
+    "all62NetsConnected": true,
+    "bothTopAndBottomGndPoursPresent": true,
+    "all14ReducerPadsPersisted": true,
+    "all5HumanLocksIntact": true,
+    "all8ProhibitedAreasIntact": true,
+    "allViasStandardDrillGe030": true,
+    "zeroViasUnderU0101VbusBar": true,
+    "zeroViasInM1M4Corners": true,
+    "zeroUnplannedBottomSanctuaryIntrusions": true,
+    "usbDiffSkewLe2mm": true,
+    "kelvinSymmetryLe05mm": true,
+    "r9FreshnessPass": true
+  },
+  "humanLocks": [
+    {
+      "ref": "CN1001",
+      "expected": {
+        "x": 44,
+        "y": 51
+      },
+      "actual": {
+        "x": 44,
+        "y": 51,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "J0301",
+      "expected": {
+        "x": 31,
+        "y": 6.57
+      },
+      "actual": {
+        "x": 31,
+        "y": 6.57,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "J0601",
+      "expected": {
+        "x": 71,
+        "y": 5.5
+      },
+      "actual": {
+        "x": 71,
+        "y": 5.5,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "LED1101",
+      "expected": {
+        "x": 58.5,
+        "y": 4.5
+      },
+      "actual": {
+        "x": 58.5,
+        "y": 4.5,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    },
+    {
+      "ref": "LED1301",
+      "expected": {
+        "x": 43.5,
+        "y": 4.5
+      },
+      "actual": {
+        "x": 43.5,
+        "y": 4.5,
+        "rot": 0
+      },
+      "locked": true,
+      "drift_mm": 0,
+      "pass": true
+    }
+  ],
+  "bottomSanctuaries": {
+    "U0101_bottom": {
+      "box": [
+        68.5,
+        71.5,
+        27,
+        30
+      ],
+      "unplannedIntrusions": 0
+    },
+    "U0901_EP_bottom": {
+      "box": [
+        42.6,
+        44.4,
+        34.1,
+        35.9
+      ],
+      "unplannedIntrusions": 0
+    },
+    "R0801_U0801_kelvin_bottom": {
+      "box": [
+        60,
+        67.5,
+        34.5,
+        39
+      ],
+      "unplannedIntrusions": 0
+    },
+    "USB_COM_DP_DN_main_bottom": {
+      "box": [
+        29.6,
+        32.4,
+        9.5,
+        24
+      ],
+      "unplannedIntrusions": 0,
+      "approvedOrthogonalDcBridge": {
+        "net": "USB_COM_VBUS",
+        "segmentCount": 2,
+        "totalLen_mm": 3.251
+      }
+    }
+  },
+  "criticalMetrics": {
+    "usbDiffPair": {
+      "USB_COM_DP_mm": 21.936,
+      "USB_COM_DN_mm": 21.341,
+      "delta_mm": 0.595,
+      "limit_mm": 2
+    },
+    "kelvinSensePair": {
+      "VBUS_EFUSE_SNS_mm": 2.402,
+      "VBUS_PROT_SNS_mm": 2.384,
+      "delta_mm": 0.018
+    }
+  },
+  "overallPass": true
+}
