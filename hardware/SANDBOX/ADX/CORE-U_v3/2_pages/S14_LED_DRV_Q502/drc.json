@@ -1,38 +1,5 @@
 {
-  "strictPass": false,
-  "verbose": [
-    {
-      "type": "warn",
-      "rule": "SHOWDANDLING",
-      "primitives": [
-        {
-          "primitiveId": "92762160780575b3",
-          "sheet": "f7a413f1ce98becc",
-          "name": "$1N4"
-        }
-      ]
-    },
-    {
-      "type": "warn",
-      "rule": "SHOWDANDLING",
-      "primitives": [
-        {
-          "primitiveId": "e4b95fe44892388b",
-          "sheet": "f7a413f1ce98becc",
-          "name": "$1N1"
-        }
-      ]
-    },
-    {
-      "type": "warn",
-      "rule": "SHOWDANDLING",
-      "primitives": [
-        {
-          "primitiveId": "7e80741d5ac40629",
-          "sheet": "f7a413f1ce98becc",
-          "name": "$1N2"
-        }
-      ]
-    }
-  ]
+  "strictPass": true,
+  "verbose": [],
+  "revision": "v1.3"
 }

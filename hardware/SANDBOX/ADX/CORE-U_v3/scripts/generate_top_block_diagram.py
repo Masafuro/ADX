@@ -93,7 +93,7 @@ def main():
         nt_leak = "Pending"
         if bom_path.exists():
             btxt = bom_path.read_text(encoding="utf-8")
-            leaks = re.findall(r"\bNT\d+\b|ADX_RED_|ADX_STAR_", btxt)
+            leaks = re.findall(r"(?<![A-Za-z0-9_])(?:[A-Z]_)?NT\d+\b|ADX_RED_|ADX_STAR_", btxt)
             nt_leak = "0 (OK)" if not leaks else f"LEAK({len(leaks)})"
 
         verdict, counts = parse_audit_verdict(pdir / "audit.md")

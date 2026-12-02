@@ -1,49 +1,50 @@
 {
   "ok": true,
+  "revision": "v1.3",
   "expectedNetCount": 11,
   "actualNetCount": 11,
   "actualNetToPins": {
     "GND": [
-      "LED501.1"
+      "LED1101.1"
     ],
     "LED_SYS_B_A": [
-      "LED501.2",
-      "R503.2"
+      "LED1101.2",
+      "R1103.2"
     ],
     "LED_SYS_B_K": [
-      "LED501.3"
+      "LED1101.3"
     ],
     "EFUSE_FLT_N": [
-      "LED501.4",
-      "R507.2"
+      "LED1101.4",
+      "R1105.2"
     ],
     "LED_SYS_R_A": [
-      "LED501.5",
-      "R504.2",
-      "R507.1"
+      "LED1101.5",
+      "R1104.2",
+      "R1105.1"
     ],
     "LED_SYS_G_A": [
-      "LED501.6",
-      "R502.2"
+      "LED1101.6",
+      "R1102.2"
     ],
     "VBUS_PROT": [
-      "NT502.1"
+      "NT1102.1"
     ],
     "VBUS_PROT_LED_SYS": [
-      "NT502.2",
-      "R501.1",
-      "R503.1"
+      "NT1102.2",
+      "R1101.1",
+      "R1103.1"
     ],
     "LED_SYS_G_JP": [
-      "R501.2",
-      "R502.1"
+      "R1101.2",
+      "R1102.1"
     ],
     "USB_POW_VBUS": [
-      "NT501.1"
+      "NT1101.1"
     ],
     "USB_POW_VBUS_LED": [
-      "NT501.2",
-      "R504.1"
+      "NT1101.2",
+      "R1104.1"
     ]
   },
   "errors": []

@@ -288,8 +288,8 @@ async function main() {
         const p2 = pads.find((p) => p.num === "2");
         const meta = resolveReducerMeta(c, compRawAttrs[cid] || {}, p1, p2);
         if (!meta) {
-          if (/^NT\\d+/i.test(ref)) {
-            warnings.push({ ref, code: "UNRECOGNIZED_NT_DESIGNATOR", message: "Designator starts with NT but component is not tagged as ADX ReducerPad." });
+          if (/^(?:[A-Z]_)?NT\\d+$/i.test(ref)) {
+            warnings.push({ ref, code: "UNRECOGNIZED_NT_DESIGNATOR", message: "Designator matches NT reducer naming but component is not tagged as ADX ReducerPad." });
           }
           continue;
         }

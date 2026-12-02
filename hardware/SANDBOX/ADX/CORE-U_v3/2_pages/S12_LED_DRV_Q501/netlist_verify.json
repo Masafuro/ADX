@@ -1,18 +1,19 @@
 {
   "ok": true,
+  "revision": "v1.3",
   "expectedNetCount": 3,
   "actualNetCount": 3,
   "actualNetToPins": {
     "USB_COM_DET": [
-      "Q501.1",
-      "R508.1"
+      "Q1201.1",
+      "R1201.1"
     ],
     "GND": [
-      "Q501.2",
-      "R508.2"
+      "Q1201.2",
+      "R1201.2"
     ],
     "LED_SYS_B_K": [
-      "Q501.3"
+      "Q1201.3"
     ]
   },
   "errors": []

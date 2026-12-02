@@ -3,20 +3,22 @@
   "project": "ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
   "pbp_meta": {
     "page_id": "S13",
-    "parent_ref": "LED502",
+    "parent_ref": "LED1301",
     "parent_lcsc_id": "C5246356",
     "parent_mpn": "HVRTB-3433EPX",
-    "status": "Draft"
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.3"
   },
   "page": {
     "index": 1,
     "name": "S13_LED_MCU",
-    "title": "S13: MCU PWM STATUS AMBER LED — LED502 (3M PARENT + NT503)",
-    "subtitle": "HVRTB-3433EPX (-40~+110C) | NT503 splits VBUS_PROT -> Amber = Red (1k, 3.15mA) + Green (2.2k, 1.11mA) | Blue Die (Pins 2/3) N.C."
+    "title": "S13: MCU PWM STATUS AMBER LED — LED1301 (3M PARENT + NT1301)",
+    "subtitle": "HVRTB-3433EPX (-40~+110C) | NT1301 splits VBUS_PROT -> Amber = Red (1k, 3.15mA) + Green (2.2k, 1.11mA) | Blue Die (Pins 2/3) N.C."
   },
   "components": [
     {
-      "ref": "LED502",
+      "ref": "LED1301",
       "lcsc_id": "C5246356",
       "value": "LED_MCU (HVRTB-3433EPX)",
       "role": "[PARENT] Automotive PLCC-6 RGB LED configured as Amber (R+G parallel) for ATtiny1616 PB4 TCA0 PWM status indicator (-40~+110C, AEC-Q102)",
@@ -25,12 +27,20 @@
       "rot": 0,
       "mirror": false,
       "assertions": [
-        { "type": "right_of", "a": "1", "b": "6" },
-        { "type": "above", "a": "6", "b": "5" }
+        {
+          "type": "right_of",
+          "a": "1",
+          "b": "6"
+        },
+        {
+          "type": "above",
+          "a": "6",
+          "b": "5"
+        }
       ]
     },
     {
-      "ref": "NT503",
+      "ref": "NT1301",
       "reducer_device": "ADX_RED_150_025",
       "add_into_bom": false,
       "value": "1.50->0.25mm",
@@ -40,11 +50,15 @@
       "rot": 0,
       "mirror": false,
       "assertions": [
-        { "type": "right_of", "a": "2", "b": "1" }
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
       ]
     },
     {
-      "ref": "R506",
+      "ref": "R1302",
       "lcsc_id": "C4190",
       "value": "2.2k 1%",
       "role": "LED_MCU True Green leg of Amber (0.89mA @4.5V, 1.11mA @5.0V, 7.9mA @19.9V surge << 50mA)",
@@ -53,11 +67,15 @@
       "rot": 90,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "1", "b": "2" }
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
       ]
     },
     {
-      "ref": "R505",
+      "ref": "R1301",
       "lcsc_id": "C21190",
       "value": "1k 1%",
       "role": "LED_MCU Red leg of Amber (2.65mA @4.5V, 3.15mA @5.0V, 18.0mA @19.9V surge << 50mA)",
@@ -66,52 +84,205 @@
       "rot": 90,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "1", "b": "2" }
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
       ]
     }
   ],
   "net_ports": [
-    { "id": "P_LED_MCU_K", "dir": "OUT", "net": "LED_MCU_K", "x": 760, "y": 460, "rot": 0 }
+    {
+      "id": "P_LED_MCU_K",
+      "dir": "OUT",
+      "net": "LED_MCU_K",
+      "x": 760,
+      "y": 460,
+      "rot": 0
+    }
   ],
   "net_flags": [
-    { "id": "F_VBUS_MCU", "type": "Power", "net": "VBUS_PROT", "x": 170, "y": 610, "rot": 0 }
+    {
+      "id": "F_VBUS_MCU",
+      "type": "Power",
+      "net": "VBUS_PROT",
+      "x": 170,
+      "y": 610,
+      "rot": 0
+    }
   ],
   "intentional_nc": [
-    { "ref": "LED502", "pin": "2", "reason": "LED_MCU configured as Amber (R+G parallel); Blue anode (B+) intentionally unused" },
-    { "ref": "LED502", "pin": "3", "reason": "LED_MCU configured as Amber (R+G parallel); Blue cathode (B-) intentionally unused" }
+    {
+      "ref": "LED1301",
+      "pin": "2",
+      "reason": "LED_MCU configured as Amber (R+G parallel); Blue anode (B+) intentionally unused"
+    },
+    {
+      "ref": "LED1301",
+      "pin": "3",
+      "reason": "LED_MCU configured as Amber (R+G parallel); Blue cathode (B-) intentionally unused"
+    }
   ],
   "connections": {
     "VBUS_PROT": [
-      "FLAG:F_VBUS_MCU", "NT503.1"
+      "FLAG:F_VBUS_MCU",
+      "NT1301.1"
     ],
     "VBUS_PROT_LED_MCU": [
-      "NT503.2", "R505.1", "R506.1"
+      "NT1301.2",
+      "R1301.1",
+      "R1302.1"
     ],
     "LED_MCU_G_A": [
-      "R506.2", "LED502.6"
+      "R1302.2",
+      "LED1301.6"
     ],
     "LED_MCU_R_A": [
-      "R505.2", "LED502.5"
+      "R1301.2",
+      "LED1301.5"
     ],
     "LED_MCU_K": [
-      "LED502.1", "LED502.4", "PORT:P_LED_MCU_K"
+      "LED1301.1",
+      "LED1301.4",
+      "PORT:P_LED_MCU_K"
     ]
   },
   "wires": [
-    { "net": "VBUS_PROT",         "path": ["FLAG:F_VBUS_MCU", [170, 590], "NT503.1"] },
-    { "net": "VBUS_PROT_LED_MCU", "path": ["NT503.2", [290, 590]] },
-    { "net": "VBUS_PROT_LED_MCU", "path": [[290, 590], "R505.1"] },
-    { "net": "VBUS_PROT_LED_MCU", "path": [[290, 590], [420, 590], "R506.1"] },
-    { "net": "LED_MCU_G_A",       "path": ["R506.2", [420, 500], "LED502.6"] },
-    { "net": "LED_MCU_R_A",       "path": ["R505.2", [290, 460], "LED502.5"] },
-    { "net": "LED_MCU_K",         "path": ["LED502.1", [650, 500], [650, 460]] },
-    { "net": "LED_MCU_K",         "path": ["LED502.4", [650, 460]] },
-    { "net": "LED_MCU_K",         "path": [[650, 460], "PORT:P_LED_MCU_K"] }
+    {
+      "net": "VBUS_PROT",
+      "path": [
+        "FLAG:F_VBUS_MCU",
+        [
+          170,
+          590
+        ],
+        "NT1301.1"
+      ]
+    },
+    {
+      "net": "VBUS_PROT_LED_MCU",
+      "path": [
+        "NT1301.2",
+        [
+          290,
+          590
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_PROT_LED_MCU",
+      "path": [
+        [
+          290,
+          590
+        ],
+        "R1301.1"
+      ]
+    },
+    {
+      "net": "VBUS_PROT_LED_MCU",
+      "path": [
+        [
+          290,
+          590
+        ],
+        [
+          420,
+          590
+        ],
+        "R1302.1"
+      ]
+    },
+    {
+      "net": "LED_MCU_G_A",
+      "path": [
+        "R1302.2",
+        [
+          420,
+          500
+        ],
+        "LED1301.6"
+      ]
+    },
+    {
+      "net": "LED_MCU_R_A",
+      "path": [
+        "R1301.2",
+        [
+          290,
+          460
+        ],
+        "LED1301.5"
+      ]
+    },
+    {
+      "net": "LED_MCU_K",
+      "path": [
+        "LED1301.1",
+        [
+          650,
+          500
+        ],
+        [
+          650,
+          460
+        ]
+      ]
+    },
+    {
+      "net": "LED_MCU_K",
+      "path": [
+        "LED1301.4",
+        [
+          650,
+          460
+        ]
+      ]
+    },
+    {
+      "net": "LED_MCU_K",
+      "path": [
+        [
+          650,
+          460
+        ],
+        "PORT:P_LED_MCU_K"
+      ]
+    }
   ],
   "notes": [
-    { "x": 110, "y": 760, "text": "S13_LED_MCU — ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)", "size": 14, "color": "#113388", "bold": true },
-    { "x": 110, "y": 738, "text": "Parent: LED502 HVRTB-3433EPX (C5246356) + 2 Passives + NT503 (ADX_RED_150_025, BOM=No)", "size": 10, "color": "#2255AA", "bold": true },
-    { "x": 140, "y": 665, "text": "USER / AI PWM STATUS LED (ARDUINO D13 EQUIVALENT): AMBER = RED (1k, 3.15mA) + GREEN (2.2k, 1.11mA) -> TOTAL 4.26mA @ 5V", "size": 8, "color": "#336633", "bold": false },
-    { "x": 140, "y": 355, "text": "BLUE DIE (PINS 2/3) INTENTIONAL NC (NATIVE X); BOTH LEGS >= 1k (>470R SURGE RULE); LOW-SIDE PWM DRIVEN BY S14 Q502 (PB4 TCA0)", "size": 8, "color": "#336633", "bold": false }
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S13_LED_MCU — ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "Parent: LED1301 HVRTB-3433EPX (C5246356) + 2 Passives + NT1301 (ADX_RED_150_025, BOM=No)",
+      "size": 10,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 140,
+      "y": 665,
+      "text": "USER / AI PWM STATUS LED (ARDUINO D13 EQUIVALENT): AMBER = RED (1k, 3.15mA) + GREEN (2.2k, 1.11mA) -> TOTAL 4.26mA @ 5V",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    },
+    {
+      "x": 140,
+      "y": 355,
+      "text": "BLUE DIE (PINS 2/3) INTENTIONAL NC (NATIVE X); BOTH LEGS >= 1k (>470R SURGE RULE); LOW-SIDE PWM DRIVEN BY S14 Q1401 (PB4 TCA0)",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    }
   ]
 }

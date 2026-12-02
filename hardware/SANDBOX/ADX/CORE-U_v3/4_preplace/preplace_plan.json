@@ -4,20 +4,20 @@
   "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
   "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
   "source_sheets_sha256": {
-    "S01_EFUSE_TPS259470": "25f6a94bc85874b57625f683438d509333a1d29bf1ec3c0b974916d5a42631cf",
-    "S02_USB_CH342K": "1cc2033025be5b495569560ee8feacae4840938a881d00938918765d2e25b03b",
-    "S03_USB_COM_16P": "d7d6a4625b86488b25b7189dd2ace3e15639a915e985c6a578a3d8d9c7354632",
-    "S04_USB_COM_ESD": "d0714a5f1d911f3fda8241ad4fc30f85dc2f7830108f90cf9ebb1b472f318e87",
-    "S05_USB_COM_DET": "7ec007a28aecfca1fdd064240b78064543781f6885bf65667a03b59985684676",
-    "S06_USB_POW_6P": "6fbd818e935c56da7a48b2f46e400cbb906b3040968af56e3fbb5479ae272b02",
-    "S07_LDO_TPS70933": "bb940db56855d15a165e22a6696ecfae315c923fbac5cfc144af016b88ff96ef",
-    "S08_SENSE_TP181A2": "950adb8d33821aa2da266f5470075a34e0817423a61884098dfd856f1aa3b637",
-    "S09_MCU_ATTINY1616": "b3801f66c4c7c21536b17551ab106aa277a253c6f7a8b42a5711930162778d43",
-    "S10_BUS_IDC20P": "064386a1f6214aa1e1320c5a40f54b4f6452a516c1e79bc8178fb278bf937436",
-    "S11_LED_SYS": "347e512025cb50b6d85108fb16f2cbff918abc4905b92f342af368619a22a110",
-    "S12_LED_DRV_Q501": "a5d9f56e362c9c3979f78e6b01d89dba3f32f1e5e6cfae0232a4f5a2daa33a64",
-    "S13_LED_MCU": "6f1327269d1e27862e67240636e542fe6f962aa18f209364c102a8b0250d3c35",
-    "S14_LED_DRV_Q502": "9fbc152f57993158b1110b5b6ab1ffcff9633b4256d3d2a677e0412523eac7c5"
+    "S01_EFUSE_TPS259470": "fbc1dfbad639c076d247acdcd5e5d60d5386ad4aa9f53355b3102f3c10e374fe",
+    "S02_USB_CH342K": "70adc869df776709c640501e4818b53b313831e26c4991988cfd08d932fb4990",
+    "S03_USB_COM_16P": "4fb45f901075708e2f64361af2c1109a041af3e0e260438c684fbfea43d4dc86",
+    "S04_USB_COM_ESD": "62253ebb91bad7e5a77b480114e93b29ec996aaff55ceacb4ae046738aa27d17",
+    "S05_USB_COM_DET": "7990362902f31952accfac18ea72b7e2981ab4e77086d076ede57127570393ba",
+    "S06_USB_POW_6P": "fd59089d11f8f25ee023cfc5f60cf445a93c6583a44532eeb59417f51b493d46",
+    "S07_LDO_TPS70933": "9682f8632086928ed2b2bb61bf70d773dbe9764db5dbc284d1de03f1b5a0a57d",
+    "S08_SENSE_TP181A2": "a6e533bff767a58ca99678ea2c684dc30ad6bc07725a4f3d1a02abcd5f5424f5",
+    "S09_MCU_ATTINY1616": "6eadcfd9681f3f88e009a0f9d89ff75862f2b2dba01ef925f0b282d5accbace2",
+    "S10_BUS_IDC20P": "f2b34c27bdb71b851121480c7b2999f85d8a950a5aaab8c93bc7fb71fdc43e8b",
+    "S11_LED_SYS": "72fd4c484a59ba6f3b16cd5babaf6b0945aad8379ed5a3a97a8e18653af12f66",
+    "S12_LED_DRV_Q501": "dc868f591021526d823534486c14c58b55ff80be2ce8412ade88d9095d39fa43",
+    "S13_LED_MCU": "8f4cf7cfda35a8913d59d7cbda5699725158790775dbf6645c709d560246cf1a",
+    "S14_LED_DRV_Q502": "e0bcffaa5b2258643a28ada120cb88326472872445976f7ccd25437bf886eade"
   },
   "mechanical": {
     "form_factor": "8858 (88.0 x 58.0 mm, C0 square corners)",
@@ -96,7 +96,7 @@
   },
   "placements": [
     {
-      "ref": "CN301",
+      "ref": "CN1001",
       "x": 44.0,
       "y": 51.0,
       "rot": 0,
@@ -105,7 +105,7 @@
       "note": "[LOCKED] 8858 SSOT center (44.0, 51.0), Pin 1 lower-left, VBUS right (Pins 17-20)"
     },
     {
-      "ref": "J401",
+      "ref": "J0301",
       "x": 31.0,
       "y": 6.57,
       "rot": 0,
@@ -114,7 +114,7 @@
       "note": "[LOCKED] 16P USB-COM Type-C (human locked @ X=31.0, Y=6.57)"
     },
     {
-      "ref": "J101",
+      "ref": "J0601",
       "x": 71.0,
       "y": 5.5,
       "rot": 0,
@@ -123,97 +123,97 @@
       "note": "[LOCKED] 6P USB-POW Type-C (human locked @ X=71.0, Y=5.50)"
     },
     {
-      "ref": "LED502",
+      "ref": "LED1301",
       "x": 43.5,
       "y": 4.5,
       "rot": 0,
       "zone": "LED_UI",
       "lock": "hard",
-      "note": "[LOCKED] LED_MCU swapped to center-left @ X=43.5, Y=4.50 (under U301; Pin 3 chamfer!)"
+      "note": "[LOCKED] LED_MCU swapped to center-left @ X=43.5, Y=4.50 (under U0901; Pin 3 chamfer!)"
     },
     {
-      "ref": "LED501",
+      "ref": "LED1101",
       "x": 58.5,
       "y": 4.5,
       "rot": 0,
       "zone": "LED_UI",
       "lock": "hard",
-      "note": "[LOCKED] LED_SYS swapped to right @ X=58.5, Y=4.50 (adjacent to J101/U101; Pin 3 chamfer!)"
+      "note": "[LOCKED] LED_SYS swapped to right @ X=58.5, Y=4.50 (adjacent to J0601/U0101; Pin 3 chamfer!)"
     },
     {
-      "ref": "R401",
+      "ref": "R0301",
       "x": 25.0,
       "y": 11.4,
       "rot": 180,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "USB_COM_CC1 5.1k Rd cleanly above J401 left"
+      "note": "USB_COM_CC1 5.1k Rd cleanly above J0301 left"
     },
     {
-      "ref": "R402",
+      "ref": "R0302",
       "x": 36.8,
       "y": 11.4,
       "rot": 0,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "USB_COM_CC2 5.1k Rd symmetric w/ R401"
+      "note": "USB_COM_CC2 5.1k Rd symmetric w/ R0301"
     },
     {
-      "ref": "U401",
+      "ref": "U0401",
       "x": 31.0,
       "y": 14.2,
       "rot": 0,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "TOPO-02 USBLC6-2SC6 straight-through directly behind J401 D+/D- (NO 180° flip!)"
+      "note": "TOPO-02 USBLC6-2SC6 straight-through directly behind J0301 D+/D- (NO 180° flip!)"
     },
     {
-      "ref": "C401",
+      "ref": "N_C0401",
       "x": 34.8,
       "y": 15.35,
       "rot": 0,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "TOPO-02 100nF aligned horizontally right at U401 Pin 5 (USB_COM_VBUS)"
+      "note": "TOPO-02 100nF aligned horizontally right at U0401 Pin 5 (USB_COM_VBUS)"
     },
     {
-      "ref": "U402",
+      "ref": "U0201",
       "x": 31.5,
       "y": 23.0,
       "rot": 0,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "CH342K aligned straight behind U401 (D+/D- total ~12.5mm, zero stubs)"
+      "note": "CH342K aligned straight behind U0401 (D+/D- total ~12.5mm, zero stubs)"
     },
     {
-      "ref": "C402",
+      "ref": "N_C0201",
       "x": 37.0,
       "y": 20.35,
       "rot": 0,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "1uF 0805 bulk cap aligned horizontally right at U402.4 (USB_COM_VBUS)"
+      "note": "1uF 0805 bulk cap aligned horizontally right at U0201.4 (USB_COM_VBUS)"
     },
     {
-      "ref": "C403",
+      "ref": "N_C0202",
       "x": 27.0,
       "y": 26.2,
       "rot": 180,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "TOPO-06 100nF right at U402 Pin 10 (CH342_V3)"
+      "note": "TOPO-06 100nF right at U0201 Pin 10 (CH342_V3)"
     },
     {
-      "ref": "C404",
+      "ref": "N_C0203",
       "x": 34.2,
       "y": 28.6,
       "rot": 90,
       "zone": "USB_COM",
       "lock": "soft",
-      "note": "100nF decoupling right at U402 Pin 7 (3V3 VIO)"
+      "note": "100nF decoupling right at U0201 Pin 7 (3V3 VIO)"
     },
     {
-      "ref": "D402",
+      "ref": "D0201",
       "x": 30.5,
       "y": 29.4,
       "rot": 180,
@@ -222,277 +222,277 @@
       "note": "BAT54WS SerialUPDI diode (K=CH342_UPDI_TX right, A=MCU_UPDI left)"
     },
     {
-      "ref": "R403",
+      "ref": "R0501",
       "x": 38.0,
       "y": 17.6,
       "rot": 0,
       "zone": "USB_COM_DET",
       "lock": "soft",
-      "note": "TOPO-06 47k high-Z divider input right next to U404.2 (AUD-07)"
+      "note": "TOPO-06 47k high-Z divider input right next to U0501.2 (AUD-07)"
     },
     {
-      "ref": "R404",
+      "ref": "R0502",
       "x": 38.0,
       "y": 15.4,
       "rot": 180,
       "zone": "USB_COM_DET",
       "lock": "soft",
-      "note": "TOPO-06 47k divider to GND right next to U404.2 (AUD-07 closed)"
+      "note": "TOPO-06 47k divider to GND right next to U0501.2 (AUD-07 closed)"
     },
     {
-      "ref": "U404",
+      "ref": "U0501",
       "x": 41.8,
       "y": 16.5,
       "rot": 180,
       "zone": "USB_COM_DET",
       "lock": "soft",
-      "note": "SN74LVC1G17 Schmitt buffer (IN left, USB_COM_DET out right toward R304 & Q501)"
+      "note": "SN74LVC1G17 Schmitt buffer (IN left, USB_COM_DET out right toward R0904 & Q1201)"
     },
     {
-      "ref": "C407",
+      "ref": "N_C0501",
       "x": 41.8,
       "y": 20.1,
       "rot": 180,
       "zone": "USB_COM_DET",
       "lock": "soft",
-      "note": "100nF 3V3 decoupling right above U404.5"
+      "note": "100nF 3V3 decoupling right above U0501.5"
     },
     {
-      "ref": "R505",
+      "ref": "R1301",
       "x": 47.8,
       "y": 3.8,
       "rot": 180,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "1k LED_MCU Red anode resistor right beside locked LED502.5"
+      "note": "1k LED_MCU Red anode resistor right beside locked LED1301.5"
     },
     {
-      "ref": "R506",
+      "ref": "R1302",
       "x": 47.8,
       "y": 6.0,
       "rot": 180,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "2.2k LED_MCU Green anode resistor right beside locked LED502.6"
+      "note": "2.2k LED_MCU Green anode resistor right beside locked LED1301.6"
     },
     {
-      "ref": "Q502",
+      "ref": "Q1401",
       "x": 43.5,
       "y": 10.4,
       "rot": 90,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "AO3400A LED_MCU Amber PWM driver directly above locked LED502"
+      "note": "AO3400A LED_MCU Amber PWM driver directly above locked LED1301"
     },
     {
-      "ref": "R509",
+      "ref": "R1401",
       "x": 47.2,
       "y": 11.4,
       "rot": 270,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "1k gate series resistor right beside Q502.1"
+      "note": "1k gate series resistor right beside Q1401.1"
     },
     {
-      "ref": "R303",
+      "ref": "R0903",
       "x": 47.2,
       "y": 15.2,
       "rot": 180,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "100k pull-down on MCU_LED_PWM directly above R509"
+      "note": "100k pull-down on MCU_LED_PWM directly above R1401"
     },
     {
-      "ref": "R507",
+      "ref": "R1105",
       "x": 62.8,
       "y": 4.5,
       "rot": 90,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "10k LED_SYS Red bypass resistor directly right of locked LED501.4/5"
+      "note": "10k LED_SYS Red bypass resistor directly right of locked LED1101.4/5"
     },
     {
-      "ref": "Q501",
+      "ref": "Q1201",
       "x": 54.2,
       "y": 10.4,
       "rot": 180,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "AO3400A LED_SYS Blue driver directly above-left of locked LED501"
+      "note": "AO3400A LED_SYS Blue driver directly above-left of locked LED1101"
     },
     {
-      "ref": "R508",
+      "ref": "R1201",
       "x": 50.8,
       "y": 13.4,
       "rot": 180,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "100k pull-down on USB_COM_DET cleanly between U404.4 and Q501.1"
+      "note": "100k pull-down on USB_COM_DET cleanly between U0501.4 and Q1201.1"
     },
     {
-      "ref": "R503",
+      "ref": "R1103",
       "x": 58.0,
       "y": 10.4,
       "rot": 270,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "1k LED_SYS Blue anode resistor directly above locked LED501"
+      "note": "1k LED_SYS Blue anode resistor directly above locked LED1101"
     },
     {
-      "ref": "R502",
+      "ref": "R1102",
       "x": 60.6,
       "y": 10.4,
       "rot": 270,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "2.2k LED_SYS Green anode resistor directly above locked LED501.6"
+      "note": "2.2k LED_SYS Green anode resistor directly above locked LED1101.6"
     },
     {
-      "ref": "R501",
+      "ref": "R1101",
       "x": 55.5,
       "y": 16.5,
       "rot": 270,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "TOPO-07 JP_PWR_LED 0805 0R in wide-open serviceable space above LED501"
+      "note": "TOPO-07 JP_PWR_LED 0805 0R in wide-open serviceable space above LED1101"
     },
     {
-      "ref": "R504",
+      "ref": "R1104",
       "x": 62.6,
       "y": 13.6,
       "rot": 180,
       "zone": "LED_UI",
       "lock": "soft",
-      "note": "5.1k LED_SYS Red pull-up directly between NT501 and LED501.5/R507"
+      "note": "5.1k LED_SYS Red pull-up directly between NT1101 and LED1101.5/R1105"
     },
     {
-      "ref": "R101",
+      "ref": "R0601",
       "x": 66.5,
       "y": 10.4,
       "rot": 180,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "USB_POW_CC1 5.1k Rd cleanly above J101 left"
+      "note": "USB_POW_CC1 5.1k Rd cleanly above J0601 left"
     },
     {
-      "ref": "R102",
+      "ref": "R0602",
       "x": 75.5,
       "y": 10.4,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "USB_POW_CC2 5.1k Rd cleanly above J101 right (clear of BR corner)"
+      "note": "USB_POW_CC2 5.1k Rd cleanly above J0601 right (clear of BR corner)"
     },
     {
-      "ref": "D101",
+      "ref": "N_D0601",
       "x": 71.0,
       "y": 12.8,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TOPO-04 SMF12A upstream TVS inline above locked J101 + NT103/NT104"
+      "note": "TOPO-04 SMF12A upstream TVS inline above locked J0601 + N_NT0601/N_NT0602"
     },
     {
-      "ref": "C102",
+      "ref": "C0601",
       "x": 71.0,
       "y": 15.5,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TOPO-04 4.7uF 1206 upstream bulk cap inline after D101"
+      "note": "TOPO-04 4.7uF 1206 upstream bulk cap inline after N_D0601"
     },
     {
-      "ref": "C101",
+      "ref": "N_C0101",
       "x": 70.3,
       "y": 17.9,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TOPO-04 100nF HF decoupling directly before NT105 -> U101.5"
+      "note": "TOPO-04 100nF HF decoupling directly before N_NT0101 -> U0101.5"
     },
     {
-      "ref": "U101",
+      "ref": "U0101",
       "x": 70.5,
       "y": 22.8,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TPS259470A HotRod VQFN-10 (NO GND vias under U101! NT105/106 0.40mm stubs, 0 Constraint Regions)"
+      "note": "TPS259470A HotRod VQFN-10 (NO GND vias under U0101! N_NT0101/106 0.40mm stubs, 0 Constraint Regions)"
     },
     {
-      "ref": "R103",
+      "ref": "R0101",
       "x": 66.7,
       "y": 24.6,
       "rot": 0,
       "zone": "HIGH_Z_PROT",
       "lock": "soft",
-      "note": "TOPO-06 47k EN upper divider right next to U101.1 (fed from NT101)"
+      "note": "TOPO-06 47k EN upper divider right next to U0101.1 (fed from NT0103)"
     },
     {
-      "ref": "R104",
+      "ref": "R0102",
       "x": 63.1,
       "y": 24.6,
       "rot": 180,
       "zone": "HIGH_Z_PROT",
       "lock": "soft",
-      "note": "TOPO-06 20k EN lower divider right next to R103"
+      "note": "TOPO-06 20k EN lower divider right next to R0101"
     },
     {
-      "ref": "R105",
+      "ref": "R0103",
       "x": 66.7,
       "y": 22.4,
       "rot": 0,
       "zone": "HIGH_Z_PROT",
       "lock": "soft",
-      "note": "TOPO-06 47k OVLO upper divider right next to U101.2 (fed from NT101)"
+      "note": "TOPO-06 47k OVLO upper divider right next to U0101.2 (fed from NT0103)"
     },
     {
-      "ref": "R106",
+      "ref": "R0104",
       "x": 63.1,
       "y": 22.4,
       "rot": 180,
       "zone": "HIGH_Z_PROT",
       "lock": "soft",
-      "note": "TOPO-06 12k OVLO lower divider right next to R105"
+      "note": "TOPO-06 12k OVLO lower divider right next to R0103"
     },
     {
-      "ref": "D102",
+      "ref": "D0101",
       "x": 63.5,
       "y": 19.8,
       "rot": 180,
       "zone": "HIGH_Z_PROT",
       "lock": "soft",
-      "note": "5.1V Zener clamping EFUSE_FLT_N straight above LED501.4"
+      "note": "5.1V Zener clamping EFUSE_FLT_N straight above LED1101.4"
     },
     {
-      "ref": "R107",
+      "ref": "R0105",
       "x": 74.9,
       "y": 23.6,
       "rot": 0,
       "zone": "HIGH_Z_PROT",
       "lock": "soft",
-      "note": "TOPO-06 1.2k ILM resistor right next to U101.9"
+      "note": "TOPO-06 1.2k ILM resistor right next to U0101.9"
     },
     {
-      "ref": "C106",
+      "ref": "C0103",
       "x": 74.9,
       "y": 21.4,
       "rot": 0,
       "zone": "HIGH_Z_PROT",
       "lock": "soft",
-      "note": "TOPO-06 2.2nF DVDT cap right next to U101.7"
+      "note": "TOPO-06 2.2nF DVDT cap right next to U0101.7"
     },
     {
-      "ref": "C103",
+      "ref": "N_C0102",
       "x": 72.5,
       "y": 28.0,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "4.7uF 1206 eFuse output cap directly above NT106 -> U101.6"
+      "note": "4.7uF 1206 eFuse output cap directly above N_NT0102 -> U0101.6"
     },
     {
-      "ref": "R201",
+      "ref": "R0801",
       "x": 70.0,
       "y": 32.6,
       "rot": 90,
@@ -501,61 +501,61 @@
       "note": "TOPO-01 10mOhm 1206 shunt (pad1 bot=VBUS_EFUSE, pad2 top=VBUS_PROT)"
     },
     {
-      "ref": "D103",
+      "ref": "D0701",
       "x": 70.0,
       "y": 39.2,
       "rot": 0,
       "zone": "POWER_2A",
       "lock": "soft",
-      "note": "TOPO-04 SMF12A downstream VBUS_PROT TVS right before CN301/NT102/NT502/NT503"
+      "note": "TOPO-04 SMF12A downstream VBUS_PROT TVS right before CN1001/NT0701/NT1102/NT1301"
     },
     {
-      "ref": "U201",
+      "ref": "U0801",
       "x": 63.2,
       "y": 32.6,
       "rot": 0,
       "zone": "ANALOG_SENSE",
       "lock": "soft",
-      "note": "TOPO-01 TP181A2-CR facing NT201/NT202 symmetric Kelvin pair; C_LOAD<=1nF"
+      "note": "TOPO-01 TP181A2-CR facing K_NT0801/K_NT0802 symmetric Kelvin pair; C_LOAD<=1nF"
     },
     {
-      "ref": "C201",
+      "ref": "N_C0801",
       "x": 57.8,
       "y": 31.95,
       "rot": 180,
       "zone": "ANALOG_SENSE",
       "lock": "soft",
-      "note": "TOPO-06 100nF 3V3 decoupling inline: C201 -> NT204 -> U201.3 (<=3mm)"
+      "note": "TOPO-06 100nF 3V3 decoupling inline: N_C0801 -> N_NT0803 -> U0801.3 (<=3mm)"
     },
     {
-      "ref": "R202",
+      "ref": "R0802",
       "x": 62.1,
       "y": 39.2,
       "rot": 180,
       "zone": "ANALOG_SENSE",
       "lock": "soft",
-      "note": "10k VBUS_VSENSE upper divider inline right after NT203"
+      "note": "10k VBUS_VSENSE upper divider inline right after NT0804"
     },
     {
-      "ref": "R203",
+      "ref": "R0803",
       "x": 58.5,
       "y": 39.2,
       "rot": 180,
       "zone": "ANALOG_SENSE",
       "lock": "soft",
-      "note": "10k VBUS_VSENSE lower divider to GND right next to R202"
+      "note": "10k VBUS_VSENSE lower divider to GND right next to R0802"
     },
     {
-      "ref": "C202",
+      "ref": "C0802",
       "x": 58.5,
       "y": 36.8,
       "rot": 180,
       "zone": "ANALOG_SENSE",
       "lock": "soft",
-      "note": "100nF VBUS_VSENSE RC filter cap right beside R202/R203"
+      "note": "100nF VBUS_VSENSE RC filter cap right beside R0802/R0803"
     },
     {
-      "ref": "U102",
+      "ref": "U0701",
       "x": 79.0,
       "y": 34.6,
       "rot": 0,
@@ -564,202 +564,202 @@
       "note": "TPS70933DBVR 3.3V LDO in wide-open right strip (max thermal copper pour; EN pin3 isolated)"
     },
     {
-      "ref": "C104",
+      "ref": "N_C0701",
       "x": 79.0,
       "y": 38.6,
       "rot": 0,
       "zone": "POWER_LOGIC",
       "lock": "soft",
-      "note": "4.7uF 1206 LDO input cap right above U102.1 (clear of M2 Y=41..47)"
+      "note": "4.7uF 1206 LDO input cap right above U0701.1 (clear of M2 Y=41..47)"
     },
     {
-      "ref": "C105",
+      "ref": "N_C0702",
       "x": 79.0,
       "y": 30.8,
       "rot": 0,
       "zone": "POWER_LOGIC",
       "lock": "soft",
-      "note": "4.7uF 1206 LDO output cap right below U102.5 (3V3 trunk origin)"
+      "note": "4.7uF 1206 LDO output cap right below U0701.5 (3V3 trunk origin)"
     },
     {
-      "ref": "U301",
+      "ref": "U0901",
       "x": 43.5,
       "y": 35.0,
       "rot": 270,
       "zone": "MCU_CORE",
       "lock": "soft",
-      "note": "ATtiny1616-MNR QFN-20-EP centered between CN301 & LED502 (EP vias |x|,|y|<=0.42mm)"
+      "note": "ATtiny1616-MNR QFN-20-EP centered between CN1001 & LED1301 (EP vias |x|,|y|<=0.42mm)"
     },
     {
-      "ref": "C301",
+      "ref": "N_C0901",
       "x": 37.6,
       "y": 34.6,
       "rot": 180,
       "zone": "MCU_CORE",
       "lock": "soft",
-      "note": "TOPO-06 100nF 3V3 decoupling inline: C302 -> C301 -> NT301 -> U301.4"
+      "note": "TOPO-06 100nF 3V3 decoupling inline: N_C0902 -> N_C0901 -> N_NT0901 -> U0901.4"
     },
     {
-      "ref": "C302",
+      "ref": "N_C0902",
       "x": 37.6,
       "y": 31.9,
       "rot": 180,
       "zone": "MCU_CORE",
       "lock": "soft",
-      "note": "TOPO-06 1uF 0805 bulk decoupling right beside C301"
+      "note": "TOPO-06 1uF 0805 bulk decoupling right beside N_C0901"
     },
     {
-      "ref": "R301",
+      "ref": "R0901",
       "x": 33.8,
       "y": 35.8,
       "rot": 0,
       "zone": "MCU_CORE",
       "lock": "soft",
-      "note": "47k MCU_UPDI pull-up cleanly clear of C301, between D402 and U301.19"
+      "note": "47k MCU_UPDI pull-up cleanly clear of N_C0901, between D0201 and U0901.19"
     },
     {
-      "ref": "R302",
+      "ref": "R0902",
       "x": 37.5,
       "y": 26.6,
       "rot": 0,
       "zone": "MCU_CORE",
       "lock": "soft",
-      "note": "100k MCU_USB_RX pull-up between U402.5 and U301.11"
+      "note": "100k MCU_USB_RX pull-up between U0201.5 and U0901.11"
     },
     {
-      "ref": "R304",
+      "ref": "R0904",
       "x": 43.9,
       "y": 29.0,
       "rot": 90,
       "zone": "MCU_CORE",
       "lock": "soft",
-      "note": "AUD-05 10k series protection right below U301.9 (PB5 / MCU_USB_COM_DET)"
+      "note": "AUD-05 10k series protection right below U0901.9 (PB5 / MCU_USB_COM_DET)"
     },
     {
-      "ref": "NT101",
+      "ref": "NT0103",
       "x": 66.4,
       "y": 16.8,
       "rot": 180,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_025: P1(R)=USB_POW_VBUS @C102.1 -> P2(L)=USB_POW_VBUS_DIV -> R103/R105"
+      "note": "150_025: P1(R)=USB_POW_VBUS @C0601.1 -> P2(L)=USB_POW_VBUS_DIV -> R0101/R0103"
     },
     {
-      "ref": "NT102",
+      "ref": "NT0701",
       "x": 74.4,
       "y": 41.6,
       "rot": 0,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_040: P1(L)=VBUS_PROT after D103 -> P2(R)=VBUS_PROT_LDO -> C104/U102"
+      "note": "150_040: P1(L)=VBUS_PROT after D0701 -> P2(R)=VBUS_PROT_LDO -> N_C0701/U0701"
     },
     {
-      "ref": "NT103",
+      "ref": "N_NT0601",
       "x": 72.7,
       "y": 9.95,
       "rot": 270,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_070: P2(B)=USB_POW_VBUS_A9 @J101.A9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> D101"
+      "note": "150_070: P2(B)=USB_POW_VBUS_A9 @J0601.A9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> N_D0601"
     },
     {
-      "ref": "NT104",
+      "ref": "N_NT0602",
       "x": 69.3,
       "y": 9.95,
       "rot": 270,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_070: P2(B)=USB_POW_VBUS_B9 @J101.B9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> D101"
+      "note": "150_070: P2(B)=USB_POW_VBUS_B9 @J0601.B9 (+0.92mm) -> P1(T)=USB_POW_VBUS -> N_D0601"
     },
     {
-      "ref": "NT105",
+      "ref": "N_NT0101",
       "x": 70.27,
       "y": 20.3,
       "rot": 90,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_030: P1(B)=USB_POW_VBUS @C101 -> P2(T)=USB_POW_VBUS_U101 -> 0.40mm stub -> U101.5"
+      "note": "150_030: P1(B)=USB_POW_VBUS @N_C0101 -> P2(T)=USB_POW_VBUS_U101 -> 0.40mm stub -> U0101.5"
     },
     {
-      "ref": "NT106",
+      "ref": "N_NT0102",
       "x": 70.76,
       "y": 25.3,
       "rot": 270,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_030: P2(B)=VBUS_EFUSE_U101 -> 0.40mm stub -> U101.6 | P1(T)=VBUS_EFUSE -> C103"
+      "note": "150_030: P2(B)=VBUS_EFUSE_U101 -> 0.40mm stub -> U0101.6 | P1(T)=VBUS_EFUSE -> N_C0102"
     },
     {
-      "ref": "NT201",
+      "ref": "K_NT0801",
       "x": 67.1,
       "y": 31.1,
       "rot": 180,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_020 Kelvin+: P1(R)=VBUS_EFUSE @R201.1 inner -> P2(L)=VBUS_EFUSE_SNS -> U201.4"
+      "note": "150_020 Kelvin+: P1(R)=VBUS_EFUSE @R0801.1 inner -> P2(L)=VBUS_EFUSE_SNS -> U0801.4"
     },
     {
-      "ref": "NT202",
+      "ref": "K_NT0802",
       "x": 67.1,
       "y": 34.1,
       "rot": 180,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_020 Kelvin-: P1(R)=VBUS_PROT @R201.2 inner -> P2(L)=VBUS_PROT_SNS -> U201.5"
+      "note": "150_020 Kelvin-: P1(R)=VBUS_PROT @R0801.2 inner -> P2(L)=VBUS_PROT_SNS -> U0801.5"
     },
     {
-      "ref": "NT203",
+      "ref": "NT0804",
       "x": 65.5,
       "y": 39.2,
       "rot": 180,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_025: P1(R)=VBUS_PROT @D103.1 -> P2(L)=VBUS_PROT_DIV -> R202"
+      "note": "150_025: P1(R)=VBUS_PROT @D0701.1 -> P2(L)=VBUS_PROT_DIV -> R0802"
     },
     {
-      "ref": "NT204",
+      "ref": "N_NT0803",
       "x": 60.4,
       "y": 31.95,
       "rot": 0,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "040_020: P1(L)=3V3 @C201.1 -> P2(R)=3V3_SENSE_V -> U201.3 (inline <=3mm)"
+      "note": "040_020: P1(L)=3V3 @N_C0801.1 -> P2(R)=3V3_SENSE_V -> U0801.3 (inline <=3mm)"
     },
     {
-      "ref": "NT301",
+      "ref": "N_NT0901",
       "x": 40.2,
       "y": 34.6,
       "rot": 0,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "040_020: P1(L)=3V3 @C301.1 -> P2(R)=3V3_MCU_VDD -> ~1mm -> U301.4"
+      "note": "040_020: P1(L)=3V3 @N_C0901.1 -> P2(R)=3V3_MCU_VDD -> ~1mm -> U0901.4"
     },
     {
-      "ref": "NT501",
+      "ref": "NT1101",
       "x": 66.4,
       "y": 13.6,
       "rot": 180,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_025: P1(R)=USB_POW_VBUS @D101.1 -> P2(L)=USB_POW_VBUS_LED -> R504"
+      "note": "150_025: P1(R)=USB_POW_VBUS @N_D0601.1 -> P2(L)=USB_POW_VBUS_LED -> R1104"
     },
     {
-      "ref": "NT503",
+      "ref": "NT1301",
       "x": 58.0,
       "y": 43.5,
       "rot": 270,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_025 (swapped left for LED502@43.5!): P1(T)=VBUS_PROT -> P2(B)=VBUS_PROT_LED_MCU"
+      "note": "150_025 (swapped left for LED1301@43.5!): P1(T)=VBUS_PROT -> P2(B)=VBUS_PROT_LED_MCU"
     },
     {
-      "ref": "NT502",
+      "ref": "NT1102",
       "x": 61.5,
       "y": 43.5,
       "rot": 270,
       "zone": "REDUCER_PAD",
       "lock": "soft",
-      "note": "150_025 (swapped right for LED501@58.5!): P1(T)=VBUS_PROT -> P2(B)=VBUS_PROT_LED_SYS"
+      "note": "150_025 (swapped right for LED1101@58.5!): P1(T)=VBUS_PROT -> P2(B)=VBUS_PROT_LED_SYS"
     }
   ]
 }

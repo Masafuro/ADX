@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S14",
+    "parent_ref": "Q502",
+    "parent_lcsc_id": "C20917",
+    "parent_mpn": "AO3400A",
+    "status": "Draft"
+  },
+  "page": {
+    "index": 1,
+    "name": "S14_LED_DRV_Q502",
+    "title": "S14: LED_MCU AMBER PWM LOW-SIDE DRIVER — Q502 (3M PARENT)",
+    "subtitle": "AO3400A (30V 5.7A Logic-Level N-MOS, RDS(on)<48mOhm @2.5V, -55~+150C) | PB4 TCA0 WO1* (1-2kHz PWM) | R509 1k Gate Series Resistor"
+  },
+  "components": [
+    {
+      "ref": "Q502",
+      "lcsc_id": "C20917",
+      "value": "AO3400A",
+      "role": "[PARENT] Low-side N-channel MOSFET for LED_MCU Amber PWM (SOT-23-3, 30V, 5.7A, VGS(th)=1.05V typ, RDS(on)<48mOhm @2.5V, -55~+150C)",
+      "x": 560,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "3", "b": "2" },
+        { "type": "right_of", "a": "3", "b": "1" }
+      ]
+    },
+    {
+      "ref": "R509",
+      "lcsc_id": "C21190",
+      "value": "1k 1%",
+      "role": "Q502 gate series current-limiting resistor (caps ATtiny1616 PB4 PWM Ciss charging spike to 3.3mA for clean ADC0 PA5/PA7 readings)",
+      "x": 380,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        { "type": "above", "a": "1", "b": "2" }
+      ]
+    }
+  ],
+  "net_ports": [
+    { "id": "P_LED_MCU_K",   "dir": "IN", "net": "LED_MCU_K",   "x": 470, "y": 550, "rot": 0 },
+    { "id": "P_MCU_LED_PWM", "dir": "IN", "net": "MCU_LED_PWM", "x": 280, "y": 520, "rot": 0 }
+  ],
+  "net_flags": [
+    { "id": "F_GND_Q502", "type": "Ground", "net": "GND", "x": 570, "y": 415, "rot": 0 }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "LED_MCU_K": [
+      "PORT:P_LED_MCU_K", "Q502.3"
+    ],
+    "MCU_LED_PWM": [
+      "PORT:P_MCU_LED_PWM", "R509.1"
+    ],
+    "Q502_GATE": [
+      "R509.2", "Q502.1"
+    ],
+    "GND": [
+      "Q502.2", "FLAG:F_GND_Q502"
+    ]
+  },
+  "wires": [
+    { "net": "LED_MCU_K",   "path": ["PORT:P_LED_MCU_K", [570, 550], "Q502.3"] },
+    { "net": "MCU_LED_PWM", "path": ["PORT:P_MCU_LED_PWM", [380, 520], "R509.1"] },
+    { "net": "Q502_GATE",   "path": ["R509.2", [380, 440], [500, 440], [500, 480], "Q502.1"] },
+    { "net": "GND",         "path": ["Q502.2", "FLAG:F_GND_Q502"] }
+  ],
+  "notes": [
+    { "x": 110, "y": 760, "text": "S14_LED_DRV_Q502 — ADX CORE-U v3 (PBP v3.0 / 3M Parent)", "size": 14, "color": "#113388", "bold": true },
+    { "x": 110, "y": 738, "text": "Parent: Q502 AO3400A (C20917, SOT-23-3, 30V 5.7A, -55~+150C) + R509 (1k Gate Series)", "size": 10, "color": "#2255AA", "bold": true },
+    { "x": 150, "y": 635, "text": "LED_MCU AMBER PWM SWITCH: DRIVEN BY S09 ATTINY1616 PB4 (TCA0 WO1* ALT, 1-2kHz PWM; 100k PD R303 ON S09 GUARANTEES RESET OFF)", "size": 8, "color": "#336633", "bold": false },
+    { "x": 150, "y": 325, "text": "R509 (1k SERIES): LIMITS PB4 CAPACITIVE PWM SPIKE TO 3.3mA (tau=0.67us << 500us) FOR LOW-NOISE ADC0 OPERATION", "size": 8, "color": "#336633", "bold": false }
+  ]
+}

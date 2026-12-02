@@ -29,7 +29,7 @@ DB_PATH = ROOT.parent / "CORE-U" / "parts_db" / "parts.sqlite"
 def main():
     # 0. Strict NT* 0-leak check on raw integrated EasyEDA BOM
     raw_bom_text = INT_BOM.read_text("utf-8-sig")
-    nt_leaks = [ln for ln in raw_bom_text.splitlines() if re.search(r"\bNT\d+\b|ADX_RED_|ADX_STAR_", ln, re.I)]
+    nt_leaks = [ln for ln in raw_bom_text.splitlines() if re.search(r"(?<![A-Za-z0-9_])(?:[A-Z]_)?NT\d+\b|ADX_RED_|ADX_STAR_", ln, re.I)]
     assert not nt_leaks, f"FATAL NT* BOM LEAK in integrated sch_bom_easyeda.csv: {nt_leaks}"
 
     # 1. Load EasyEDA integrated BOM (TSV)
@@ -221,7 +221,7 @@ def main():
         "| 項目 | **試作 5 枚** | **試作 10 枚** | **量産 120 枚（目標基準）** | 備考 |",
         "| :--- | :---: | :---: | :---: | :--- |",
         f"| **総実部品点数 / ユニーク品番** | {total_comps} 点 / {total_unique} 品番 | {total_comps} 点 / {total_unique} 品番 | {total_comps} 点 / {total_unique} 品番 | Basic {basic_cnt} 品番 / **Extended {ext_cnt} 品番**（`+{len(nt_refs)} NT*` は基板銅箔・`\$0`） |",
-        f"| **部品単価合計（1 枚あたり）** | `${parts_5:.4f}` | `${parts_10:.4f}` | **`${parts_100:.4f}`** | DB 価格ティア実引（v2 比 `+R304` 1 点のみ、ユニーク品番増 0） |",
+        f"| **部品単価合計（1 枚あたり）** | `${parts_5:.4f}` | `${parts_10:.4f}` | **`${parts_100:.4f}`** | DB 価格ティア実引（v2 比 `+R0904` 1 点のみ、ユニーク品番増 0） |",
         f"| **Extended フィーダ固定費** | `${ext_fee_total:.2f}` (`${ext_fee_total/5:.2f}`/枚) | `${ext_fee_total:.2f}` (`${ext_fee_total/10:.2f}`/枚) | `${ext_fee_total:.2f}` (**`${ext_fee_total/120:.4f}`**/枚) | {ext_cnt} 品番 × `$3.00` |",
         f"| **部品＋フィーダ小計 / 枚** | `${unit_5:.4f}` | `${unit_10:.4f}` | **`${unit_120:.4f}`** | 目標製造原価上限 `$6.50` に対する残枠 **`${6.50 - unit_120:.4f}`**/枚 |",
         "",
@@ -243,7 +243,7 @@ def main():
     lines.append("")
     lines.append("## 3. DB スナップショット ＆ 製造注意事項（発注前チェックリスト）")
     lines.append(f"- **`NT*` Reducer Pad {len(nt_refs)} 点（BOM/CPL 完全除外）**: `{', '.join(sorted(nt_refs))}` は基板銅箔の論理接続デバイスであり、BOM・クリーン CPL から完全除外される。JLCPCB 発注備考に「全 {len(nt_refs)} 点の `NT*` 橋接銅は意図的な Net-Tie 短絡である」旨を記載すること。")
-    lines.append("- **PCBA 重要地雷**: `CN301 (C9039)` は PBT `+220℃/10s` のためリフロー厳禁（THT 後付け専用）、`LED501/502 (C5246356)` は Pin 3 面取り＆逆耐圧非対応＆MSL-2＆超音波洗浄厳禁、`U301 (C507118)` は MSL-3。")
+    lines.append("- **PCBA 重要地雷**: `CN1001 (C9039)` は PBT `+220℃/10s` のためリフロー厳禁（THT 後付け専用）、`LED1101/LED1301 (C5246356)` は Pin 3 面取り＆逆耐圧非対応＆MSL-2＆超音波洗浄厳禁、`U0901 (C507118)` は MSL-3。")
     lines.append("- **発注直前在庫確認**: `parts.sqlite` の在庫数・単価はスナップショット値のため、PCBA 発注直前に JLCPCB 画面上で全 30 品番のリアルタイム在庫を確認すること。")
     lines.append("")
     (NETS_DIR / "bom_lock.md").write_text("\n".join(lines), encoding="utf-8")

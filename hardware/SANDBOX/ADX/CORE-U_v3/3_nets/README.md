@@ -29,13 +29,13 @@ SPDX-License-Identifier: CC-BY-4.0
 
 1. **真の `One Net, One Rule`（細線妥協ゼロ）を達成**:
    - `POWER_2A`（`USB_POW_VBUS`, `VBUS_EFUSE`, `VBUS_PROT`）を **`minWidth = 1.20 mm` / `default = 1.50 mm`** に厳格ロック（8 点 `NT*` で全細線分岐を隔離）。
-   - `POWER_LOGIC`（`3V3`, `VBUS_PROT_LDO`, `CH342_V3`）を **`minWidth = 0.40 mm` / `default = 0.40 mm`** に厳格ロック（v1.1 追加の `NT204`/`NT301` により全 18 接続パッドの実測幅 `>= 0.400 mm` を直接実証）。
+   - `POWER_LOGIC`（`3V3`, `VBUS_PROT_LDO`, `CH342_V3`）を **`minWidth = 0.40 mm` / `default = 0.40 mm`** に厳格ロック（v1.1 追加の `N_NT0803`/`N_NT0901` により全 18 接続パッドの実測幅 `>= 0.400 mm` を直接実証）。
    - 全 9 NetClass のビア穴径を **`>= 0.30 mm`** に統一（`0.25 mm` 微小穴 0 件・JLCPCB 経済仕様完全適合）。
 2. **統合 SCH DRC ＆ PCB 未配線パッド DRC 完全ゼロ**:
    - 14 頁統合により単頁時のクロスページ `SHOWDANDLING` 警告も完全解消し `strictPass = true`（`verbose = []`）。
    - 全 70 フットプリント（`NT*` 10 点含む）を PCB インポートしルール注入後、ライブ未配線パッド DRC **`0` 件**を確認。
 3. **Gate 2 独立監査での有益な先行キャッチ（`WARN` 3 件・`FAIL` 0 件）**:
-   - **`WARN-01`（`J101.A9/B9` 出口窓 `1.1495 mm`）**: Phase 5A で Top 層ベタ銅（Solid Region）接続または局所 `J101_FANOUT` Region Rule（`min=0.70 mm, <= 0.50 mm`）で対処予定（グローバル `POWER_2A min=1.20 mm` は一切緩和しない）。
+   - **`WARN-01`（`J0601.A9/B9` 出口窓 `1.1495 mm`）**: Phase 5A で Top 層ベタ銅（Solid Region）接続または局所 `J101_FANOUT` Region Rule（`min=0.70 mm, <= 0.50 mm`）で対処予定（グローバル `POWER_2A min=1.20 mm` は一切緩和しない）。
    - **`WARN-02`（差動ペア `"default"` 表記）**: `default` 値自体が `DIFF_USB_COM` と 100% 同一値で実効等価。Phase 5A 着手時に GUI で目視確認。
    - **`WARN-03`（120 枚ティア計算）**: `bom_lock.md` の `\$4.9771` は保守的見積であり、`120×Qty` 厳密ティアではさらに安価な **`\$4.8647`/枚**（残枠 `\$1.6353`/枚）。
 

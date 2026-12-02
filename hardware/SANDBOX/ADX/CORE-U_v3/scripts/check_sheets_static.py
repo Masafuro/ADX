@@ -19,6 +19,7 @@ import glob
 import hashlib
 import json
 import pathlib
+import re
 import sqlite3
 import sys
 
@@ -74,6 +75,8 @@ def main():
     total_errors = 0
     all_ports = {}
     all_refs = set()
+    all_base_refs = set()
+    ref_rx = re.compile(r"^(?:([NK])_)?(U|J|CN|Q|D|LED|R|C|L|FB|SW|TP|MH|FID|NT)(\d{2})(\d{2})$")
     current_hashes = {}
     total_real_comps = 0
     total_nt_comps = 0
@@ -82,22 +85,41 @@ def main():
     for mf in files:
         raw_bytes = pathlib.Path(mf).read_bytes()
         m = json.loads(raw_bytes.decode("utf-8"))
-        current_hashes[m["page"]["name"]] = hashlib.sha256(raw_bytes).hexdigest()
+        page_name = m["page"]["name"]
+        m_pp = re.match(r"^S(\d{2})_", page_name)
+        expected_pp = m_pp.group(1) if m_pp else None
+        current_hashes[page_name] = hashlib.sha256(raw_bytes).hexdigest()
         pts = {}
         reducer_errs = []
 
         for c in m["components"]:
-            if c["ref"] in all_refs:
-                print(f"ERROR: Duplicate ref {c['ref']} in {mf}")
+            ref = c["ref"]
+            if ref in all_refs:
+                print(f"ERROR: Duplicate ref {ref} in {mf}")
                 total_errors += 1
-            all_refs.add(c["ref"])
+            all_refs.add(ref)
+
+            rm = ref_rx.match(ref)
+            if not rm:
+                reducer_errs.append(f"Ref {ref} violates PBP naming convention [<Tag>_]<Prefix><PP><EE>")
+            else:
+                tag, prefix, pp, ee = rm.groups()
+                base_ref = f"{prefix}{pp}{ee}"
+                if base_ref in all_base_refs:
+                    reducer_errs.append(f"Tag-stripped base ref {base_ref} (from {ref}) collides with another component")
+                all_base_refs.add(base_ref)
+                if expected_pp and pp != expected_pp:
+                    reducer_errs.append(f"Ref {ref} page number PP={pp} does not match page {page_name} (S{expected_pp})")
+                if "[PARENT]" in c.get("role", ""):
+                    if tag is not None or ee != "01":
+                        reducer_errs.append(f"3M Parent ref {ref} must have no tag and EE=01")
 
             is_nt = bool(c.get("reducer_device"))
             if is_nt:
                 total_nt_comps += 1
                 rdev = c["reducer_device"]
-                if not c["ref"].startswith("NT"):
-                    reducer_errs.append(f"Reducer ref {c['ref']} must start with 'NT'")
+                if not re.match(r"^(?:[NK]_)?NT\d{4}$", ref):
+                    reducer_errs.append(f"Reducer ref {ref} must match ^(?:[NK]_)?NT\\d{{4}}$")
                 if c.get("add_into_bom", True) is not False:
                     reducer_errs.append(f"Reducer {c['ref']} MUST explicitly set add_into_bom=false")
                 if valid_reducers and rdev not in valid_reducers:

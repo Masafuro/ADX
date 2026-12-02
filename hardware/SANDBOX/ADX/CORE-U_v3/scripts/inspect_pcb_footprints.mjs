@@ -212,13 +212,13 @@ try {
 
   fs.writeFileSync(OUT_PATH, JSON.stringify(res, null, 2) + "\n", "utf8");
   console.log(`Wrote ${OUT_PATH}: ${res.compCount} comps, ${res.totalPadCount} pads, existingLines=${res.existingLines}, existingPolylines=${res.existingPolylines}, existingHoles=${res.existingHoles}`);
-  for (const key of ["CN301", "J101", "J401", "U101", "U102", "U201", "U301", "U401", "U402", "U404", "LED501", "LED502", "R201", "R304", "R501"]) {
+  for (const key of ["CN1001", "J0601", "J0301", "U0101", "U0701", "U0801", "U0901", "U0401", "U0201", "U0501", "LED1101", "LED1301", "R0801", "R0904", "R1101"]) {
     const c = res.components.find((x) => x.designator === key);
     if (!c) continue;
     console.log(`  ${c.designator.padEnd(7)} rot=${c.rot} pads=${c.padCount} padBox=${JSON.stringify(c.padBboxLocal_mm)}`);
   }
-  console.log("--- NT* Reducer Pads (10) ---");
-  for (const c of res.components.filter((x) => x.designator.startsWith("NT"))) {
+  console.log("--- NT* Reducer Pads (14) ---");
+  for (const c of res.components.filter((x) => /^(?:[A-Z]_)?NT\d+$/i.test(x.designator))) {
     const p1 = c.pads.find((p) => p.num === "1");
     const p2 = c.pads.find((p) => p.num === "2");
     console.log(

@@ -3,20 +3,22 @@
   "project": "ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
   "pbp_meta": {
     "page_id": "S06",
-    "parent_ref": "J101",
+    "parent_ref": "J0601",
     "parent_lcsc_id": "C52711237",
     "parent_mpn": "HH 6P TYPE-C (Y026X)",
-    "status": "Draft"
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.3"
   },
   "page": {
     "index": 1,
     "name": "S06_USB_POW_6P",
-    "title": "S06: USB-POW 6P TYPE-C & INPUT PROTECTION — HH 6P TYPE-C (3M PARENT + NT103/NT104)",
-    "subtitle": "5V 2A Power-Only Type-C | NT103/NT104 (1.50->0.70mm) Isolate J101.A9/B9 for True One-Net-One-Rule | Independent 5.1k CC1/CC2 | SMF12A TVS | 4.7uF Bulk"
+    "title": "S06: USB-POW 6P TYPE-C & INPUT PROTECTION — HH 6P TYPE-C (3M PARENT + N_NT0601/N_NT0602)",
+    "subtitle": "5V 2A Power-Only Type-C | N_NT0601/N_NT0602 (1.50->0.70mm) Isolate J0601.A9/B9 for True One-Net-One-Rule | Independent 5.1k CC1/CC2 | SMF12A TVS | 4.7uF Bulk"
   },
   "components": [
     {
-      "ref": "J101",
+      "ref": "J0601",
       "lcsc_id": "C52711237",
       "value": "HH 6P TYPE-C (Y026X)",
       "role": "[PARENT] USB-POW 6P power-only Type-C receptacle (HH, 4 THT shell legs pin 7, LCP UL94 V-0, -40~+85C, 20V 3A, 3k cycles)",
@@ -25,12 +27,20 @@
       "rot": 180,
       "mirror": false,
       "assertions": [
-        { "type": "right_of", "a": "B5", "b": "7" },
-        { "type": "above", "a": "B5", "b": "A5" }
+        {
+          "type": "right_of",
+          "a": "B5",
+          "b": "7"
+        },
+        {
+          "type": "above",
+          "a": "B5",
+          "b": "A5"
+        }
       ]
     },
     {
-      "ref": "R102",
+      "ref": "R0602",
       "lcsc_id": "C23186",
       "value": "5.1k 1%",
       "role": "USB-POW CC2 (B5) independent UFP Rd pulldown resistor (0603, 5.1k +/-1%, 100mW, 75V, -55~+155C)",
@@ -39,11 +49,15 @@
       "rot": 90,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "1", "b": "2" }
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
       ]
     },
     {
-      "ref": "R101",
+      "ref": "R0601",
       "lcsc_id": "C23186",
       "value": "5.1k 1%",
       "role": "USB-POW CC1 (A5) independent UFP Rd pulldown resistor (0603, 5.1k +/-1%, 100mW, 75V, -55~+155C)",
@@ -52,39 +66,51 @@
       "rot": 90,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "1", "b": "2" }
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
       ]
     },
     {
-      "ref": "NT103",
+      "ref": "N_NT0601",
       "reducer_device": "ADX_RED_150_070",
       "add_into_bom": false,
       "value": "1.50->0.70mm",
-      "role": "[REDUCER PAD] One-Net-One-Rule pin exit: USB_POW_VBUS (POWER_2A, Pin 1 Wide 1.50mm) <-> USB_POW_VBUS_A9 (POWER_1A_PIN, Pin 2 Thin 0.70mm) to J101.A9 (~1A parallel)",
+      "role": "[REDUCER PAD] One-Net-One-Rule pin exit: USB_POW_VBUS (POWER_2A, Pin 1 Wide 1.50mm) <-> USB_POW_VBUS_A9 (POWER_1A_PIN, Pin 2 Thin 0.70mm) to J0601.A9 (~1A parallel)",
       "x": 520,
       "y": 425,
       "rot": 180,
       "mirror": false,
       "assertions": [
-        { "type": "right_of", "a": "1", "b": "2" }
+        {
+          "type": "right_of",
+          "a": "1",
+          "b": "2"
+        }
       ]
     },
     {
-      "ref": "NT104",
+      "ref": "N_NT0602",
       "reducer_device": "ADX_RED_150_070",
       "add_into_bom": false,
       "value": "1.50->0.70mm",
-      "role": "[REDUCER PAD] One-Net-One-Rule pin exit: USB_POW_VBUS (POWER_2A, Pin 1 Wide 1.50mm) <-> USB_POW_VBUS_B9 (POWER_1A_PIN, Pin 2 Thin 0.70mm) to J101.B9 (~1A parallel)",
+      "role": "[REDUCER PAD] One-Net-One-Rule pin exit: USB_POW_VBUS (POWER_2A, Pin 1 Wide 1.50mm) <-> USB_POW_VBUS_B9 (POWER_1A_PIN, Pin 2 Thin 0.70mm) to J0601.B9 (~1A parallel)",
       "x": 520,
       "y": 510,
       "rot": 180,
       "mirror": false,
       "assertions": [
-        { "type": "right_of", "a": "1", "b": "2" }
+        {
+          "type": "right_of",
+          "a": "1",
+          "b": "2"
+        }
       ]
     },
     {
-      "ref": "D101",
+      "ref": "N_D0601",
       "lcsc_id": "C178259",
       "value": "SMF12A",
       "role": "USB_POW_VBUS unidirectional TVS (SOD-123FL, Pin1=C->USB_POW_VBUS, Pin2=A->GND; VRWM=12V, VBR=13.3-14.7V, VC<=19.9V@10.1A, 200W, -55~+150C)",
@@ -93,88 +119,399 @@
       "rot": 90,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "1", "b": "2" }
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
       ]
     },
     {
-      "ref": "C102",
+      "ref": "C0601",
       "lcsc_id": "C29823",
       "value": "4.7uF 50V X7R",
-      "role": "USB_POW_VBUS upstream bulk decoupling MLCC (1206, 4.7uF +/-10% 50V X7R, -55~+125C; C102+S01 C101 = 4.8uF << 10uF USB-IF max)",
+      "role": "USB_POW_VBUS upstream bulk decoupling MLCC (1206, 4.7uF +/-10% 50V X7R, -55~+125C; C0601+S01 N_C0101 = 4.8uF << 10uF USB-IF max)",
       "x": 760,
       "y": 465,
       "rot": 90,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "1", "b": "2" }
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
       ]
     }
   ],
   "net_ports": [
-    { "id": "P_USB_POW_VBUS", "dir": "OUT", "net": "USB_POW_VBUS", "x": 880, "y": 510, "rot": 0 }
+    {
+      "id": "P_USB_POW_VBUS",
+      "dir": "OUT",
+      "net": "USB_POW_VBUS",
+      "x": 880,
+      "y": 510,
+      "rot": 0
+    }
   ],
   "net_flags": [
-    { "id": "F_GND_SHELL", "type": "Ground", "net": "GND", "x": 180, "y": 455, "rot": 0 },
-    { "id": "F_GND_J101",  "type": "Ground", "net": "GND", "x": 460, "y": 470, "rot": 0 },
-    { "id": "F_GND_R102",  "type": "Ground", "net": "GND", "x": 420, "y": 565, "rot": 0 },
-    { "id": "F_GND_R101",  "type": "Ground", "net": "GND", "x": 420, "y": 305, "rot": 0 },
-    { "id": "F_GND_D101",  "type": "Ground", "net": "GND", "x": 640, "y": 405, "rot": 0 },
-    { "id": "F_GND_C102",  "type": "Ground", "net": "GND", "x": 760, "y": 405, "rot": 0 }
+    {
+      "id": "F_GND_SHELL",
+      "type": "Ground",
+      "net": "GND",
+      "x": 180,
+      "y": 455,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_J101",
+      "type": "Ground",
+      "net": "GND",
+      "x": 460,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R102",
+      "type": "Ground",
+      "net": "GND",
+      "x": 420,
+      "y": 565,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R101",
+      "type": "Ground",
+      "net": "GND",
+      "x": 420,
+      "y": 305,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_D101",
+      "type": "Ground",
+      "net": "GND",
+      "x": 640,
+      "y": 405,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C102",
+      "type": "Ground",
+      "net": "GND",
+      "x": 760,
+      "y": 405,
+      "rot": 0
+    }
   ],
   "intentional_nc": [],
   "connections": {
     "USB_POW_VBUS_A9": [
-      "J101.A9", "NT103.2"
+      "J0601.A9",
+      "N_NT0601.2"
     ],
     "USB_POW_VBUS_B9": [
-      "J101.B9", "NT104.2"
+      "J0601.B9",
+      "N_NT0602.2"
     ],
     "USB_POW_VBUS": [
-      "NT103.1", "NT104.1", "D101.1", "C102.1", "PORT:P_USB_POW_VBUS"
+      "N_NT0601.1",
+      "N_NT0602.1",
+      "N_D0601.1",
+      "C0601.1",
+      "PORT:P_USB_POW_VBUS"
     ],
     "USB_POW_CC1": [
-      "J101.A5", "R101.1"
+      "J0601.A5",
+      "R0601.1"
     ],
     "USB_POW_CC2": [
-      "J101.B5", "R102.1"
+      "J0601.B5",
+      "R0602.1"
     ],
     "GND": [
-      "J101.A12", "J101.B12", "J101.7",
-      "R101.2", "R102.2", "D101.2", "C102.2"
+      "J0601.A12",
+      "J0601.B12",
+      "J0601.7",
+      "R0601.2",
+      "R0602.2",
+      "N_D0601.2",
+      "C0601.2"
     ]
   },
   "wires": [
-    { "net": "GND", "path": ["J101.7", [180, 500], "FLAG:F_GND_SHELL"] },
-
-    { "net": "USB_POW_CC2", "path": [[330, 655], [420, 655], "R102.1"] },
-    { "net": "USB_POW_CC2", "path": ["J101.B5", [330, 520], [330, 655]] },
-    { "net": "GND",         "path": ["R102.2", "FLAG:F_GND_R102"] },
-
-    { "net": "USB_POW_CC1", "path": [[330, 385], [420, 385], "R101.1"] },
-    { "net": "USB_POW_CC1", "path": ["J101.A5", [330, 470], [330, 385]] },
-    { "net": "GND",         "path": ["R101.2", "FLAG:F_GND_R101"] },
-
-    { "net": "GND", "path": ["J101.B12", [460, 500], [460, 490]] },
-    { "net": "GND", "path": ["J101.A12", [460, 490]] },
-    { "net": "GND", "path": [[460, 490], "FLAG:F_GND_J101"] },
-
-    { "net": "USB_POW_VBUS_B9", "path": ["J101.B9", "NT104.2"] },
-    { "net": "USB_POW_VBUS_A9", "path": ["J101.A9", [355, 480], [355, 425], "NT103.2"] },
-    { "net": "USB_POW_VBUS",    "path": ["NT104.1", [560, 510]] },
-    { "net": "USB_POW_VBUS",    "path": ["NT103.1", [560, 425], [560, 510]] },
-    { "net": "USB_POW_VBUS",    "path": [[560, 510], [640, 510]] },
-    { "net": "USB_POW_VBUS",    "path": [[640, 510], "D101.1"] },
-    { "net": "GND",             "path": ["D101.2", "FLAG:F_GND_D101"] },
-    { "net": "USB_POW_VBUS",    "path": [[640, 510], [760, 510]] },
-    { "net": "USB_POW_VBUS",    "path": [[760, 510], "C102.1"] },
-    { "net": "GND",             "path": ["C102.2", "FLAG:F_GND_C102"] },
-    { "net": "USB_POW_VBUS",    "path": [[760, 510], "PORT:P_USB_POW_VBUS"] }
+    {
+      "net": "GND",
+      "path": [
+        "J0601.7",
+        [
+          180,
+          500
+        ],
+        "FLAG:F_GND_SHELL"
+      ]
+    },
+    {
+      "net": "USB_POW_CC2",
+      "path": [
+        [
+          330,
+          655
+        ],
+        [
+          420,
+          655
+        ],
+        "R0602.1"
+      ]
+    },
+    {
+      "net": "USB_POW_CC2",
+      "path": [
+        "J0601.B5",
+        [
+          330,
+          520
+        ],
+        [
+          330,
+          655
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0602.2",
+        "FLAG:F_GND_R102"
+      ]
+    },
+    {
+      "net": "USB_POW_CC1",
+      "path": [
+        [
+          330,
+          385
+        ],
+        [
+          420,
+          385
+        ],
+        "R0601.1"
+      ]
+    },
+    {
+      "net": "USB_POW_CC1",
+      "path": [
+        "J0601.A5",
+        [
+          330,
+          470
+        ],
+        [
+          330,
+          385
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0601.2",
+        "FLAG:F_GND_R101"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0601.B12",
+        [
+          460,
+          500
+        ],
+        [
+          460,
+          490
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0601.A12",
+        [
+          460,
+          490
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          460,
+          490
+        ],
+        "FLAG:F_GND_J101"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_B9",
+      "path": [
+        "J0601.B9",
+        "N_NT0602.2"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_A9",
+      "path": [
+        "J0601.A9",
+        [
+          355,
+          480
+        ],
+        [
+          355,
+          425
+        ],
+        "N_NT0601.2"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        "N_NT0602.1",
+        [
+          560,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        "N_NT0601.1",
+        [
+          560,
+          425
+        ],
+        [
+          560,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          560,
+          510
+        ],
+        [
+          640,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          640,
+          510
+        ],
+        "N_D0601.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_D0601.2",
+        "FLAG:F_GND_D101"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          640,
+          510
+        ],
+        [
+          760,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          760,
+          510
+        ],
+        "C0601.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "C0601.2",
+        "FLAG:F_GND_C102"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          760,
+          510
+        ],
+        "PORT:P_USB_POW_VBUS"
+      ]
+    }
   ],
   "notes": [
-    { "x": 110, "y": 760, "text": "S06_USB_POW_6P — ADX CORE-U v3 (PBP v3.0 / 3M Parent + NT103/NT104)", "size": 14, "color": "#113388", "bold": true },
-    { "x": 110, "y": 738, "text": "Parent: J101 HH 6P TYPE-C (C52711237, 6P+4 THT Shell) + 4 Passives + NT103/NT104 (ADX_RED_150_070, BOM=No)", "size": 10, "color": "#2255AA", "bold": true },
-    { "x": 180, "y": 690, "text": "SMF12A (VRWM=12V, VBR>=13.3V, VC<=19.9V): survives 12V misconnection while S01 TPS259470 OVLO (5.90V) cuts off load; clamps negative V", "size": 8, "color": "#336633", "bold": false },
-    { "x": 180, "y": 265, "text": "NT103/NT104 (1.50->0.70mm) isolate J101.A9/B9 (0.701mm pad, ~1A each) from POWER_2A (min 1.20mm) — 0 Constraint Regions", "size": 8, "color": "#8800AA", "bold": false },
-    { "x": 180, "y": 245, "text": "USB-C UFP Rd: independent 5.1k 1% on CC1(A5) & CC2(B5) | Bulk Cin: C102(4.7uF) + S01 C101(100nF) = 4.8uF << 10uF USB-IF max", "size": 8, "color": "#336633", "bold": false }
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S06_USB_POW_6P — ADX CORE-U v3 (PBP v3.0 / 3M Parent + N_NT0601/N_NT0602)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "Parent: J0601 HH 6P TYPE-C (C52711237, 6P+4 THT Shell) + 4 Passives + N_NT0601/N_NT0602 (ADX_RED_150_070, BOM=No)",
+      "size": 10,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 180,
+      "y": 690,
+      "text": "SMF12A (VRWM=12V, VBR>=13.3V, VC<=19.9V): survives 12V misconnection while S01 TPS259470 OVLO (5.90V) cuts off load; clamps negative V",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 265,
+      "text": "N_NT0601/N_NT0602 (1.50->0.70mm) isolate J0601.A9/B9 (0.701mm pad, ~1A each) from POWER_2A (min 1.20mm) — 0 Constraint Regions",
+      "size": 8,
+      "color": "#8800AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 245,
+      "text": "USB-C UFP Rd: independent 5.1k 1% on CC1(A5) & CC2(B5) | Bulk Cin: C0601(4.7uF) + S01 N_C0101(100nF) = 4.8uF << 10uF USB-IF max",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    }
   ]
 }

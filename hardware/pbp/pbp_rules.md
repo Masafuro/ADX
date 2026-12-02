@@ -11,6 +11,7 @@ SPDX-License-Identifier: CC-BY-4.0
   - 開発哲学 ＆ 全体仕様: [pbp_philosophy_and_spec.md](pbp_philosophy_and_spec.md)
   - 独立敵対的監査プレイブック: [pbp_audit_playbook.md](pbp_audit_playbook.md)
   - EasyEDA Pro × PBP 実戦運用ガイド: [pbp_easyeda_guide.md](pbp_easyeda_guide.md)
+  - 部品リファレンス記名規約（`[<Tag>_]<Prefix><PP><EE>`）: [pbp_naming_convention.md](pbp_naming_convention.md)
   - 共通 Reducer Pad ライブラリ仕様: [reducer_pad_spec.md](../library/reducer_pad/spec/reducer_pad_spec.md)
   - EasyEDA MCP 安全規約: [agent_rules.md](../../agent/easyeda/agent_rules.md)
 

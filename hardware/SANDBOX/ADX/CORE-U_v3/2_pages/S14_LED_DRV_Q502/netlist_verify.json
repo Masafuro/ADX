@@ -1,20 +1,21 @@
 {
   "ok": true,
+  "revision": "v1.3",
   "expectedNetCount": 4,
   "actualNetCount": 4,
   "actualNetToPins": {
     "Q502_GATE": [
-      "Q502.1",
-      "R509.2"
+      "Q1401.1",
+      "R1401.2"
     ],
     "GND": [
-      "Q502.2"
+      "Q1401.2"
     ],
     "LED_MCU_K": [
-      "Q502.3"
+      "Q1401.3"
     ],
     "MCU_LED_PWM": [
-      "R509.1"
+      "R1401.1"
     ]
   },
   "errors": []

@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # `S10_BUS_IDC20P` — ADX-BUS v5.0 20P ボックスヘッダ（3M Parent）
 
-- **親部品**: `CN301` — BOOMELE **`2.54-2*10P直牛角`**（`C9039`, `IDC-TH_HORNBUCKLE-2.54MM-20`, `-55〜+105℃`）
+- **親部品**: `CN1001` — BOOMELE **`2.54-2*10P直牛角`**（`C9039`, `IDC-TH_HORNBUCKLE-2.54MM-20`, `-55〜+105℃`）
 - **実部品数**: 1 点（親 1 のみ、`NT*` 不要・0 点）
 - **独立監査**: [audit.md](audit.md) — **`PASS WITH NOTES`**（`FAIL: 0 / WARN: 1 / PASS: 6`、`CLEARED`）
 - **回路図**: [schematic.png](schematic.png) / 定義 SSOT: [sheet.json](sheet.json)

@@ -1,184 +1,165 @@
 [
   {
-    "ref": "J101",
+    "ref": "J0601",
     "pid": "45025b19000eee5e",
+    "add_into_bom": true,
     "pins": {
       "7": {
         "primitiveId": "45025b19000eee5e-e3",
-        "number": "7",
-        "name": "EH",
         "x": 220,
-        "y": 500
+        "y": 500,
+        "name": "EH"
       },
       "B5": {
         "primitiveId": "45025b19000eee5e-e7",
-        "number": "B5",
-        "name": "CC2",
         "x": 300,
-        "y": 520
+        "y": 520,
+        "name": "CC2"
       },
       "B9": {
         "primitiveId": "45025b19000eee5e-e11",
-        "number": "B9",
-        "name": "VBUS",
         "x": 300,
-        "y": 510
+        "y": 510,
+        "name": "VBUS"
       },
       "B12": {
         "primitiveId": "45025b19000eee5e-e15",
-        "number": "B12",
-        "name": "GND",
         "x": 300,
-        "y": 500
+        "y": 500,
+        "name": "GND"
       },
       "A12": {
         "primitiveId": "45025b19000eee5e-e19",
-        "number": "A12",
-        "name": "GND",
         "x": 300,
-        "y": 490
+        "y": 490,
+        "name": "GND"
       },
       "A9": {
         "primitiveId": "45025b19000eee5e-e23",
-        "number": "A9",
-        "name": "VBUS",
         "x": 300,
-        "y": 480
+        "y": 480,
+        "name": "VBUS"
       },
       "A5": {
         "primitiveId": "45025b19000eee5e-e27",
-        "number": "A5",
-        "name": "CC1",
         "x": 300,
-        "y": 470
+        "y": 470,
+        "name": "CC1"
       }
-    },
-    "add_into_bom": true
+    }
   },
   {
-    "ref": "R102",
+    "ref": "R0602",
     "pid": "f260c30849004e65",
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "f260c30849004e65-e7",
-        "number": "1",
-        "name": "1",
         "x": 420,
-        "y": 635
+        "y": 635,
+        "name": "1"
       },
       "2": {
         "primitiveId": "f260c30849004e65-e3",
-        "number": "2",
-        "name": "2",
         "x": 420,
-        "y": 595
+        "y": 595,
+        "name": "2"
       }
-    },
-    "add_into_bom": true
+    }
   },
   {
-    "ref": "R101",
+    "ref": "R0601",
     "pid": "461c1b5f00496dc2",
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "461c1b5f00496dc2-e7",
-        "number": "1",
-        "name": "1",
         "x": 420,
-        "y": 370
+        "y": 370,
+        "name": "1"
       },
       "2": {
         "primitiveId": "461c1b5f00496dc2-e3",
-        "number": "2",
-        "name": "2",
         "x": 420,
-        "y": 330
+        "y": 330,
+        "name": "2"
       }
-    },
-    "add_into_bom": true
+    }
   },
   {
-    "ref": "NT103",
+    "ref": "N_NT0601",
     "pid": "3665d52122cba040",
+    "add_into_bom": false,
     "pins": {
       "1": {
         "primitiveId": "3665d52122cba040-e1",
-        "number": "1",
-        "name": "W",
         "x": 540,
-        "y": 425
+        "y": 425,
+        "name": "W"
       },
       "2": {
         "primitiveId": "3665d52122cba040-e5",
-        "number": "2",
-        "name": "T",
         "x": 500,
-        "y": 425
+        "y": 425,
+        "name": "T"
       }
-    },
-    "add_into_bom": false
+    }
   },
   {
-    "ref": "NT104",
+    "ref": "N_NT0602",
     "pid": "108381aa9d98bc45",
+    "add_into_bom": false,
     "pins": {
       "1": {
         "primitiveId": "108381aa9d98bc45-e1",
-        "number": "1",
-        "name": "W",
         "x": 540,
-        "y": 510
+        "y": 510,
+        "name": "W"
       },
       "2": {
         "primitiveId": "108381aa9d98bc45-e5",
-        "number": "2",
-        "name": "T",
         "x": 500,
-        "y": 510
+        "y": 510,
+        "name": "T"
       }
-    },
-    "add_into_bom": false
+    }
   },
   {
-    "ref": "D101",
+    "ref": "N_D0601",
     "pid": "15873185384f6614",
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "15873185384f6614-e3",
-        "number": "1",
-        "name": "C",
         "x": 640,
-        "y": 480
+        "y": 480,
+        "name": "C"
       },
       "2": {
         "primitiveId": "15873185384f6614-e7",
-        "number": "2",
-        "name": "A",
         "x": 640,
-        "y": 440
+        "y": 440,
+        "name": "A"
       }
-    },
-    "add_into_bom": true
+    }
   },
   {
-    "ref": "C102",
+    "ref": "C0601",
     "pid": "2af65e13f88cbedf",
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "2af65e13f88cbedf-e5",
-        "number": "1",
-        "name": "1",
         "x": 760,
-        "y": 480
+        "y": 480,
+        "name": "1"
       },
       "2": {
         "primitiveId": "2af65e13f88cbedf-e9",
-        "number": "2",
-        "name": "2",
         "x": 760,
-        "y": 450
+        "y": 450,
+        "name": "2"
       }
-    },
-    "add_into_bom": true
+    }
   }
 ]

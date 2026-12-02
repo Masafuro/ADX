@@ -3,20 +3,22 @@
   "project": "ADX CORE-U v3 (PBP v3.0 / 3M Parent + Reducer Pad)",
   "pbp_meta": {
     "page_id": "S12",
-    "parent_ref": "Q501",
+    "parent_ref": "Q1201",
     "parent_lcsc_id": "C20917",
     "parent_mpn": "AO3400A",
-    "status": "Draft"
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.3"
   },
   "page": {
     "index": 1,
     "name": "S12_LED_DRV_Q501",
-    "title": "S12: LED_SYS BLUE LOW-SIDE DRIVER — Q501 (3M PARENT)",
-    "subtitle": "AO3400A (30V 5.7A Logic-Level N-MOS, RDS(on)<48mOhm @2.5V, -55~+150C) | Driven by USB_COM_DET (S05) | R508 100k Gate Pulldown"
+    "title": "S12: LED_SYS BLUE LOW-SIDE DRIVER — Q1201 (3M PARENT)",
+    "subtitle": "AO3400A (30V 5.7A Logic-Level N-MOS, RDS(on)<48mOhm @2.5V, -55~+150C) | Driven by USB_COM_DET (S05) | R1201 100k Gate Pulldown"
   },
   "components": [
     {
-      "ref": "Q501",
+      "ref": "Q1201",
       "lcsc_id": "C20917",
       "value": "AO3400A",
       "role": "[PARENT] Low-side N-channel MOSFET for LED_SYS Blue (SOT-23-3, 30V, 5.7A, VGS(th)=1.05V typ, RDS(on)<48mOhm @2.5V, -55~+150C)",
@@ -25,56 +27,179 @@
       "rot": 0,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "3", "b": "2" },
-        { "type": "right_of", "a": "3", "b": "1" }
+        {
+          "type": "above",
+          "a": "3",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "3",
+          "b": "1"
+        }
       ]
     },
     {
-      "ref": "R508",
+      "ref": "R1201",
       "lcsc_id": "C25803",
       "value": "100k 1%",
-      "role": "Q501 gate pulldown to GND (prevents floating-gate LED_SYS Blue glitch when U404 is in I_OFF Hi-Z during 3V3 startup/shutdown)",
+      "role": "Q1201 gate pulldown to GND (prevents floating-gate LED_SYS Blue glitch when U0501 is in I_OFF Hi-Z during 3V3 startup/shutdown)",
       "x": 420,
       "y": 435,
       "rot": 90,
       "mirror": false,
       "assertions": [
-        { "type": "above", "a": "1", "b": "2" }
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
       ]
     }
   ],
   "net_ports": [
-    { "id": "P_LED_SYS_B_K", "dir": "IN", "net": "LED_SYS_B_K", "x": 470, "y": 550, "rot": 0 },
-    { "id": "P_USB_COM_DET", "dir": "IN", "net": "USB_COM_DET", "x": 310, "y": 480, "rot": 0 }
+    {
+      "id": "P_LED_SYS_B_K",
+      "dir": "IN",
+      "net": "LED_SYS_B_K",
+      "x": 470,
+      "y": 550,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_COM_DET",
+      "dir": "IN",
+      "net": "USB_COM_DET",
+      "x": 310,
+      "y": 480,
+      "rot": 0
+    }
   ],
   "net_flags": [
-    { "id": "F_GND_R508", "type": "Ground", "net": "GND", "x": 420, "y": 395, "rot": 0 },
-    { "id": "F_GND_Q501", "type": "Ground", "net": "GND", "x": 570, "y": 415, "rot": 0 }
+    {
+      "id": "F_GND_R508",
+      "type": "Ground",
+      "net": "GND",
+      "x": 420,
+      "y": 395,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_Q501",
+      "type": "Ground",
+      "net": "GND",
+      "x": 570,
+      "y": 415,
+      "rot": 0
+    }
   ],
   "intentional_nc": [],
   "connections": {
     "LED_SYS_B_K": [
-      "PORT:P_LED_SYS_B_K", "Q501.3"
+      "PORT:P_LED_SYS_B_K",
+      "Q1201.3"
     ],
     "USB_COM_DET": [
-      "PORT:P_USB_COM_DET", "R508.1", "Q501.1"
+      "PORT:P_USB_COM_DET",
+      "R1201.1",
+      "Q1201.1"
     ],
     "GND": [
-      "R508.2", "Q501.2", "FLAG:F_GND_R508", "FLAG:F_GND_Q501"
+      "R1201.2",
+      "Q1201.2",
+      "FLAG:F_GND_R508",
+      "FLAG:F_GND_Q501"
     ]
   },
   "wires": [
-    { "net": "LED_SYS_B_K", "path": ["PORT:P_LED_SYS_B_K", [570, 550], "Q501.3"] },
-    { "net": "USB_COM_DET", "path": ["PORT:P_USB_COM_DET", [420, 480]] },
-    { "net": "USB_COM_DET", "path": [[420, 480], "Q501.1"] },
-    { "net": "USB_COM_DET", "path": [[420, 480], "R508.1"] },
-    { "net": "GND",         "path": ["R508.2", "FLAG:F_GND_R508"] },
-    { "net": "GND",         "path": ["Q501.2", "FLAG:F_GND_Q501"] }
+    {
+      "net": "LED_SYS_B_K",
+      "path": [
+        "PORT:P_LED_SYS_B_K",
+        [
+          570,
+          550
+        ],
+        "Q1201.3"
+      ]
+    },
+    {
+      "net": "USB_COM_DET",
+      "path": [
+        "PORT:P_USB_COM_DET",
+        [
+          420,
+          480
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_DET",
+      "path": [
+        [
+          420,
+          480
+        ],
+        "Q1201.1"
+      ]
+    },
+    {
+      "net": "USB_COM_DET",
+      "path": [
+        [
+          420,
+          480
+        ],
+        "R1201.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R1201.2",
+        "FLAG:F_GND_R508"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "Q1201.2",
+        "FLAG:F_GND_Q501"
+      ]
+    }
   ],
   "notes": [
-    { "x": 110, "y": 760, "text": "S12_LED_DRV_Q501 — ADX CORE-U v3 (PBP v3.0 / 3M Parent)", "size": 14, "color": "#113388", "bold": true },
-    { "x": 110, "y": 738, "text": "Parent: Q501 AO3400A (C20917, SOT-23-3, 30V 5.7A, -55~+150C) + R508 (100k Gate PD)", "size": 10, "color": "#2255AA", "bold": true },
-    { "x": 160, "y": 635, "text": "MODE 3 DEBUG INDICATOR SWITCH: USB_COM_DET (3.3V FROM S05 U404) TURNS ON LED_SYS BLUE (~2.3mA @ 5V -> CYAN WITH GREEN)", "size": 8, "color": "#336633", "bold": false },
-    { "x": 160, "y": 325, "text": "R508 (100k PD): HOLDS Q501 OFF DURING 3V3=0V / I_OFF HI-Z (0uA IN MODE 1/2, 33uA IN MODE 3); VDS_MAX=30V > 19.9V SURGE", "size": 8, "color": "#336633", "bold": false }
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S12_LED_DRV_Q501 — ADX CORE-U v3 (PBP v3.0 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "Parent: Q1201 AO3400A (C20917, SOT-23-3, 30V 5.7A, -55~+150C) + R1201 (100k Gate PD)",
+      "size": 10,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 160,
+      "y": 635,
+      "text": "MODE 3 DEBUG INDICATOR SWITCH: USB_COM_DET (3.3V FROM S05 U0501) TURNS ON LED_SYS BLUE (~2.3mA @ 5V -> CYAN WITH GREEN)",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    },
+    {
+      "x": 160,
+      "y": 325,
+      "text": "R1201 (100k PD): HOLDS Q1201 OFF DURING 3V3=0V / I_OFF HI-Z (0uA IN MODE 1/2, 33uA IN MODE 3); VDS_MAX=30V > 19.9V SURGE",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    }
   ]
 }

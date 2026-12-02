@@ -1,499 +1,405 @@
 {
-    "version": "2.0.0",
-    "projectId": "2446dd774bc8a820ce755f78fb030b69c81f375d7a0a37040d54ff0d635acb6f",
-    "components": {
-        "gge1": {
-            "props": {
-                "Unique ID": "gge1",
-                "Add into BOM": "yes",
-                "Convert to PCB": "yes",
-                "Device": "a566c0d424901a49",
-                "Footprint": "65e2c532f538f7ef",
-                "PCB Layer": "Default",
-                "Name": "={Manufacturer Part}",
-                "Designator": "U402",
-                "Symbol": "019fd079e3d0d8d9",
-                "LCSC Part Name": "USB转双串口芯片",
-                "Supplier Part": "C2826608",
-                "Manufacturer": "WCH(沁恒)",
-                "Manufacturer Part": "CH342K",
-                "Supplier Footprint": "ESSOP-10-150mil",
-                "JLCPCB Part Class": "Extended Part",
-                "Datasheet": "https://item.szlcsc.com/datasheet/CH342K/2970807.html",
-                "Supplier": "LCSC",
-                "3D Model": "a25d41e45a434c28a4d1f50c30bcf990|0819f05c4eef4c71ace90d822a990e87",
-                "3D Model Title": "SSOP-10_L5.0-W3.9-P1.00-LS6.0-BL-EP",
-                "3D Model Transform": "196.85,236.22,0,0,0,0,0,0,0",
-                "Applications Function": "USB to serial",
-                "USB Protocol": "USB 2.0",
-                "Number of Channels": "2",
-                "Voltage - Supply": "3.3V；5V",
-                "Data Rate": "3Mbps",
-                "Operating Temperature": "-40℃~+85℃",
-                "Current - Supply": "15mA",
-                "Quiescent Supply Current": "50uA",
-                "Features": "Programmable baud rate；Wake-up function；Built-in clock generator；Hardware flow control support；Low-power mode；Power-on reset",
-                "Description": "Applications Function:USB to serial USB Protocol:USB 2.0 Number of Channels:2 Voltage - Supply:3.3V；5V Voltage - Supply:3.3V；5V Data Rate:3Mbps Operating Temperature:-40℃~+85℃ Operating Temperature:-40℃~+85℃ Current - Supply:15mA Quiescent Supply Current:",
-                "Reuse Block": "",
-                "Group ID": "",
-                "Channel ID": "$1I2",
-                "DeviceName": "CH342K",
-                "FootprintName": "SSOP-10_L5.0-W3.9-P1.00-LS6.0-BL-EP"
-            },
-            "altLibs": {
-                "devices": [],
-                "footprints": []
-            },
-            "pinInfoMap": {
-                "1": {
-                    "name": "UD+",
-                    "number": "1",
-                    "net": "USB_COM_DP",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "1"
-                    }
-                },
-                "2": {
-                    "name": "UD-",
-                    "number": "2",
-                    "net": "USB_COM_DN",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "2"
-                    }
-                },
-                "3": {
-                    "name": "GND",
-                    "number": "3",
-                    "net": "GND",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "3"
-                    }
-                },
-                "4": {
-                    "name": "VDD5",
-                    "number": "4",
-                    "net": "USB_COM_VBUS",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "4"
-                    }
-                },
-                "5": {
-                    "name": "TXD1",
-                    "number": "5",
-                    "net": "MCU_USB_RX",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "5"
-                    }
-                },
-                "6": {
-                    "name": "RXD1",
-                    "number": "6",
-                    "net": "MCU_USB_TX",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "6"
-                    }
-                },
-                "7": {
-                    "name": "VIO",
-                    "number": "7",
-                    "net": "3V3",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "7"
-                    }
-                },
-                "8": {
-                    "name": "TXD0",
-                    "number": "8",
-                    "net": "CH342_UPDI_TX",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "8"
-                    }
-                },
-                "9": {
-                    "name": "RXD0",
-                    "number": "9",
-                    "net": "MCU_UPDI",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "9"
-                    }
-                },
-                "10": {
-                    "name": "V3",
-                    "number": "10",
-                    "net": "CH342_V3",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "10"
-                    }
-                },
-                "11": {
-                    "name": "GND",
-                    "number": "11",
-                    "net": "GND",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "11"
-                    }
-                }
-            }
+  "version": "2.0.0",
+  "projectId": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "components": {
+    "gge12": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "b979c4b0a9825a03",
+        "Footprint": "1ecf0a6fab8d266a",
+        "PCB Layer": "Default",
+        "Name": "CH342K",
+        "Designator": "U0201",
+        "Symbol": "42cc5f2bee9aa7a3",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I2",
+        "Manufacturer": "WCH(沁恒)",
+        "Manufacturer Part": "CH342K",
+        "Supplier": "LCSC",
+        "LCSC Part Name": "USB转双串口芯片",
+        "Supplier Footprint": "ESSOP-10-150mil",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CH342K/2970807.html",
+        "Applications Function": "USB to serial",
+        "USB Protocol": "USB 2.0",
+        "Number of Channels": "2",
+        "Data Rate": "3Mbps",
+        "Current - Supply": "15mA",
+        "Quiescent Supply Current": "50uA",
+        "Features": "Programmable baud rate；Wake-up function；Built-in clock generator；Hardware flow control support；Low-power mode；Power-on reset",
+        "Description": "Applications Function:USB to serial USB Protocol:USB 2.0 Number of Channels:2 Voltage - Supply:3.3V；5V Voltage - Supply:3.3V；5V Data Rate:3Mbps Operating Temperature:-40℃~+85℃ Operating Temperature:-40℃~+85℃ Current - Supply:15mA Quiescent Supply Current:",
+        "Voltage - Supply": "3.3V；5V",
+        "Operating Temperature": "-40℃~+85℃",
+        "Supplier Part": "C2826608",
+        "JLCPCB Part Class": "Extended Part",
+        "Unique ID": "gge12",
+        "3D Model": "a25d41e45a434c28a4d1f50c30bcf990|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SSOP-10_L5.0-W3.9-P1.00-LS6.0-BL-EP",
+        "3D Model Transform": "196.85,236.22,0,0,0,0,0,0,0",
+        "DeviceName": "CH342K",
+        "FootprintName": "SSOP-10_L5.0-W3.9-P1.00-LS6.0-BL-EP"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "UD+",
+          "number": "1",
+          "net": "USB_COM_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
         },
-        "gge2": {
-            "props": {
-                "Unique ID": "gge2",
-                "Add into BOM": "yes",
-                "Convert to PCB": "yes",
-                "Device": "245d145cc535ab67",
-                "PCB Layer": "Default",
-                "Symbol": "cdcac11d0585accf",
-                "Designator": "C402",
-                "Footprint": "a53fbf1aa125d952",
-                "Supplier": "LCSC",
-                "Manufacturer Part": "CL21B105KBFNNNE",
-                "Manufacturer": "SAMSUNG(三星)",
-                "Value": "1uF",
-                "Supplier Part": "C28323",
-                "JLCPCB Part Class": "Basic Part",
-                "LCSC Part Name": "1uF ±10% 50V",
-                "Supplier Footprint": "0805",
-                "Datasheet": "https://item.szlcsc.com/datasheet/CL21B105KBFNNNE/29074.html",
-                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
-                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
-                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
-                "Tolerance": "±10%",
-                "Voltage Rating": "50V",
-                "Temperature Coefficient": "X7R",
-                "Name": "={Value}",
-                "Description": "Capacitance:1uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
-                "Reuse Block": "",
-                "Group ID": "",
-                "Channel ID": "$1I3",
-                "DeviceName": "CL21B105KBFNNNE",
-                "FootprintName": "C0805"
-            },
-            "altLibs": {
-                "devices": [],
-                "footprints": []
-            },
-            "pinInfoMap": {
-                "1": {
-                    "name": "1",
-                    "number": "1",
-                    "net": "USB_COM_VBUS",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "1"
-                    }
-                },
-                "2": {
-                    "name": "2",
-                    "number": "2",
-                    "net": "GND",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "2"
-                    }
-                }
-            }
+        "2": {
+          "name": "UD-",
+          "number": "2",
+          "net": "USB_COM_DN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
         },
-        "gge3": {
-            "props": {
-                "Unique ID": "gge3",
-                "Add into BOM": "yes",
-                "Convert to PCB": "yes",
-                "Device": "bfba5591c46bba9b",
-                "Footprint": "b82872b4e40ecb05",
-                "PCB Layer": "Default",
-                "Name": "={Value}",
-                "Designator": "C403",
-                "Symbol": "c641ff43acbaf6f5",
-                "LCSC Part Name": "100nF ±10% 50V",
-                "Supplier Part": "C14663",
-                "Manufacturer": "YAGEO(国巨)",
-                "Manufacturer Part": "CC0603KRX7R9BB104",
-                "Supplier Footprint": "0603",
-                "JLCPCB Part Class": "Basic Part",
-                "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
-                "Supplier": "LCSC",
-                "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
-                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
-                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
-                "Value": "100nF",
-                "Tolerance": "±10%",
-                "Voltage Rating": "50V",
-                "Temperature Coefficient": "X7R",
-                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
-                "Reuse Block": "",
-                "Group ID": "",
-                "Channel ID": "$1I4",
-                "DeviceName": "CC0603KRX7R9BB104",
-                "FootprintName": "C0603"
-            },
-            "altLibs": {
-                "devices": [],
-                "footprints": []
-            },
-            "pinInfoMap": {
-                "1": {
-                    "name": "1",
-                    "number": "1",
-                    "net": "CH342_V3",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "1"
-                    }
-                },
-                "2": {
-                    "name": "2",
-                    "number": "2",
-                    "net": "GND",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "2"
-                    }
-                }
-            }
+        "3": {
+          "name": "GND",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
         },
-        "gge4": {
-            "props": {
-                "Unique ID": "gge4",
-                "Add into BOM": "yes",
-                "Convert to PCB": "yes",
-                "Device": "bfba5591c46bba9b",
-                "Footprint": "b82872b4e40ecb05",
-                "PCB Layer": "Default",
-                "Name": "={Value}",
-                "Designator": "C404",
-                "Symbol": "c641ff43acbaf6f5",
-                "LCSC Part Name": "100nF ±10% 50V",
-                "Supplier Part": "C14663",
-                "Manufacturer": "YAGEO(国巨)",
-                "Manufacturer Part": "CC0603KRX7R9BB104",
-                "Supplier Footprint": "0603",
-                "JLCPCB Part Class": "Basic Part",
-                "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
-                "Supplier": "LCSC",
-                "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
-                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
-                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
-                "Value": "100nF",
-                "Tolerance": "±10%",
-                "Voltage Rating": "50V",
-                "Temperature Coefficient": "X7R",
-                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
-                "Reuse Block": "",
-                "Group ID": "",
-                "Channel ID": "$1I5",
-                "DeviceName": "CC0603KRX7R9BB104",
-                "FootprintName": "C0603"
-            },
-            "altLibs": {
-                "devices": [],
-                "footprints": []
-            },
-            "pinInfoMap": {
-                "1": {
-                    "name": "1",
-                    "number": "1",
-                    "net": "3V3",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "1"
-                    }
-                },
-                "2": {
-                    "name": "2",
-                    "number": "2",
-                    "net": "GND",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "2"
-                    }
-                }
-            }
+        "4": {
+          "name": "VDD5",
+          "number": "4",
+          "net": "USB_COM_VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
         },
-        "gge5": {
-            "props": {
-                "Unique ID": "gge5",
-                "Add into BOM": "yes",
-                "Convert to PCB": "yes",
-                "Device": "fbc98b61456ff3b2",
-                "PCB Layer": "Default",
-                "Symbol": "e5031ecdcd02828a",
-                "Designator": "D402",
-                "Footprint": "8416dccdaf4339e0",
-                "Supplier": "LCSC",
-                "Manufacturer": "DIODES(美台)",
-                "Manufacturer Part": "BAT54WS-7-F",
-                "Supplier Part": "C124205",
-                "JLCPCB Part Class": "Extended Part",
-                "LCSC Part Name": "电压:30V 电流:100mA",
-                "Supplier Footprint": "SOD-323",
-                "Datasheet": "https://item.szlcsc.com/datasheet/BAT54WS-7-F/125480.html",
-                "3D Model": "533ebfb2f206414f9035ed0ccba1097d|0819f05c4eef4c71ace90d822a990e87",
-                "3D Model Title": "SOD-323_L1.8-W1.3-LS2.5-RD",
-                "3D Model Transform": "104.3305,51.181,0,0,0,0,0,-0.004,0",
-                "Diode Configuration": "1 Independent",
-                "Voltage - Forward(Vf@If)": "1V@100mA",
-                "Voltage - DC Reverse(Vr)": "30V",
-                "Current - Rectified": "100mA",
-                "Reverse Leakage Current (Ir)": "2uA@25V",
-                "Operating Junction Temperature Range": "-65℃~+150℃",
-                "Non-Repetitive Peak Forward Surge Current": "600mA",
-                "Power Dissipation": "200mW",
-                "Name": "={Manufacturer Part}",
-                "Description": "Diode Configuration:1 Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:100mA Reverse Leakage Current (Ir):2uA@25V Operating Junction Temperature Range:-65℃~+150℃ Operating Junction Temperature Range:-65℃~+150℃",
-                "Reuse Block": "",
-                "Group ID": "",
-                "Channel ID": "$1I6",
-                "DeviceName": "BAT54WS-7-F",
-                "FootprintName": "SOD-323_L1.8-W1.3-LS2.5-RD"
-            },
-            "altLibs": {
-                "devices": [],
-                "footprints": []
-            },
-            "pinInfoMap": {
-                "1": {
-                    "name": "1",
-                    "number": "1",
-                    "net": "CH342_UPDI_TX",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "1"
-                    }
-                },
-                "2": {
-                    "name": "2",
-                    "number": "2",
-                    "net": "MCU_UPDI",
-                    "pinClass": "",
-                    "pinDifferentialPairClass": "",
-                    "props": {
-                        "Pin Number": "2"
-                    }
-                }
-            }
+        "5": {
+          "name": "TXD1",
+          "number": "5",
+          "net": "MCU_USB_RX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        },
+        "6": {
+          "name": "RXD1",
+          "number": "6",
+          "net": "MCU_USB_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "6"
+          }
+        },
+        "7": {
+          "name": "VIO",
+          "number": "7",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "7"
+          }
+        },
+        "8": {
+          "name": "TXD0",
+          "number": "8",
+          "net": "CH342_UPDI_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "8"
+          }
+        },
+        "9": {
+          "name": "RXD0",
+          "number": "9",
+          "net": "MCU_UPDI",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "9"
+          }
+        },
+        "10": {
+          "name": "V3",
+          "number": "10",
+          "net": "CH342_V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "10"
+          }
+        },
+        "11": {
+          "name": "GND",
+          "number": "11",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "11"
+          }
         }
+      }
     },
-    "designRule": {
-        "trackPhysics": {
-            "copperThickness1oz": {
-                "name": "copperThickness1oz",
-                "isDefault": true,
-                "unit": "mm",
-                "strokeValue": {
-                    "common": {
-                        "min": 0.127,
-                        "max": 2.54,
-                        "default": 0.254
-                    }
-                }
-            },
-            "copperThickness2oz": {
-                "name": "copperThickness2oz",
-                "isDefault": false,
-                "unit": "mm",
-                "strokeValue": {
-                    "common": {
-                        "min": 0.203,
-                        "max": 2.54,
-                        "default": 0.254
-                    }
-                }
-            }
+    "gge13": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "6a5cb1356ca2b37c",
+        "PCB Layer": "Default",
+        "Symbol": "29716632ebcca248",
+        "Designator": "N_C0201",
+        "Footprint": "a371791e37e15f5d",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "CL21B105KBFNNNE",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Value": "1uF",
+        "Supplier Part": "C28323",
+        "JLCPCB Part Class": "Basic Part",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I3",
+        "LCSC Part Name": "1uF ±10% 50V",
+        "Supplier Footprint": "0805",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL21B105KBFNNNE/29074.html",
+        "Tolerance": "±10%",
+        "Description": "Capacitance:1uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+        "Name": "1uF",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X7R",
+        "Unique ID": "gge13",
+        "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+        "DeviceName": "CL21B105KBFNNNE",
+        "FootprintName": "C0805"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "USB_COM_VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
         },
-        "netRule": {
-            "USB_COM_VBUS": {
-                "net": "USB_COM_VBUS",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "GND": {
-                "net": "GND",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "CH342_V3": {
-                "net": "CH342_V3",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "3V3": {
-                "net": "3V3",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "USB_COM_DP": {
-                "net": "USB_COM_DP",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "USB_COM_DN": {
-                "net": "USB_COM_DN",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "MCU_UPDI": {
-                "net": "MCU_UPDI",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "CH342_UPDI_TX": {
-                "net": "CH342_UPDI_TX",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "MCU_USB_TX": {
-                "net": "MCU_USB_TX",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            },
-            "MCU_USB_RX": {
-                "net": "MCU_USB_RX",
-                "ruleMap": {
-                    "TrackPhysics": ""
-                }
-            }
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
         }
+      }
     },
-    "differentialPair": {},
-    "netClass": {},
-    "equalLengthNetGroup": {},
-    "differentialPairGroups": {}
+    "gge14": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "3f114a798c0f0b2b",
+        "Footprint": "1ec0f1ff88dc3a3d",
+        "PCB Layer": "Default",
+        "Name": "100nF",
+        "Designator": "N_C0202",
+        "Symbol": "db249c3769a3bfae",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I4",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Supplier": "LCSC",
+        "LCSC Part Name": "100nF ±10% 50V",
+        "Supplier Footprint": "0603",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+        "Value": "100nF",
+        "Tolerance": "±10%",
+        "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X7R",
+        "Supplier Part": "C14663",
+        "JLCPCB Part Class": "Basic Part",
+        "Unique ID": "gge14",
+        "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "FootprintName": "C0603"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "CH342_V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "gge15": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "3f114a798c0f0b2b",
+        "Footprint": "1ec0f1ff88dc3a3d",
+        "PCB Layer": "Default",
+        "Name": "100nF",
+        "Designator": "N_C0203",
+        "Symbol": "db249c3769a3bfae",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I5",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Supplier": "LCSC",
+        "LCSC Part Name": "100nF ±10% 50V",
+        "Supplier Footprint": "0603",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+        "Value": "100nF",
+        "Tolerance": "±10%",
+        "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X7R",
+        "Supplier Part": "C14663",
+        "JLCPCB Part Class": "Basic Part",
+        "Unique ID": "gge15",
+        "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "FootprintName": "C0603"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "gge16": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "d97a3dda03e1f490",
+        "PCB Layer": "Default",
+        "Symbol": "48aac420cad58cf4",
+        "Designator": "D0201",
+        "Footprint": "1227466129ee1fc3",
+        "Supplier": "LCSC",
+        "Manufacturer": "DIODES(美台)",
+        "Manufacturer Part": "BAT54WS-7-F",
+        "Supplier Part": "C124205",
+        "JLCPCB Part Class": "Extended Part",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I6",
+        "LCSC Part Name": "电压:30V 电流:100mA",
+        "Supplier Footprint": "SOD-323",
+        "Datasheet": "https://item.szlcsc.com/datasheet/BAT54WS-7-F/125480.html",
+        "Diode Configuration": "1 Independent",
+        "Voltage - Forward(Vf@If)": "1V@100mA",
+        "Current - Rectified": "100mA",
+        "Reverse Leakage Current (Ir)": "2uA@25V",
+        "Non-Repetitive Peak Forward Surge Current": "600mA",
+        "Power Dissipation": "200mW",
+        "Description": "Diode Configuration:1 Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:100mA Reverse Leakage Current (Ir):2uA@25V Operating Junction Temperature Range:-65℃~+150℃ Operating Junction Temperature Range:-65℃~+150℃",
+        "Name": "BAT54WS-7-F",
+        "Voltage - DC Reverse(Vr)": "30V",
+        "Operating Junction Temperature Range": "-65℃~+150℃",
+        "Unique ID": "gge16",
+        "3D Model": "533ebfb2f206414f9035ed0ccba1097d|0819f05c4eef4c71ace90d822a990e87",
+        "3D Model Title": "SOD-323_L1.8-W1.3-LS2.5-RD",
+        "3D Model Transform": "104.3305,51.181,0,0,0,0,0,-0.004,0",
+        "DeviceName": "BAT54WS-7-F",
+        "FootprintName": "SOD-323_L1.8-W1.3-LS2.5-RD"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "CH342_UPDI_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "MCU_UPDI",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    }
+  }
 }

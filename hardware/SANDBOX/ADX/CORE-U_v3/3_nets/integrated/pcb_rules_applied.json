@@ -1,213 +1,126 @@
 {
-  "importOk": true,
-  "compCount": 74,
-  "ntRefs": [
-    "NT101",
-    "NT102",
-    "NT103",
-    "NT104",
-    "NT105",
-    "NT106",
-    "NT201",
-    "NT202",
-    "NT203",
-    "NT204",
-    "NT301",
-    "NT501",
-    "NT502",
-    "NT503"
-  ],
-  "netCount": 62,
-  "pcbNetNames": [
-    "3V3",
-    "3V3_MCU_VDD",
-    "3V3_SENSE_V",
-    "ADX_P01_AIN",
-    "ADX_P02_CLK",
-    "ADX_P03_DE",
-    "ADX_P04_TX",
-    "ADX_P05_RX",
-    "ADX_P06_SCL",
-    "ADX_P07_SDA",
-    "ADX_P08_CS",
-    "ADX_P09_MOSI",
-    "ADX_P10_MISO",
-    "ADX_P11_SCK",
-    "CH342_UPDI_TX",
-    "CH342_V3",
-    "EFUSE_DVDT",
-    "EFUSE_EN",
-    "EFUSE_FLT_N",
-    "EFUSE_ILM",
-    "EFUSE_OVLO",
-    "GND",
-    "LED_MCU_G_A",
-    "LED_MCU_K",
-    "LED_MCU_R_A",
-    "LED_SYS_B_A",
-    "LED_SYS_B_K",
-    "LED_SYS_G_A",
-    "LED_SYS_G_JP",
-    "LED_SYS_R_A",
-    "MCU_LED_PWM",
-    "MCU_UPDI",
-    "MCU_USB_COM_DET",
-    "MCU_USB_RX",
-    "MCU_USB_TX",
-    "Q502_GATE",
-    "USB_COM_CC1",
-    "USB_COM_CC2",
-    "USB_COM_DET",
-    "USB_COM_DET_IN",
-    "USB_COM_DN",
-    "USB_COM_DP",
-    "USB_COM_VBUS",
-    "USB_POW_CC1",
-    "USB_POW_CC2",
-    "USB_POW_VBUS",
-    "USB_POW_VBUS_A9",
-    "USB_POW_VBUS_B9",
-    "USB_POW_VBUS_DIV",
-    "USB_POW_VBUS_LED",
-    "USB_POW_VBUS_U101",
-    "VBUS_EFUSE",
-    "VBUS_EFUSE_SNS",
-    "VBUS_EFUSE_U101",
-    "VBUS_ISENSE",
-    "VBUS_PROT",
-    "VBUS_PROT_DIV",
-    "VBUS_PROT_LDO",
-    "VBUS_PROT_LED_MCU",
-    "VBUS_PROT_LED_SYS",
-    "VBUS_PROT_SNS",
-    "VBUS_VSENSE"
-  ],
-  "preAnchors": {
-    "J401": {
-      "x_mm": 31,
-      "y_mm": 6.57,
-      "rot": 0,
-      "locked": true
-    },
-    "CN301": {
-      "x_mm": 44,
-      "y_mm": 51,
-      "rot": 0,
-      "locked": true
-    },
-    "LED501": {
-      "x_mm": 58.5,
-      "y_mm": 4.5,
-      "rot": 0,
-      "locked": true
-    },
-    "LED502": {
-      "x_mm": 43.5,
-      "y_mm": 4.5,
-      "rot": 0,
-      "locked": true
-    },
-    "J101": {
-      "x_mm": 4.693,
-      "y_mm": -10.441,
-      "rot": 0,
-      "locked": false
-    }
-  },
-  "postAnchors": {
-    "J401": {
-      "x_mm": 31,
-      "y_mm": 6.57,
-      "rot": 0,
-      "locked": true
-    },
-    "CN301": {
-      "x_mm": 44,
-      "y_mm": 51,
-      "rot": 0,
-      "locked": true
-    },
-    "LED501": {
-      "x_mm": 58.5,
-      "y_mm": 4.5,
-      "rot": 0,
-      "locked": true
-    },
-    "LED502": {
-      "x_mm": 43.5,
-      "y_mm": 4.5,
-      "rot": 0,
-      "locked": true
-    },
-    "J101": {
-      "x_mm": 4.693,
-      "y_mm": -10.441,
-      "rot": 0,
-      "locked": false
-    }
-  },
-  "removedConstraintRegs": 0,
-  "prohibitRegs": [
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    },
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    },
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    },
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    },
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    },
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    },
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    },
-    {
-      "name": "",
-      "layer": 12,
-      "locked": true
-    }
-  ],
-  "netClassCount": 11,
-  "regionRuleCount": 0,
-  "nonConnDrcCount": 0,
-  "nonConnErrs": [],
+  "project": "Sandbox_ADX_CORE_U_v3_INTEGRATED",
+  "projectUuid": "f095edfff0154b74bc472f7efcd987a6a8eba8256b6bc83b481318487fc17b52",
+  "pcbUuid": "c7bd38f178d3c92b",
+  "revision": "v1.3",
+  "updatedAt": "2026-12-02T00:33:19.621Z",
   "source_sheets_sha256": {
-    "S01_EFUSE_TPS259470": "25f6a94bc85874b57625f683438d509333a1d29bf1ec3c0b974916d5a42631cf",
-    "S02_USB_CH342K": "1cc2033025be5b495569560ee8feacae4840938a881d00938918765d2e25b03b",
-    "S03_USB_COM_16P": "d7d6a4625b86488b25b7189dd2ace3e15639a915e985c6a578a3d8d9c7354632",
-    "S04_USB_COM_ESD": "d0714a5f1d911f3fda8241ad4fc30f85dc2f7830108f90cf9ebb1b472f318e87",
-    "S05_USB_COM_DET": "7ec007a28aecfca1fdd064240b78064543781f6885bf65667a03b59985684676",
-    "S06_USB_POW_6P": "6fbd818e935c56da7a48b2f46e400cbb906b3040968af56e3fbb5479ae272b02",
-    "S07_LDO_TPS70933": "bb940db56855d15a165e22a6696ecfae315c923fbac5cfc144af016b88ff96ef",
-    "S08_SENSE_TP181A2": "950adb8d33821aa2da266f5470075a34e0817423a61884098dfd856f1aa3b637",
-    "S09_MCU_ATTINY1616": "b3801f66c4c7c21536b17551ab106aa277a253c6f7a8b42a5711930162778d43",
-    "S10_BUS_IDC20P": "064386a1f6214aa1e1320c5a40f54b4f6452a516c1e79bc8178fb278bf937436",
-    "S11_LED_SYS": "347e512025cb50b6d85108fb16f2cbff918abc4905b92f342af368619a22a110",
-    "S12_LED_DRV_Q501": "a5d9f56e362c9c3979f78e6b01d89dba3f32f1e5e6cfae0232a4f5a2daa33a64",
-    "S13_LED_MCU": "6f1327269d1e27862e67240636e542fe6f962aa18f209364c102a8b0250d3c35",
-    "S14_LED_DRV_Q502": "9fbc152f57993158b1110b5b6ab1ffcff9633b4256d3d2a677e0412523eac7c5"
+    "S01_EFUSE_TPS259470": "fbc1dfbad639c076d247acdcd5e5d60d5386ad4aa9f53355b3102f3c10e374fe",
+    "S02_USB_CH342K": "70adc869df776709c640501e4818b53b313831e26c4991988cfd08d932fb4990",
+    "S03_USB_COM_16P": "4fb45f901075708e2f64361af2c1109a041af3e0e260438c684fbfea43d4dc86",
+    "S04_USB_COM_ESD": "62253ebb91bad7e5a77b480114e93b29ec996aaff55ceacb4ae046738aa27d17",
+    "S05_USB_COM_DET": "7990362902f31952accfac18ea72b7e2981ab4e77086d076ede57127570393ba",
+    "S06_USB_POW_6P": "fd59089d11f8f25ee023cfc5f60cf445a93c6583a44532eeb59417f51b493d46",
+    "S07_LDO_TPS70933": "9682f8632086928ed2b2bb61bf70d773dbe9764db5dbc284d1de03f1b5a0a57d",
+    "S08_SENSE_TP181A2": "a6e533bff767a58ca99678ea2c684dc30ad6bc07725a4f3d1a02abcd5f5424f5",
+    "S09_MCU_ATTINY1616": "6eadcfd9681f3f88e009a0f9d89ff75862f2b2dba01ef925f0b282d5accbace2",
+    "S10_BUS_IDC20P": "f2b34c27bdb71b851121480c7b2999f85d8a950a5aaab8c93bc7fb71fdc43e8b",
+    "S11_LED_SYS": "72fd4c484a59ba6f3b16cd5babaf6b0945aad8379ed5a3a97a8e18653af12f66",
+    "S12_LED_DRV_Q501": "dc868f591021526d823534486c14c58b55ff80be2ce8412ade88d9095d39fa43",
+    "S13_LED_MCU": "8f4cf7cfda35a8913d59d7cbda5699725158790775dbf6645c709d560246cf1a",
+    "S14_LED_DRV_Q502": "e0bcffaa5b2258643a28ada120cb88326472872445976f7ccd25437bf886eade"
   },
-  "updatedAt": "2026-12-01T15:14:10.184Z"
+  "ruleConfigName": "ADX_CORE_U_v3_2L_1oz",
+  "netClassCount": 11,
+  "netClassNames": [
+    "ANALOG_SENSE",
+    "GND_PLANE",
+    "HIGH_Z_PROT",
+    "POWER_1A_PIN",
+    "POWER_2A",
+    "POWER_3V3_PIN",
+    "POWER_BRANCH",
+    "POWER_LOGIC",
+    "POWER_U101_PIN",
+    "SIG_STD",
+    "USB_DIFF_FS"
+  ],
+  "totalPcbNets": 62,
+  "componentCount": 74,
+  "ntCount": 14,
+  "ntRefs": [
+    "K_NT0801",
+    "K_NT0802",
+    "NT0103",
+    "NT0701",
+    "NT0804",
+    "NT1101",
+    "NT1102",
+    "NT1301",
+    "N_NT0101",
+    "N_NT0102",
+    "N_NT0601",
+    "N_NT0602",
+    "N_NT0803",
+    "N_NT0901"
+  ],
+  "postAnchors": {
+    "J0301": {
+      "x_mm": 31,
+      "y_mm": 6.57,
+      "rot": 0,
+      "locked": true
+    },
+    "CN1001": {
+      "x_mm": 44,
+      "y_mm": 51,
+      "rot": 0,
+      "locked": true
+    },
+    "LED1101": {
+      "x_mm": 58.5,
+      "y_mm": 4.5,
+      "rot": 0,
+      "locked": true
+    },
+    "LED1301": {
+      "x_mm": 43.5,
+      "y_mm": 4.5,
+      "rot": 0,
+      "locked": true
+    },
+    "J0601": {
+      "x_mm": 71,
+      "y_mm": 5.5,
+      "rot": 0,
+      "locked": true
+    }
+  },
+  "prohibitRegionCount": 8,
+  "prohibitRegions": [
+    {
+      "name": "",
+      "locked": true
+    },
+    {
+      "name": "",
+      "locked": true
+    },
+    {
+      "name": "",
+      "locked": true
+    },
+    {
+      "name": "",
+      "locked": true
+    },
+    {
+      "name": "",
+      "locked": true
+    },
+    {
+      "name": "",
+      "locked": true
+    },
+    {
+      "name": "",
+      "locked": true
+    },
+    {
+      "name": "",
+      "locked": true
+    }
+  ],
+  "constraintRegionCount": 0,
+  "nonConnDrcCount": 0
 }

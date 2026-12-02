@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # ADX CORE-U v3 仕様・工程凍結台帳（Freeze Ledger）
 
-- **適用規約**: [hardware/pbp/pbp_rules.md](../../../../pbp/pbp_rules.md)（v3.0）＋ [plan/development_plan.md](development_plan.md)（Phase 2 自律連続生成 ＆ バッチ人間検収特例）
+- **適用規約**: [hardware/pbp/pbp_rules.md](../../../../pbp/pbp_rules.md)（v3.0）＋ [pbp_naming_convention.md](../../../../pbp/pbp_naming_convention.md)（v1.0 Approved）＋ [plan/development_plan.md](development_plan.md)
 - **Phase 2 状態定義**: `Open → Draft → StaticOK → Rendered → Audited → Documented → Frozen`
 
 ---
@@ -14,32 +14,33 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | Phase | 対象 | 状態 | 凍結日 | 備考 |
 | :-: | :--- | :-: | :-: | :--- |
-| **Phase 0** | 骨格・環境確認・`spec.md` v0.7 同期 | **`Frozen`** | `2026-12-01` | MCP `doctor` OK / `parts.sqlite` OK / `adx_reducer_pad` 本版 5 デバイス認識済 / `rev6/spec.md` v0.7 同期済 |
-| **Phase 1** | [`1_architecture/`](../1_architecture/)（14 頁マニフェスト・14 点 `NT*` マップ・`AUD-05/07` 差分・NetPort 契約） | **`Unfrozen (v1.2)`** | — | `masafuro` 指示（2026-12-01）により v1.2 解凍：`J101.A9/B9`（`NT103/104`）・`U101.5/6`（`NT105/106`）の 4 点 `NT*` 追加（計 14 点、Constraint Region 0 化） |
+| **Phase 0** | 骨格・環境確認・`spec.md` v0.7 同期 | **`Frozen`** | `2026-12-01` | MCP `doctor` OK / `parts.sqlite` OK / `adx_reducer_pad` v1.1.0（7 デバイス）認識済 / `rev6/spec.md` v0.7 同期済 |
+| **Phase 1** | [`1_architecture/`](../1_architecture/)（14 頁マニフェスト・14 点 `NT*` マップ・`AUD-05/07` 差分・NetPort 契約） | **`v1.3 Synced`** | — | `masafuro` 承認（2026-12-02）：[v1_3_ref_reorg_plan.md](v1_3_ref_reorg_plan.md) に基づき全 74 部品を `[<Tag>_]<Prefix><PP><EE>` へ純粋 1:1 全単射改名（電気的 100% 等価証明済） |
 
 ---
 
-## 2. Phase 2（`2_pages/`）14 頁凍結台帳（3M Parent ＋ 10 点 `NT*` Reducer Pad）
+## 2. Phase 2（`2_pages/`）14 頁凍結台帳（3M Parent 14 点 ＋ 14 点 `NT*` Reducer Pad / v1.3 記名準拠）
 
-> [!TIP]
-> **Phase 2 全 14 頁 `Frozen`（`2026-12-01 21:01`、`masafuro` 承認：[2_pages/approval.md](../2_pages/approval.md)）**。独立 Read-Only PDF 監査 14/14 頁 `FAIL: 0 / CLEARED`、実部品 60 点・`NT*` 10 点（BOM 混入 0 件）、R9 SHA-256 100% 一致。
+> [!NOTE]
+> - **R2 歴史的証跡不変性の注記**: `S12_LED_DRV_Q501`・`S14_LED_DRV_Q502` のフォルダ名は、凍結済み [2_pages/approval.md](../2_pages/approval.md) のパス整合および Git 履歴保全のため **意図的に維持**（人間マネージャー承認済・案 A）。内部の 3M 親リファレンスは v1.3 規約準拠の `Q1201`・`Q1401` へ再編済。
+> - **v1.3 等価性**: 全 14 頁・62 ネット・241 接続論理ピン・30 品番 / 60 実部品 BOM（`NT*` 0 リーク）は v1.2 凍結設計と 1:1 全単射で 100% 電気的等価（`verify_v13_rename_equivalence.py` 6/6 PASS）。
 
-| Page ID | ページフォルダ | 親部品（Ref / MPN / LCSC） | 搭載 `NT*` / v3 差分 | 状態 | 独立 PDF 監査 | `sheet.json` SHA-256 (先頭 8) | 凍結日 |
+| Page ID | ページフォルダ | 親部品（v1.3 Ref / MPN / LCSC） | 搭載 `NT*` / 差分 | 状態 | 独立監査 | `sheet.json` SHA-256 (先頭 8) | 凍結日 |
 | :-: | :--- | :--- | :--- | :-: | :-: | :-: | :-: |
-| **`S01`** | [`S01_EFUSE_TPS259470`](../2_pages/S01_EFUSE_TPS259470/) | `U101` `TPS259470ARPWR` (`C3662799`) | **`NT101`** (`150_025`), **`NT105/106`** (`150_030`) | **`Audited (v1.2)`** | `PASS WITH NOTES` (`F:0/W:2`, Rev 1.2) | `25f6a94b` | — |
-| **`S02`** | [`S02_USB_CH342K`](../2_pages/S02_USB_CH342K/) | `U402` `CH342K` (`C2826608`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`) | `1cc20330` | `2026-12-01` |
-| **`S03`** | [`S03_USB_COM_16P`](../2_pages/S03_USB_COM_16P/) | `J401` `UC09-0B16F00P11` (`C36936538`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`) | `d7d6a462` | `2026-12-01` |
-| **`S04`** | [`S04_USB_COM_ESD`](../2_pages/S04_USB_COM_ESD/) | `U401` `USBLC6-2SC6` (`C2827654`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `d0714a5f` | `2026-12-01` |
-| **`S05`** | [`S05_USB_COM_DET`](../2_pages/S05_USB_COM_DET/) | `U404` `SN74LVC1G17DBVR(UMW)` (`C7394021`) | **`AUD-07` 解消** (`47k/47k`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`) | `7ec007a2` | `2026-12-01` |
-| **`S06`** | [`S06_USB_POW_6P`](../2_pages/S06_USB_POW_6P/) | `J101` `HH 6P TYPE-C (Y026X)` (`C52711237`) | **`NT103/104`** (`150_070`) | **`Audited (v1.2)`** | `PASS WITH NOTES` (`F:0/W:3`, Rev 1.2) | `6fbd818e` | — |
-| **`S07`** | [`S07_LDO_TPS70933`](../2_pages/S07_LDO_TPS70933/) | `U102` `TPS70933DBVR` (`C89347`) | **`NT102`** (`150_040`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `bb940db5` | `2026-12-01` |
-| **`S08`** | [`S08_SENSE_TP181A2`](../2_pages/S08_SENSE_TP181A2/) | `U201` `TP181A2-CR` (`C2902350`) | **`NT201/202`** (`150_020`), **`NT203`** (`150_025`), **`NT204`** (`040_020`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`, Rev 1.1) | `950adb8d` | `2026-12-01` |
-| **`S09`** | [`S09_MCU_ATTINY1616`](../2_pages/S09_MCU_ATTINY1616/) | `U301` `ATTINY1616-MNR` (`C507118`) | **`NT301`** (`040_020`) ＋ **`AUD-05` 解消** (`R304 10kΩ`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`, Rev 1.1) | `b3801f66` | `2026-12-01` |
-| **`S10`** | [`S10_BUS_IDC20P`](../2_pages/S10_BUS_IDC20P/) | `CN301` `2.54-2*10P直牛角` (`C9039`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `064386a1` | `2026-12-01` |
-| **`S11`** | [`S11_LED_SYS`](../2_pages/S11_LED_SYS/) | `LED501` `HVRTB-3433EPX` (`C5246356`) | **`NT501/502`** (`150_025`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:2`) | `347e5120` | `2026-12-01` |
-| **`S12`** | [`S12_LED_DRV_Q501`](../2_pages/S12_LED_DRV_Q501/) | `Q501` `AO3400A` (`C20917`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `a5d9f56e` | `2026-12-01` |
-| **`S13`** | [`S13_LED_MCU`](../2_pages/S13_LED_MCU/) | `LED502` `HVRTB-3433EPX` (`C5246356`) | **`NT503`** (`150_025`) | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `6f132726` | `2026-12-01` |
-| **`S14`** | [`S14_LED_DRV_Q502`](../2_pages/S14_LED_DRV_Q502/) | `Q502` `AO3400A` (`C20917`) | — | **`Frozen`** | `PASS WITH NOTES` (`F:0/W:1`) | `9fbc152f` | `2026-12-01` |
+| **`S01`** | [`S01_EFUSE_TPS259470`](../2_pages/S01_EFUSE_TPS259470/) | `U0101` `TPS259470ARPWR` (`C3662799`) | **`N_NT0101/N_NT0102`** (`150_030`), **`NT0103`** (`150_025`) | **`v1.3 Synced`** | v1.2 PDF `F:0/W:2` ＋ v1.3 等価監査 | `fbc1dfba` | — |
+| **`S02`** | [`S02_USB_CH342K`](../2_pages/S02_USB_CH342K/) | `U0201` `CH342K` (`C2826608`) | — | **`v1.3 Synced`** | v1.0 PDF `F:0/W:2` ＋ v1.3 等価監査 | `70adc869` | — |
+| **`S03`** | [`S03_USB_COM_16P`](../2_pages/S03_USB_COM_16P/) | `J0301` `UC09-0B16F00P11` (`C36936538`) | — | **`v1.3 Synced`** | v1.0 PDF `F:0/W:2` ＋ v1.3 等価監査 | `4fb45f90` | — |
+| **`S04`** | [`S04_USB_COM_ESD`](../2_pages/S04_USB_COM_ESD/) | `U0401` `USBLC6-2SC6` (`C2827654`) | — | **`v1.3 Synced`** | v1.0 PDF `F:0/W:1` ＋ v1.3 等価監査 | `62253ebb` | — |
+| **`S05`** | [`S05_USB_COM_DET`](../2_pages/S05_USB_COM_DET/) | `U0501` `SN74LVC1G17DBVR(UMW)` (`C7394021`) | **`AUD-07` 解消** (`47k/47k`) | **`v1.3 Synced`** | v1.0 PDF `F:0/W:2` ＋ v1.3 等価監査 | `79903629` | — |
+| **`S06`** | [`S06_USB_POW_6P`](../2_pages/S06_USB_POW_6P/) | `J0601` `HH 6P TYPE-C (Y026X)` (`C52711237`) | **`N_NT0601/N_NT0602`** (`150_070`) | **`v1.3 Synced`** | v1.2 PDF `F:0/W:3` ＋ v1.3 等価監査 | `fd59089d` | — |
+| **`S07`** | [`S07_LDO_TPS70933`](../2_pages/S07_LDO_TPS70933/) | `U0701` `TPS70933DBVR` (`C89347`) | **`NT0701`** (`150_040`) | **`v1.3 Synced`** | v1.0 PDF `F:0/W:1` ＋ v1.3 等価監査 | `9682f863` | — |
+| **`S08`** | [`S08_SENSE_TP181A2`](../2_pages/S08_SENSE_TP181A2/) | `U0801` `TP181A2-CR` (`C2902350`) | **`K_NT0801/K_NT0802`** (`150_020`), **`N_NT0803`** (`040_020`), **`NT0804`** (`150_025`) | **`v1.3 Synced`** | v1.1 PDF `F:0/W:2` ＋ v1.3 等価監査 | `a6e533bf` | — |
+| **`S09`** | [`S09_MCU_ATTINY1616`](../2_pages/S09_MCU_ATTINY1616/) | `U0901` `ATTINY1616-MNR` (`C507118`) | **`N_NT0901`** (`040_020`) ＋ **`AUD-05` 解消** (`R0904 10kΩ`) | **`v1.3 Synced`** | v1.1 PDF `F:0/W:1` ＋ v1.3 等価監査 | `6eadcfd9` | — |
+| **`S10`** | [`S10_BUS_IDC20P`](../2_pages/S10_BUS_IDC20P/) | `CN1001` `2.54-2*10P直牛角` (`C9039`) | — | **`v1.3 Synced`** | v1.0 PDF `F:0/W:1` ＋ v1.3 等価監査 | `f2b34c27` | — |
+| **`S11`** | [`S11_LED_SYS`](../2_pages/S11_LED_SYS/) | `LED1101` `HVRTB-3433EPX` (`C5246356`) | **`NT1101/NT1102`** (`150_025`) | **`v1.3 Synced`** | v1.0 PDF `F:0/W:2` ＋ v1.3 等価監査 | `72fd4c48` | — |
+| **`S12`** | [`S12_LED_DRV_Q501`](../2_pages/S12_LED_DRV_Q501/) | `Q1201` `AO3400A` (`C20917`) | *(フォルダ名 R2 保全)* | **`v1.3 Synced`** | v1.0 PDF `F:0/W:1` ＋ v1.3 等価監査 | `dc868f59` | — |
+| **`S13`** | [`S13_LED_MCU`](../2_pages/S13_LED_MCU/) | `LED1301` `HVRTB-3433EPX` (`C5246356`) | **`NT1301`** (`150_025`) | **`v1.3 Synced`** | v1.0 PDF `F:0/W:1` ＋ v1.3 等価監査 | `8f4cf7cf` | — |
+| **`S14`** | [`S14_LED_DRV_Q502`](../2_pages/S14_LED_DRV_Q502/) | `Q1401` `AO3400A` (`C20917`) | *(フォルダ名 R2 保全)* | **`v1.3 Synced`** | v1.0 PDF `F:0/W:1` ＋ v1.3 等価監査 | `e0bcffaa` | — |
 
 ---
 
@@ -47,9 +48,9 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | Phase | フォルダ | スコープ | 状態 | 凍結日 | 備考 |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| **Phase 3** | [`3_nets/`](../3_nets/) | 統合 SCH DRC 0・`One Net, One Rule` ルール注入・3-Way BOM・独立横断監査 | **`Audited (v1.2)`** | — | v1.2 更新・Gate 2 独立再監査 **`PASS WITH NOTES` (`F:0/W:2/P:7`, `CLEARED`)** 完了：14 `NT*` / 62 ネット / 11 NetClasses / Constraint Region 0 / `NT*` BOM 0 件 / 旧 `WARN-01` 閉合 / R9 14/14 `[FRESH]` |
-| **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Ready (v1.2)`** | — | 74/74 配置完了（人間ロック 5 点 `0.000 mm` 全ロック保全・8858 §3.1 禁止帯 8/8 保全・配線 0・未配線 DRC `0`・**全 62 ネット×244 パッド出口ブロッカー `0`**） |
-| **Phase 5** | [`5_route/`](../5_route/) | 非 GND 全 61 ネット配線・`NT*` 14/14 橋接同期（Constraint Region 0・Bottom 3 大聖域保全） | **`Ready to Resume`** | — | **v1.2 適用完了**：`J101.A9/B9` (`NT103/104`)・`U101.5/6` (`NT105/106`) 設置済 → 全 62 ネット出口ブロッカー `0` で人間実配線再開可 |
+| **Phase 3** | [`3_nets/`](../3_nets/) | 統合 SCH DRC 0・`One Net, One Rule` ルール注入・3-Way BOM・独立横断監査 | **`Audited (v1.3)`** | — | v1.3 同期 ＆ 独立 Read-Only 再監査 **`PASS WITH NOTES` (`F:0/W:3/P:7`, `CLEARED`)** 完了：74/74 記名規約適合・14 `NT*` / 62 ネット / 11 NetClasses / Constraint Region 0 / `NT*` BOM 0 件 / 120pc `\$4.9771` / Phase 3-4 全 8 SSOT JSON R9 14/14 `[FRESH]` |
+| **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Ready (v1.3)`** | — | 74/74 座標 `max drift 0.0000mm` 保全・人間ロック 5 点（`CN1001, J0301, J0601, LED1101, LED1301`）`0.000mm` 保全・8858 §3.1 禁止帯 8/8 保全・試行トラック/ビア 0 化・非接続 DRC `0` |
+| **Phase 5** | [`5_route/`](../5_route/) | 非 GND 全 61 ネット配線・`NT*` 14/14 橋接同期（Constraint Region 0・Bottom 3 大聖域保全） | **`Ready to Start (v1.3)`** | — | **v1.3 クリーン始動準備完了**：新記名（`N_` 19 点 / `K_` 2 点）反映済の [routing_instruction.md](../5_route/routing_instruction.md) ＆ [routing_log.md](../5_route/routing_log.md)（`0 / 61`）から Phase 5A（P0）を開始可 |
 | **Phase 6** | `6_finish/` | GND ベタ・全ビア（コンデンサ/リターン/サーマル/スティッチング）・放熱・ティアドロップ・シルク・最終決定論＆独立 PCB/DFM 監査（`FAIL: 0`）・製造出図 | `Open` | — | Phase 5 凍結後に着手 |
 
 ---
@@ -66,4 +67,5 @@ SPDX-License-Identifier: CC-BY-4.0
 | `2026-12-01` | **Phase 3 到達** | `3_nets/` | 14 頁統合（`Sandbox_ADX_CORE_U_v3_INTEGRATED`）・SCH DRC `strictPass=true`・9 NetClass/58 ネット注入（未配線 DRC 0）・4 点 BOM 整合（60 実部品 / 30 品番、`NT*` 0 件）・Gate 2 独立横断監査 **`FAIL: 0 / WARN: 3 (CLEARED)`** 完了。人間検収（`3_nets/approval.md`）へ提出。 | — |
 | `2026-12-01` | **Phase 3 凍結** | `3_nets/` | [3_nets/approval.md](../3_nets/approval.md)（`2026/12/01 21:37`）にて承認・`Frozen` 確定。Phase 4（`4_preplace/`）へ移行。 | `masafuro` |
 | `2026-12-01` | **Phase 4 凍結** | `4_preplace/` | [4_preplace/approval.md](../4_preplace/approval.md)（`2026/12/01 22:33`）にて Rev 2 協働配置（人間ロック 5 点保全・8858 §3.1 禁止帯 8/8 厳密化・70/70 配置・未配線 DRC `0`）を承認・`Frozen` 確定。 | `masafuro` |
-| `2026-12-01` | **v1.2 解凍（Reducer Pad 4 点追加）** | `1_architecture/`, `S01`, `S06`, `3_nets/`, `4_preplace/` | Phase 5 実配線にて全 58 ネット×233 パッドを全数監査した結果、出口幅不足ブロッカーは **`J101.A9/B9`（`0.701 mm`, 出口 `1.15 mm`）** と **`U101.5/6`（`0.300 mm`, 出口 `0.56–0.60 mm`）** のちょうど 4 パッドのみと特定。Constraint Region を全廃し真の `One Net, One Rule` を貫徹するため、`adx_reducer_pad.elibz` v1.1.0 へ `ADX_RED_150_070`・`ADX_RED_150_030` を追加の上、`S06` に `NT103/NT104`、`S01` に `NT105/NT106` を設置する v1.2 改訂を実施（他 12 頁 `S02..S05, S07..S14` は無変更・`Frozen` 維持）。 | `masafuro` |
+| `2026-12-01` | **v1.2 解凍（Reducer Pad 4 点追加）** | `1_architecture/`, `S01`, `S06`, `3_nets/`, `4_preplace/` | Phase 5 実配線にて全 58 ネット×233 パッドを全数監査した結果、出口幅不足ブロッカーは `J101.A9/B9`・`U101.5/6` の 4 パッドのみと特定。Constraint Region を全廃するため `adx_reducer_pad.elibz` v1.1.0 へ `ADX_RED_150_070`・`ADX_RED_150_030` を追加し、`S06`/`S01` へ計 4 点 `NT*` を設置（計 14 点 `NT*`）。独立再監査 **`FAIL: 0 / CLEARED`**。 | `masafuro` |
+| `2026-12-02` | **v1.3 再編（PBP 記名規約 v1.0 適用）** | 全 14 頁・`1_`〜`5_`・`Sandbox_ADX_CORE_U_v3_INTEGRATED` | Phase 5A P0 試行配線レビューの知見に基づき、PBP 標準記名規約 [pbp_naming_convention.md](../../../../pbp/pbp_naming_convention.md)（`[<Tag>_]<Prefix><PP><EE>`：`N_` 直近 19 点 / `K_` ケルビン 2 点 / 親 `EE=01` 14 点）を制定し、全 74 部品を純粋 1:1 全単射でインプレース改名（[v1_3_ref_reorg_plan.md](v1_3_ref_reorg_plan.md)・推奨案 A×4 承認）。試行トラック 38 本・ビア 2 個をクリーン消去、全 74 PCB 座標 `max drift 0.0000mm`・人間ロック 5 点・8858 禁止帯 8/8 保全、`S12_LED_DRV_Q501`/`S14_LED_DRV_Q502` フォルダ名 R2 保全。 | `masafuro` |

@@ -24,6 +24,7 @@ PBP 標準は、**「方法論（不変の原則）」** と **「監査基準�
 | **[pbp_rules.md](pbp_rules.md)** | **【現場規約 SSOT v3.0】** — 全 AI スレッド・人間が厳守する MUST / MUST NOT（R1〜R10、Phase 1〜5 の入出力・状態遷移・アンドン条件・Rework 2 クラス・SHA-256 鮮度管理・`approval.md` 不変原則） | **全設計 AI・監査 AI（スレッド開始時に必読）**・人間マネージャー |
 | **[pbp_audit_playbook.md](pbp_audit_playbook.md)** | **独立敵対的監査プレイブック** — 別コンテキスト Read-Only AI が実施する Phase 2 単体 PDF 監査・Phase 3 横断＆BOM 3 点監査・Phase 5B PCB/Gerber/Drill/CPL/Reducer Pad バイナリ監査の統一合否基準 | **独立監査 AI（監査着手時に必読）**・設計 AI（事前自己点検） |
 | **[pbp_easyeda_guide.md](pbp_easyeda_guide.md)** | **EasyEDA Pro × PBP 実戦運用ガイド** — 回路図作図規約、13×13 Safe Spacing・Region Rule、GUI `Lock` 協働プロトコル、Reducer Pad 同期＆検証 CLI、API/CPL/DFM 地雷回避集 | 設計 AI（EasyEDA スクリプト実装時）・人間（GUI 協働時） |
+| **[pbp_naming_convention.md](pbp_naming_convention.md)** | **部品リファレンス記名規約（`[<Tag>_]<Prefix><PP><EE>`）** — 3M 親ページ番号 `<PP>` 連動採番、先頭制約タグ（`N_` 直近 / `K_` ケルビン）、タグ除去ベース一意性、EasyEDA Pro 実証結果 | 全設計 AI・監査 AI・人間（Phase 2〜5A） |
 
 ---
 

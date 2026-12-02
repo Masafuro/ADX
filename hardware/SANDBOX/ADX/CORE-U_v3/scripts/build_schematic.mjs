@@ -1003,7 +1003,7 @@ with zipfile.ZipFile(zpath) as z:
 
     // Check BOM for any NT* / ADX_RED / ADX_STAR leakage
     const bomLines = String(auditRes.bomCsv || "").split(/\r?\n/);
-    const ntBomLeaks = bomLines.filter((ln) => /\bNT\d+\b|ADX_RED_|ADX_STAR_/i.test(ln));
+    const ntBomLeaks = bomLines.filter((ln) => /(?<![A-Za-z0-9_])(?:[A-Z]_)?NT\d+\b|ADX_RED_|ADX_STAR_/i.test(ln));
     if (ntBomLeaks.length > 0) {
       console.error("[FATAL BOM LEAK] Reducer Pad leaked into bom.csv:", ntBomLeaks);
       fatalAuditFailed = true;

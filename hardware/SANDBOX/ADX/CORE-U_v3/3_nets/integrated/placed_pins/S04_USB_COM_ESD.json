@@ -1,81 +1,63 @@
 [
   {
-    "ref": "U401",
-    "lcsc_id": "C2827654",
-    "reducer_device": null,
-    "add_into_bom": true,
+    "ref": "U0401",
     "pid": "a840170e4a37ea37",
-    "x": 520,
-    "y": 500,
-    "actualRot": 0,
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "a840170e4a37ea37-e5",
-        "number": "1",
-        "name": "IO1",
         "x": 480,
-        "y": 510
+        "y": 510,
+        "name": "IO1"
       },
       "2": {
         "primitiveId": "a840170e4a37ea37-e9",
-        "number": "2",
-        "name": "GND",
         "x": 480,
-        "y": 500
+        "y": 500,
+        "name": "GND"
       },
       "3": {
         "primitiveId": "a840170e4a37ea37-e13",
-        "number": "3",
-        "name": "IO2",
         "x": 480,
-        "y": 490
+        "y": 490,
+        "name": "IO2"
       },
       "4": {
         "primitiveId": "a840170e4a37ea37-e17",
-        "number": "4",
-        "name": "IO2",
         "x": 560,
-        "y": 490
+        "y": 490,
+        "name": "IO2"
       },
       "5": {
         "primitiveId": "a840170e4a37ea37-e21",
-        "number": "5",
-        "name": "VBUS",
         "x": 560,
-        "y": 500
+        "y": 500,
+        "name": "VBUS"
       },
       "6": {
         "primitiveId": "a840170e4a37ea37-e25",
-        "number": "6",
-        "name": "IO1",
         "x": 560,
-        "y": 510
+        "y": 510,
+        "name": "IO1"
       }
     }
   },
   {
-    "ref": "C401",
-    "lcsc_id": "C14663",
-    "reducer_device": null,
-    "add_into_bom": true,
+    "ref": "N_C0401",
     "pid": "97f08d7d623c6141",
-    "x": 720,
-    "y": 440,
-    "actualRot": 90,
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "97f08d7d623c6141-e1",
-        "number": "1",
-        "name": "1",
         "x": 720,
-        "y": 460
+        "y": 460,
+        "name": "1"
       },
       "2": {
         "primitiveId": "97f08d7d623c6141-e7",
-        "number": "2",
-        "name": "2",
         "x": 720,
-        "y": 420
+        "y": 420,
+        "name": "2"
       }
     }
   }

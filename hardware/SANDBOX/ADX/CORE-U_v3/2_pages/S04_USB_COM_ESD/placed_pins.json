@@ -1,81 +1,63 @@
 [
   {
-    "ref": "U401",
-    "lcsc_id": "C2827654",
-    "reducer_device": null,
+    "ref": "U0401",
+    "pid": "a840170e4a37ea37",
     "add_into_bom": true,
-    "pid": "0c526dce8e32692b",
-    "x": 520,
-    "y": 500,
-    "actualRot": 0,
     "pins": {
       "1": {
-        "primitiveId": "0c526dce8e32692b-e5",
-        "number": "1",
-        "name": "IO1",
+        "primitiveId": "a840170e4a37ea37-e5",
         "x": 480,
-        "y": 510
+        "y": 510,
+        "name": "IO1"
       },
       "2": {
-        "primitiveId": "0c526dce8e32692b-e9",
-        "number": "2",
-        "name": "GND",
+        "primitiveId": "a840170e4a37ea37-e9",
         "x": 480,
-        "y": 500
+        "y": 500,
+        "name": "GND"
       },
       "3": {
-        "primitiveId": "0c526dce8e32692b-e13",
-        "number": "3",
-        "name": "IO2",
+        "primitiveId": "a840170e4a37ea37-e13",
         "x": 480,
-        "y": 490
+        "y": 490,
+        "name": "IO2"
       },
       "4": {
-        "primitiveId": "0c526dce8e32692b-e17",
-        "number": "4",
-        "name": "IO2",
+        "primitiveId": "a840170e4a37ea37-e17",
         "x": 560,
-        "y": 490
+        "y": 490,
+        "name": "IO2"
       },
       "5": {
-        "primitiveId": "0c526dce8e32692b-e21",
-        "number": "5",
-        "name": "VBUS",
+        "primitiveId": "a840170e4a37ea37-e21",
         "x": 560,
-        "y": 500
+        "y": 500,
+        "name": "VBUS"
       },
       "6": {
-        "primitiveId": "0c526dce8e32692b-e25",
-        "number": "6",
-        "name": "IO1",
+        "primitiveId": "a840170e4a37ea37-e25",
         "x": 560,
-        "y": 510
+        "y": 510,
+        "name": "IO1"
       }
     }
   },
   {
-    "ref": "C401",
-    "lcsc_id": "C14663",
-    "reducer_device": null,
+    "ref": "N_C0401",
+    "pid": "97f08d7d623c6141",
     "add_into_bom": true,
-    "pid": "2387f770f4a66157",
-    "x": 720,
-    "y": 440,
-    "actualRot": 90,
     "pins": {
       "1": {
-        "primitiveId": "2387f770f4a66157-e1",
-        "number": "1",
-        "name": "1",
+        "primitiveId": "97f08d7d623c6141-e1",
         "x": 720,
-        "y": 460
+        "y": 460,
+        "name": "1"
       },
       "2": {
-        "primitiveId": "2387f770f4a66157-e7",
-        "number": "2",
-        "name": "2",
+        "primitiveId": "97f08d7d623c6141-e7",
         "x": 720,
-        "y": 420
+        "y": 420,
+        "name": "2"
       }
     }
   }

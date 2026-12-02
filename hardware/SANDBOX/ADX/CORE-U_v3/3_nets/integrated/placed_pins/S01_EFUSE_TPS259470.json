@@ -1,331 +1,297 @@
 [
   {
-    "ref": "U101",
+    "ref": "U0101",
     "pid": "c021dfd81faac191",
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "c021dfd81faac191-e39",
-        "number": "1",
-        "name": "EN/UVLO",
         "x": 580,
-        "y": 540
+        "y": 540,
+        "name": "EN/UVLO"
       },
       "2": {
         "primitiveId": "c021dfd81faac191-e35",
-        "number": "2",
-        "name": "OVLO/OVCSEL",
         "x": 580,
-        "y": 530
+        "y": 530,
+        "name": "OVLO/OVCSEL"
       },
       "3": {
         "primitiveId": "c021dfd81faac191-e31",
-        "number": "3",
-        "name": "PG/AUXOFF",
         "x": 580,
-        "y": 520
+        "y": 520,
+        "name": "PG/AUXOFF"
       },
       "4": {
         "primitiveId": "c021dfd81faac191-e27",
-        "number": "4",
-        "name": "FLT#/PGTH",
         "x": 580,
-        "y": 510
+        "y": 510,
+        "name": "FLT#/PGTH"
       },
       "5": {
         "primitiveId": "c021dfd81faac191-e23",
-        "number": "5",
-        "name": "IN",
         "x": 580,
-        "y": 500
+        "y": 500,
+        "name": "IN"
       },
       "6": {
         "primitiveId": "c021dfd81faac191-e19",
-        "number": "6",
-        "name": "OUT",
         "x": 730,
-        "y": 500
+        "y": 500,
+        "name": "OUT"
       },
       "7": {
         "primitiveId": "c021dfd81faac191-e15",
-        "number": "7",
-        "name": "DVDT",
         "x": 730,
-        "y": 510
+        "y": 510,
+        "name": "DVDT"
       },
       "8": {
         "primitiveId": "c021dfd81faac191-e11",
-        "number": "8",
-        "name": "GND",
         "x": 730,
-        "y": 520
+        "y": 520,
+        "name": "GND"
       },
       "9": {
         "primitiveId": "c021dfd81faac191-e7",
-        "number": "9",
-        "name": "ILM",
         "x": 730,
-        "y": 530
+        "y": 530,
+        "name": "ILM"
       },
       "10": {
         "primitiveId": "c021dfd81faac191-e3",
-        "number": "10",
-        "name": "ITIMER",
         "x": 730,
-        "y": 540
+        "y": 540,
+        "name": "ITIMER"
       }
-    },
-    "add_into_bom": true
+    }
   },
   {
-    "ref": "C101",
+    "ref": "N_C0101",
     "pid": "376aa938bf979a68",
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "376aa938bf979a68-e1",
-        "number": "1",
-        "name": "1",
         "x": 200,
-        "y": 580
+        "y": 580,
+        "name": "1"
       },
       "2": {
         "primitiveId": "376aa938bf979a68-e7",
-        "number": "2",
-        "name": "2",
         "x": 200,
-        "y": 540
+        "y": 540,
+        "name": "2"
       }
-    },
-    "add_into_bom": true
+    }
   },
   {
-    "ref": "NT101",
+    "ref": "NT0103",
     "pid": "ae0f8017c2cc882d",
+    "add_into_bom": false,
     "pins": {
       "1": {
         "primitiveId": "ae0f8017c2cc882d-e1",
-        "number": "1",
-        "name": "W",
         "x": 250,
-        "y": 655
+        "y": 655,
+        "name": "W"
       },
       "2": {
         "primitiveId": "ae0f8017c2cc882d-e5",
-        "number": "2",
-        "name": "T",
         "x": 290,
-        "y": 655
+        "y": 655,
+        "name": "T"
       }
-    },
-    "add_into_bom": false
+    }
   },
   {
-    "ref": "R103",
-    "pid": "5e922997eb9a05f6",
-    "pins": {
-      "1": {
-        "primitiveId": "5e922997eb9a05f6-e7",
-        "number": "1",
-        "name": "1",
-        "x": 335,
-        "y": 620
-      },
-      "2": {
-        "primitiveId": "5e922997eb9a05f6-e3",
-        "number": "2",
-        "name": "2",
-        "x": 335,
-        "y": 580
-      }
-    },
-    "add_into_bom": true
-  },
-  {
-    "ref": "R104",
-    "pid": "0d40b2b18f059a68",
-    "pins": {
-      "1": {
-        "primitiveId": "0d40b2b18f059a68-e7",
-        "number": "1",
-        "name": "1",
-        "x": 335,
-        "y": 500
-      },
-      "2": {
-        "primitiveId": "0d40b2b18f059a68-e3",
-        "number": "2",
-        "name": "2",
-        "x": 335,
-        "y": 460
-      }
-    },
-    "add_into_bom": true
-  },
-  {
-    "ref": "R105",
-    "pid": "9cc69ed3e3a0fcb3",
-    "pins": {
-      "1": {
-        "primitiveId": "9cc69ed3e3a0fcb3-e7",
-        "number": "1",
-        "name": "1",
-        "x": 445,
-        "y": 620
-      },
-      "2": {
-        "primitiveId": "9cc69ed3e3a0fcb3-e3",
-        "number": "2",
-        "name": "2",
-        "x": 445,
-        "y": 580
-      }
-    },
-    "add_into_bom": true
-  },
-  {
-    "ref": "R106",
-    "pid": "96e4247a493d8bd2",
-    "pins": {
-      "1": {
-        "primitiveId": "96e4247a493d8bd2-e7",
-        "number": "1",
-        "name": "1",
-        "x": 445,
-        "y": 500
-      },
-      "2": {
-        "primitiveId": "96e4247a493d8bd2-e3",
-        "number": "2",
-        "name": "2",
-        "x": 445,
-        "y": 460
-      }
-    },
-    "add_into_bom": true
-  },
-  {
-    "ref": "D102",
-    "pid": "00251a1c6c4616e2",
-    "pins": {
-      "1": {
-        "primitiveId": "00251a1c6c4616e2-e9",
-        "number": "1",
-        "name": "K",
-        "x": 660,
-        "y": 325
-      },
-      "2": {
-        "primitiveId": "00251a1c6c4616e2-e5",
-        "number": "2",
-        "name": "A",
-        "x": 660,
-        "y": 285
-      }
-    },
-    "add_into_bom": true
-  },
-  {
-    "ref": "R107",
-    "pid": "6c7ed3c5e4ea197e",
-    "pins": {
-      "1": {
-        "primitiveId": "6c7ed3c5e4ea197e-e7",
-        "number": "1",
-        "name": "1",
-        "x": 835,
-        "y": 640
-      },
-      "2": {
-        "primitiveId": "6c7ed3c5e4ea197e-e3",
-        "number": "2",
-        "name": "2",
-        "x": 835,
-        "y": 600
-      }
-    },
-    "add_into_bom": true
-  },
-  {
-    "ref": "C106",
-    "pid": "32b070a0bec4bb6b",
-    "pins": {
-      "1": {
-        "primitiveId": "32b070a0bec4bb6b-e5",
-        "number": "1",
-        "name": "1",
-        "x": 835,
-        "y": 470
-      },
-      "2": {
-        "primitiveId": "32b070a0bec4bb6b-e9",
-        "number": "2",
-        "name": "2",
-        "x": 835,
-        "y": 440
-      }
-    },
-    "add_into_bom": true
-  },
-  {
-    "ref": "NT105",
+    "ref": "N_NT0101",
     "pid": "eca7cc232625fc37",
+    "add_into_bom": false,
     "pins": {
       "1": {
         "primitiveId": "eca7cc232625fc37-e1",
-        "number": "1",
-        "name": "W",
         "x": 505,
-        "y": 655
+        "y": 655,
+        "name": "W"
       },
       "2": {
         "primitiveId": "eca7cc232625fc37-e5",
-        "number": "2",
-        "name": "T",
         "x": 545,
-        "y": 655
+        "y": 655,
+        "name": "T"
       }
-    },
-    "add_into_bom": false
+    }
   },
   {
-    "ref": "NT106",
+    "ref": "N_NT0102",
     "pid": "8606963bd742381e",
+    "add_into_bom": false,
     "pins": {
       "1": {
         "primitiveId": "8606963bd742381e-e1",
-        "number": "1",
-        "name": "W",
         "x": 915,
-        "y": 500
+        "y": 500,
+        "name": "W"
       },
       "2": {
         "primitiveId": "8606963bd742381e-e5",
-        "number": "2",
-        "name": "T",
         "x": 875,
-        "y": 500
+        "y": 500,
+        "name": "T"
       }
-    },
-    "add_into_bom": false
+    }
   },
   {
-    "ref": "C103",
+    "ref": "R0101",
+    "pid": "5e922997eb9a05f6",
+    "add_into_bom": true,
+    "pins": {
+      "1": {
+        "primitiveId": "5e922997eb9a05f6-e7",
+        "x": 335,
+        "y": 620,
+        "name": "1"
+      },
+      "2": {
+        "primitiveId": "5e922997eb9a05f6-e3",
+        "x": 335,
+        "y": 580,
+        "name": "2"
+      }
+    }
+  },
+  {
+    "ref": "R0103",
+    "pid": "9cc69ed3e3a0fcb3",
+    "add_into_bom": true,
+    "pins": {
+      "1": {
+        "primitiveId": "9cc69ed3e3a0fcb3-e7",
+        "x": 445,
+        "y": 620,
+        "name": "1"
+      },
+      "2": {
+        "primitiveId": "9cc69ed3e3a0fcb3-e3",
+        "x": 445,
+        "y": 580,
+        "name": "2"
+      }
+    }
+  },
+  {
+    "ref": "R0102",
+    "pid": "0d40b2b18f059a68",
+    "add_into_bom": true,
+    "pins": {
+      "1": {
+        "primitiveId": "0d40b2b18f059a68-e7",
+        "x": 335,
+        "y": 500,
+        "name": "1"
+      },
+      "2": {
+        "primitiveId": "0d40b2b18f059a68-e3",
+        "x": 335,
+        "y": 460,
+        "name": "2"
+      }
+    }
+  },
+  {
+    "ref": "R0104",
+    "pid": "96e4247a493d8bd2",
+    "add_into_bom": true,
+    "pins": {
+      "1": {
+        "primitiveId": "96e4247a493d8bd2-e7",
+        "x": 445,
+        "y": 500,
+        "name": "1"
+      },
+      "2": {
+        "primitiveId": "96e4247a493d8bd2-e3",
+        "x": 445,
+        "y": 460,
+        "name": "2"
+      }
+    }
+  },
+  {
+    "ref": "D0101",
+    "pid": "00251a1c6c4616e2",
+    "add_into_bom": true,
+    "pins": {
+      "1": {
+        "primitiveId": "00251a1c6c4616e2-e9",
+        "x": 660,
+        "y": 325,
+        "name": "K"
+      },
+      "2": {
+        "primitiveId": "00251a1c6c4616e2-e5",
+        "x": 660,
+        "y": 285,
+        "name": "A"
+      }
+    }
+  },
+  {
+    "ref": "R0105",
+    "pid": "6c7ed3c5e4ea197e",
+    "add_into_bom": true,
+    "pins": {
+      "1": {
+        "primitiveId": "6c7ed3c5e4ea197e-e7",
+        "x": 835,
+        "y": 640,
+        "name": "1"
+      },
+      "2": {
+        "primitiveId": "6c7ed3c5e4ea197e-e3",
+        "x": 835,
+        "y": 600,
+        "name": "2"
+      }
+    }
+  },
+  {
+    "ref": "C0103",
+    "pid": "32b070a0bec4bb6b",
+    "add_into_bom": true,
+    "pins": {
+      "1": {
+        "primitiveId": "32b070a0bec4bb6b-e5",
+        "x": 835,
+        "y": 470,
+        "name": "1"
+      },
+      "2": {
+        "primitiveId": "32b070a0bec4bb6b-e9",
+        "x": 835,
+        "y": 440,
+        "name": "2"
+      }
+    }
+  },
+  {
+    "ref": "N_C0102",
     "pid": "277665db3f61b8b2",
+    "add_into_bom": true,
     "pins": {
       "1": {
         "primitiveId": "277665db3f61b8b2-e5",
-        "number": "1",
-        "name": "1",
         "x": 950,
-        "y": 470
+        "y": 470,
+        "name": "1"
       },
       "2": {
         "primitiveId": "277665db3f61b8b2-e9",
-        "number": "2",
-        "name": "2",
         "x": 950,
-        "y": 440
+        "y": 440,
+        "name": "2"
       }
-    },
-    "add_into_bom": true
+    }
   }
 ]
