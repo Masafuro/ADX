@@ -134,16 +134,17 @@ const res = mcpInvoke(match.sessionId, `
   await topTxt(70.25, 44.8, "POWER / eFuse 5V 2A", 0.95, 0.16, 5, 0);
   await topTxt(70.25, 43.1, "10mOhm SHUNT OVLO 5.5V", 0.82, 0.15, 5, 0);
 
-  // 4. Bottom I/O Port Labels & JP_PWR_LED & Pin-3 LED Chamfer Marks
-  await topTxt(21.5, 7.6, "USB-COM", 1.15, 0.18, 5, 0);
-  await topLine(17.5, 6.4, 25.5, 6.4, 0.16);
+  // 4. Bottom I/O Port Labels & JP_PWR_LED & Pin-3 LED Chamfer Marks (Phase 8 UX Enhanced)
+  await topTxt(21.5, 8.6, "USB-COM",   1.15, 0.18, 5, 0);
+  await topLine(17.3, 7.6, 25.7, 7.6, 0.16);
+  await topTxt(21.5, 6.5, "DATA ONLY", 0.85, 0.15, 5, 0);
 
-  await topTxt(43.5, 1.35, "MCU LED", 1.10, 0.18, 5, 0);
-  await topTxt(58.5, 1.35, "SYS LED", 1.10, 0.18, 5, 0);
+  await topTxt(43.5, 1.35, "MCU LED (PB4)",   0.92, 0.16, 5, 0);
+  await topTxt(59.2, 1.35, "SYS LED (G/B/R)", 0.88, 0.15, 5, 0);
 
-  await topTxt(79.8, 13.0, "USB-POW", 1.10, 0.18, 5, 0);
-  await topLine(76.2, 12.1, 83.4, 12.1, 0.15);
-  await topTxt(79.8, 11.1, "5V 2A",   0.95, 0.16, 5, 0);
+  await topTxt(79.8, 13.0, "USB-POW",  1.10, 0.18, 5, 0);
+  await topLine(76.0, 12.1, 83.6, 12.1, 0.15);
+  await topTxt(79.8, 11.1, "5V 2A IN", 0.90, 0.15, 5, 0);
 
   await topTxt(59.0, 17.0, "JP_PWR_LED", 0.85, 0.15, 5, 0);
 
@@ -197,12 +198,12 @@ const res = mcpInvoke(match.sessionId, `
   await botLine(14.0, 32.3, 74.0, 32.3, 0.15);
 
   const specs = [
-    ["POWER",   "USB-POW 5V 2.0A MAX | TPS259470 eFuse (OVLO 5.5V)"],
-    ["SENSE",   "10mOhm 4-WIRE KELVIN (TP181A2) + VBUS DIV -> ADC"],
-    ["MCU",     "ATtiny1616 (3.3V LDO) | CH342K (UART + UPDI)"],
-    ["SYS LED", "[G] 5V PWR  [B] USB-COM (CYAN)  [R] eFuse FAULT"],
-    ["MCU LED", "[AMBER] PWM STATUS INDICATOR (Q1401)"],
-    ["JUMPER",  "R1101 (0R): REMOVE TO DISABLE SYS PWR LED"],
+    ["POWER",   "USB-POW 5V 2A IN (OVLO 5.5V) | USB-COM = DATA ONLY"],
+    ["SENSE",   "PA7: ISENSE 1.0V/A (10mOhm) | PA5: VSENSE 0.5V/V"],
+    ["MCU",     "ATtiny1616 | CH342K CH0:UPDI(PA0) CH1:UART(PB2/3)"],
+    ["SYS LED", "HW: [G] 5V  [B] COM(CYAN/PB5)  [R] eFuse FAULT"],
+    ["MCU LED", "PB4 (PIN10/TCA0): AMBER PWM STATUS (Q1401)"],
+    ["JUMPER",  "R1101 (0R): REMOVE TO DISABLE [G] 5V PWR LED"],
   ];
   let yCur = 30.2;
   for (const [k, val] of specs) {
@@ -225,8 +226,8 @@ const res = mcpInvoke(match.sessionId, `
   await botLine(14.0, 11.7, 74.0, 11.7, 0.20);
 
   // 4. Bottom Port Mirrors + ARLE.cc Logo + JLCJLCJLCJLC Quarantine Box (centered at X_bot = 37.0!)
-  await botTxt(17.0, 10.75, "USB-POW 5V 2A", 0.95, 0.16, 5, 0);
-  await botTxt(57.0, 10.75, "USB-COM",       0.95, 0.16, 5, 0);
+  await botTxt(17.5, 10.75, "USB-POW 5V 2A IN",    0.90, 0.15, 5, 0);
+  await botTxt(57.5, 10.75, "USB-COM (DATA ONLY)", 0.88, 0.15, 5, 0);
 
   const arleW = 15.0, arleH = r3(arleW * 180 / 826);
   const arlePoly = await eda.pcb_MathPolygon.convertImageToComplexPolygon(arleBlob, arleW * MM, arleH * MM, 0.5, 0.3, 0, 0, true, false);

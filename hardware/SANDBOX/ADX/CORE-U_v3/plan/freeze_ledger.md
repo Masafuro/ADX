@@ -44,7 +44,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ---
 
-## 3. 下流工程（Phase 3 〜 Phase 5）状態
+## 3. 下流工程（Phase 3 〜 Phase 8）状態
 
 | Phase | フォルダ | スコープ | 状態 | 凍結日 | 備考 |
 | :-: | :--- | :--- | :-: | :-: | :--- |
@@ -52,7 +52,8 @@ SPDX-License-Identifier: CC-BY-4.0
 | **Phase 4** | [`4_preplace/`](../4_preplace/) | 配線ゼロ・8858 機構ロック・AI ↔ 人間 GUI `Lock` 協働 Pre-Place | **`Ready (v1.3)`** | — | 74/74 座標 `max drift 0.0000mm` 保全・人間ロック 5 点（`CN1001, J0301, J0601, LED1101, LED1301`）`0.000mm` 保全・8858 §3.1 禁止帯 8/8 保全・試行トラック/ビア 0 化・非接続 DRC `0` |
 | **Phase 5** | [`5_route/`](../5_route/) | 非 GND 全 61 ネット配線・`NT*` 14/14 橋接同期（Constraint Region 0・Bottom 3 大聖域保全） | **`Frozen`** | `2026-12-02` | [5_route/approval.md](../5_route/approval.md)（`2026/12/02 18:37`）承認・凍結完了：61/61 非 GND 完了・14/14 `NT*` 同期・非 Conn DRC `0`・450 トラック / 49 ビア（Top `83.1%`）・USB 差動差 `0.595 mm`・ケルビン差 `0.018 mm`・人間 Lock 5/5 `0.000 mm`・R9 `[FRESH]`。感想戦：[phase5_route_retrospective.md](../report/phase5_route_retrospective.md) |
 | **Phase 6** | [`6_finish/`](../6_finish/) | 電気的フィニッシュ（案 A：Bottom＋Top 全面 GND ベタ・61 GND パッド全接続・サーマル/リターン/スティッチングビア・`NT*` 再同期・DRC 完全 `0`） | **`Frozen`** | `2026-12-02` | [6_finish/approval.md](../6_finish/approval.md)（`2026/12/02 19:17`）承認・凍結完了：62/62 ネット完全接続・Total DRC `0`・14/14 `NT*` 同期・503 トラック / 149 ビア・13/13 ゲート PASS・R9 `[FRESH]`・銅箔不変ハッシュ `1c21f18b` 確定 |
-| **Phase 7** | `7_silk/` | シルク設計・3D 外観・製造出図（Gerber/Drill/BOM/CPL）・`verify_reducer_pads.py` 全 7 項目 PASS・独立 PCB/DFM 敵対監査（`FAIL: 0`） | **`In Progress (Brainstorm)`** | — | Phase 6 電気凍結完了（銅箔・ビア不変ロック `1c21f18b`）→ シルク構想ブレスト開始 |
+| **Phase 7** | [`7_silk/`](../7_silk/) | シルク設計・製造出図（Gerber/Drill/BOM/CPL）・`verify_reducer_pads.py` 全 7 項目 PASS・独立 PCB/DFM 敵対監査 | **`Frozen`** | `2026-12-02` | [7_silk/approval.md](../7_silk/approval.md)（`2026/12/02 20:54`）承認・凍結完了：Hero 16/Asm 58 仕分け・Top/Bottom シルク実実装・原点 `(0,0)` 正規化・`verify_reducer_pads.py` 7/7 PASS・製造ゲート 11/11 PASS・銅箔不変 `1c21f18b`・独立監査 [pcb_audit.md](../7_silk/pcb_audit.md)（`PCB-AUD-06` 案 A 公式 Waiver 受領） |
+| **Phase 8** | [`8_UX/`](../8_UX/) | 最終工程：エンドユーザー UX 多角検討（初回起動・操作性・安全/誤配線防止・FW/開発者体験・ユーザードキュメント・シルク過不足最終点検 ＆ JLCPCB 発注パッケージ確定） | **`Approved & Released`** | `2026-12-02` | `masafuro` 最終承認完了：UX シルク改訂（`DATA ONLY` / `5V 2A IN` / `MCU LED (PB4)` / `SYS LED (G/B/R)` / `CH0:UPDI(PA0) CH1:UART(PB2/3)` / `PA7:1.0V/A`・`PA5:0.5V/V`）を銅箔不変 (`1c21f18b`)・DRC `0`・7/7＆11/11 全ゲート PASS で反映済。[USER_GUIDE.md](../8_UX/USER_GUIDE.md)・[DEVELOPER_REFERENCE.md](../8_UX/DEVELOPER_REFERENCE.md)・[UX_SILK_DELTA.md](../8_UX/UX_SILK_DELTA.md) ＆ 最終発注 3 点セット [release_jlcpcb/](../release_jlcpcb/) 完備 |
 
 ---
 
@@ -72,3 +73,5 @@ SPDX-License-Identifier: CC-BY-4.0
 | `2026-12-02` | **v1.3 再編（PBP 記名規約 v1.0 適用）** | 全 14 頁・`1_`〜`5_`・`Sandbox_ADX_CORE_U_v3_INTEGRATED` | Phase 5A P0 試行配線レビューの知見に基づき、PBP 標準記名規約 [pbp_naming_convention.md](../../../../pbp/pbp_naming_convention.md)（`[<Tag>_]<Prefix><PP><EE>`：`N_` 直近 19 点 / `K_` ケルビン 2 点 / 親 `EE=01` 14 点）を制定し、全 74 部品を純粋 1:1 全単射でインプレース改名（[v1_3_ref_reorg_plan.md](v1_3_ref_reorg_plan.md)・推奨案 A×4 承認）。試行トラック 38 本・ビア 2 個をクリーン消去、全 74 PCB 座標 `max drift 0.0000mm`・人間ロック 5 点・8858 禁止帯 8/8 保全、`S12_LED_DRV_Q501`/`S14_LED_DRV_Q502` フォルダ名 R2 保全。 | `masafuro` |
 | `2026-12-02` | **Phase 5 凍結** | `5_route/` | [5_route/approval.md](../5_route/approval.md)（`2026/12/02 18:37`）にて承認・`Frozen` 確定。非 GND 全 61/61 本配線完了（450 トラック・49 ビア・Top `83.1%`・非 Conn DRC `0`）・14/14 `NT*` 橋接同期済・R9 `[FRESH]`。感想戦＆ノウハウを [phase5_route_retrospective.md](../report/phase5_route_retrospective.md) に整理完了。Phase 6（`6_finish/`）へ移行。 | `masafuro` |
 | `2026-12-02` | **Phase 6 凍結** | `6_finish/` | [6_finish/approval.md](../6_finish/approval.md)（`2026/12/02 19:17`）にて承認・`Frozen` 確定。案 A（Bottom＋Top 全面 GND ベタ）・全 62/62 ネット接続・503 トラック / 149 ビア・14/14 `NT*` 橋接再同期・Total DRC `0`・13/13 ゲート PASS・銅箔不変ハッシュ `1c21f18b` 確定。Phase 7（`7_silk/`）へ移行。 | `masafuro` |
+| `2026-12-02` | **Phase 7 完了・Phase 8 新設** | `7_silk/`, `8_UX/` | Phase 7 シルク実装・製造データ一式出力・`verify_reducer_pads.py` 7/7 PASS・製造ゲート 11/11 PASS・独立 Read-Only 監査（[7_silk/pcb_audit.md](../7_silk/pcb_audit.md)）完了。`PCB-AUD-06`（MCU 周囲の低速/DC L2 ジャンパ 9 箇所 `>= 5 mm`）を案 A（公式 Waiver）で受領し Phase 7 を完了。続けて最終工程 **Phase 8（`8_UX/`：エンドユーザー UX 多角検討・ドキュメント・シルク最終点検）** を新設。 | `masafuro` |
+| `2026-12-02` | **全 8 工程完了・最終出図凍結** | `7_silk/`, `8_UX/`, `release_jlcpcb/` | [7_silk/approval.md](../7_silk/approval.md)（`2026/12/02 20:54`）および Phase 8 最終承認受領。UX シルク改訂反映済の JLCPCB 発注用 3 点セット（`1_ADX_CORE_U_v3_gerber.zip` / `2_ADX_CORE_U_v3_bom.csv` / `3_ADX_CORE_U_v3_cpl.csv`）・最終 `.epro` アーカイブ・`SHA256SUMS.txt`・発注手順書を [release_jlcpcb/](../release_jlcpcb/) に確定。全工程完了。 | `masafuro` |

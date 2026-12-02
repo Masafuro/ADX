@@ -1,0 +1,208 @@
+{
+  "phase": "Phase 7 (7_silk \u2014 Final Release & Manufacturing Verification)",
+  "allGatesPass": true,
+  "passedGates": 11,
+  "totalGates": 11,
+  "gates": {
+    "G01_copper_lock_unchanged": true,
+    "G02_live_pcb_drc_zero": true,
+    "G03_reducer_pad_7_of_7_pass": true,
+    "G04_board_outline_88x58_origin_0_0": true,
+    "G05_zero_micro_drills_ge_030mm": true,
+    "G06_m3_npth_4_corners": true,
+    "G07_bottom_vias_100pct_tented": true,
+    "G08_human_locks_5_of_5_zero_drift": true,
+    "G09_bom_sha256_and_3way_cpl_parity": true,
+    "G10_gerber_required_layers_present": true,
+    "G11_r9_sha256_14_pages_fresh": true
+  },
+  "phase6CopperLockSha256": "1c21f18bc605f3384975fd7e3414a36c94a94755b7bf601c729460858c5a334c",
+  "currentCopperSha256": "1c21f18bc605f3384975fd7e3414a36c94a94755b7bf601c729460858c5a334c",
+  "boardOutlineGko": {
+    "minX_mm": 0.0,
+    "maxX_mm": 88.0,
+    "minY_mm": 0.0,
+    "maxY_mm": 58.0,
+    "width_mm": 88.0,
+    "height_mm": 58.0
+  },
+  "drills": {
+    "viaCount": 149,
+    "minViaDrill_mm": 0.3,
+    "pthCount": 177,
+    "npthCount": 6,
+    "microDrillCount": 0,
+    "m3Holes_mm": [
+      [
+        5.999,
+        5.999,
+        3.3
+      ],
+      [
+        5.999,
+        51.999,
+        3.3
+      ],
+      [
+        81.999,
+        5.999,
+        3.3
+      ],
+      [
+        81.999,
+        51.999,
+        3.3
+      ]
+    ]
+  },
+  "bottomViaTenting": {
+    "tentedCount": 149,
+    "totalVias": 149,
+    "untentedVias": [],
+    "tentingRatePct": 100.0
+  },
+  "silkscreenGerberStats": {
+    "topStrokes": 3125,
+    "topPolys": 9,
+    "topMinStroke_mm": 0.1,
+    "bottomStrokes": 5417,
+    "bottomPolys": 10,
+    "bottomMinStroke_mm": 0.15
+  },
+  "humanLocks3Way": [
+    {
+      "ref": "CN1001",
+      "target_mm": [
+        44.0,
+        51.0
+      ],
+      "cplRef_mm": [
+        44.0,
+        51.0
+      ],
+      "cplMid_mm": [
+        44.0,
+        51.0
+      ],
+      "cplRot_deg": 0.0,
+      "drift_mm": 0.0,
+      "pass": true
+    },
+    {
+      "ref": "J0301",
+      "target_mm": [
+        31.0,
+        6.57
+      ],
+      "cplRef_mm": [
+        31.0,
+        6.57
+      ],
+      "cplMid_mm": [
+        31.0,
+        6.57
+      ],
+      "cplRot_deg": 0.0,
+      "drift_mm": 0.0,
+      "pass": true
+    },
+    {
+      "ref": "J0601",
+      "target_mm": [
+        71.0,
+        5.5
+      ],
+      "cplRef_mm": [
+        71.0,
+        5.5
+      ],
+      "cplMid_mm": [
+        71.0,
+        5.5
+      ],
+      "cplRot_deg": 0.0,
+      "drift_mm": 0.0,
+      "pass": true
+    },
+    {
+      "ref": "LED1101",
+      "target_mm": [
+        58.5,
+        4.5
+      ],
+      "cplRef_mm": [
+        58.5,
+        4.5
+      ],
+      "cplMid_mm": [
+        58.5,
+        4.5
+      ],
+      "cplRot_deg": 0.0,
+      "drift_mm": 0.0,
+      "pass": true
+    },
+    {
+      "ref": "LED1301",
+      "target_mm": [
+        43.5,
+        4.5
+      ],
+      "cplRef_mm": [
+        43.5,
+        4.5
+      ],
+      "cplMid_mm": [
+        43.5,
+        4.5
+      ],
+      "cplRot_deg": 0.0,
+      "drift_mm": 0.0,
+      "pass": true
+    }
+  ],
+  "bomAndCpl": {
+    "frozenBomSha256": "d8a3667e94f209a6030032ba934471430eecbbb3948b9b5868d240ccb9eaaf02",
+    "mfgBomSha256": "d8a3667e94f209a6030032ba934471430eecbbb3948b9b5868d240ccb9eaaf02",
+    "bomSha256Identical": true,
+    "componentCount": 60,
+    "reducersExcludedFromBomAndCleanCpl": true,
+    "cleanCplSha256": "5b0229c5b13613fb38d0fad5e4e887084f13f4e79456a37f0f24d3f630101974",
+    "gerberZipSha256": "72e9949570921e59f695c47a3c8a5e68235fb0653888d2125150388fd3387fe0",
+    "gerberZipFiles": [
+      "Drill_NPTH_Through.DRL",
+      "Drill_PTH_Through.DRL",
+      "Drill_PTH_Through_Via.DRL",
+      "FlyingProbeTesting.json",
+      "Gerber_BoardOutlineLayer.GKO",
+      "Gerber_BottomLayer.GBL",
+      "Gerber_BottomSilkscreenLayer.GBO",
+      "Gerber_BottomSolderMaskLayer.GBS",
+      "Gerber_DocumentLayer.GDL",
+      "Gerber_DrillDrawingLayer.GDD",
+      "Gerber_TopAssemblyLayer.GTA",
+      "Gerber_TopLayer.GTL",
+      "Gerber_TopPasteMaskLayer.GTP",
+      "Gerber_TopSilkscreenLayer.GTO",
+      "Gerber_TopSolderMaskLayer.GTS",
+      "How-to-order-PCB.txt"
+    ]
+  },
+  "r9SheetSha256": {
+    "S01_EFUSE_TPS259470": "fbc1dfbad639c076d247acdcd5e5d60d5386ad4aa9f53355b3102f3c10e374fe",
+    "S02_USB_CH342K": "70adc869df776709c640501e4818b53b313831e26c4991988cfd08d932fb4990",
+    "S03_USB_COM_16P": "4fb45f901075708e2f64361af2c1109a041af3e0e260438c684fbfea43d4dc86",
+    "S04_USB_COM_ESD": "62253ebb91bad7e5a77b480114e93b29ec996aaff55ceacb4ae046738aa27d17",
+    "S05_USB_COM_DET": "7990362902f31952accfac18ea72b7e2981ab4e77086d076ede57127570393ba",
+    "S06_USB_POW_6P": "fd59089d11f8f25ee023cfc5f60cf445a93c6583a44532eeb59417f51b493d46",
+    "S07_LDO_TPS70933": "9682f8632086928ed2b2bb61bf70d773dbe9764db5dbc284d1de03f1b5a0a57d",
+    "S08_SENSE_TP181A2": "a6e533bff767a58ca99678ea2c684dc30ad6bc07725a4f3d1a02abcd5f5424f5",
+    "S09_MCU_ATTINY1616": "6eadcfd9681f3f88e009a0f9d89ff75862f2b2dba01ef925f0b282d5accbace2",
+    "S10_BUS_IDC20P": "f2b34c27bdb71b851121480c7b2999f85d8a950a5aaab8c93bc7fb71fdc43e8b",
+    "S11_LED_SYS": "72fd4c484a59ba6f3b16cd5babaf6b0945aad8379ed5a3a97a8e18653af12f66",
+    "S12_LED_DRV_Q501": "dc868f591021526d823534486c14c58b55ff80be2ce8412ade88d9095d39fa43",
+    "S13_LED_MCU": "8f4cf7cfda35a8913d59d7cbda5699725158790775dbf6645c709d560246cf1a",
+    "S14_LED_DRV_Q502": "e0bcffaa5b2258643a28ada120cb88326472872445976f7ccd25437bf886eade"
+  },
+  "r9StalePages": []
+}
