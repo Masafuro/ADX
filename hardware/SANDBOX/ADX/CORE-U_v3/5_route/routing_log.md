@@ -49,9 +49,9 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### P2：精密アナログ・狭小 IC 電源・高 Z 保護直近（12 本 — Top `[1]` 優先）
 
-- [ ] **#12 `VBUS_ISENSE`** (`ANALOG_SENSE`, `0.20 mm`, Top貫通推奨) — `U0801.6 → U0901.8`（`U0901` 外 `>= 0.35 mm` 離隔） | 実績:
-- [ ] **#13 `VBUS_VSENSE`** (`ANALOG_SENSE`, `0.20 mm`, Top貫通推奨) — `R0802.2/R0803.1/C0802.1 → U0901.6`（`U0901` 外 `>= 0.35 mm` 離隔） | 実績:
-- [ ] **#14 `ADX_P01_AIN`** (`SIG_STD`, `0.20 mm`, Top優先) — `U0901.7 → CN1001.2`（PWM/USB/CLK から `>= 0.30 mm` 離隔） | 実績:
+- [x] **#12 `VBUS_ISENSE`** (`ANALOG_SENSE`, `0.20 mm`, Top貫通推奨) — `U0801.6 → U0901.8`（`U0901` 外 `>= 0.35 mm` 離隔） | 実績:
+- [x] **#13 `VBUS_VSENSE`** (`ANALOG_SENSE`, `0.20 mm`, Top貫通推奨) — `R0802.2/R0803.1/C0802.1 → U0901.6`（`U0901` 外 `>= 0.35 mm` 離隔） | 実績:
+- [x] **#14 `ADX_P01_AIN`** (`SIG_STD`, `0.20 mm`, Top優先) — `U0901.7 → CN1001.2`（PWM/USB/CLK から `>= 0.30 mm` 離隔） | 実績:
 - [ ] **#15 `3V3_MCU_VDD`** (`POWER_3V3_PIN`, `0.20 mm`, Top限定) — `N_NT0901.2 → U0901.4`（`~1 mm` 最短直結） | 実績:
 - [ ] **#16 `3V3_SENSE_V`** (`POWER_3V3_PIN`, `0.20 mm`, Top限定) — `N_NT0803.2 → U0801.3`（`~1 mm` 最短直結） | 実績:
 - [ ] **#17 `CH342_V3`** (`POWER_LOGIC`, `0.40 mm`, Top限定) — `N_C0202.1 → U0201.10`（最短直結） | 実績:
