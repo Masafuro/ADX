@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "gate": "ANDON_G9_RELEASE",
+  "generatedAt": "2026-12-03T04:38:48.464Z",
+  "project": "Sandbox_ADX_Prototype_CARD_INTEGRATED",
+  "projectUuid": "cd61f6af4f14df52a1f1dc348ccf43990fcd16feb9dfc5ef799582ccbef78a7b",
+  "pcbUuid": "4a0de1a7f0ae4aa8",
+  "source_sheets_sha256": {
+    "S01_BUS_IDC20P": "9beadc8bcd67e4245e441efddaf828b14cca149c6d919970a41ea32c6f797c73",
+    "S02_BUS_BREAKOUT_40P": "6ff4b4f517b64ba785677e0f9ab6f4e15c33db5dbc458549d75705166fc16055",
+    "S03_LDO_TPS70933": "8508ad770e2216060c7c31f5f972f888b83a3cee0508e102648e6fff633aa408",
+    "S04_PWR_RAIL_3V3": "7f18908b35204b4ea73dba9b23348d22af73770c8f9e8ee2fce628f3808c4667"
+  },
+  "expected_copper_lock_sha256": "25b9f2cb76f6eb339d8684deab3ac0beeead06728c5cb6e2d874704faf791783",
+  "current_copper_lock_sha256": "25b9f2cb76f6eb339d8684deab3ac0beeead06728c5cb6e2d874704faf791783",
+  "copper_lock_unchanged": true,
+  "totalErrors": 0,
+  "connectionDrcCount": 0,
+  "nonConnectionDrcCount": 0,
+  "strictPass": true,
+  "barePcbEasyedaBomDataRows": 0,
+  "categories": [],
+  "exports": {
+    "gerberZip": {
+      "file": "manufacturing/ADX_Prototype_CARD_v1_gerber.zip",
+      "bytes": 149395,
+      "sha256": "3a88c8e0a030c58fdec331a7b76e272a72eca3d12467ffe5168f129d37bd64de"
+    },
+    "pcbBomEasyeda": {
+      "file": "manufacturing/ADX_Prototype_CARD_v1_bom_pcb_easyeda.csv",
+      "bytes": 102,
+      "dataRows": 0,
+      "sha256": "bebd2cb47a0b1183aeba397c7f6ceaa95786b8c87b5a209317d8af568b4371c7"
+    },
+    "referenceBom": {
+      "file": "manufacturing/ADX_Prototype_CARD_v1_reference_bom.csv",
+      "bytes": 2556,
+      "sha256": "bb7805c6a851ce472bed05f5825a709fcfa924021221f010e6a701099db81474"
+    },
+    "eproArchive": {
+      "file": "manufacturing/Sandbox_ADX_Prototype_CARD_INTEGRATED_v1.1_final.epro",
+      "bytes": 172917,
+      "sha256": "7dbbca3562f25d456fcc0cad05cace2b22f09f5276e74662503aef1eeb8273b3"
+    }
+  }
+}

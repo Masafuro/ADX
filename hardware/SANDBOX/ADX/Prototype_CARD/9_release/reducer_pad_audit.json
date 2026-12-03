@@ -1,0 +1,70 @@
+{
+  "overall": "PASS",
+  "failCount": 0,
+  "passCount": 6,
+  "checks": [
+    {
+      "id": "CHK-01_ALL_REDUCERS_READY",
+      "status": "PASS",
+      "detail": {
+        "detectedCount": 2,
+        "notReady": []
+      }
+    },
+    {
+      "id": "CHK-02_ALL_BRIDGES_PERSISTED",
+      "status": "PASS",
+      "detail": {
+        "readyCount": 2,
+        "persistedCount": 2,
+        "missing": [],
+        "countMismatch": []
+      }
+    },
+    {
+      "id": "CHK-03_LIVE_PCB_DRC_ZERO",
+      "status": "PASS",
+      "detail": {
+        "totalErrors": 0,
+        "items": []
+      }
+    },
+    {
+      "id": "CHK-04_BOM_EXCLUDES_REDUCERS",
+      "status": "PASS",
+      "detail": {
+        "bomDesignatorCount": 0,
+        "leakedByRef": [],
+        "leakedByName": []
+      }
+    },
+    {
+      "id": "CHK-06_GERBER_MASK_PASTE_ZERO_OPENINGS",
+      "status": "PASS",
+      "detail": {
+        "forbiddenOpeningsAtReducers": []
+      }
+    },
+    {
+      "id": "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY",
+      "status": "PASS",
+      "detail": {
+        "verifiedCount": 2,
+        "verified": [
+          {
+            "layer": "TopCopper",
+            "ref": "NT0301",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT0201",
+            "polyVertices": 5
+          }
+        ],
+        "missing": []
+      }
+    }
+  ],
+  "fails": []
+}

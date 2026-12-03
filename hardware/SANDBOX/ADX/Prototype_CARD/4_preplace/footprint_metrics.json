@@ -1,0 +1,2364 @@
+{
+  "compCount": 17,
+  "totalPadCount": 101,
+  "existingLines": 0,
+  "existingPolylines": 0,
+  "existingHoles": 0,
+  "padMethods": [],
+  "padCreateStr": "async create(t,i,n,r,s,a,o,l,u,c,p,m,d,f,y,b,_){try{return await new jr(t,i,n,r,s,a,o,l,u,c,p,m,d,f,y,b,_).create()}catch(E){throw ct(E,\"\\u9519\\u8BEF\\uFF1A\\u65E0\\u6CD5\\u521B\\u5EFA\\u710A\\u76D8\\u56FE\\u5143\\uFF0C\\u53EF\\u80FD\\u662F\\u4F20\\u5165\\u7684\\u53C2\\u6570\\u4E0D\\u6B63\\u786E\\u3002\")}}",
+  "components": [
+    {
+      "designator": "CN0101",
+      "primitiveId": "831569a3aadf8bca",
+      "x_mil": 3393.59,
+      "y_mil": -364.85,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 20,
+      "padBboxLocal_mm": {
+        "minX": -12.192,
+        "maxX": 12.192,
+        "minY": -2.033,
+        "maxY": 2.031,
+        "w": 24.384,
+        "h": 4.064
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "GND",
+          "dx_mil": -449.99,
+          "dy_mil": -50.05,
+          "dx_mm": -11.43,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "ADX_P01_AIN",
+          "dx_mil": -449.99,
+          "dy_mil": 49.95,
+          "dx_mm": -11.43,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "3",
+          "net": "GND",
+          "dx_mil": -349.99,
+          "dy_mil": -50.05,
+          "dx_mm": -8.89,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "4",
+          "net": "ADX_P02_EXTCLK",
+          "dx_mil": -349.99,
+          "dy_mil": 49.95,
+          "dx_mm": -8.89,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "5",
+          "net": "GND",
+          "dx_mil": -249.99,
+          "dy_mil": -50.05,
+          "dx_mm": -6.35,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "6",
+          "net": "ADX_P03_DE",
+          "dx_mil": -249.99,
+          "dy_mil": 49.95,
+          "dx_mm": -6.35,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "7",
+          "net": "ADX_P04_TX",
+          "dx_mil": -149.99,
+          "dy_mil": -50.05,
+          "dx_mm": -3.81,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "8",
+          "net": "ADX_P05_RX",
+          "dx_mil": -149.99,
+          "dy_mil": 49.95,
+          "dx_mm": -3.81,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "9",
+          "net": "ADX_P06_SCL",
+          "dx_mil": -49.99,
+          "dy_mil": -50.05,
+          "dx_mm": -1.27,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "10",
+          "net": "ADX_P07_SDA",
+          "dx_mil": -49.99,
+          "dy_mil": 49.95,
+          "dx_mm": -1.27,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "11",
+          "net": "GND",
+          "dx_mil": 50.01,
+          "dy_mil": -50.05,
+          "dx_mm": 1.27,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "12",
+          "net": "ADX_P08_CS",
+          "dx_mil": 50.01,
+          "dy_mil": 49.95,
+          "dx_mm": 1.27,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "13",
+          "net": "ADX_P09_MOSI",
+          "dx_mil": 150.01,
+          "dy_mil": -50.05,
+          "dx_mm": 3.81,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "14",
+          "net": "ADX_P10_MISO",
+          "dx_mil": 150.01,
+          "dy_mil": 49.95,
+          "dx_mm": 3.81,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "15",
+          "net": "ADX_P11_SCK",
+          "dx_mil": 250.01,
+          "dy_mil": -50.05,
+          "dx_mm": 6.35,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "16",
+          "net": "GND",
+          "dx_mil": 250.01,
+          "dy_mil": 49.95,
+          "dx_mm": 6.35,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "17",
+          "net": "VBUS",
+          "dx_mil": 350.01,
+          "dy_mil": -50.05,
+          "dx_mm": 8.89,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "18",
+          "net": "VBUS",
+          "dx_mil": 350.01,
+          "dy_mil": 49.95,
+          "dx_mm": 8.89,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "19",
+          "net": "VBUS",
+          "dx_mil": 450.01,
+          "dy_mil": -50.05,
+          "dx_mm": 11.43,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "20",
+          "net": "VBUS",
+          "dx_mil": 450.01,
+          "dy_mil": 49.95,
+          "dx_mm": 11.43,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            60,
+            60
+          ],
+          "hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ],
+          "hole_mm": 0.1,
+          "layer": 12,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "J0201",
+      "primitiveId": "c65167b3e3b1a404",
+      "x_mil": 5728.44,
+      "y_mil": -378.551,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 40,
+      "padBboxLocal_mm": {
+        "minX": -25.031,
+        "maxX": 25.029,
+        "minY": -2.172,
+        "maxY": 2.169,
+        "w": 50.061,
+        "h": 4.341
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "GND",
+          "dx_mil": -950.04,
+          "dy_mil": -50.049,
+          "dx_mm": -24.131,
+          "dy_mm": -1.271,
+          "pad": [
+            "RECT",
+            62,
+            70.9,
+            0
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": -950.04,
+          "dy_mil": 49.951,
+          "dx_mm": -24.131,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "3",
+          "net": "ADX_P01_AIN",
+          "dx_mil": -850.04,
+          "dy_mil": -50.049,
+          "dx_mm": -21.591,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "4",
+          "net": "ADX_P01_AIN",
+          "dx_mil": -850.04,
+          "dy_mil": 49.951,
+          "dx_mm": -21.591,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "5",
+          "net": "GND",
+          "dx_mil": -750.04,
+          "dy_mil": -50.049,
+          "dx_mm": -19.051,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "6",
+          "net": "GND",
+          "dx_mil": -750.04,
+          "dy_mil": 49.951,
+          "dx_mm": -19.051,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "7",
+          "net": "ADX_P02_EXTCLK",
+          "dx_mil": -650.04,
+          "dy_mil": -50.049,
+          "dx_mm": -16.511,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "8",
+          "net": "ADX_P02_EXTCLK",
+          "dx_mil": -650.04,
+          "dy_mil": 49.951,
+          "dx_mm": -16.511,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "9",
+          "net": "GND",
+          "dx_mil": -550.04,
+          "dy_mil": -50.049,
+          "dx_mm": -13.971,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "10",
+          "net": "GND",
+          "dx_mil": -550.04,
+          "dy_mil": 49.951,
+          "dx_mm": -13.971,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "11",
+          "net": "ADX_P03_DE",
+          "dx_mil": -450.04,
+          "dy_mil": -50.049,
+          "dx_mm": -11.431,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "12",
+          "net": "ADX_P03_DE",
+          "dx_mil": -450.04,
+          "dy_mil": 49.951,
+          "dx_mm": -11.431,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "13",
+          "net": "ADX_P04_TX",
+          "dx_mil": -350.04,
+          "dy_mil": -50.049,
+          "dx_mm": -8.891,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "14",
+          "net": "ADX_P04_TX",
+          "dx_mil": -350.04,
+          "dy_mil": 49.951,
+          "dx_mm": -8.891,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "15",
+          "net": "ADX_P05_RX",
+          "dx_mil": -250.04,
+          "dy_mil": -50.049,
+          "dx_mm": -6.351,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "16",
+          "net": "ADX_P05_RX",
+          "dx_mil": -250.04,
+          "dy_mil": 49.951,
+          "dx_mm": -6.351,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "17",
+          "net": "ADX_P06_SCL",
+          "dx_mil": -150.04,
+          "dy_mil": -50.049,
+          "dx_mm": -3.811,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "18",
+          "net": "ADX_P06_SCL",
+          "dx_mil": -150.04,
+          "dy_mil": 49.951,
+          "dx_mm": -3.811,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "19",
+          "net": "ADX_P07_SDA",
+          "dx_mil": -50.04,
+          "dy_mil": -50.049,
+          "dx_mm": -1.271,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "20",
+          "net": "ADX_P07_SDA",
+          "dx_mil": -50.04,
+          "dy_mil": 49.951,
+          "dx_mm": -1.271,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "21",
+          "net": "GND",
+          "dx_mil": 49.96,
+          "dy_mil": -50.049,
+          "dx_mm": 1.269,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "22",
+          "net": "GND",
+          "dx_mil": 49.96,
+          "dy_mil": 49.951,
+          "dx_mm": 1.269,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "23",
+          "net": "ADX_P08_CS",
+          "dx_mil": 149.96,
+          "dy_mil": -50.049,
+          "dx_mm": 3.809,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "24",
+          "net": "ADX_P08_CS",
+          "dx_mil": 149.96,
+          "dy_mil": 49.951,
+          "dx_mm": 3.809,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "25",
+          "net": "ADX_P09_MOSI",
+          "dx_mil": 249.96,
+          "dy_mil": -50.049,
+          "dx_mm": 6.349,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "26",
+          "net": "ADX_P09_MOSI",
+          "dx_mil": 249.96,
+          "dy_mil": 49.951,
+          "dx_mm": 6.349,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "27",
+          "net": "ADX_P10_MISO",
+          "dx_mil": 349.96,
+          "dy_mil": -50.049,
+          "dx_mm": 8.889,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "28",
+          "net": "ADX_P10_MISO",
+          "dx_mil": 349.96,
+          "dy_mil": 49.951,
+          "dx_mm": 8.889,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "29",
+          "net": "ADX_P11_SCK",
+          "dx_mil": 449.96,
+          "dy_mil": -50.049,
+          "dx_mm": 11.429,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "30",
+          "net": "ADX_P11_SCK",
+          "dx_mil": 449.96,
+          "dy_mil": 49.951,
+          "dx_mm": 11.429,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "31",
+          "net": "GND",
+          "dx_mil": 549.96,
+          "dy_mil": -50.049,
+          "dx_mm": 13.969,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "32",
+          "net": "GND",
+          "dx_mil": 549.96,
+          "dy_mil": 49.951,
+          "dx_mm": 13.969,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "33",
+          "net": "VBUS",
+          "dx_mil": 649.96,
+          "dy_mil": -50.049,
+          "dx_mm": 16.509,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "34",
+          "net": "VBUS",
+          "dx_mil": 649.96,
+          "dy_mil": 49.951,
+          "dx_mm": 16.509,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "35",
+          "net": "VBUS",
+          "dx_mil": 749.96,
+          "dy_mil": -50.049,
+          "dx_mm": 19.049,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "36",
+          "net": "VBUS",
+          "dx_mil": 749.96,
+          "dy_mil": 49.951,
+          "dx_mm": 19.049,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "37",
+          "net": "VBUS",
+          "dx_mil": 849.96,
+          "dy_mil": -50.049,
+          "dx_mm": 21.589,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "38",
+          "net": "VBUS",
+          "dx_mil": 849.96,
+          "dy_mil": 49.951,
+          "dx_mm": 21.589,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "39",
+          "net": "VBUS",
+          "dx_mil": 949.96,
+          "dy_mil": -50.049,
+          "dx_mm": 24.129,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "40",
+          "net": "VBUS",
+          "dx_mil": 949.96,
+          "dy_mil": 49.951,
+          "dx_mm": 24.129,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ],
+          "hole_mm": 0.11,
+          "layer": 12,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "J0401",
+      "primitiveId": "5fbc05bd870f55f2",
+      "x_mil": 264.844,
+      "y_mil": -379.551,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 10,
+      "padBboxLocal_mm": {
+        "minX": -5.982,
+        "maxX": 5.979,
+        "minY": -2.172,
+        "maxY": 2.169,
+        "w": 11.961,
+        "h": 4.341
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "GND",
+          "dx_mil": -200.044,
+          "dy_mil": -50.049,
+          "dx_mm": -5.081,
+          "dy_mm": -1.271,
+          "pad": [
+            "RECT",
+            70.9,
+            70.9,
+            0
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "3V3",
+          "dx_mil": -200.044,
+          "dy_mil": 49.951,
+          "dx_mm": -5.081,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "3",
+          "net": "GND",
+          "dx_mil": -100.044,
+          "dy_mil": -50.049,
+          "dx_mm": -2.541,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "4",
+          "net": "3V3",
+          "dx_mil": -100.044,
+          "dy_mil": 49.951,
+          "dx_mm": -2.541,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "5",
+          "net": "GND",
+          "dx_mil": -0.044,
+          "dy_mil": -50.049,
+          "dx_mm": -0.001,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "6",
+          "net": "3V3",
+          "dx_mil": -0.044,
+          "dy_mil": 49.951,
+          "dx_mm": -0.001,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "7",
+          "net": "GND",
+          "dx_mil": 99.956,
+          "dy_mil": -50.049,
+          "dx_mm": 2.539,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "8",
+          "net": "3V3",
+          "dx_mil": 99.956,
+          "dy_mil": 49.951,
+          "dx_mm": 2.539,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "9",
+          "net": "GND",
+          "dx_mil": 199.956,
+          "dy_mil": -50.049,
+          "dx_mm": 5.079,
+          "dy_mm": -1.271,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        },
+        {
+          "num": "10",
+          "net": "3V3",
+          "dx_mil": 199.956,
+          "dy_mil": 49.951,
+          "dx_mm": 5.079,
+          "dy_mm": 1.269,
+          "pad": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ],
+          "hole_mm": 0.12,
+          "layer": 12,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "LED0201",
+      "primitiveId": "44cad47ed77f15ea",
+      "x_mil": 7349.435,
+      "y_mil": -785.327,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.55,
+        "maxX": 1.551,
+        "minY": -0.699,
+        "maxY": 0.7,
+        "w": 3.101,
+        "h": 1.4
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "LED_5V_ANODE",
+          "dx_mil": 41.365,
+          "dy_mil": 0.027,
+          "dx_mm": 1.051,
+          "dy_mm": 0.001,
+          "pad": [
+            "RECT",
+            39.4,
+            55.1,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 180
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": -41.335,
+          "dy_mil": 0.027,
+          "dx_mm": -1.05,
+          "dy_mm": 0.001,
+          "pad": [
+            "RECT",
+            39.4,
+            55.1,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 180
+        }
+      ]
+    },
+    {
+      "designator": "LED0401",
+      "primitiveId": "1dc439798ce545e1",
+      "x_mil": 776.669,
+      "y_mil": -549.186,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.551,
+        "maxX": 1.55,
+        "minY": -0.7,
+        "maxY": 0.699,
+        "w": 3.101,
+        "h": 1.4
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "LED_3V3_ANODE",
+          "dx_mil": 41.331,
+          "dy_mil": -0.014,
+          "dx_mm": 1.05,
+          "dy_mm": 0,
+          "pad": [
+            "RECT",
+            39.4,
+            55.1,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 180
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": -41.369,
+          "dy_mil": -0.014,
+          "dx_mm": -1.051,
+          "dy_mm": 0,
+          "pad": [
+            "RECT",
+            39.4,
+            55.1,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 180
+        }
+      ]
+    },
+    {
+      "designator": "N_C0301",
+      "primitiveId": "99f86f8b1d065b16",
+      "x_mil": 1261.417,
+      "y_mil": -514.365,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -2.336,
+        "maxX": 2.335,
+        "minY": -0.864,
+        "maxY": 0.863,
+        "w": 4.671,
+        "h": 1.727
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "VBUS_LDO_IN",
+          "dx_mil": -62.717,
+          "dy_mil": -0.035,
+          "dx_mm": -1.593,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": 62.683,
+          "dy_mil": -0.035,
+          "dx_mm": 1.592,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "N_C0302",
+      "primitiveId": "bae5c9198c596051",
+      "x_mil": 1654.322,
+      "y_mil": -514.365,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -2.336,
+        "maxX": 2.335,
+        "minY": -0.864,
+        "maxY": 0.863,
+        "w": 4.671,
+        "h": 1.727
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "3V3_LDO_OUT",
+          "dx_mil": -62.722,
+          "dy_mil": -0.035,
+          "dx_mm": -1.593,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": 62.678,
+          "dy_mil": -0.035,
+          "dx_mm": 1.592,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "N_C0303",
+      "primitiveId": "d4fe9330645bec3e",
+      "x_mil": 1837.657,
+      "y_mil": -564.365,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.1,
+        "maxX": 1.1,
+        "minY": -0.45,
+        "maxY": 0.449,
+        "w": 2.2,
+        "h": 0.899
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "3V3_LDO_OUT",
+          "dx_mil": -27.557,
+          "dy_mil": -0.035,
+          "dx_mm": -0.7,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": 27.543,
+          "dy_mil": -0.035,
+          "dx_mm": 0.7,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "NT0201",
+      "primitiveId": "af314af4af763f36",
+      "x_mil": 6930.273,
+      "y_mil": -611.464,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -0.951,
+        "maxX": 0.899,
+        "minY": -0.751,
+        "maxY": 0.75,
+        "w": 1.849,
+        "h": 1.501
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "VBUS",
+          "dx_mil": -27.573,
+          "dy_mil": -0.036,
+          "dx_mm": -0.7,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            19.7,
+            59.1,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "VBUS_LED_5V",
+          "dx_mil": 27.527,
+          "dy_mil": -0.036,
+          "dx_mm": 0.699,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            15.7,
+            9.8,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "NT0301",
+      "primitiveId": "6b7cb1d7e03957d2",
+      "x_mil": 1100.37,
+      "y_mil": -228.377,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -0.95,
+        "maxX": 0.899,
+        "minY": -0.751,
+        "maxY": 0.75,
+        "w": 1.849,
+        "h": 1.501
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "VBUS",
+          "dx_mil": -27.57,
+          "dy_mil": -0.023,
+          "dx_mm": -0.7,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            19.7,
+            59.1,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "VBUS_LDO_IN",
+          "dx_mil": 27.53,
+          "dy_mil": -0.023,
+          "dx_mm": 0.699,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            15.7,
+            15.7,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "R0201",
+      "primitiveId": "108c33c272f99019",
+      "x_mil": 6809.656,
+      "y_mil": -225.858,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.157,
+        "maxX": 1.157,
+        "minY": -0.433,
+        "maxY": 0.431,
+        "w": 2.314,
+        "h": 0.864
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "3V3",
+          "dx_mil": -29.656,
+          "dy_mil": -0.042,
+          "dx_mm": -0.753,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "ADX_P06_SCL",
+          "dx_mil": 29.644,
+          "dy_mil": -0.042,
+          "dx_mm": 0.753,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "R0202",
+      "primitiveId": "166c62bb194ccecb",
+      "x_mil": 7179.669,
+      "y_mil": -225.858,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.157,
+        "maxX": 1.156,
+        "minY": -0.433,
+        "maxY": 0.431,
+        "w": 2.314,
+        "h": 0.864
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "3V3",
+          "dx_mil": -29.669,
+          "dy_mil": -0.042,
+          "dx_mm": -0.754,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "ADX_P07_SDA",
+          "dx_mil": 29.631,
+          "dy_mil": -0.042,
+          "dx_mm": 0.753,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "R0203",
+      "primitiveId": "3f84c8027118f98d",
+      "x_mil": 6809.656,
+      "y_mil": -531.244,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.157,
+        "maxX": 1.157,
+        "minY": -0.431,
+        "maxY": 0.433,
+        "w": 2.314,
+        "h": 0.864
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "ADX_P03_DE",
+          "dx_mil": -29.656,
+          "dy_mil": 0.044,
+          "dx_mm": -0.753,
+          "dy_mm": 0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": 29.644,
+          "dy_mil": 0.044,
+          "dx_mm": 0.753,
+          "dy_mm": 0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "R0204",
+      "primitiveId": "d25275749bb50cfe",
+      "x_mil": 7044.922,
+      "y_mil": -691.684,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.156,
+        "maxX": 1.158,
+        "minY": -0.432,
+        "maxY": 0.431,
+        "w": 2.314,
+        "h": 0.864
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "VBUS_LED_5V",
+          "dx_mil": -29.622,
+          "dy_mil": -0.016,
+          "dx_mm": -0.752,
+          "dy_mm": 0,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "LED_5V_ANODE",
+          "dx_mil": 29.678,
+          "dy_mil": -0.016,
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "R0301",
+      "primitiveId": "47f8e16e561c5068",
+      "x_mil": 1989.403,
+      "y_mil": -464.365,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.567,
+        "maxX": 1.567,
+        "minY": -0.689,
+        "maxY": 0.687,
+        "w": 3.134,
+        "h": 1.377
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "3V3_LDO_OUT",
+          "dx_mil": -39.403,
+          "dy_mil": -0.035,
+          "dx_mm": -1.001,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            44.6,
+            54.2,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "3V3",
+          "dx_mil": 39.397,
+          "dy_mil": -0.035,
+          "dx_mm": 1.001,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            44.6,
+            54.2,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "R0401",
+      "primitiveId": "498b333ecb149a39",
+      "x_mil": 606.903,
+      "y_mil": -225.858,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 2,
+      "padBboxLocal_mm": {
+        "minX": -1.158,
+        "maxX": 1.158,
+        "minY": -0.433,
+        "maxY": 0.431,
+        "w": 2.316,
+        "h": 0.864
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "3V3",
+          "dx_mil": -29.703,
+          "dy_mil": -0.042,
+          "dx_mm": -0.754,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "LED_3V3_ANODE",
+          "dx_mil": 29.697,
+          "dy_mil": -0.042,
+          "dx_mm": 0.754,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "designator": "U0301",
+      "primitiveId": "c5ecfebc8738a998",
+      "x_mil": 1457.87,
+      "y_mil": -342.58,
+      "rot": 0,
+      "layer": 1,
+      "padCount": 5,
+      "padBboxLocal_mm": {
+        "minX": -1.85,
+        "maxX": 1.851,
+        "minY": -1.25,
+        "maxY": 1.249,
+        "w": 3.701,
+        "h": 2.499
+      },
+      "pads": [
+        {
+          "num": "1",
+          "net": "VBUS_LDO_IN",
+          "dx_mil": 51.23,
+          "dy_mil": -37.42,
+          "dx_mm": 1.301,
+          "dy_mm": -0.95,
+          "pad": [
+            "RECT",
+            43.3,
+            23.6,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "2",
+          "net": "GND",
+          "dx_mil": 51.23,
+          "dy_mil": -0.02,
+          "dx_mm": 1.301,
+          "dy_mm": -0.001,
+          "pad": [
+            "RECT",
+            43.3,
+            23.6,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "3",
+          "net": "",
+          "dx_mil": 51.23,
+          "dy_mil": 37.38,
+          "dx_mm": 1.301,
+          "dy_mm": 0.949,
+          "pad": [
+            "RECT",
+            43.3,
+            23.6,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "4",
+          "net": "",
+          "dx_mil": -51.17,
+          "dy_mil": 37.38,
+          "dx_mm": -1.3,
+          "dy_mm": 0.949,
+          "pad": [
+            "RECT",
+            43.3,
+            23.6,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        },
+        {
+          "num": "5",
+          "net": "3V3_LDO_OUT",
+          "dx_mil": -51.17,
+          "dy_mil": -37.42,
+          "dx_mm": -1.3,
+          "dy_mm": -0.95,
+          "pad": [
+            "RECT",
+            43.3,
+            23.6,
+            0
+          ],
+          "hole": null,
+          "hole_mm": null,
+          "layer": 1,
+          "rot": 0
+        }
+      ]
+    }
+  ]
+}

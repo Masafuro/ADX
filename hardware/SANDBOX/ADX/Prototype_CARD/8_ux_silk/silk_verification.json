@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "gate": "ANDON_G8_UX_SILK",
+  "appliedAt": "2026-12-03T03:41:51.765Z",
+  "project": "Sandbox_ADX_Prototype_CARD_INTEGRATED",
+  "source_sheets_sha256": {
+    "S01_BUS_IDC20P": "9beadc8bcd67e4245e441efddaf828b14cca149c6d919970a41ea32c6f797c73",
+    "S02_BUS_BREAKOUT_40P": "6ff4b4f517b64ba785677e0f9ab6f4e15c33db5dbc458549d75705166fc16055",
+    "S03_LDO_TPS70933": "8508ad770e2216060c7c31f5f972f888b83a3cee0508e102648e6fff633aa408",
+    "S04_PWR_RAIL_3V3": "7f18908b35204b4ea73dba9b23348d22af73770c8f9e8ee2fce628f3808c4667"
+  },
+  "expected_copper_lock_sha256": "25b9f2cb76f6eb339d8684deab3ac0beeead06728c5cb6e2d874704faf791783",
+  "actual_copper_lock_sha256": "25b9f2cb76f6eb339d8684deab3ac0beeead06728c5cb6e2d874704faf791783",
+  "copper_lock_unchanged": true,
+  "total_drc_errors": 0,
+  "drc_errors": [],
+  "counts": {
+    "topDesignators": 15,
+    "ntMovedToAssembly": 2,
+    "silkStrings": 100,
+    "silkLines": 15,
+    "silkLogos": 3
+  },
+  "gate_pass": true
+}

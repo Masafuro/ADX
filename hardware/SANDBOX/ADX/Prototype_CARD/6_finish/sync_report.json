@@ -1,0 +1,118 @@
+{
+  "mode": "sync",
+  "project": "Sandbox_ADX_Prototype_CARD_INTEGRATED",
+  "detectedCount": 2,
+  "readyCount": 2,
+  "removedStaleCount": 2,
+  "manualBridgeFillsPreserved": 0,
+  "createdCount": 2,
+  "patchedCount": 2,
+  "persistedManagedCount": 2,
+  "persistedManaged": [
+    {
+      "id": "2d5b61fcc616d0dc",
+      "layer": 1,
+      "networkList": [
+        "VBUS",
+        "VBUS_LDO_IN"
+      ]
+    },
+    {
+      "id": "d07e1132bd65972a",
+      "layer": 1,
+      "networkList": [
+        "VBUS",
+        "VBUS_LED_5V"
+      ]
+    }
+  ],
+  "detected": [
+    {
+      "ref": "NT0301",
+      "deviceName": "1.50->0.40mm",
+      "footprintName": "ADX_FP_RED_150_040",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.4,
+      "source": "catalog",
+      "compId": "6b7cb1d7e03957d2",
+      "layer": 1,
+      "x": 2582.283,
+      "y": 1519.685,
+      "rotation": -90,
+      "p1": {
+        "num": "1",
+        "net": "VBUS",
+        "layer": 1,
+        "x": 2582.3,
+        "y": 1547.2,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_LDO_IN",
+        "layer": 1,
+        "x": 2582.3,
+        "y": 1492.1,
+        "pad": [
+          "RECT",
+          15.7,
+          15.7,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "NT0201",
+      "deviceName": "1.50->0.25mm",
+      "footprintName": "ADX_FP_RED_150_025",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.25,
+      "source": "catalog",
+      "compId": "af314af4af763f36",
+      "layer": 1,
+      "x": 2807.087,
+      "y": 1614.173,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "VBUS",
+        "layer": 1,
+        "x": 2779.5,
+        "y": 1614.2,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "VBUS_LED_5V",
+        "layer": 1,
+        "x": 2834.6,
+        "y": 1614.2,
+        "pad": [
+          "RECT",
+          15.7,
+          9.8,
+          0
+        ]
+      },
+      "status": "READY"
+    }
+  ],
+  "warnings": [],
+  "drcSummary": {
+    "totalErrors": 0,
+    "items": []
+  }
+}

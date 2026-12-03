@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "gate": "ANDON_G5_NET_RANKING",
+  "project": "Sandbox_ADX_Prototype_CARD_INTEGRATED",
+  "total_non_gnd_nets": 18,
+  "gnd_deferred_to": "G6_finish (solid L2 reference plane + L1 coplanar guard Pins 1/3/5/11/16 + U0301 thermal vias)",
+  "batches": [
+    {
+      "batch": "B1",
+      "name": "Power Trunks, Coplanar Shielded Bus & 3.3V LDO Core",
+      "ranks": [1, 2, 3, 4, 5, 6]
+    },
+    {
+      "batch": "B2",
+      "name": "ADX-BUS Standard I/O Fanout & Status LEDs",
+      "ranks": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+    }
+  ],
+  "ranking": [
+    { "rank": 1,  "net": "VBUS",           "net_class": "POWER_2A",     "width_mm": 1.50, "batch": "B1", "rationale": "2A-3A primary power trunk; CN0101.17-20 2x2 solid union -> dual/triple 1.50mm 45-deg trunks -> J0201.33-40 2x4 solid union -> NT0301.1 & NT0201.1" },
+    { "rank": 2,  "net": "ADX_P01_AIN",    "net_class": "COPLANAR_SIG", "width_mm": 0.30, "batch": "B1", "rationale": "ADX-BUS v5.0 coplanar-guarded analog input (flanked by Pin 1 & Pin 3 L1 GND guard slots, CLR 0.30mm)" },
+    { "rank": 3,  "net": "ADX_P02_EXTCLK", "net_class": "COPLANAR_SIG", "width_mm": 0.30, "batch": "B1", "rationale": "ADX-BUS v5.0 coplanar-guarded clock/PWM (flanked by Pin 3 & Pin 5 L1 GND guard slots, CLR 0.30mm)" },
+    { "rank": 4,  "net": "VBUS_LDO_IN",    "net_class": "POWER_LOGIC",  "width_mm": 0.50, "batch": "B1", "rationale": "NT0301.2 -> U0301.1 -> N_C0301.1 (<=1.6mm decoupling loop)" },
+    { "rank": 5,  "net": "3V3_LDO_OUT",    "net_class": "POWER_LOGIC",  "width_mm": 0.50, "batch": "B1", "rationale": "U0301.5 -> N_C0302.1 / N_C0303.1 (<=1.6mm stability caps) -> R0301.1" },
+    { "rank": 6,  "net": "3V3",            "net_class": "POWER_LOGIC",  "width_mm": 0.50, "batch": "B1", "rationale": "R0301.2 -> J0401.{2,4,6,8,10} rail -> R0401.1, plus open r=14 highway to R0202.1 & R0201.1" },
+    { "rank": 7,  "net": "ADX_P11_SCK",    "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "SPI clock; reserves Pin 16 GND firewall channel to its right" },
+    { "rank": 8,  "net": "ADX_P10_MISO",   "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "SPI MISO; monotonic 1.27->2.54mm harp right wing" },
+    { "rank": 9,  "net": "ADX_P09_MOSI",   "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "SPI MOSI; monotonic harp right wing" },
+    { "rank": 10, "net": "ADX_P08_CS",     "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "SPI CS; monotonic harp right of Pin 11 GND barrier" },
+    { "rank": 11, "net": "ADX_P07_SDA",    "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "I2C SDA; monotonic harp left of Pin 11 GND barrier + straight drop to R0202.2" },
+    { "rank": 12, "net": "ADX_P06_SCL",    "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "I2C SCL; monotonic harp + straight drop to R0201.2" },
+    { "rank": 13, "net": "ADX_P05_RX",     "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "UART RX; monotonic harp" },
+    { "rank": 14, "net": "ADX_P04_TX",     "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "UART TX; monotonic harp" },
+    { "rank": 15, "net": "ADX_P03_DE",     "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "RS-485 DE; right of Pin 5 GND guard slot + straight drop to R0203.1" },
+    { "rank": 16, "net": "VBUS_LED_5V",    "net_class": "POWER_BRANCH", "width_mm": 0.30, "batch": "B2", "rationale": "NT0201.2 -> R0204.1 straight 0.30mm branch" },
+    { "rank": 17, "net": "LED_5V_ANODE",   "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "R0204.2 -> LED0201.1 local 2-pin link" },
+    { "rank": 18, "net": "LED_3V3_ANODE",  "net_class": "STD_SIG",      "width_mm": 0.25, "batch": "B2", "rationale": "R0401.2 -> LED0401.1 local 2-pin link" }
+  ]
+}
