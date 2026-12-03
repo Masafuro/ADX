@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "BMC_GATE": [
+      "Q1401.1",
+      "R1401.2"
+    ],
+    "GND": [
+      "Q1401.2",
+      "R1402.2"
+    ],
+    "BMC_LED_K": [
+      "Q1401.3"
+    ],
+    "ADX_P04_BMC_CTRL": [
+      "R1401.1",
+      "R1402.1"
+    ]
+  },
+  "errors": []
+}

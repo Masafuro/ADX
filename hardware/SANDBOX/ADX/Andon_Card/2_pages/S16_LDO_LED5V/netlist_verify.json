@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "VBUS": [
+      "NT1601.1"
+    ],
+    "VBUS_LED_IN": [
+      "NT1601.2",
+      "N_C1601.1",
+      "U1601.1"
+    ],
+    "GND": [
+      "N_C1601.2",
+      "U1601.3",
+      "U1601.4",
+      "N_C1602.2"
+    ],
+    "VBUS_LED": [
+      "U1601.5",
+      "N_C1602.1"
+    ]
+  },
+  "errors": []
+}

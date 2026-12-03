@@ -1,0 +1,842 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S02",
+    "parent_ref": "U0201",
+    "parent_lcsc_id": "C191884",
+    "parent_mpn": "TPS54202DDCR",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 2,
+    "name": "S02_BUCK_TPS54202",
+    "title": "S02: LOCAL 3.3V PoL BUCK — U0201 TPS54202DDCR (3M PARENT + NT0201)",
+    "subtitle": "VBUS -> NT0201 (1.50->0.40mm) -> TPS54202 (28V 2A 500kHz) -> 10uH + 22uFx2 + 100k/22k (3.305V +0.15%) + 56pF -> 3V3"
+  },
+  "components": [
+    {
+      "ref": "NT0201",
+      "value": "1.50->0.40mm",
+      "role": "[REDUCER PAD] VBUS (POWER_2A) -> VBUS_BUCK_IN (POWER_3V3 0.40mm)",
+      "x": 250,
+      "y": 470,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "reducer_device": "ADX_RED_150_040",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0201",
+      "value": "10uF 25V X5R",
+      "role": "[NEAR] Buck VIN bulk input MLCC (0805 Basic)",
+      "x": 340,
+      "y": 425,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0202",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] Buck VIN HF bypass MLCC (0603 Basic)",
+      "x": 400,
+      "y": 425,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "U0201",
+      "value": "TPS54202DDCR",
+      "role": "[PARENT] TI 28V 2A 500kHz Sync Buck (Vref=0.596V, internal EN PU)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "4",
+          "b": "3"
+        }
+      ],
+      "lcsc_id": "C191884",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0203",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] Buck BOOT-SW bootstrap MLCC (0603 Basic)",
+      "x": 520,
+      "y": 570,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_L0201",
+      "value": "10uH 2A/3.5A",
+      "role": "[NEAR] Buck shielded power inductor (WPN4020H100MT, TI Table 2)",
+      "x": 650,
+      "y": 535,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C98364",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0204",
+      "value": "22uF 25V X5R",
+      "role": "[NEAR] Buck VOUT bulk MLCC #1 (0805 Basic, 44uF total per TI Table 2)",
+      "x": 740,
+      "y": 485,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C45783",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0205",
+      "value": "22uF 25V X5R",
+      "role": "[NEAR] Buck VOUT bulk MLCC #2 (0805 Basic)",
+      "x": 800,
+      "y": 485,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C45783",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0206",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] Buck VOUT HF bypass MLCC (0603 Basic)",
+      "x": 860,
+      "y": 485,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0201",
+      "value": "100k 1%",
+      "role": "Buck FB top resistor (0603 Basic, TI Table 2)",
+      "x": 920,
+      "y": 485,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0207",
+      "value": "56pF C0G",
+      "role": "[NEAR] Buck FB feedforward cap Cff across R0201 (TI Table 2)",
+      "x": 980,
+      "y": 485,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C1676",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0202",
+      "value": "22k 1%",
+      "role": "Buck FB bottom resistor (0603 Basic -> Vout=3.305V, +0.15%)",
+      "x": 920,
+      "y": 395,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C31850",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [],
+  "net_flags": [
+    {
+      "id": "F_VBUS_NT0201_1",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 195.0,
+      "y": 515.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_U0201",
+      "type": "Ground",
+      "net": "GND",
+      "x": 425,
+      "y": 510,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0201_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 340.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0202_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 400.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_OUT",
+      "type": "Power",
+      "net": "3V3",
+      "x": 1040,
+      "y": 570,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0204_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 740.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0205_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 800.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0206_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 860.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R0202_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 920.0,
+      "y": 340.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0201",
+      "pin": "5",
+      "reason": "TPS54202 EN pin has internal pull-up current source; float to auto-enable per TI SLVSD26A Sec 7.3.4."
+    }
+  ],
+  "connections": {
+    "VBUS": [
+      "FLAG:F_VBUS_NT0201_1",
+      "NT0201.1"
+    ],
+    "VBUS_BUCK_IN": [
+      "NT0201.2",
+      "N_C0201.1",
+      "N_C0202.1",
+      "U0201.3"
+    ],
+    "GND": [
+      "FLAG:F_GND_U0201",
+      "U0201.1",
+      "FLAG:F_GND_N_C0201_2",
+      "N_C0201.2",
+      "FLAG:F_GND_N_C0202_2",
+      "N_C0202.2",
+      "FLAG:F_GND_N_C0204_2",
+      "N_C0204.2",
+      "FLAG:F_GND_N_C0205_2",
+      "N_C0205.2",
+      "FLAG:F_GND_N_C0206_2",
+      "N_C0206.2",
+      "FLAG:F_GND_R0202_2",
+      "R0202.2"
+    ],
+    "BUCK_SW": [
+      "U0201.2",
+      "N_L0201.1",
+      "N_C0203.1"
+    ],
+    "BUCK_BOOT": [
+      "U0201.6",
+      "N_C0203.2"
+    ],
+    "3V3": [
+      "N_L0201.2",
+      "N_C0204.1",
+      "N_C0205.1",
+      "N_C0206.1",
+      "R0201.1",
+      "N_C0207.1",
+      "FLAG:F_3V3_OUT"
+    ],
+    "BUCK_FB": [
+      "U0201.4",
+      "N_C0207.2",
+      "R0201.2",
+      "R0202.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "VBUS",
+      "path": [
+        "NT0201.1",
+        [
+          230.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "FLAG:F_VBUS_NT0201_1",
+        [
+          230.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_BUCK_IN",
+      "path": [
+        "NT0201.2",
+        [
+          340.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_BUCK_IN",
+      "path": [
+        [
+          340.0,
+          470.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_BUCK_IN",
+      "path": [
+        [
+          400.0,
+          470.0
+        ],
+        "U0201.3"
+      ]
+    },
+    {
+      "net": "VBUS_BUCK_IN",
+      "path": [
+        "N_C0201.1",
+        [
+          340.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_BUCK_IN",
+      "path": [
+        "N_C0202.1",
+        [
+          400.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          425.0,
+          490.0
+        ],
+        "U0201.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          425.0,
+          490.0
+        ],
+        "FLAG:F_GND_U0201"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0201_2",
+        "N_C0201.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0202_2",
+        "N_C0202.2"
+      ]
+    },
+    {
+      "net": "BUCK_SW",
+      "path": [
+        [
+          450.0,
+          480.0
+        ],
+        "U0201.2"
+      ]
+    },
+    {
+      "net": "BUCK_SW",
+      "path": [
+        [
+          450.0,
+          480.0
+        ],
+        [
+          450.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_SW",
+      "path": [
+        [
+          450.0,
+          535.0
+        ],
+        [
+          500.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_SW",
+      "path": [
+        [
+          500.0,
+          535.0
+        ],
+        "N_L0201.1"
+      ]
+    },
+    {
+      "net": "BUCK_SW",
+      "path": [
+        [
+          500.0,
+          535.0
+        ],
+        "N_C0203.1"
+      ]
+    },
+    {
+      "net": "BUCK_BOOT",
+      "path": [
+        "U0201.6",
+        [
+          590.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_BOOT",
+      "path": [
+        [
+          590.0,
+          490.0
+        ],
+        [
+          590.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_BOOT",
+      "path": [
+        "N_C0203.2",
+        [
+          590.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_L0201.2",
+        [
+          740.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          740.0,
+          535.0
+        ],
+        [
+          800.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          800.0,
+          535.0
+        ],
+        [
+          860.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          860.0,
+          535.0
+        ],
+        [
+          920.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          920.0,
+          535.0
+        ],
+        [
+          980.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          980.0,
+          535.0
+        ],
+        [
+          1040.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_C0204.1",
+        [
+          740.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_C0205.1",
+        [
+          800.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_C0206.1",
+        [
+          860.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R0201.1",
+        [
+          920.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_C0207.1",
+        [
+          980.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          1040.0,
+          535.0
+        ],
+        "FLAG:F_3V3_OUT"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0204_2",
+        "N_C0204.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0205_2",
+        "N_C0205.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0206_2",
+        "N_C0206.2"
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "path": [
+        "U0201.4",
+        [
+          610.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "path": [
+        [
+          610.0,
+          435.0
+        ],
+        [
+          610.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "path": [
+        [
+          610.0,
+          435.0
+        ],
+        [
+          920.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "path": [
+        [
+          920.0,
+          435.0
+        ],
+        [
+          980.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "path": [
+        [
+          980.0,
+          435.0
+        ],
+        "N_C0207.2"
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "path": [
+        [
+          920.0,
+          435.0
+        ],
+        "R0201.2"
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "path": [
+        "R0202.1",
+        [
+          920.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_R0202_2",
+        "R0202.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S02_BUCK_TPS54202 — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "VBUS -> NT0201 (1.50->0.40mm) -> TPS54202 (28V 2A 500kHz) -> 10uH + 22uFx2 + 100k/22k (3.305V +0.15%) + 56pF -> 3V3",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "TI SLVSD26A Table 2 (3.3V): L=10uH, Cout=44uF (22uFx2), Rtop=100k, Rbot=22k (Vout=0.596*(1+100/22)=3.305V), Cff=56pF.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

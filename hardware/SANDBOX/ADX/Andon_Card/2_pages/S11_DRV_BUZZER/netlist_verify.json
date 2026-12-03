@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "BUZZER_GATE": [
+      "Q1101.1",
+      "R1101.2"
+    ],
+    "GND": [
+      "Q1101.2",
+      "R1102.2"
+    ],
+    "BUZZER_N": [
+      "Q1101.3"
+    ],
+    "ADX_P02_BUZZER": [
+      "R1101.1",
+      "R1102.1"
+    ]
+  },
+  "errors": []
+}

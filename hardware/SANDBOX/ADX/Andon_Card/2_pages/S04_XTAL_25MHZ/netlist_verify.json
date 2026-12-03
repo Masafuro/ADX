@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "W5500_XI": [
+      "Y0401.1",
+      "N_R0401.1",
+      "N_C0401.1"
+    ],
+    "GND": [
+      "Y0401.2",
+      "Y0401.4",
+      "N_C0401.2",
+      "N_C0402.2"
+    ],
+    "XTAL_XO_PIN": [
+      "Y0401.3",
+      "R0402.1",
+      "N_C0402.1"
+    ],
+    "W5500_XO": [
+      "N_R0401.2",
+      "R0402.2"
+    ]
+  },
+  "errors": []
+}

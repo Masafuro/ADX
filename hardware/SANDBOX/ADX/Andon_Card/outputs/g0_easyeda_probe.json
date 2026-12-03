@@ -1,0 +1,3352 @@
+{
+  "probed_at": "2026-12-03T09:44:41.508Z",
+  "bridge_version": "4.1.105.0339a6cd",
+  "count": 23,
+  "results": [
+    {
+      "lcsc_id": "C32843",
+      "found": true,
+      "name": "W5500",
+      "device_uuid": "b031ac60524a4e6b838e8d4f8f0d98df",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "TXN",
+          "dx": -65,
+          "dy": 115
+        },
+        {
+          "number": "2",
+          "name": "TXP",
+          "dx": -65,
+          "dy": 105
+        },
+        {
+          "number": "3",
+          "name": "AGND",
+          "dx": -65,
+          "dy": 95
+        },
+        {
+          "number": "4",
+          "name": "AVDD",
+          "dx": -65,
+          "dy": 85
+        },
+        {
+          "number": "5",
+          "name": "RXN",
+          "dx": -65,
+          "dy": 75
+        },
+        {
+          "number": "6",
+          "name": "RXP",
+          "dx": -65,
+          "dy": 65
+        },
+        {
+          "number": "7",
+          "name": "DNC",
+          "dx": -65,
+          "dy": 55
+        },
+        {
+          "number": "8",
+          "name": "AVDD",
+          "dx": -65,
+          "dy": 45
+        },
+        {
+          "number": "9",
+          "name": "AGND",
+          "dx": -65,
+          "dy": 35
+        },
+        {
+          "number": "10",
+          "name": "EXRES1",
+          "dx": -65,
+          "dy": 25
+        },
+        {
+          "number": "11",
+          "name": "AVDD",
+          "dx": -65,
+          "dy": 15
+        },
+        {
+          "number": "12",
+          "name": "NC",
+          "dx": -65,
+          "dy": 5
+        },
+        {
+          "number": "13",
+          "name": "NC",
+          "dx": -65,
+          "dy": -5
+        },
+        {
+          "number": "14",
+          "name": "AGND",
+          "dx": -65,
+          "dy": -15
+        },
+        {
+          "number": "15",
+          "name": "AVDD",
+          "dx": -65,
+          "dy": -25
+        },
+        {
+          "number": "16",
+          "name": "AGND",
+          "dx": -65,
+          "dy": -35
+        },
+        {
+          "number": "17",
+          "name": "AVDD",
+          "dx": -65,
+          "dy": -45
+        },
+        {
+          "number": "18",
+          "name": "VBG",
+          "dx": -65,
+          "dy": -55
+        },
+        {
+          "number": "19",
+          "name": "AGND",
+          "dx": -65,
+          "dy": -65
+        },
+        {
+          "number": "20",
+          "name": "TOCAP",
+          "dx": -65,
+          "dy": -75
+        },
+        {
+          "number": "21",
+          "name": "AVDD",
+          "dx": -65,
+          "dy": -85
+        },
+        {
+          "number": "22",
+          "name": "1V2O",
+          "dx": -65,
+          "dy": -95
+        },
+        {
+          "number": "23",
+          "name": "RSVD",
+          "dx": -65,
+          "dy": -105
+        },
+        {
+          "number": "24",
+          "name": "SPDLED",
+          "dx": -65,
+          "dy": -115
+        },
+        {
+          "number": "25",
+          "name": "LINKLED",
+          "dx": 65,
+          "dy": -115
+        },
+        {
+          "number": "26",
+          "name": "DUPLED",
+          "dx": 65,
+          "dy": -105
+        },
+        {
+          "number": "27",
+          "name": "ACTLED",
+          "dx": 65,
+          "dy": -95
+        },
+        {
+          "number": "28",
+          "name": "VDD",
+          "dx": 65,
+          "dy": -85
+        },
+        {
+          "number": "29",
+          "name": "GND",
+          "dx": 65,
+          "dy": -75
+        },
+        {
+          "number": "30",
+          "name": "XI/CLKIN",
+          "dx": 65,
+          "dy": -65
+        },
+        {
+          "number": "31",
+          "name": "XO",
+          "dx": 65,
+          "dy": -55
+        },
+        {
+          "number": "32",
+          "name": "SCSn",
+          "dx": 65,
+          "dy": -45
+        },
+        {
+          "number": "33",
+          "name": "SCLK",
+          "dx": 65,
+          "dy": -35
+        },
+        {
+          "number": "34",
+          "name": "MISO",
+          "dx": 65,
+          "dy": -25
+        },
+        {
+          "number": "35",
+          "name": "MOSI",
+          "dx": 65,
+          "dy": -15
+        },
+        {
+          "number": "36",
+          "name": "INTn",
+          "dx": 65,
+          "dy": -5
+        },
+        {
+          "number": "37",
+          "name": "RSTn",
+          "dx": 65,
+          "dy": 5
+        },
+        {
+          "number": "38",
+          "name": "RSVD",
+          "dx": 65,
+          "dy": 15
+        },
+        {
+          "number": "39",
+          "name": "RSVD",
+          "dx": 65,
+          "dy": 25
+        },
+        {
+          "number": "40",
+          "name": "RSVD",
+          "dx": 65,
+          "dy": 35
+        },
+        {
+          "number": "41",
+          "name": "RSVD",
+          "dx": 65,
+          "dy": 45
+        },
+        {
+          "number": "42",
+          "name": "RSVD",
+          "dx": 65,
+          "dy": 55
+        },
+        {
+          "number": "43",
+          "name": "PMODE2",
+          "dx": 65,
+          "dy": 65
+        },
+        {
+          "number": "44",
+          "name": "PMODE1",
+          "dx": 65,
+          "dy": 75
+        },
+        {
+          "number": "45",
+          "name": "PMODE0",
+          "dx": 65,
+          "dy": 85
+        },
+        {
+          "number": "46",
+          "name": "NC",
+          "dx": 65,
+          "dy": 95
+        },
+        {
+          "number": "47",
+          "name": "NC",
+          "dx": 65,
+          "dy": 105
+        },
+        {
+          "number": "48",
+          "name": "AGND",
+          "dx": 65,
+          "dy": 115
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -2.751,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": -2.25,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "3",
+          "dx_mm": -1.75,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "4",
+          "dx_mm": -1.25,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "5",
+          "dx_mm": -0.749,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "6",
+          "dx_mm": -0.249,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "7",
+          "dx_mm": 0.249,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "8",
+          "dx_mm": 0.749,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "9",
+          "dx_mm": 1.25,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "10",
+          "dx_mm": 1.75,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "11",
+          "dx_mm": 2.25,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "12",
+          "dx_mm": 2.751,
+          "dy_mm": -4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "13",
+          "dx_mm": 4.249,
+          "dy_mm": -2.751,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "14",
+          "dx_mm": 4.249,
+          "dy_mm": -2.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "15",
+          "dx_mm": 4.249,
+          "dy_mm": -1.75,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "16",
+          "dx_mm": 4.249,
+          "dy_mm": -1.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "17",
+          "dx_mm": 4.249,
+          "dy_mm": -0.749,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "18",
+          "dx_mm": 4.249,
+          "dy_mm": -0.249,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "19",
+          "dx_mm": 4.249,
+          "dy_mm": 0.249,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "20",
+          "dx_mm": 4.249,
+          "dy_mm": 0.749,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "21",
+          "dx_mm": 4.249,
+          "dy_mm": 1.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "22",
+          "dx_mm": 4.249,
+          "dy_mm": 1.75,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "23",
+          "dx_mm": 4.249,
+          "dy_mm": 2.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "24",
+          "dx_mm": 4.249,
+          "dy_mm": 2.751,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "25",
+          "dx_mm": 2.751,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "26",
+          "dx_mm": 2.25,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "27",
+          "dx_mm": 1.75,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "28",
+          "dx_mm": 1.25,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "29",
+          "dx_mm": 0.749,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "30",
+          "dx_mm": 0.249,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "31",
+          "dx_mm": -0.249,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "32",
+          "dx_mm": -0.749,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "33",
+          "dx_mm": -1.25,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "34",
+          "dx_mm": -1.75,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "35",
+          "dx_mm": -2.25,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "36",
+          "dx_mm": -2.751,
+          "dy_mm": 4.249,
+          "w_mm": 0.269,
+          "h_mm": 1.501,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            10.6,
+            59.1
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "37",
+          "dx_mm": -4.249,
+          "dy_mm": 2.751,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "38",
+          "dx_mm": -4.249,
+          "dy_mm": 2.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "39",
+          "dx_mm": -4.249,
+          "dy_mm": 1.75,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "40",
+          "dx_mm": -4.249,
+          "dy_mm": 1.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "41",
+          "dx_mm": -4.249,
+          "dy_mm": 0.749,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "42",
+          "dx_mm": -4.249,
+          "dy_mm": 0.249,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "43",
+          "dx_mm": -4.249,
+          "dy_mm": -0.249,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "44",
+          "dx_mm": -4.249,
+          "dy_mm": -0.749,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "45",
+          "dx_mm": -4.249,
+          "dy_mm": -1.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "46",
+          "dx_mm": -4.249,
+          "dy_mm": -1.75,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "47",
+          "dx_mm": -4.249,
+          "dy_mm": -2.25,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "48",
+          "dx_mm": -4.249,
+          "dy_mm": -2.751,
+          "w_mm": 1.501,
+          "h_mm": 0.269,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            59.1,
+            10.6
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -5,
+        "max_x": 5,
+        "min_y": -5,
+        "max_y": 5,
+        "width": 10,
+        "depth": 10
+      }
+    },
+    {
+      "lcsc_id": "C9006",
+      "found": true,
+      "name": "X322525MOB4SI",
+      "device_uuid": "165f759e7243472e84c8b948c5da7360",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "4",
+          "name": "GND",
+          "dx": -30,
+          "dy": 10
+        },
+        {
+          "number": "2",
+          "name": "GND",
+          "dx": 30,
+          "dy": -10
+        },
+        {
+          "number": "1",
+          "name": "OSC1",
+          "dx": -30,
+          "dy": -10
+        },
+        {
+          "number": "3",
+          "name": "OSC2",
+          "dx": 30,
+          "dy": 10
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -1.1,
+          "dy_mm": -0.851,
+          "w_mm": 1.4,
+          "h_mm": 1.199,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": 1.1,
+          "dy_mm": -0.851,
+          "w_mm": 1.4,
+          "h_mm": 1.199,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "3",
+          "dx_mm": 1.1,
+          "dy_mm": 0.851,
+          "w_mm": 1.4,
+          "h_mm": 1.199,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "4",
+          "dx_mm": -1.1,
+          "dy_mm": 0.851,
+          "w_mm": 1.4,
+          "h_mm": 1.199,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.1,
+            47.2,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.8,
+        "max_x": 1.8,
+        "min_y": -1.45,
+        "max_y": 1.45,
+        "width": 3.599,
+        "depth": 2.901
+      }
+    },
+    {
+      "lcsc_id": "C12074",
+      "found": true,
+      "name": "HR911105A_C12074",
+      "device_uuid": "afa7ae67638546a58f5a8e00e7cc6c10",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "RJ45-TH_HR911105A",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "6",
+          "name": "RD-",
+          "dx": -110,
+          "dy": 70
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "dx": -110,
+          "dy": 60
+        },
+        {
+          "number": "3",
+          "name": "RD+",
+          "dx": -110,
+          "dy": 50
+        },
+        {
+          "number": "1",
+          "name": "TD+",
+          "dx": -110,
+          "dy": 10
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "dx": -110,
+          "dy": 20
+        },
+        {
+          "number": "2",
+          "name": "TD-",
+          "dx": -110,
+          "dy": 30
+        },
+        {
+          "number": "7",
+          "name": "NC",
+          "dx": -110,
+          "dy": -10
+        },
+        {
+          "number": "8",
+          "name": "CHS GND",
+          "dx": -110,
+          "dy": -20
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "dx": -110,
+          "dy": -40
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "dx": -110,
+          "dy": -50
+        },
+        {
+          "number": "11",
+          "name": "11",
+          "dx": -110,
+          "dy": -80
+        },
+        {
+          "number": "12",
+          "name": "12",
+          "dx": -110,
+          "dy": -70
+        },
+        {
+          "number": "SH1",
+          "name": "SH1",
+          "dx": 110,
+          "dy": -60
+        },
+        {
+          "number": "SH2",
+          "name": "SH2",
+          "dx": 110,
+          "dy": -80
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -4.45,
+          "dy_mm": 4.356,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "RECT",
+            63,
+            63,
+            0
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "2",
+          "dx_mm": -3.18,
+          "dy_mm": 6.896,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "3",
+          "dx_mm": -1.91,
+          "dy_mm": 4.356,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "4",
+          "dx_mm": -0.64,
+          "dy_mm": 6.896,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "5",
+          "dx_mm": 0.63,
+          "dy_mm": 4.356,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "6",
+          "dx_mm": 1.9,
+          "dy_mm": 6.896,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "7",
+          "dx_mm": 3.17,
+          "dy_mm": 4.356,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "8",
+          "dx_mm": 4.44,
+          "dy_mm": 6.896,
+          "w_mm": 1.6,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            63,
+            63
+          ],
+          "raw_hole": [
+            "ROUND",
+            3.937,
+            3.937
+          ]
+        },
+        {
+          "number": "9",
+          "dx_mm": -6.624,
+          "dy_mm": -6.896,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        },
+        {
+          "number": "10",
+          "dx_mm": -4.084,
+          "dy_mm": -6.896,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        },
+        {
+          "number": "11",
+          "dx_mm": 4.084,
+          "dy_mm": -6.896,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        },
+        {
+          "number": "12",
+          "dx_mm": 6.624,
+          "dy_mm": -6.896,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        },
+        {
+          "number": "SH1",
+          "dx_mm": -7.744,
+          "dy_mm": 1.054,
+          "w_mm": 2.499,
+          "h_mm": 2.499,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            98.4,
+            98.4
+          ],
+          "raw_hole": [
+            "ROUND",
+            7.0866,
+            7.0866
+          ]
+        },
+        {
+          "number": "SH2",
+          "dx_mm": 7.744,
+          "dy_mm": 1.054,
+          "w_mm": 2.499,
+          "h_mm": 2.499,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            98.4,
+            98.4
+          ],
+          "raw_hole": [
+            "ROUND",
+            7.0866,
+            7.0866
+          ]
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -8.994,
+        "max_x": 8.994,
+        "min_y": -7.797,
+        "max_y": 7.696,
+        "width": 17.988,
+        "depth": 15.493
+      }
+    },
+    {
+      "lcsc_id": "C191884",
+      "found": true,
+      "name": "TPS54202DDCR",
+      "device_uuid": "3e9435f2ef554f158a0e2db08d24d66e",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "GND",
+          "dx": -50,
+          "dy": 10
+        },
+        {
+          "number": "2",
+          "name": "SW",
+          "dx": -50,
+          "dy": 0
+        },
+        {
+          "number": "3",
+          "name": "VIN",
+          "dx": -50,
+          "dy": -10
+        },
+        {
+          "number": "4",
+          "name": "FB",
+          "dx": 50,
+          "dy": -10
+        },
+        {
+          "number": "5",
+          "name": "EN",
+          "dx": 50,
+          "dy": 0
+        },
+        {
+          "number": "6",
+          "name": "BOOT",
+          "dx": 50,
+          "dy": 10
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -0.95,
+          "dy_mm": -1.148,
+          "w_mm": 0.531,
+          "h_mm": 1.072,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            20.9,
+            42.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": 0,
+          "dy_mm": -1.148,
+          "w_mm": 0.531,
+          "h_mm": 1.072,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            20.9,
+            42.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "3",
+          "dx_mm": 0.95,
+          "dy_mm": -1.148,
+          "w_mm": 0.531,
+          "h_mm": 1.072,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            20.9,
+            42.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "4",
+          "dx_mm": 0.95,
+          "dy_mm": 1.148,
+          "w_mm": 0.531,
+          "h_mm": 1.072,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            20.9,
+            42.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "5",
+          "dx_mm": 0,
+          "dy_mm": 1.148,
+          "w_mm": 0.531,
+          "h_mm": 1.072,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            20.9,
+            42.2,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "6",
+          "dx_mm": -0.95,
+          "dy_mm": 1.148,
+          "w_mm": 0.531,
+          "h_mm": 1.072,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            20.9,
+            42.2,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.215,
+        "max_x": 1.215,
+        "min_y": -1.684,
+        "max_y": 1.684,
+        "width": 2.431,
+        "depth": 3.368
+      }
+    },
+    {
+      "lcsc_id": "C5947",
+      "found": true,
+      "name": "74HC595D,118",
+      "device_uuid": "995ef08a682343b78337c31fb467d70f",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "Q1",
+          "dx": -40,
+          "dy": 35
+        },
+        {
+          "number": "2",
+          "name": "Q2",
+          "dx": -40,
+          "dy": 25
+        },
+        {
+          "number": "3",
+          "name": "Q3",
+          "dx": -40,
+          "dy": 15
+        },
+        {
+          "number": "4",
+          "name": "Q4",
+          "dx": -40,
+          "dy": 5
+        },
+        {
+          "number": "5",
+          "name": "Q5",
+          "dx": -40,
+          "dy": -5
+        },
+        {
+          "number": "6",
+          "name": "Q6",
+          "dx": -40,
+          "dy": -15
+        },
+        {
+          "number": "7",
+          "name": "Q7",
+          "dx": -40,
+          "dy": -25
+        },
+        {
+          "number": "8",
+          "name": "GND",
+          "dx": -40,
+          "dy": -35
+        },
+        {
+          "number": "9",
+          "name": "Q7S",
+          "dx": 40,
+          "dy": -35
+        },
+        {
+          "number": "10",
+          "name": "MR#",
+          "dx": 40,
+          "dy": -25
+        },
+        {
+          "number": "11",
+          "name": "SHCP",
+          "dx": 40,
+          "dy": -15
+        },
+        {
+          "number": "12",
+          "name": "STCP",
+          "dx": 40,
+          "dy": -5
+        },
+        {
+          "number": "13",
+          "name": "OE#",
+          "dx": 40,
+          "dy": 5
+        },
+        {
+          "number": "14",
+          "name": "DS",
+          "dx": 40,
+          "dy": 15
+        },
+        {
+          "number": "15",
+          "name": "Q0",
+          "dx": 40,
+          "dy": 25
+        },
+        {
+          "number": "16",
+          "name": "VCC",
+          "dx": 40,
+          "dy": 35
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -4.445,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": -3.175,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "3",
+          "dx_mm": -1.905,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "4",
+          "dx_mm": -0.635,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "5",
+          "dx_mm": 0.635,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "6",
+          "dx_mm": 1.905,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "7",
+          "dx_mm": 3.175,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "8",
+          "dx_mm": 4.445,
+          "dy_mm": -2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "16",
+          "dx_mm": -4.445,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "15",
+          "dx_mm": -3.175,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "14",
+          "dx_mm": -1.905,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "13",
+          "dx_mm": -0.635,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "12",
+          "dx_mm": 0.635,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "11",
+          "dx_mm": 1.905,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "10",
+          "dx_mm": 3.175,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "9",
+          "dx_mm": 4.445,
+          "dy_mm": 2.736,
+          "w_mm": 0.602,
+          "h_mm": 1.971,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "OVAL",
+            23.7,
+            77.6
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -4.746,
+        "max_x": 4.746,
+        "min_y": -3.721,
+        "max_y": 3.721,
+        "width": 9.492,
+        "depth": 7.442
+      }
+    },
+    {
+      "lcsc_id": "C194713",
+      "found": true,
+      "name": "KAQY212A",
+      "device_uuid": "d2c3c9893a164f29afe0bb3fad5267ba",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "SMD-4_L4.6-W6.4-P2.54-LS10.0-BR",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -50,
+          "dy": 20
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": -50,
+          "dy": -20
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "dx": 50,
+          "dy": -20
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "dx": 50,
+          "dy": 20
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": 4.877,
+          "dy_mm": -1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            70.9,
+            63,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": 4.877,
+          "dy_mm": 1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            70.9,
+            63,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "3",
+          "dx_mm": -4.877,
+          "dy_mm": 1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            70.9,
+            63,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "4",
+          "dx_mm": -4.877,
+          "dy_mm": -1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.6,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            70.9,
+            63,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -5.777,
+        "max_x": 5.777,
+        "min_y": -2.07,
+        "max_y": 2.07,
+        "width": 11.554,
+        "depth": 4.14
+      }
+    },
+    {
+      "lcsc_id": "C2898709",
+      "found": true,
+      "name": "DB142R-5.08-2P-GN",
+      "device_uuid": "0ef9a04da1a54a7895f2df681a94975f",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "CONN-TH_2P-P5.08_DIBO_DB142R-5.08-2P",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": -20,
+          "dy": -5
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -2.54,
+          "dy_mm": -3.81,
+          "w_mm": 2.301,
+          "h_mm": 2.301,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            90.6,
+            90.6
+          ],
+          "raw_hole": [
+            "ROUND",
+            5.9056,
+            5.9056
+          ]
+        },
+        {
+          "number": "2",
+          "dx_mm": 2.54,
+          "dy_mm": -3.81,
+          "w_mm": 2.301,
+          "h_mm": 2.301,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            90.6,
+            90.6
+          ],
+          "raw_hole": [
+            "ROUND",
+            5.9056,
+            5.9056
+          ]
+        },
+        {
+          "number": "2",
+          "dx_mm": 2.54,
+          "dy_mm": 3.81,
+          "w_mm": 2.301,
+          "h_mm": 2.301,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            90.6,
+            90.6
+          ],
+          "raw_hole": [
+            "ROUND",
+            5.9056,
+            5.9056
+          ]
+        },
+        {
+          "number": "1",
+          "dx_mm": -2.54,
+          "dy_mm": 3.81,
+          "w_mm": 2.301,
+          "h_mm": 2.301,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            90.6,
+            90.6
+          ],
+          "raw_hole": [
+            "ROUND",
+            5.9056,
+            5.9056
+          ]
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -3.691,
+        "max_x": 3.691,
+        "min_y": -4.961,
+        "max_y": 4.961,
+        "width": 7.381,
+        "depth": 9.921
+      }
+    },
+    {
+      "lcsc_id": "C94599",
+      "found": true,
+      "name": "MLT-8530",
+      "device_uuid": "26fa103cae804dfc9e4da63dad10ba23",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "BUZ-SMD_4P-L8.5-W8.5-P8.50-BR",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "+",
+          "dx": -15,
+          "dy": 5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": -15,
+          "dy": -5
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "dx": 0,
+          "dy": -30
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "dx": 5,
+          "dy": -30
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -3.599,
+          "dy_mm": -3.599,
+          "w_mm": 2.4,
+          "h_mm": 2.4,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            94.5,
+            94.5,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": 3.599,
+          "dy_mm": -3.599,
+          "w_mm": 2.4,
+          "h_mm": 2.4,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            94.5,
+            94.5,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "3",
+          "dx_mm": 3.599,
+          "dy_mm": 3.599,
+          "w_mm": 2.4,
+          "h_mm": 2.4,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            94.5,
+            94.5,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "4",
+          "dx_mm": -3.599,
+          "dy_mm": 3.599,
+          "w_mm": 2.4,
+          "h_mm": 2.4,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            94.5,
+            94.5,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -4.799,
+        "max_x": 4.799,
+        "min_y": -4.799,
+        "max_y": 4.799,
+        "width": 9.599,
+        "depth": 9.599
+      }
+    },
+    {
+      "lcsc_id": "C1647",
+      "found": true,
+      "name": "CL10C180JB8NNNC",
+      "device_uuid": "e224493494e743e4a5778ad853424706",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "C0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -15,
+          "dy": 0
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 15,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.701,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.899,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.701,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.899,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.101,
+        "max_x": 1.101,
+        "min_y": -0.45,
+        "max_y": 0.45,
+        "width": 2.202,
+        "depth": 0.899
+      }
+    },
+    {
+      "lcsc_id": "C22808",
+      "found": true,
+      "name": "0603WAF1500T5E",
+      "device_uuid": "9f5129c689b24277b7e72832c14f1ba5",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C22775",
+      "found": true,
+      "name": "0603WAF1000T5E",
+      "device_uuid": "36db983e5fa14bceb3ea79e257ee721a",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C4216",
+      "found": true,
+      "name": "0603WAF3302T5E",
+      "device_uuid": "7d526eeca0714686adc6896633c4a152",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C15850",
+      "found": true,
+      "name": "CL21A106KAYNNNE_C15850",
+      "device_uuid": "e10bc30d72324129a5b7daae4e75f56f",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "C0805",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 1.001,
+          "dy_mm": 0,
+          "w_mm": 1.41,
+          "h_mm": 1.349,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.5,
+            53.1,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -1.001,
+          "dy_mm": 0,
+          "w_mm": 1.41,
+          "h_mm": 1.349,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.5,
+            53.1,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.706,
+        "max_x": 1.706,
+        "min_y": -0.674,
+        "max_y": 0.674,
+        "width": 3.411,
+        "depth": 1.349
+      }
+    },
+    {
+      "lcsc_id": "C9196",
+      "found": true,
+      "name": "1206B102K202NT",
+      "device_uuid": "65b58f0f47f14a11855e051932390e9f",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "C1206",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -15,
+          "dy": 0
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 15,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 1.593,
+          "dy_mm": 0,
+          "w_mm": 1.486,
+          "h_mm": 1.727,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -1.593,
+          "dy_mm": 0,
+          "w_mm": 1.486,
+          "h_mm": 1.727,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            58.5,
+            68,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -2.336,
+        "max_x": 2.336,
+        "min_y": -0.864,
+        "max_y": 0.864,
+        "width": 4.671,
+        "depth": 1.727
+      }
+    },
+    {
+      "lcsc_id": "C269902",
+      "found": true,
+      "name": "RMC060349.91%N",
+      "device_uuid": "d12821e75b764fe8bb74e037847af62e",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C22865",
+      "found": true,
+      "name": "0603WAF1242T5E",
+      "device_uuid": "ad0c08c9b0104004a58938c6ba539a55",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C74333",
+      "found": true,
+      "name": "PZ1608U221-1R4TF",
+      "device_uuid": "854c4cf0312e4d33890ce17b1bb77fa0",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "L0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -0.701,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.864,
+          "rot_deg": 180,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": 0.701,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.864,
+          "rot_deg": 180,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.101,
+        "max_x": 1.101,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.202,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C51450",
+      "found": true,
+      "name": "PESD3V3L1BA,115",
+      "device_uuid": "9ae28387d5744eccbb7bc9830d221213",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "SOD-323_L1.7-W1.3-LS2.5-BI-1",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -40,
+          "dy": 0
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 40,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -1.204,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.8,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            31.5,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": 1.204,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.8,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            31.5,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.604,
+        "max_x": 1.604,
+        "min_y": -0.4,
+        "max_y": 0.4,
+        "width": 3.208,
+        "depth": 0.8
+      }
+    },
+    {
+      "lcsc_id": "C353287",
+      "found": true,
+      "name": "SMF33CA_C353287",
+      "device_uuid": "4bcc02e159a14e48bc80f6aefb620dda",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "SOD-123FL_L2.8-W1.8-LS3.7-BI",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "A1",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "A2",
+          "dx": 20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -1.699,
+          "dy_mm": 0,
+          "w_mm": 1.199,
+          "h_mm": 1.4,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            47.2,
+            55.1,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "2",
+          "dx_mm": 1.699,
+          "dy_mm": 0,
+          "w_mm": 1.199,
+          "h_mm": 1.4,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            47.2,
+            55.1,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -2.299,
+        "max_x": 2.299,
+        "min_y": -0.7,
+        "max_y": 0.7,
+        "width": 4.597,
+        "depth": 1.4
+      }
+    },
+    {
+      "lcsc_id": "C31850",
+      "found": true,
+      "name": "0603WAF2202T5E",
+      "device_uuid": "9e56fe3e0b134e9dad6e5198f4dff4ca",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C45783",
+      "found": true,
+      "name": "CL21A226MAQNNNE",
+      "device_uuid": "9583d53cf848486a9d523fcaf153a729",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "C0805",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 1.001,
+          "dy_mm": 0,
+          "w_mm": 1.41,
+          "h_mm": 1.349,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.5,
+            53.1,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -1.001,
+          "dy_mm": 0,
+          "w_mm": 1.41,
+          "h_mm": 1.349,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.5,
+            53.1,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.706,
+        "max_x": 1.706,
+        "min_y": -0.674,
+        "max_y": 0.674,
+        "width": 3.411,
+        "depth": 1.349
+      }
+    },
+    {
+      "lcsc_id": "C98364",
+      "found": true,
+      "name": "WPN4020H100MT",
+      "device_uuid": "9667d43c57d2444aa197e128d64e646e",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "IND-SMD_L4.0-W4.0",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 1.6,
+          "dy_mm": 0,
+          "w_mm": 1.6,
+          "h_mm": 3.5,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            63,
+            137.8,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -1.6,
+          "dy_mm": 0,
+          "w_mm": 1.6,
+          "h_mm": 3.5,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            63,
+            137.8,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -2.4,
+        "max_x": 2.4,
+        "min_y": -1.75,
+        "max_y": 1.75,
+        "width": 4.801,
+        "depth": 3.5
+      }
+    },
+    {
+      "lcsc_id": "C1676",
+      "found": true,
+      "name": "0603CG560J500NT",
+      "device_uuid": "2637079894c0456681d3e9166d0597d5",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "C0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -15,
+          "dy": 0
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 15,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.701,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.899,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.701,
+          "dy_mm": 0,
+          "w_mm": 0.8,
+          "h_mm": 0.899,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.5,
+            35.4,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.101,
+        "max_x": 1.101,
+        "min_y": -0.45,
+        "max_y": 0.45,
+        "width": 2.202,
+        "depth": 0.899
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "project": "ADX Andon CARD",
+  "version": "2.1",
+  "profile": "Full PCBA (ANDON v0.4)",
+  "standard_3m_parent": true,
+  "total_pages": 16,
+  "total_real_components": 78,
+  "total_nt_reducers": 4,
+  "total_intentional_nc_pins": 22,
+  "pages": [
+    {"id": "S01", "folder": "S01_BUS_IDC20P", "parent_ref": "CN0101", "parent_lcsc": "C9039", "parent_mpn": "2.54-2*10PStraight Header", "real_comps": 3, "nt_count": 0},
+    {"id": "S02", "folder": "S02_BUCK_TPS54202", "parent_ref": "U0201", "parent_lcsc": "C191884", "parent_mpn": "TPS54202DDCR", "real_comps": 11, "nt_count": 1},
+    {"id": "S03", "folder": "S03_ETH_W5500", "parent_ref": "U0301", "parent_lcsc": "C32843", "parent_mpn": "W5500", "real_comps": 15, "nt_count": 2},
+    {"id": "S04", "folder": "S04_XTAL_25MHZ", "parent_ref": "Y0401", "parent_lcsc": "C9006", "parent_mpn": "X322525MOB4SI", "real_comps": 5, "nt_count": 0},
+    {"id": "S05", "folder": "S05_RJ45_HR911105A", "parent_ref": "J0501", "parent_lcsc": "C12074", "parent_mpn": "HR911105A", "real_comps": 10, "nt_count": 0},
+    {"id": "S06", "folder": "S06_LVL_SN74LVC1T45", "parent_ref": "U0601", "parent_lcsc": "C7843", "parent_mpn": "SN74LVC1T45DBVR", "real_comps": 7, "nt_count": 0},
+    {"id": "S07", "folder": "S07_LED1_TOP", "parent_ref": "LED0701", "parent_lcsc": "C2843785", "parent_mpn": "XL-5050RGBC-2812B", "real_comps": 2, "nt_count": 0},
+    {"id": "S08", "folder": "S08_LED2_MID", "parent_ref": "LED0801", "parent_lcsc": "C2843785", "parent_mpn": "XL-5050RGBC-2812B", "real_comps": 2, "nt_count": 0},
+    {"id": "S09", "folder": "S09_LED3_BTM", "parent_ref": "LED0901", "parent_lcsc": "C2843785", "parent_mpn": "XL-5050RGBC-2812B", "real_comps": 2, "nt_count": 0},
+    {"id": "S10", "folder": "S10_BUZZER_MLT8530", "parent_ref": "BZ1001", "parent_lcsc": "C94599", "parent_mpn": "MLT-8530", "real_comps": 3, "nt_count": 0},
+    {"id": "S11", "folder": "S11_DRV_BUZZER", "parent_ref": "Q1101", "parent_lcsc": "C20917", "parent_mpn": "AO3400A", "real_comps": 3, "nt_count": 0},
+    {"id": "S12", "folder": "S12_IO_EXT_SW", "parent_ref": "J1201", "parent_lcsc": "C2898709", "parent_mpn": "DB142R-5.08-2P-GN", "real_comps": 5, "nt_count": 0},
+    {"id": "S13", "folder": "S13_BMC_PHOTOMOS", "parent_ref": "U1301", "parent_lcsc": "C194713", "parent_mpn": "KAQY212A", "real_comps": 2, "nt_count": 0},
+    {"id": "S14", "folder": "S14_DRV_BMC", "parent_ref": "Q1401", "parent_lcsc": "C20917", "parent_mpn": "AO3400A", "real_comps": 3, "nt_count": 0},
+    {"id": "S15", "folder": "S15_IO_BMC_OUT", "parent_ref": "J1501", "parent_lcsc": "C2898709", "parent_mpn": "DB142R-5.08-2P-GN", "real_comps": 2, "nt_count": 0},
+    {"id": "S16", "folder": "S16_LDO_LED5V", "parent_ref": "U1601", "parent_lcsc": "C174327", "parent_mpn": "TPS7B6950DBVR", "real_comps": 3, "nt_count": 1}
+  ]
+}

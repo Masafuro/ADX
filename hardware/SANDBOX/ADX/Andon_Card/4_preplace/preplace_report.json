@@ -1,0 +1,2980 @@
+{
+  "schema_version": "2.0",
+  "appliedAt": "2026-12-03T14:55:18.893Z",
+  "project": "Sandbox_ADX_Andon_Card_INTEGRATED",
+  "projectUuid": "0be5d8f9940ea0185b08cf008bcf32df6f70cb871bbc783a45a5720d74cc27b3",
+  "pcbUuid": "e579b845eeee1092",
+  "source_sheets_sha256": {
+    "S01_BUS_IDC20P": "ac0d3ead41e6da95588cb7d117c855aeca8f43854628bd8d23dba20972c31956",
+    "S02_BUCK_TPS54202": "804cd114888d8cd2eeefa82d2e15c25aebe88eb40443a666ab390aa7f969b89a",
+    "S03_ETH_W5500": "a22a6fe0bed4eb526ea9f4761faea21a91efa0d930fd19296a04cce2fc4133c4",
+    "S04_XTAL_25MHZ": "12ff2d55625ddf9cbb2ec37d76438a3498dd885b31de2232f72ee068e16be4ce",
+    "S05_RJ45_HR911105A": "31932075058ed94a4ac6f347512ee1402ddffc2fb324c4d1bb6c9d599d19b577",
+    "S06_LVL_SN74LVC1T45": "4bd9c73f37e9fc9d4492c7cfd650cb927c4a59641e93f0995bd261c7329c769a",
+    "S07_LED1_TOP": "a272e67f75d740f533da7c584bfff8416ab78ae5d36bf2cb6186928301b9d4ac",
+    "S08_LED2_MID": "d415069812c945a52a391cbc239f0dd4f5df8b83491a12bc0a076c6044e790d6",
+    "S09_LED3_BTM": "8093a41c09c1d333d389c2a7fdb8797ed3747ebd95f128104f5d76e36b4201ee",
+    "S10_BUZZER_MLT8530": "a673202682ad90ce2dec4e6c37dee68e9b60af56a260c7e786b01898c02d6ad7",
+    "S11_DRV_BUZZER": "46b19c58eedfb97944bf954d0f7e68e62bc3f499bc5421067a6d60ef6cfe37c9",
+    "S12_IO_EXT_SW": "8fec271cc38205ec424f1b0d9c23ce812c7da32d8535df7c0320df281e8661a7",
+    "S13_BMC_PHOTOMOS": "911d77865b5c5c5a94760777d59accceaecd5b4e17af937408f9168055c1b0d5",
+    "S14_DRV_BMC": "77642283f63f5994aac4c0ade6dc9acb6aef23efd9a23330c994a68c08cd9965",
+    "S15_IO_BMC_OUT": "7d91762fc59945a43366f6873fbccbedd01fe8016ff8309593affb0612e5fcdc",
+    "S16_LDO_LED5V": "d5137df2d6d2648736278e03b0fc1ac371e0acc1152726333ff688a7ec28a40c"
+  },
+  "result": {
+    "outlineOk": true,
+    "holeResults": [
+      {
+        "name": "MH0001",
+        "x_mm": 6,
+        "y_mm": 6,
+        "drill_mm": 3.3,
+        "ok": true,
+        "padId": "d5f35542458462c7",
+        "err": null
+      },
+      {
+        "name": "MH0002",
+        "x_mm": 6,
+        "y_mm": 52,
+        "drill_mm": 3.3,
+        "ok": true,
+        "padId": "e346834729532b61",
+        "err": null
+      },
+      {
+        "name": "MH0003",
+        "x_mm": 82,
+        "y_mm": 6,
+        "drill_mm": 3.3,
+        "ok": true,
+        "padId": "8a5af9a06ffc9154",
+        "err": null
+      },
+      {
+        "name": "MH0004",
+        "x_mm": 82,
+        "y_mm": 52,
+        "drill_mm": 3.3,
+        "ok": true,
+        "padId": "79145e118b838303",
+        "err": null
+      },
+      {
+        "name": "MH0005",
+        "x_mm": 12.4,
+        "y_mm": 13.8,
+        "drill_mm": 2.2,
+        "ok": true,
+        "padId": "3eecc6ad8a8f06c7",
+        "err": null
+      },
+      {
+        "name": "MH0006",
+        "x_mm": 28,
+        "y_mm": 13.8,
+        "drill_mm": 2.2,
+        "ok": true,
+        "padId": "889ded5b846beef9",
+        "err": null
+      }
+    ],
+    "prohibitResults": [
+      {
+        "name": "ADX_8858_CARD_GUIDE_L",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "Card guide left 3.000mm",
+        "ok": true,
+        "id": "67ed9efeed9d4cef",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_8858_CARD_GUIDE_R",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "Card guide right 3.000mm",
+        "ok": true,
+        "id": "0e22ece668f47c08",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_8858_EDGE_B",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "Bottom V-cut 0.508mm",
+        "ok": true,
+        "id": "b6222cfdf160047e",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_8858_EDGE_T",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "Top V-cut 0.508mm",
+        "ok": true,
+        "id": "32070bb96ea8eca8",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_8858_CORNER_BL",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "BL 11x11mm inner R=5.0mm corner",
+        "ok": true,
+        "id": "a83f5895cd7df1fb",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_8858_CORNER_TL",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "TL 11x11mm inner R=5.0mm corner",
+        "ok": true,
+        "id": "340ab8d504fb097a",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_8858_CORNER_BR",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "BR 11x11mm inner R=5.0mm corner",
+        "ok": true,
+        "id": "36909e02d9a99e93",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_8858_CORNER_TR",
+        "layer": 12,
+        "rules": [
+          2,
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "TR 11x11mm inner R=5.0mm corner",
+        "ok": true,
+        "id": "ee9ac2e7c4d7b86d",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_BMC_ISO_MOAT_TOP",
+        "layer": 12,
+        "rules": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "Primary-to-Secondary >=5.4mm L1/L2 copper/GND moat beneath U1301 (KAQY212A 7.95mm inner gap)",
+        "ok": true,
+        "id": "089786e69e8bdb49",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_BMC_ISO_MOAT_LEFT",
+        "layer": 12,
+        "rules": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "Left >=3.2mm L1/L2 copper/GND moat separating J1201 (EXT_SW) from J1501 (BMC_ISO)",
+        "ok": true,
+        "id": "199efcdac567f4a4",
+        "locked": true,
+        "err": null
+      },
+      {
+        "name": "ADX_BMC_ISO_MOAT_RIGHT",
+        "layer": 12,
+        "rules": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "desc": "Right >=2.1mm L1/L2 copper/GND moat separating J1501 (BMC_ISO) from J0501 (HR911105A)",
+        "ok": true,
+        "id": "582723793dfb69b8",
+        "locked": true,
+        "err": null
+      }
+    ],
+    "bmcNetByNetStatus": {
+      "attempted": false,
+      "ok": false,
+      "detail": ""
+    },
+    "placedCount": 82,
+    "placeErrors": [],
+    "copperTrackCount": 0,
+    "viaCount": 0,
+    "pourCount": 0,
+    "preservedNetClassCount": 11,
+    "preservedDiffPairCount": 2,
+    "unroutedAirwireCount": 247,
+    "liveNonConnDrcErrorCount": 0,
+    "liveNonConnDrcErrors": [],
+    "pngMethod": "dmt_EditorControl.getCurrentRenderedAreaImage",
+    "placedReadback": [
+      {
+        "ref": "BZ1001",
+        "x_mm": 17.5,
+        "y_mm": 36.8,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 13.901,
+            "y_mm": 33.2,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "BUZZER_N",
+            "x_mm": 21.1,
+            "y_mm": 33.2,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "",
+            "x_mm": 21.1,
+            "y_mm": 40.399,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "",
+            "x_mm": 13.901,
+            "y_mm": 40.399,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "C0101",
+        "x_mm": 54.5,
+        "y_mm": 42.7,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 55.499,
+            "y_mm": 42.7,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS",
+            "x_mm": 53.5,
+            "y_mm": 42.7,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "C0301",
+        "x_mm": 81.8,
+        "y_mm": 25.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 82.799,
+            "y_mm": 25.199,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_AVDD",
+            "x_mm": 80.8,
+            "y_mm": 25.199,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "C0309",
+        "x_mm": 63.2,
+        "y_mm": 32.4,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ADX_P05_W5500_RST",
+            "x_mm": 63.899,
+            "y_mm": 32.4,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "GND",
+            "x_mm": 62.499,
+            "y_mm": 32.4,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "C0503",
+        "x_mm": 80.8,
+        "y_mm": 19.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 82.393,
+            "y_mm": 19.2,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ETH_SHIELD",
+            "x_mm": 79.207,
+            "y_mm": 19.2,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "C0603",
+        "x_mm": 14.2,
+        "y_mm": 17.8,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 15.199,
+            "y_mm": 17.8,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 13.2,
+            "y_mm": 17.8,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "C1001",
+        "x_mm": 12.6,
+        "y_mm": 29.6,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 12.601,
+            "y_mm": 30.599,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 12.601,
+            "y_mm": 28.6,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "C1201",
+        "x_mm": 39.2,
+        "y_mm": 24,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 39.901,
+            "y_mm": 24,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ADX_P01_EXT_SW",
+            "x_mm": 38.499,
+            "y_mm": 24,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "CN0101",
+        "x_mm": 44,
+        "y_mm": 51,
+        "rot": 0,
+        "layer": 1,
+        "locked": true,
+        "pads": [
+          {
+            "num": "1",
+            "net": "GND",
+            "x_mm": 32.57,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "2",
+            "net": "ADX_P01_EXT_SW",
+            "x_mm": 32.57,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "3",
+            "net": "GND",
+            "x_mm": 35.11,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "4",
+            "net": "ADX_P02_BUZZER",
+            "x_mm": 35.11,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "5",
+            "net": "GND",
+            "x_mm": 37.65,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "6",
+            "net": "ADX_P03_LED_DATA",
+            "x_mm": 37.65,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "7",
+            "net": "ADX_P04_BMC_CTRL",
+            "x_mm": 40.19,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "8",
+            "net": "ADX_P05_W5500_RST",
+            "x_mm": 40.19,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "9",
+            "net": "",
+            "x_mm": 42.73,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "10",
+            "net": "",
+            "x_mm": 42.73,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "11",
+            "net": "GND",
+            "x_mm": 45.27,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "12",
+            "net": "ADX_P08_W5500_CS",
+            "x_mm": 45.27,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "13",
+            "net": "ADX_P09_SPI_MOSI",
+            "x_mm": 47.81,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "14",
+            "net": "ADX_P10_SPI_MISO",
+            "x_mm": 47.81,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "15",
+            "net": "ADX_P11_SPI_SCK",
+            "x_mm": 50.35,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "16",
+            "net": "GND",
+            "x_mm": 50.35,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "17",
+            "net": "VBUS",
+            "x_mm": 52.89,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "18",
+            "net": "VBUS",
+            "x_mm": 52.89,
+            "y_mm": 52.271,
+            "layer": 12
+          },
+          {
+            "num": "19",
+            "net": "VBUS",
+            "x_mm": 55.43,
+            "y_mm": 49.731,
+            "layer": 12
+          },
+          {
+            "num": "20",
+            "net": "VBUS",
+            "x_mm": 55.43,
+            "y_mm": 52.271,
+            "layer": 12
+          }
+        ]
+      },
+      {
+        "ref": "FB0301",
+        "x_mm": 82,
+        "y_mm": 34.2,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 81.999,
+            "y_mm": 33.5,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "3V3_AVDD",
+            "x_mm": 81.999,
+            "y_mm": 34.9,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "J0501",
+        "x_mm": 67.5,
+        "y_mm": 14,
+        "rot": 0,
+        "layer": 1,
+        "locked": true,
+        "pads": [
+          {
+            "num": "1",
+            "net": "ETH_TXP",
+            "x_mm": 63.05,
+            "y_mm": 18.354,
+            "layer": 12
+          },
+          {
+            "num": "2",
+            "net": "ETH_TXN",
+            "x_mm": 64.32,
+            "y_mm": 20.894,
+            "layer": 12
+          },
+          {
+            "num": "3",
+            "net": "ETH_RXP",
+            "x_mm": 65.59,
+            "y_mm": 18.354,
+            "layer": 12
+          },
+          {
+            "num": "4",
+            "net": "3V3_AVDD",
+            "x_mm": 66.86,
+            "y_mm": 20.894,
+            "layer": 12
+          },
+          {
+            "num": "5",
+            "net": "ETH_RX_CT",
+            "x_mm": 68.13,
+            "y_mm": 18.354,
+            "layer": 12
+          },
+          {
+            "num": "6",
+            "net": "ETH_RXN",
+            "x_mm": 69.4,
+            "y_mm": 20.894,
+            "layer": 12
+          },
+          {
+            "num": "7",
+            "net": "",
+            "x_mm": 70.67,
+            "y_mm": 18.354,
+            "layer": 12
+          },
+          {
+            "num": "8",
+            "net": "GND",
+            "x_mm": 71.94,
+            "y_mm": 20.894,
+            "layer": 12
+          },
+          {
+            "num": "9",
+            "net": "RJ45_LED_GRN_A",
+            "x_mm": 60.876,
+            "y_mm": 7.104,
+            "layer": 12
+          },
+          {
+            "num": "10",
+            "net": "W5500_LINKLED",
+            "x_mm": 63.416,
+            "y_mm": 7.104,
+            "layer": 12
+          },
+          {
+            "num": "11",
+            "net": "W5500_ACTLED",
+            "x_mm": 71.585,
+            "y_mm": 7.104,
+            "layer": 12
+          },
+          {
+            "num": "12",
+            "net": "RJ45_LED_YEL_A",
+            "x_mm": 74.125,
+            "y_mm": 7.104,
+            "layer": 12
+          },
+          {
+            "num": "SH1",
+            "net": "ETH_SHIELD",
+            "x_mm": 59.756,
+            "y_mm": 15.055,
+            "layer": 12
+          },
+          {
+            "num": "SH2",
+            "net": "ETH_SHIELD",
+            "x_mm": 75.245,
+            "y_mm": 15.055,
+            "layer": 12
+          }
+        ]
+      },
+      {
+        "ref": "J1201",
+        "x_mm": 37.5,
+        "y_mm": 6.5,
+        "rot": 180,
+        "layer": 1,
+        "locked": true,
+        "pads": [
+          {
+            "num": "1",
+            "net": "EXT_SW_TERM",
+            "x_mm": 40.041,
+            "y_mm": 10.31,
+            "layer": 12
+          },
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 34.961,
+            "y_mm": 10.31,
+            "layer": 12
+          },
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 34.961,
+            "y_mm": 2.69,
+            "layer": 12
+          },
+          {
+            "num": "1",
+            "net": "EXT_SW_TERM",
+            "x_mm": 40.041,
+            "y_mm": 2.69,
+            "layer": 12
+          }
+        ]
+      },
+      {
+        "ref": "J1501",
+        "x_mm": 52.2,
+        "y_mm": 6.5,
+        "rot": 180,
+        "layer": 1,
+        "locked": true,
+        "pads": [
+          {
+            "num": "1",
+            "net": "BMC_ISO_A",
+            "x_mm": 54.74,
+            "y_mm": 10.31,
+            "layer": 12
+          },
+          {
+            "num": "2",
+            "net": "BMC_ISO_B",
+            "x_mm": 49.66,
+            "y_mm": 10.31,
+            "layer": 12
+          },
+          {
+            "num": "2",
+            "net": "BMC_ISO_B",
+            "x_mm": 49.66,
+            "y_mm": 2.69,
+            "layer": 12
+          },
+          {
+            "num": "1",
+            "net": "BMC_ISO_A",
+            "x_mm": 54.74,
+            "y_mm": 2.69,
+            "layer": 12
+          }
+        ]
+      },
+      {
+        "ref": "LED0701",
+        "x_mm": 14,
+        "y_mm": 5.5,
+        "rot": 0,
+        "layer": 1,
+        "locked": true,
+        "pads": [
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 12.499,
+            "y_mm": 3,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "LED1_TO_LED2",
+            "x_mm": 15.499,
+            "y_mm": 3,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "GND",
+            "x_mm": 15.499,
+            "y_mm": 8.001,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "LED_DIN_5V",
+            "x_mm": 12.499,
+            "y_mm": 8.001,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "LED0801",
+        "x_mm": 20.2,
+        "y_mm": 5.5,
+        "rot": 0,
+        "layer": 1,
+        "locked": true,
+        "pads": [
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 18.699,
+            "y_mm": 3,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "LED2_TO_LED3",
+            "x_mm": 21.699,
+            "y_mm": 3,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "GND",
+            "x_mm": 21.699,
+            "y_mm": 8.001,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "LED1_TO_LED2",
+            "x_mm": 18.699,
+            "y_mm": 8.001,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "LED0901",
+        "x_mm": 26.4,
+        "y_mm": 5.5,
+        "rot": 0,
+        "layer": 1,
+        "locked": true,
+        "pads": [
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 24.9,
+            "y_mm": 3,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "",
+            "x_mm": 27.899,
+            "y_mm": 3,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "GND",
+            "x_mm": 27.899,
+            "y_mm": 8.001,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "LED2_TO_LED3",
+            "x_mm": 24.9,
+            "y_mm": 8.001,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0201",
+        "x_mm": 60.8,
+        "y_mm": 45.1,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 61.801,
+            "y_mm": 45.1,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_BUCK_IN",
+            "x_mm": 59.799,
+            "y_mm": 45.1,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0202",
+        "x_mm": 60.8,
+        "y_mm": 43.3,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 61.501,
+            "y_mm": 43.299,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_BUCK_IN",
+            "x_mm": 60.099,
+            "y_mm": 43.299,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0203",
+        "x_mm": 66.8,
+        "y_mm": 40.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "BUCK_BOOT",
+            "x_mm": 67.501,
+            "y_mm": 40.599,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "BUCK_SW",
+            "x_mm": 66.101,
+            "y_mm": 40.599,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0204",
+        "x_mm": 74.4,
+        "y_mm": 45.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 75.4,
+            "y_mm": 45.199,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 73.401,
+            "y_mm": 45.199,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0205",
+        "x_mm": 74.4,
+        "y_mm": 43.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 75.4,
+            "y_mm": 43.2,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 73.401,
+            "y_mm": 43.2,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0206",
+        "x_mm": 74.4,
+        "y_mm": 41.5,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 75.1,
+            "y_mm": 41.501,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 73.701,
+            "y_mm": 41.501,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0207",
+        "x_mm": 64,
+        "y_mm": 39.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "BUCK_FB",
+            "x_mm": 64.699,
+            "y_mm": 39.2,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 63.299,
+            "y_mm": 39.2,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0302",
+        "x_mm": 77.6,
+        "y_mm": 28.8,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.301,
+            "y_mm": 28.801,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 76.901,
+            "y_mm": 28.801,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0303",
+        "x_mm": 77.6,
+        "y_mm": 27.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.301,
+            "y_mm": 27.201,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 76.901,
+            "y_mm": 27.201,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0304",
+        "x_mm": 77.6,
+        "y_mm": 25.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.301,
+            "y_mm": 25.601,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 76.901,
+            "y_mm": 25.601,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0305",
+        "x_mm": 77.6,
+        "y_mm": 24,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.301,
+            "y_mm": 24,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 76.901,
+            "y_mm": 24,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0306",
+        "x_mm": 77.6,
+        "y_mm": 34.4,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.301,
+            "y_mm": 34.399,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_W5500_VDD",
+            "x_mm": 76.901,
+            "y_mm": 34.399,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0307",
+        "x_mm": 79.4,
+        "y_mm": 30.8,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 80.993,
+            "y_mm": 30.8,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "W5500_TOCAP",
+            "x_mm": 77.808,
+            "y_mm": 30.8,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0308",
+        "x_mm": 77.6,
+        "y_mm": 32.8,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.301,
+            "y_mm": 32.799,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "W5500_1V2O",
+            "x_mm": 76.901,
+            "y_mm": 32.799,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0401",
+        "x_mm": 78.2,
+        "y_mm": 37.7,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.199,
+            "y_mm": 38.4,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "W5500_XI",
+            "x_mm": 78.199,
+            "y_mm": 37,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0402",
+        "x_mm": 78.2,
+        "y_mm": 40.5,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 78.199,
+            "y_mm": 41.199,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "XTAL_XO_PIN",
+            "x_mm": 78.199,
+            "y_mm": 39.799,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0501",
+        "x_mm": 62.2,
+        "y_mm": 23.9,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 62.2,
+            "y_mm": 24.6,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_AVDD",
+            "x_mm": 62.2,
+            "y_mm": 23.2,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0502",
+        "x_mm": 72.4,
+        "y_mm": 23.9,
+        "rot": 270,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ETH_RX_CT",
+            "x_mm": 72.4,
+            "y_mm": 23.2,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "GND",
+            "x_mm": 72.4,
+            "y_mm": 24.6,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0601",
+        "x_mm": 25.5,
+        "y_mm": 21.2,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 25.499,
+            "y_mm": 21.9,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 25.499,
+            "y_mm": 20.5,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0602",
+        "x_mm": 17.5,
+        "y_mm": 21.2,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 17.501,
+            "y_mm": 21.9,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 17.501,
+            "y_mm": 20.5,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0701",
+        "x_mm": 14,
+        "y_mm": 10.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 14.699,
+            "y_mm": 10.599,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 13.299,
+            "y_mm": 10.599,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0801",
+        "x_mm": 20.2,
+        "y_mm": 10.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 20.899,
+            "y_mm": 10.599,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 19.5,
+            "y_mm": 10.599,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C0901",
+        "x_mm": 26.4,
+        "y_mm": 10.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 27.099,
+            "y_mm": 10.599,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 25.7,
+            "y_mm": 10.599,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C1601",
+        "x_mm": 57.8,
+        "y_mm": 37.2,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 57.8,
+            "y_mm": 38.793,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_LED_IN",
+            "x_mm": 57.8,
+            "y_mm": 35.608,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_C1602",
+        "x_mm": 51.4,
+        "y_mm": 37.2,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 51.399,
+            "y_mm": 38.199,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS_LED",
+            "x_mm": 51.399,
+            "y_mm": 36.2,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_D0101",
+        "x_mm": 54.5,
+        "y_mm": 45,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 56.149,
+            "y_mm": 45.001,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "VBUS",
+            "x_mm": 52.85,
+            "y_mm": 45.001,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_D1001",
+        "x_mm": 17.5,
+        "y_mm": 29.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 16.327,
+            "y_mm": 29.601,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "BUZZER_N",
+            "x_mm": 18.672,
+            "y_mm": 29.601,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_D1201",
+        "x_mm": 39.2,
+        "y_mm": 16.5,
+        "rot": 180,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "EXT_SW_TERM",
+            "x_mm": 40.404,
+            "y_mm": 16.5,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 37.996,
+            "y_mm": 16.5,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_D1501",
+        "x_mm": 52.2,
+        "y_mm": 16.4,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "BMC_ISO_B",
+            "x_mm": 50.5,
+            "y_mm": 16.401,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "BMC_ISO_A",
+            "x_mm": 53.899,
+            "y_mm": 16.401,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_L0201",
+        "x_mm": 69.5,
+        "y_mm": 44,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "3V3",
+            "x_mm": 71.1,
+            "y_mm": 44,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "BUCK_SW",
+            "x_mm": 67.899,
+            "y_mm": 44,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_NT0301",
+        "x_mm": 77.6,
+        "y_mm": 35.8,
+        "rot": 180,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 78.1,
+            "y_mm": 35.799,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "3V3_W5500_VDD",
+            "x_mm": 77.099,
+            "y_mm": 35.799,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_NT0302",
+        "x_mm": 81.6,
+        "y_mm": 27.6,
+        "rot": 180,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "3V3_AVDD",
+            "x_mm": 82.1,
+            "y_mm": 27.6,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 81.1,
+            "y_mm": 27.6,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_R0301",
+        "x_mm": 74.5,
+        "y_mm": 24.2,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 74.501,
+            "y_mm": 24.953,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "W5500_EXRES1",
+            "x_mm": 74.501,
+            "y_mm": 23.447,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_R0401",
+        "x_mm": 70.6,
+        "y_mm": 37.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "W5500_XO",
+            "x_mm": 71.354,
+            "y_mm": 37.201,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "W5500_XI",
+            "x_mm": 69.847,
+            "y_mm": 37.201,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_R0501",
+        "x_mm": 64.2,
+        "y_mm": 23.9,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ETH_TXP",
+            "x_mm": 64.201,
+            "y_mm": 24.653,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3_AVDD",
+            "x_mm": 64.201,
+            "y_mm": 23.147,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_R0502",
+        "x_mm": 66.2,
+        "y_mm": 23.9,
+        "rot": 270,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "3V3_AVDD",
+            "x_mm": 66.2,
+            "y_mm": 23.147,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ETH_TXN",
+            "x_mm": 66.2,
+            "y_mm": 24.653,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_R0503",
+        "x_mm": 68.4,
+        "y_mm": 23.9,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ETH_RXP",
+            "x_mm": 68.4,
+            "y_mm": 24.653,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ETH_RX_CT",
+            "x_mm": 68.4,
+            "y_mm": 23.147,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "N_R0504",
+        "x_mm": 70.4,
+        "y_mm": 23.9,
+        "rot": 270,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ETH_RX_CT",
+            "x_mm": 70.401,
+            "y_mm": 23.147,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ETH_RXN",
+            "x_mm": 70.401,
+            "y_mm": 24.653,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "NT0201",
+        "x_mm": 57.8,
+        "y_mm": 43.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "VBUS",
+            "x_mm": 57.099,
+            "y_mm": 43.2,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "VBUS_BUCK_IN",
+            "x_mm": 58.501,
+            "y_mm": 43.2,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "NT1601",
+        "x_mm": 54.5,
+        "y_mm": 40.6,
+        "rot": 270,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "VBUS",
+            "x_mm": 54.501,
+            "y_mm": 41.3,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "VBUS_LED_IN",
+            "x_mm": 54.501,
+            "y_mm": 39.901,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "Q1101",
+        "x_mm": 25.5,
+        "y_mm": 33.5,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "BUZZER_GATE",
+            "x_mm": 26.5,
+            "y_mm": 32.55,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 26.5,
+            "y_mm": 34.45,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "BUZZER_N",
+            "x_mm": 24.501,
+            "y_mm": 33.5,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "Q1401",
+        "x_mm": 48.8,
+        "y_mm": 31.8,
+        "rot": 180,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "BMC_GATE",
+            "x_mm": 47.8,
+            "y_mm": 32.751,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 47.8,
+            "y_mm": 30.851,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "BMC_LED_K",
+            "x_mm": 49.799,
+            "y_mm": 31.801,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0201",
+        "x_mm": 61.2,
+        "y_mm": 41,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "BUCK_FB",
+            "x_mm": 61.953,
+            "y_mm": 41.001,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 60.447,
+            "y_mm": 41.001,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0202",
+        "x_mm": 61.2,
+        "y_mm": 39.4,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 61.953,
+            "y_mm": 39.4,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "BUCK_FB",
+            "x_mm": 60.447,
+            "y_mm": 39.4,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0302",
+        "x_mm": 66.6,
+        "y_mm": 37.4,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ADX_P08_W5500_CS",
+            "x_mm": 67.353,
+            "y_mm": 37.399,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 65.847,
+            "y_mm": 37.399,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0303",
+        "x_mm": 63.2,
+        "y_mm": 34,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ADX_P05_W5500_RST",
+            "x_mm": 63.952,
+            "y_mm": 34,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 62.446,
+            "y_mm": 34,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0304",
+        "x_mm": 63.2,
+        "y_mm": 30.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "W5500_PMODE_HI",
+            "x_mm": 63.952,
+            "y_mm": 30.201,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 62.446,
+            "y_mm": 30.201,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0402",
+        "x_mm": 70.6,
+        "y_mm": 39.2,
+        "rot": 180,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "W5500_XO",
+            "x_mm": 69.601,
+            "y_mm": 39.2,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "XTAL_XO_PIN",
+            "x_mm": 71.6,
+            "y_mm": 39.2,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0505",
+        "x_mm": 60.2,
+        "y_mm": 23.9,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "3V3",
+            "x_mm": 60.201,
+            "y_mm": 24.653,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "RJ45_LED_GRN_A",
+            "x_mm": 60.201,
+            "y_mm": 23.147,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0506",
+        "x_mm": 78.5,
+        "y_mm": 22,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "3V3",
+            "x_mm": 79.253,
+            "y_mm": 21.999,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "RJ45_LED_YEL_A",
+            "x_mm": 77.747,
+            "y_mm": 21.999,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0601",
+        "x_mm": 25.5,
+        "y_mm": 24.4,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 26.253,
+            "y_mm": 24.399,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ADX_P03_LED_DATA",
+            "x_mm": 24.747,
+            "y_mm": 24.399,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0602",
+        "x_mm": 14,
+        "y_mm": 22.2,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "LED_DIN_5V",
+            "x_mm": 14,
+            "y_mm": 22.954,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "LED_DIN_5V_RAW",
+            "x_mm": 14,
+            "y_mm": 21.448,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R0603",
+        "x_mm": 17.5,
+        "y_mm": 24.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 18.252,
+            "y_mm": 24.6,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "LED_DIN_5V_RAW",
+            "x_mm": 16.746,
+            "y_mm": 24.6,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R1101",
+        "x_mm": 29.8,
+        "y_mm": 33,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "BUZZER_GATE",
+            "x_mm": 30.554,
+            "y_mm": 33,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ADX_P02_BUZZER",
+            "x_mm": 29.047,
+            "y_mm": 33,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R1102",
+        "x_mm": 29.8,
+        "y_mm": 35.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 30.554,
+            "y_mm": 35.601,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ADX_P02_BUZZER",
+            "x_mm": 29.047,
+            "y_mm": 35.601,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R1201",
+        "x_mm": 36.6,
+        "y_mm": 18.8,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "EXT_SW_TERM",
+            "x_mm": 37.353,
+            "y_mm": 18.801,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 35.847,
+            "y_mm": 18.801,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R1202",
+        "x_mm": 40,
+        "y_mm": 20.8,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "ADX_P01_EXT_SW",
+            "x_mm": 40,
+            "y_mm": 21.554,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "EXT_SW_TERM",
+            "x_mm": 40,
+            "y_mm": 20.046,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R1301",
+        "x_mm": 54.8,
+        "y_mm": 31.6,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "BMC_LED_A",
+            "x_mm": 54.8,
+            "y_mm": 32.355,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 54.8,
+            "y_mm": 30.846,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R1401",
+        "x_mm": 44.5,
+        "y_mm": 31.8,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "BMC_GATE",
+            "x_mm": 45.253,
+            "y_mm": 31.801,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ADX_P04_BMC_CTRL",
+            "x_mm": 43.746,
+            "y_mm": 31.801,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "R1402",
+        "x_mm": 44.5,
+        "y_mm": 34,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 45.253,
+            "y_mm": 34,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "ADX_P04_BMC_CTRL",
+            "x_mm": 43.746,
+            "y_mm": 34,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "U0201",
+        "x_mm": 64.4,
+        "y_mm": 43.8,
+        "rot": 180,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "GND",
+            "x_mm": 65.349,
+            "y_mm": 44.948,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "BUCK_SW",
+            "x_mm": 64.399,
+            "y_mm": 44.948,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "VBUS_BUCK_IN",
+            "x_mm": 63.449,
+            "y_mm": 44.948,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "BUCK_FB",
+            "x_mm": 63.449,
+            "y_mm": 42.652,
+            "layer": 1
+          },
+          {
+            "num": "5",
+            "net": "",
+            "x_mm": 64.399,
+            "y_mm": 42.652,
+            "layer": 1
+          },
+          {
+            "num": "6",
+            "net": "BUCK_BOOT",
+            "x_mm": 65.349,
+            "y_mm": 42.652,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "U0301",
+        "x_mm": 70.6,
+        "y_mm": 31,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "ETH_TXN",
+            "x_mm": 67.851,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "ETH_TXP",
+            "x_mm": 68.349,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "GND",
+            "x_mm": 68.849,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 69.35,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "5",
+            "net": "ETH_RXN",
+            "x_mm": 69.85,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "6",
+            "net": "ETH_RXP",
+            "x_mm": 70.35,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "7",
+            "net": "",
+            "x_mm": 70.851,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "8",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 71.351,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "9",
+            "net": "GND",
+            "x_mm": 71.849,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "10",
+            "net": "W5500_EXRES1",
+            "x_mm": 72.349,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "11",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 72.85,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "12",
+            "net": "",
+            "x_mm": 73.35,
+            "y_mm": 26.751,
+            "layer": 1
+          },
+          {
+            "num": "13",
+            "net": "",
+            "x_mm": 74.849,
+            "y_mm": 28.25,
+            "layer": 1
+          },
+          {
+            "num": "14",
+            "net": "GND",
+            "x_mm": 74.849,
+            "y_mm": 28.75,
+            "layer": 1
+          },
+          {
+            "num": "15",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 74.849,
+            "y_mm": 29.251,
+            "layer": 1
+          },
+          {
+            "num": "16",
+            "net": "GND",
+            "x_mm": 74.849,
+            "y_mm": 29.751,
+            "layer": 1
+          },
+          {
+            "num": "17",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 74.849,
+            "y_mm": 30.249,
+            "layer": 1
+          },
+          {
+            "num": "18",
+            "net": "",
+            "x_mm": 74.849,
+            "y_mm": 30.749,
+            "layer": 1
+          },
+          {
+            "num": "19",
+            "net": "GND",
+            "x_mm": 74.849,
+            "y_mm": 31.25,
+            "layer": 1
+          },
+          {
+            "num": "20",
+            "net": "W5500_TOCAP",
+            "x_mm": 74.849,
+            "y_mm": 31.75,
+            "layer": 1
+          },
+          {
+            "num": "21",
+            "net": "3V3_W5500_AVDD",
+            "x_mm": 74.849,
+            "y_mm": 32.25,
+            "layer": 1
+          },
+          {
+            "num": "22",
+            "net": "W5500_1V2O",
+            "x_mm": 74.849,
+            "y_mm": 32.751,
+            "layer": 1
+          },
+          {
+            "num": "23",
+            "net": "GND",
+            "x_mm": 74.849,
+            "y_mm": 33.251,
+            "layer": 1
+          },
+          {
+            "num": "24",
+            "net": "",
+            "x_mm": 74.849,
+            "y_mm": 33.749,
+            "layer": 1
+          },
+          {
+            "num": "25",
+            "net": "W5500_LINKLED",
+            "x_mm": 73.35,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "26",
+            "net": "",
+            "x_mm": 72.85,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "27",
+            "net": "W5500_ACTLED",
+            "x_mm": 72.349,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "28",
+            "net": "3V3_W5500_VDD",
+            "x_mm": 71.849,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "29",
+            "net": "GND",
+            "x_mm": 71.351,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "30",
+            "net": "W5500_XI",
+            "x_mm": 70.851,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "31",
+            "net": "W5500_XO",
+            "x_mm": 70.35,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "32",
+            "net": "ADX_P08_W5500_CS",
+            "x_mm": 69.85,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "33",
+            "net": "ADX_P11_SPI_SCK",
+            "x_mm": 69.35,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "34",
+            "net": "ADX_P10_SPI_MISO",
+            "x_mm": 68.849,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "35",
+            "net": "ADX_P09_SPI_MOSI",
+            "x_mm": 68.349,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "36",
+            "net": "",
+            "x_mm": 67.851,
+            "y_mm": 35.25,
+            "layer": 1
+          },
+          {
+            "num": "37",
+            "net": "ADX_P05_W5500_RST",
+            "x_mm": 66.35,
+            "y_mm": 33.749,
+            "layer": 1
+          },
+          {
+            "num": "38",
+            "net": "",
+            "x_mm": 66.35,
+            "y_mm": 33.251,
+            "layer": 1
+          },
+          {
+            "num": "39",
+            "net": "",
+            "x_mm": 66.35,
+            "y_mm": 32.751,
+            "layer": 1
+          },
+          {
+            "num": "40",
+            "net": "",
+            "x_mm": 66.35,
+            "y_mm": 32.25,
+            "layer": 1
+          },
+          {
+            "num": "41",
+            "net": "",
+            "x_mm": 66.35,
+            "y_mm": 31.75,
+            "layer": 1
+          },
+          {
+            "num": "42",
+            "net": "",
+            "x_mm": 66.35,
+            "y_mm": 31.25,
+            "layer": 1
+          },
+          {
+            "num": "43",
+            "net": "W5500_PMODE_HI",
+            "x_mm": 66.35,
+            "y_mm": 30.749,
+            "layer": 1
+          },
+          {
+            "num": "44",
+            "net": "W5500_PMODE_HI",
+            "x_mm": 66.35,
+            "y_mm": 30.249,
+            "layer": 1
+          },
+          {
+            "num": "45",
+            "net": "W5500_PMODE_HI",
+            "x_mm": 66.35,
+            "y_mm": 29.751,
+            "layer": 1
+          },
+          {
+            "num": "46",
+            "net": "",
+            "x_mm": 66.35,
+            "y_mm": 29.251,
+            "layer": 1
+          },
+          {
+            "num": "47",
+            "net": "",
+            "x_mm": 66.35,
+            "y_mm": 28.75,
+            "layer": 1
+          },
+          {
+            "num": "48",
+            "net": "GND",
+            "x_mm": 66.35,
+            "y_mm": 28.25,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "U0601",
+        "x_mm": 21.5,
+        "y_mm": 22.2,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "3",
+            "net": "ADX_P03_LED_DATA",
+            "x_mm": 22.85,
+            "y_mm": 23.15,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 22.85,
+            "y_mm": 22.2,
+            "layer": 1
+          },
+          {
+            "num": "1",
+            "net": "3V3",
+            "x_mm": 22.85,
+            "y_mm": 21.25,
+            "layer": 1
+          },
+          {
+            "num": "6",
+            "net": "VBUS_LED",
+            "x_mm": 20.15,
+            "y_mm": 21.25,
+            "layer": 1
+          },
+          {
+            "num": "5",
+            "net": "3V3",
+            "x_mm": 20.15,
+            "y_mm": 22.2,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "LED_DIN_5V_RAW",
+            "x_mm": 20.15,
+            "y_mm": 23.15,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "U1301",
+        "x_mm": 52.2,
+        "y_mm": 23.4,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "BMC_LED_A",
+            "x_mm": 53.47,
+            "y_mm": 28.275,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "BMC_LED_K",
+            "x_mm": 50.93,
+            "y_mm": 28.275,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "BMC_ISO_B",
+            "x_mm": 50.93,
+            "y_mm": 18.524,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "BMC_ISO_A",
+            "x_mm": 53.47,
+            "y_mm": 18.524,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "U1601",
+        "x_mm": 54.5,
+        "y_mm": 37.5,
+        "rot": 90,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "VBUS_LED_IN",
+            "x_mm": 55.654,
+            "y_mm": 36.551,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "",
+            "x_mm": 55.654,
+            "y_mm": 37.501,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "GND",
+            "x_mm": 55.654,
+            "y_mm": 38.451,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "GND",
+            "x_mm": 53.345,
+            "y_mm": 38.451,
+            "layer": 1
+          },
+          {
+            "num": "5",
+            "net": "VBUS_LED",
+            "x_mm": 53.345,
+            "y_mm": 36.551,
+            "layer": 1
+          }
+        ]
+      },
+      {
+        "ref": "Y0401",
+        "x_mm": 74.8,
+        "y_mm": 38.6,
+        "rot": 0,
+        "layer": 1,
+        "locked": false,
+        "pads": [
+          {
+            "num": "1",
+            "net": "W5500_XI",
+            "x_mm": 73.701,
+            "y_mm": 37.749,
+            "layer": 1
+          },
+          {
+            "num": "2",
+            "net": "GND",
+            "x_mm": 75.9,
+            "y_mm": 37.749,
+            "layer": 1
+          },
+          {
+            "num": "3",
+            "net": "XTAL_XO_PIN",
+            "x_mm": 75.9,
+            "y_mm": 39.451,
+            "layer": 1
+          },
+          {
+            "num": "4",
+            "net": "GND",
+            "x_mm": 73.701,
+            "y_mm": 39.451,
+            "layer": 1
+          }
+        ]
+      }
+    ]
+  }
+}

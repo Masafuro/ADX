@@ -4,7 +4,7 @@
 #       Do NOT edit this YAML directly; mutate via tools/parts_db.py and re-export.
 
 review_export_meta:
-  generated_at: "2026-11-29T06:38:16Z"
+  generated_at: "2026-12-03T09:47:37Z"
   schema_version: "1.0"
   total_parts: 33
   anomaly_part_count: 4
@@ -12,7 +12,7 @@ integrity_anomalies:
   - lcsc_id: C2902350
     mpn: TP181A2-CR
     issues:
-      - "low_jlcpcb_stock(1371)"
+      - "low_jlcpcb_stock(1361)"
   - lcsc_id: C507118
     mpn: ATTINY1616-MNR
     issues:
@@ -24,7 +24,7 @@ integrity_anomalies:
   - lcsc_id: C3662799
     mpn: TPS259470ARPWR
     issues:
-      - "low_jlcpcb_stock(3572)"
+      - "low_jlcpcb_stock(3558)"
 parts:
   - lcsc_id: C2902350
     mpn: TP181A2-CR
@@ -42,8 +42,8 @@ parts:
     voltage_max_v: 42.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:04Z"
-      jlcpcb_stock: 1371
+      fetched_at: "2026-11-29T06:38:33Z"
+      jlcpcb_stock: 1361
       lcsc_stock: null
       part_class: Extended
       is_buyable: true
@@ -122,7 +122,7 @@ parts:
     voltage_max_v: 9.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:06Z"
+      fetched_at: "2026-11-29T06:38:35Z"
       jlcpcb_stock: 64395
       lcsc_stock: null
       part_class: Extended
@@ -207,7 +207,7 @@ parts:
     voltage_max_v: 20.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:15Z"
+      fetched_at: "2026-11-29T06:38:47Z"
       jlcpcb_stock: 7666
       lcsc_stock: null
       part_class: Extended
@@ -300,7 +300,7 @@ parts:
     voltage_max_v: 20.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:14Z"
+      fetched_at: "2026-11-29T06:38:45Z"
       jlcpcb_stock: 15327
       lcsc_stock: null
       part_class: Extended
@@ -381,7 +381,7 @@ parts:
     voltage_max_v: null
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:13Z"
+      fetched_at: "2026-11-29T06:38:44Z"
       jlcpcb_stock: 25943
       lcsc_stock: null
       part_class: Extended
@@ -479,7 +479,7 @@ parts:
     voltage_max_v: 30.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T06:17:03Z"
+      fetched_at: "2026-11-29T06:38:41Z"
       jlcpcb_stock: 43176
       lcsc_stock: null
       part_class: Extended
@@ -549,8 +549,8 @@ parts:
     voltage_max_v: 5.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:07Z"
-      jlcpcb_stock: 176198
+      fetched_at: "2026-11-29T06:38:36Z"
+      jlcpcb_stock: 176144
       lcsc_stock: null
       part_class: Extended
       is_buyable: true
@@ -627,7 +627,7 @@ parts:
     voltage_max_v: 30.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:03Z"
+      fetched_at: "2026-11-29T06:38:32Z"
       jlcpcb_stock: 210652
       lcsc_stock: null
       part_class: Extended
@@ -704,7 +704,7 @@ parts:
     voltage_max_v: 5.5
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:11Z"
+      fetched_at: "2026-11-29T06:38:42Z"
       jlcpcb_stock: 8328
       lcsc_stock: null
       part_class: Extended
@@ -793,7 +793,7 @@ parts:
     voltage_max_v: 5.5
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T06:17:06Z"
+      fetched_at: "2026-11-29T06:38:38Z"
       jlcpcb_stock: 21688
       lcsc_stock: null
       part_class: Extended
@@ -869,7 +869,7 @@ parts:
     voltage_max_v: 5.5
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:00Z"
+      fetched_at: "2026-11-29T06:38:30Z"
       jlcpcb_stock: 2993
       lcsc_stock: null
       part_class: Extended
@@ -970,8 +970,8 @@ parts:
     voltage_max_v: 50.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:18Z"
-      jlcpcb_stock: 43489338
+      fetched_at: "2026-11-29T06:38:50Z"
+      jlcpcb_stock: 43495130
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1033,8 +1033,8 @@ parts:
     voltage_max_v: 50.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T04:03:44Z"
-      jlcpcb_stock: 815821
+      fetched_at: "2026-11-29T06:38:52Z"
+      jlcpcb_stock: 815783
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1096,8 +1096,8 @@ parts:
     voltage_max_v: 50.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:20Z"
-      jlcpcb_stock: 3970307
+      fetched_at: "2026-11-29T06:38:54Z"
+      jlcpcb_stock: 3968635
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1159,8 +1159,8 @@ parts:
     voltage_max_v: 50.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:21Z"
-      jlcpcb_stock: 845892
+      fetched_at: "2026-11-29T06:38:55Z"
+      jlcpcb_stock: 845771
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1222,8 +1222,8 @@ parts:
     voltage_max_v: 50.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T06:16:59Z"
-      jlcpcb_stock: 3903323
+      fetched_at: "2026-11-29T06:38:53Z"
+      jlcpcb_stock: 3903132
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1285,8 +1285,8 @@ parts:
     voltage_max_v: 30.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:16Z"
-      jlcpcb_stock: 853413
+      fetched_at: "2026-11-29T06:38:48Z"
+      jlcpcb_stock: 853076
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1354,8 +1354,8 @@ parts:
     voltage_max_v: 30.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:17Z"
-      jlcpcb_stock: 1275775
+      fetched_at: "2026-11-29T06:38:49Z"
+      jlcpcb_stock: 1279406
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1427,8 +1427,8 @@ parts:
     voltage_max_v: null
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:32Z"
-      jlcpcb_stock: 3448060
+      fetched_at: "2026-11-29T06:39:07Z"
+      jlcpcb_stock: 3447445
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1493,8 +1493,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:22Z"
-      jlcpcb_stock: 35985773
+      fetched_at: "2026-11-29T06:38:56Z"
+      jlcpcb_stock: 35991507
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1559,8 +1559,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:24Z"
-      jlcpcb_stock: 1492081
+      fetched_at: "2026-11-29T06:38:57Z"
+      jlcpcb_stock: 1491809
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1625,8 +1625,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:29Z"
-      jlcpcb_stock: 1105171
+      fetched_at: "2026-11-29T06:39:02Z"
+      jlcpcb_stock: 1105322
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1691,8 +1691,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:26Z"
-      jlcpcb_stock: 17192606
+      fetched_at: "2026-11-29T06:39:00Z"
+      jlcpcb_stock: 17190286
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1757,8 +1757,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:31Z"
-      jlcpcb_stock: 13672692
+      fetched_at: "2026-11-29T06:39:06Z"
+      jlcpcb_stock: 13665697
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1823,8 +1823,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:28Z"
-      jlcpcb_stock: 38779539
+      fetched_at: "2026-11-29T06:39:01Z"
+      jlcpcb_stock: 38783428
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1889,8 +1889,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:30Z"
-      jlcpcb_stock: 4613628
+      fetched_at: "2026-11-29T06:39:05Z"
+      jlcpcb_stock: 4611922
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -1955,8 +1955,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T04:03:41Z"
-      jlcpcb_stock: 4826276
+      fetched_at: "2026-11-29T06:39:03Z"
+      jlcpcb_stock: 4827364
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -2021,8 +2021,8 @@ parts:
     voltage_max_v: 75.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:25Z"
-      jlcpcb_stock: 3647768
+      fetched_at: "2026-11-29T06:38:59Z"
+      jlcpcb_stock: 3646810
       lcsc_stock: null
       part_class: Basic
       is_buyable: true
@@ -2087,8 +2087,8 @@ parts:
     voltage_max_v: null
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:12Z"
-      jlcpcb_stock: 7052
+      fetched_at: "2026-11-29T06:38:43Z"
+      jlcpcb_stock: 6858
       lcsc_stock: null
       part_class: Extended
       is_buyable: true
@@ -2154,7 +2154,7 @@ parts:
     voltage_max_v: 12.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:09Z"
+      fetched_at: "2026-11-29T06:38:39Z"
       jlcpcb_stock: 41806
       lcsc_stock: null
       part_class: Extended
@@ -2226,7 +2226,7 @@ parts:
     voltage_max_v: 3.6
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:05Z"
+      fetched_at: "2026-11-29T06:38:34Z"
       jlcpcb_stock: 4365
       lcsc_stock: null
       part_class: Extended
@@ -2305,7 +2305,7 @@ parts:
     voltage_max_v: 5.1
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:09Z"
+      fetched_at: "2026-11-29T06:38:40Z"
       jlcpcb_stock: 71389
       lcsc_stock: null
       part_class: Extended
@@ -2376,8 +2376,8 @@ parts:
     voltage_max_v: 28.0
     rohs: true
     latest_supply:
-      fetched_at: "2026-11-29T03:31:01Z"
-      jlcpcb_stock: 3572
+      fetched_at: "2026-11-29T06:38:31Z"
+      jlcpcb_stock: 3558
       lcsc_stock: null
       part_class: Extended
       is_buyable: true
@@ -2444,6 +2444,11 @@ parts:
       Voltage Rating: "2.7V~23V"
       Width: 2mm
 recent_audit_log:
+  - id: 98
+    changed_at: "2026-11-29T06:39:08Z"
+    action: stock_check
+    lcsc_id: null
+    summary: "Checked 33 parts (mode=bom_lot_120)"
   - id: 97
     changed_at: "2026-11-29T06:19:07Z"
     action: set_geometry
@@ -2539,8 +2544,3 @@ recent_audit_log:
     action: set_geometry
     lcsc_id: C66198
     summary: "Verified geometry: body=[2.7, 1.6, 1.15], courtyard=[-2.4, 2.4, -1.05, 1.05], keepouts=False"
-  - id: 78
-    changed_at: "2026-11-29T03:31:00Z"
-    action: set_geometry
-    lcsc_id: C178259
-    summary: "Verified geometry: body=[2.9, 1.9, 1.1], courtyard=[-2.4, 2.4, -1.2, 1.2], keepouts=False"

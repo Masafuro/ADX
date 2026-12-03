@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S06",
+    "parent_ref": "U0601",
+    "parent_lcsc_id": "C7843",
+    "parent_mpn": "SN74LVC1T45DBVR",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v2.1"
+  },
+  "page": {
+    "index": 6,
+    "name": "S06_LVL_SN74LVC1T45",
+    "title": "S06: 3.3V->5V LED LEVEL SHIFTER — U0601 SN74LVC1T45DBVR (3M PARENT)",
+    "subtitle": "Dual-supply Ioff isolated (VCCA=3V3, VCCB=VBUS_LED 5.0V reg from S16) | P03 & B 10k PD + 150R damping -> LED_DIN_5V"
+  },
+  "components": [
+    {
+      "ref": "U0601",
+      "value": "SN74LVC1T45DBVR",
+      "role": "[PARENT] TI Dual-Supply 1-bit Level Shifter (SOT-23-6, Ioff +/-2uA, -40~+85C)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "6",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C7843",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0601",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] SN74LVC1T45 VCCA (3.3V) bypass MLCC (0603 Basic)",
+      "x": 340,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0601",
+      "value": "10k 1%",
+      "role": "Mandatory P03 pull-down (ADX-BUS v5.0 Sec 4.3.2, keeps LED data LOW at reset)",
+      "x": 340,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0602",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] SN74LVC1T45 VCCB (VBUS_LED) bypass MLCC (0603 Basic)",
+      "x": 720,
+      "y": 595,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0603",
+      "value": "10uF 25V X5R",
+      "role": "VBUS_LED local bulk decoupling MLCC for 3-tier 4kHz PWM LEDs (0805 Basic)",
+      "x": 810,
+      "y": 595,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0603",
+      "value": "10k 1%",
+      "role": "Output pull-down keeping LED_DIN_5V LOW during VCCA soft-start Ioff Hi-Z",
+      "x": 710,
+      "y": 415,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0602",
+      "value": "150R 1%",
+      "role": "5V serial LED data damping & fault current-limit resistor (0603 Basic, tau=2.3ns)",
+      "x": 815,
+      "y": 470,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C22808",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ADX_P03_LED_DATA",
+      "dir": "IN",
+      "net": "ADX_P03_LED_DATA",
+      "x": 230,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "P_VBUS_LED_IN",
+      "dir": "IN",
+      "net": "VBUS_LED",
+      "x": 480,
+      "y": 635,
+      "rot": 0
+    },
+    {
+      "id": "P_LED_DIN_5V",
+      "dir": "OUT",
+      "net": "LED_DIN_5V",
+      "x": 915,
+      "y": 470,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_3V3_VCCA",
+      "type": "Power",
+      "net": "3V3",
+      "x": 340,
+      "y": 600,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0601_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 340.0,
+      "y": 500.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_U0601",
+      "type": "Ground",
+      "net": "GND",
+      "x": 460,
+      "y": 425,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R0601_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 340.0,
+      "y": 375.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_DIR",
+      "type": "Power",
+      "net": "3V3",
+      "x": 645,
+      "y": 530,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0602_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 720.0,
+      "y": 555.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C0603_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 810.0,
+      "y": 555.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R0603_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 710.0,
+      "y": 370.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3": [
+      "FLAG:F_3V3_VCCA",
+      "U0601.1",
+      "N_C0601.1",
+      "FLAG:F_3V3_DIR",
+      "U0601.5"
+    ],
+    "GND": [
+      "FLAG:F_GND_N_C0601_2",
+      "N_C0601.2",
+      "FLAG:F_GND_U0601",
+      "U0601.2",
+      "FLAG:F_GND_R0601_2",
+      "R0601.2",
+      "FLAG:F_GND_N_C0602_2",
+      "N_C0602.2",
+      "FLAG:F_GND_C0603_2",
+      "C0603.2",
+      "FLAG:F_GND_R0603_2",
+      "R0603.2"
+    ],
+    "ADX_P03_LED_DATA": [
+      "PORT:P_ADX_P03_LED_DATA",
+      "U0601.3",
+      "R0601.1"
+    ],
+    "VBUS_LED": [
+      "PORT:P_VBUS_LED_IN",
+      "U0601.6",
+      "N_C0602.1",
+      "C0603.1"
+    ],
+    "LED_DIN_5V": [
+      "PORT:P_LED_DIN_5V",
+      "R0602.2"
+    ],
+    "LED_DIN_5V_RAW": [
+      "U0601.4",
+      "R0602.1",
+      "R0603.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3",
+      "path": [
+        [
+          450.0,
+          490.0
+        ],
+        "U0601.1"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          450.0,
+          490.0
+        ],
+        [
+          450.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          340.0,
+          580.0
+        ],
+        [
+          450.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          340.0,
+          580.0
+        ],
+        "FLAG:F_3V3_VCCA"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_C0601.1",
+        [
+          340.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0601_2",
+        "N_C0601.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          460.0,
+          480.0
+        ],
+        "U0601.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_U0601",
+        [
+          460.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P03_LED_DATA",
+      "path": [
+        "PORT:P_ADX_P03_LED_DATA",
+        [
+          340.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P03_LED_DATA",
+      "path": [
+        [
+          340.0,
+          470.0
+        ],
+        "U0601.3"
+      ]
+    },
+    {
+      "net": "ADX_P03_LED_DATA",
+      "path": [
+        "R0601.1",
+        [
+          340.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_R0601_2",
+        "R0601.2"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "U0601.5",
+        [
+          645.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          645.0,
+          480.0
+        ],
+        "FLAG:F_3V3_DIR"
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "PORT:P_VBUS_LED_IN",
+        [
+          615.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        [
+          615.0,
+          635.0
+        ],
+        [
+          720.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        [
+          720.0,
+          635.0
+        ],
+        [
+          810.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "U0601.6",
+        [
+          615.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        [
+          615.0,
+          490.0
+        ],
+        [
+          615.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "N_C0602.1",
+        [
+          720.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "C0603.1",
+        [
+          810.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0602_2",
+        "N_C0602.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_C0603_2",
+        "C0603.2"
+      ]
+    },
+    {
+      "net": "LED_DIN_5V_RAW",
+      "path": [
+        "U0601.4",
+        [
+          710.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "LED_DIN_5V_RAW",
+      "path": [
+        [
+          710.0,
+          470.0
+        ],
+        "R0602.1"
+      ]
+    },
+    {
+      "net": "LED_DIN_5V_RAW",
+      "path": [
+        "R0603.1",
+        [
+          710.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_R0603_2",
+        "R0603.2"
+      ]
+    },
+    {
+      "net": "LED_DIN_5V",
+      "path": [
+        "R0602.2",
+        "PORT:P_LED_DIN_5V"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S06_LVL_SN74LVC1T45 — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "Dual-supply Ioff isolated (VCCA=3V3, VCCB=VBUS_LED 5.0V reg from S16) | P03 & B 10k PD + 150R damping -> LED_DIN_5V",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "SN74LVC1T45 (VCCA=3V3, VCCB=VBUS_LED 5.0V reg from S16, DIR=3V3): Dual Ioff (+/-2uA) prevents back-feed; R0603 holds LED_DIN_5V LOW during Buck startup.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

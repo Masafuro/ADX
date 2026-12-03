@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S15",
+    "parent_ref": "J1501",
+    "parent_lcsc_id": "C2898709",
+    "parent_mpn": "DB142R-5.08-2P-GN",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 15,
+    "name": "S15_IO_BMC_OUT",
+    "title": "S15: ISOLATED BMC OUTPUT TERMINAL (2P) — J1501 DB142R-5.08-2P-GN (3M PARENT)",
+    "subtitle": "5.08mm 2P Spring Terminal #2 (Polarity-Free Dry Contact, MAX DC 30V / 250mA @ +70C) + N_D1501 (SMF33CA Bidirectional TVS)"
+  },
+  "components": [
+    {
+      "ref": "J1501",
+      "value": "BMC_OUT 2P (5.08mm)",
+      "role": "[PARENT] 5.08mm 2P Spring Terminal #2 (Isolated BMC Dry Contact, PCB 4P)",
+      "x": 660,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C2898709",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_D1501",
+      "value": "SMF33CA",
+      "role": "[NEAR] 33V Bidirectional TVS across BMC output (Vc=53.3V < 60V KAQY212A)",
+      "x": 500,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C353287",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_BMC_ISO_A",
+      "dir": "IN",
+      "net": "BMC_ISO_A",
+      "x": 320,
+      "y": 515,
+      "rot": 0
+    },
+    {
+      "id": "P_BMC_ISO_B",
+      "dir": "IN",
+      "net": "BMC_ISO_B",
+      "x": 320,
+      "y": 445,
+      "rot": 0
+    }
+  ],
+  "net_flags": [],
+  "intentional_nc": [],
+  "connections": {
+    "BMC_ISO_A": [
+      "PORT:P_BMC_ISO_A",
+      "J1501.1",
+      "N_D1501.2"
+    ],
+    "BMC_ISO_B": [
+      "PORT:P_BMC_ISO_B",
+      "J1501.2",
+      "N_D1501.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "BMC_ISO_A",
+      "path": [
+        "PORT:P_BMC_ISO_A",
+        [
+          500.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_ISO_A",
+      "path": [
+        [
+          500.0,
+          515.0
+        ],
+        [
+          580.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_ISO_A",
+      "path": [
+        [
+          580.0,
+          485.0
+        ],
+        [
+          580.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_ISO_A",
+      "path": [
+        [
+          580.0,
+          485.0
+        ],
+        "J1501.1"
+      ]
+    },
+    {
+      "net": "BMC_ISO_A",
+      "path": [
+        "N_D1501.2",
+        [
+          500.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_ISO_B",
+      "path": [
+        "PORT:P_BMC_ISO_B",
+        [
+          500.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_ISO_B",
+      "path": [
+        [
+          500.0,
+          445.0
+        ],
+        [
+          580.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_ISO_B",
+      "path": [
+        [
+          580.0,
+          445.0
+        ],
+        [
+          580.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_ISO_B",
+      "path": [
+        [
+          580.0,
+          475.0
+        ],
+        "J1501.2"
+      ]
+    },
+    {
+      "net": "BMC_ISO_B",
+      "path": [
+        [
+          500.0,
+          445.0
+        ],
+        "N_D1501.1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S15_IO_BMC_OUT — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "5.08mm 2P Spring Terminal #2 (Polarity-Free Dry Contact, MAX DC 30V / 250mA @ +70C) + N_D1501 (SMF33CA Bidirectional TVS)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "FULLY ISOLATED DOMAIN (NO GND CONNECTION): Rated MAX DC 30V / 250mA resistive (@+70C per KAQY212A Fig.1). Polarity-free.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

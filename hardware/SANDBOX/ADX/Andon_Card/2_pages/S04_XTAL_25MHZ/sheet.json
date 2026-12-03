@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S04",
+    "parent_ref": "Y0401",
+    "parent_lcsc_id": "C9006",
+    "parent_mpn": "X322525MOB4SI",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 4,
+    "name": "S04_XTAL_25MHZ",
+    "title": "S04: 25MHz CRYSTAL OSCILLATOR — Y0401 X322525MOB4SI (3M PARENT)",
+    "subtitle": "C9006 25MHz 12pF +/-10ppm (-40~+85C, Basic) | W5500 Fig.3: R16=1M parallel, R17=0R series, C19/C20=18pF C0G"
+  },
+  "components": [
+    {
+      "ref": "Y0401",
+      "value": "25MHz 12pF",
+      "role": "[PARENT] 25MHz 12pF +/-10ppm SMD3225-4P Crystal (Basic, -40~+85C)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "4",
+          "b": "1"
+        },
+        {
+          "type": "right_of",
+          "a": "3",
+          "b": "4"
+        }
+      ],
+      "lcsc_id": "C9006",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_R0401",
+      "value": "1M 1%",
+      "role": "[NEAR] W5500 Fig.3 R16 parallel feedback resistor (0603 Basic)",
+      "x": 520,
+      "y": 560,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C22935",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0402",
+      "value": "0R",
+      "role": "W5500 Fig.3 R17 XO series damping resistor (0805 Basic)",
+      "x": 650,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C17477",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0401",
+      "value": "18pF 50V C0G",
+      "role": "[NEAR] 25MHz XI load cap (0603 Basic, CL=12pF -> 2*(12-3)=18pF)",
+      "x": 420,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C1647",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0402",
+      "value": "18pF 50V C0G",
+      "role": "[NEAR] 25MHz XO load cap (0603 Basic)",
+      "x": 600,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C1647",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_W5500_XI",
+      "dir": "BI",
+      "net": "W5500_XI",
+      "x": 310,
+      "y": 470,
+      "rot": 180
+    },
+    {
+      "id": "P_W5500_XO",
+      "dir": "BI",
+      "net": "W5500_XO",
+      "x": 760,
+      "y": 490,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_Y4",
+      "type": "Ground",
+      "net": "GND",
+      "x": 465,
+      "y": 530,
+      "rot": 180
+    },
+    {
+      "id": "F_GND_Y2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 565,
+      "y": 445,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0401_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 420.0,
+      "y": 390.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0402_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 600.0,
+      "y": 390.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "W5500_XI": [
+      "PORT:P_W5500_XI",
+      "Y0401.1",
+      "N_C0401.1",
+      "N_R0401.1"
+    ],
+    "W5500_XO": [
+      "PORT:P_W5500_XO",
+      "R0402.2",
+      "N_R0401.2"
+    ],
+    "XTAL_XO_PIN": [
+      "Y0401.3",
+      "R0402.1",
+      "N_C0402.1"
+    ],
+    "GND": [
+      "FLAG:F_GND_Y4",
+      "Y0401.4",
+      "FLAG:F_GND_Y2",
+      "Y0401.2",
+      "FLAG:F_GND_N_C0401_2",
+      "N_C0401.2",
+      "FLAG:F_GND_N_C0402_2",
+      "N_C0402.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "W5500_XI",
+      "path": [
+        "PORT:P_W5500_XI",
+        [
+          420.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_XI",
+      "path": [
+        [
+          420.0,
+          470.0
+        ],
+        [
+          450.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_XI",
+      "path": [
+        [
+          450.0,
+          470.0
+        ],
+        "Y0401.1"
+      ]
+    },
+    {
+      "net": "W5500_XI",
+      "path": [
+        "N_C0401.1",
+        [
+          420.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_XI",
+      "path": [
+        [
+          450.0,
+          470.0
+        ],
+        [
+          450.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_XI",
+      "path": [
+        [
+          450.0,
+          560.0
+        ],
+        "N_R0401.1"
+      ]
+    },
+    {
+      "net": "XTAL_XO_PIN",
+      "path": [
+        "Y0401.3",
+        [
+          600.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XO_PIN",
+      "path": [
+        [
+          600.0,
+          490.0
+        ],
+        "R0402.1"
+      ]
+    },
+    {
+      "net": "XTAL_XO_PIN",
+      "path": [
+        "N_C0402.1",
+        [
+          600.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_XO",
+      "path": [
+        "R0402.2",
+        [
+          700.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_XO",
+      "path": [
+        [
+          700.0,
+          490.0
+        ],
+        "PORT:P_W5500_XO"
+      ]
+    },
+    {
+      "net": "W5500_XO",
+      "path": [
+        [
+          700.0,
+          490.0
+        ],
+        [
+          700.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_XO",
+      "path": [
+        "N_R0401.2",
+        [
+          700.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          465.0,
+          490.0
+        ],
+        "Y0401.4"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          465.0,
+          490.0
+        ],
+        "FLAG:F_GND_Y4"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "Y0401.2",
+        [
+          565.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_Y2",
+        [
+          565.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0401_2",
+        "N_C0401.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0402_2",
+        "N_C0402.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S04_XTAL_25MHZ — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "C9006 25MHz 12pF +/-10ppm (-40~+85C, Basic) | W5500 Fig.3: R16=1M parallel, R17=0R series, C19/C20=18pF C0G",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "Exact W5500 Datasheet Fig.3 crystal circuit. Keep L2 GND plane solid under Y0401/N_C0401/N_C0402.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

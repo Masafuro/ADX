@@ -1,0 +1,68 @@
+[
+  {
+    "ref": "LED0801",
+    "lcsc_id": "C2843785",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "334457d170f0b091",
+    "x": 580,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "334457d170f0b091-e5",
+        "number": "1",
+        "name": "VDD",
+        "x": 615,
+        "y": 485
+      },
+      "2": {
+        "primitiveId": "334457d170f0b091-e9",
+        "number": "2",
+        "name": "DOU",
+        "x": 615,
+        "y": 475
+      },
+      "3": {
+        "primitiveId": "334457d170f0b091-e13",
+        "number": "3",
+        "name": "GND",
+        "x": 545,
+        "y": 475
+      },
+      "4": {
+        "primitiveId": "334457d170f0b091-e17",
+        "number": "4",
+        "name": "DIN",
+        "x": 545,
+        "y": 485
+      }
+    }
+  },
+  {
+    "ref": "N_C0801",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "8d78b6de7de2c2ee",
+    "x": 690,
+    "y": 550,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "8d78b6de7de2c2ee-e1",
+        "number": "1",
+        "name": "1",
+        "x": 690,
+        "y": 570
+      },
+      "2": {
+        "primitiveId": "8d78b6de7de2c2ee-e7",
+        "number": "2",
+        "name": "2",
+        "x": 690,
+        "y": 530
+      }
+    }
+  }
+]

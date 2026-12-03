@@ -1,0 +1,669 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S01",
+    "parent_ref": "CN0101",
+    "parent_lcsc_id": "C9039",
+    "parent_mpn": "2.54-2*10PStraight Header",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v2.1"
+  },
+  "page": {
+    "index": 1,
+    "name": "S01_BUS_IDC20P",
+    "title": "S01: ADX-BUS v5.0 20P IDC HEADER — CN0101 (3M PARENT)",
+    "subtitle": "C9039 2x10P IDC | P01-P11 (P06/P07 I2C NC) | VBUS (4.5~5.5V 2A) -> N_D0101 (SMF12A) + C0101 (10uF)"
+  },
+  "components": [
+    {
+      "ref": "CN0101",
+      "value": "ADX-BUS 20P",
+      "role": "[PARENT] ADX-BUS v5.0 20P Eject Header (3A/pin, -55~+105C)",
+      "x": 500,
+      "y": 485,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        },
+        {
+          "type": "above",
+          "a": "1",
+          "b": "19"
+        }
+      ],
+      "lcsc_id": "C9039",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_D0101",
+      "value": "SMF12A",
+      "role": "[NEAR] VBUS 12V 200W Unidirectional TVS (Pin1=K->VBUS, Pin2=A->GND)",
+      "x": 640,
+      "y": 320,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C178259",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0101",
+      "value": "10uF 25V X5R",
+      "role": "VBUS bulk decoupling MLCC (0805 Basic, pad 1.349mm >= 1.20mm)",
+      "x": 720,
+      "y": 320,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ADX_P04_BMC_CTRL",
+      "dir": "OUT",
+      "net": "ADX_P04_BMC_CTRL",
+      "x": 310,
+      "y": 500,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P09_SPI_MOSI",
+      "dir": "OUT",
+      "net": "ADX_P09_SPI_MOSI",
+      "x": 310,
+      "y": 470,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P11_SPI_SCK",
+      "dir": "OUT",
+      "net": "ADX_P11_SPI_SCK",
+      "x": 310,
+      "y": 460,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P01_EXT_SW",
+      "dir": "IN",
+      "net": "ADX_P01_EXT_SW",
+      "x": 720,
+      "y": 530,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P02_BUZZER",
+      "dir": "OUT",
+      "net": "ADX_P02_BUZZER",
+      "x": 720,
+      "y": 520,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P03_LED_DATA",
+      "dir": "OUT",
+      "net": "ADX_P03_LED_DATA",
+      "x": 720,
+      "y": 510,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P05_W5500_RST",
+      "dir": "OUT",
+      "net": "ADX_P05_W5500_RST",
+      "x": 720,
+      "y": 500,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P08_W5500_CS",
+      "dir": "OUT",
+      "net": "ADX_P08_W5500_CS",
+      "x": 720,
+      "y": 480,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P10_SPI_MISO",
+      "dir": "IN",
+      "net": "ADX_P10_SPI_MISO",
+      "x": 720,
+      "y": 470,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_LEFT",
+      "type": "Ground",
+      "net": "GND",
+      "x": 375,
+      "y": 535,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_P16",
+      "type": "Ground",
+      "net": "GND",
+      "x": 600,
+      "y": 460,
+      "rot": 0
+    },
+    {
+      "id": "F_VBUS_BUS",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 780,
+      "y": 395,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_D0101_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 640.0,
+      "y": 275.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C0101_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 720.0,
+      "y": 275.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "CN0101",
+      "pin": "9",
+      "reason": "ADX_P06 (I2C_SCL) intentionally unconnected per G0 decision #5 (I2C expansion reserve)."
+    },
+    {
+      "ref": "CN0101",
+      "pin": "10",
+      "reason": "ADX_P07 (I2C_SDA) intentionally unconnected per G0 decision #5 (I2C expansion reserve)."
+    }
+  ],
+  "connections": {
+    "GND": [
+      "CN0101.1",
+      "CN0101.3",
+      "CN0101.5",
+      "CN0101.11",
+      "FLAG:F_GND_LEFT",
+      "FLAG:F_GND_P16",
+      "CN0101.16",
+      "FLAG:F_GND_N_D0101_2",
+      "N_D0101.2",
+      "FLAG:F_GND_C0101_2",
+      "C0101.2"
+    ],
+    "ADX_P04_BMC_CTRL": [
+      "PORT:P_ADX_P04_BMC_CTRL",
+      "CN0101.7"
+    ],
+    "ADX_P09_SPI_MOSI": [
+      "PORT:P_ADX_P09_SPI_MOSI",
+      "CN0101.13"
+    ],
+    "ADX_P11_SPI_SCK": [
+      "PORT:P_ADX_P11_SPI_SCK",
+      "CN0101.15"
+    ],
+    "ADX_P01_EXT_SW": [
+      "PORT:P_ADX_P01_EXT_SW",
+      "CN0101.2"
+    ],
+    "ADX_P02_BUZZER": [
+      "PORT:P_ADX_P02_BUZZER",
+      "CN0101.4"
+    ],
+    "ADX_P03_LED_DATA": [
+      "PORT:P_ADX_P03_LED_DATA",
+      "CN0101.6"
+    ],
+    "ADX_P05_W5500_RST": [
+      "PORT:P_ADX_P05_W5500_RST",
+      "CN0101.8"
+    ],
+    "ADX_P08_W5500_CS": [
+      "PORT:P_ADX_P08_W5500_CS",
+      "CN0101.12"
+    ],
+    "ADX_P10_SPI_MISO": [
+      "PORT:P_ADX_P10_SPI_MISO",
+      "CN0101.14"
+    ],
+    "VBUS": [
+      "CN0101.17",
+      "CN0101.19",
+      "CN0101.18",
+      "CN0101.20",
+      "N_D0101.1",
+      "C0101.1",
+      "FLAG:F_VBUS_BUS"
+    ]
+  },
+  "wires": [
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          530.0
+        ],
+        "CN0101.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          520.0
+        ],
+        "CN0101.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        "CN0101.5"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          480.0
+        ],
+        "CN0101.11"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          480.0
+        ],
+        [
+          420.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        [
+          420.0,
+          520.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          520.0
+        ],
+        [
+          420.0,
+          530.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          420.0,
+          530.0
+        ],
+        [
+          420.0,
+          555.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          375.0,
+          555.0
+        ],
+        [
+          420.0,
+          555.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_LEFT",
+        [
+          375.0,
+          555.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "CN0101.16",
+        "FLAG:F_GND_P16"
+      ]
+    },
+    {
+      "net": "ADX_P04_BMC_CTRL",
+      "path": [
+        "PORT:P_ADX_P04_BMC_CTRL",
+        "CN0101.7"
+      ]
+    },
+    {
+      "net": "ADX_P09_SPI_MOSI",
+      "path": [
+        "PORT:P_ADX_P09_SPI_MOSI",
+        "CN0101.13"
+      ]
+    },
+    {
+      "net": "ADX_P11_SPI_SCK",
+      "path": [
+        "PORT:P_ADX_P11_SPI_SCK",
+        "CN0101.15"
+      ]
+    },
+    {
+      "net": "ADX_P01_EXT_SW",
+      "path": [
+        "CN0101.2",
+        "PORT:P_ADX_P01_EXT_SW"
+      ]
+    },
+    {
+      "net": "ADX_P02_BUZZER",
+      "path": [
+        "CN0101.4",
+        "PORT:P_ADX_P02_BUZZER"
+      ]
+    },
+    {
+      "net": "ADX_P03_LED_DATA",
+      "path": [
+        "CN0101.6",
+        "PORT:P_ADX_P03_LED_DATA"
+      ]
+    },
+    {
+      "net": "ADX_P05_W5500_RST",
+      "path": [
+        "CN0101.8",
+        "PORT:P_ADX_P05_W5500_RST"
+      ]
+    },
+    {
+      "net": "ADX_P08_W5500_CS",
+      "path": [
+        "CN0101.12",
+        "PORT:P_ADX_P08_W5500_CS"
+      ]
+    },
+    {
+      "net": "ADX_P10_SPI_MISO",
+      "path": [
+        "CN0101.14",
+        "PORT:P_ADX_P10_SPI_MISO"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          430.0,
+          450.0
+        ],
+        "CN0101.17"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          430.0,
+          365.0
+        ],
+        [
+          430.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          430.0,
+          440.0
+        ],
+        [
+          430.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          430.0,
+          440.0
+        ],
+        "CN0101.19"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "CN0101.18",
+        [
+          570.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          570.0,
+          365.0
+        ],
+        [
+          570.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          570.0,
+          440.0
+        ],
+        [
+          570.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "CN0101.20",
+        [
+          570.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          430.0,
+          365.0
+        ],
+        [
+          570.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          570.0,
+          365.0
+        ],
+        [
+          640.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          640.0,
+          365.0
+        ],
+        [
+          720.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          720.0,
+          365.0
+        ],
+        [
+          780.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "N_D0101.1",
+        [
+          640.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "C0101.1",
+        [
+          720.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          780.0,
+          365.0
+        ],
+        "FLAG:F_VBUS_BUS"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_D0101_2",
+        "N_D0101.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_C0101_2",
+        "C0101.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S01_BUS_IDC20P — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "C9039 2x10P IDC | P01-P11 (P06/P07 I2C NC) | VBUS (4.5~5.5V 2A) -> N_D0101 (SMF12A) + C0101 (10uF)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 260,
+      "text": "ADX-BUS v5.0: Pin 16 GND barrier wall, Pins 17-20 VBUS (4.5~5.5V, 2A). SMF12A (Vc=19.9V) coordinates w/ 30V Buck (S02) & 45V LED LDO (S16). P06/P07 NC.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

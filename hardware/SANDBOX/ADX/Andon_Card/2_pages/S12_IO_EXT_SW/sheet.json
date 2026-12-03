@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S12",
+    "parent_ref": "J1201",
+    "parent_lcsc_id": "C2898709",
+    "parent_mpn": "DB142R-5.08-2P-GN",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 12,
+    "name": "S12_IO_EXT_SW",
+    "title": "S12: EXTERNAL SWITCH INPUT (2P) — J1201 DB142R-5.08-2P-GN (3M PARENT)",
+    "subtitle": "5.08mm 2P Spring Terminal #1 | N_D1201 (PESD3V3L1BA) + R1201 (10k PU) + R1202/C1201 (1k/100nF fc=1.6kHz) -> P01 (AIN)"
+  },
+  "components": [
+    {
+      "ref": "J1201",
+      "value": "EXT_SW 2P (5.08mm)",
+      "role": "[PARENT] 5.08mm 2P Spring Terminal #1 (EXT_SW / E-Stop, PCB 4P, -40~+105C)",
+      "x": 270,
+      "y": 475,
+      "rot": 0,
+      "mirror": true,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C2898709",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_D1201",
+      "value": "PESD3V3L1BA",
+      "role": "[NEAR] 3.3V Bidirectional ESD protection diode (SOD-323, IEC 61000-4-2)",
+      "x": 450,
+      "y": 430,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C51450",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1201",
+      "value": "10k 1%",
+      "role": "EXT_SW pull-up to 3V3 (0603 Basic; supports NO/NC & resistor-ladder ADC)",
+      "x": 530,
+      "y": 530,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1202",
+      "value": "1k 1%",
+      "role": "EXT_SW RC filter & current limit series resistor (0603 Basic)",
+      "x": 620,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C21190",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1201",
+      "value": "100nF 50V X7R",
+      "role": "EXT_SW debounce/RF filter cap (0603 Basic, fc=1.6kHz)",
+      "x": 710,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ADX_P01_EXT_SW",
+      "dir": "OUT",
+      "net": "ADX_P01_EXT_SW",
+      "x": 810,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_3V3_R1201_1",
+      "type": "Power",
+      "net": "3V3",
+      "x": 530.0,
+      "y": 580.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_D1201_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 450.0,
+      "y": 365.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_J1201",
+      "type": "Ground",
+      "net": "GND",
+      "x": 385,
+      "y": 425,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C1201_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 710.0,
+      "y": 385.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "ADX_P01_EXT_SW": [
+      "PORT:P_ADX_P01_EXT_SW",
+      "R1202.2",
+      "C1201.1"
+    ],
+    "EXT_SW_TERM": [
+      "J1201.1",
+      "R1202.1",
+      "N_D1201.1",
+      "R1201.2"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_R1201_1",
+      "R1201.1"
+    ],
+    "GND": [
+      "FLAG:F_GND_N_D1201_2",
+      "N_D1201.2",
+      "FLAG:F_GND_J1201",
+      "J1201.2",
+      "FLAG:F_GND_C1201_2",
+      "C1201.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "EXT_SW_TERM",
+      "path": [
+        "J1201.1",
+        [
+          450.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "EXT_SW_TERM",
+      "path": [
+        [
+          450.0,
+          480.0
+        ],
+        [
+          530.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "EXT_SW_TERM",
+      "path": [
+        [
+          530.0,
+          480.0
+        ],
+        "R1202.1"
+      ]
+    },
+    {
+      "net": "EXT_SW_TERM",
+      "path": [
+        "N_D1201.1",
+        [
+          450.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "EXT_SW_TERM",
+      "path": [
+        [
+          530.0,
+          480.0
+        ],
+        "R1201.2"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R1201.1",
+        "FLAG:F_3V3_R1201_1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_D1201_2",
+        "N_D1201.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J1201.2",
+        [
+          385.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_J1201",
+        [
+          385.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P01_EXT_SW",
+      "path": [
+        "R1202.2",
+        [
+          710.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P01_EXT_SW",
+      "path": [
+        [
+          710.0,
+          480.0
+        ],
+        "PORT:P_ADX_P01_EXT_SW"
+      ]
+    },
+    {
+      "net": "ADX_P01_EXT_SW",
+      "path": [
+        "C1201.1",
+        [
+          710.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_C1201_2",
+        "C1201.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S12_IO_EXT_SW — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "5.08mm 2P Spring Terminal #1 | N_D1201 (PESD3V3L1BA) + R1201 (10k PU) + R1202/C1201 (1k/100nF fc=1.6kHz) -> P01 (AIN)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "P01 (AIN / ADC0 AIN6): Works with NO button, NC E-stop (0.33mA), or 2-wire resistor-ladder tamper/multi-button detection.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

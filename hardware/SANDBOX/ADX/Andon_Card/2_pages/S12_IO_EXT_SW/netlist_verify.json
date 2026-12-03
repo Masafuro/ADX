@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "EXT_SW_TERM": [
+      "J1201.1",
+      "N_D1201.1",
+      "R1201.2",
+      "R1202.1"
+    ],
+    "GND": [
+      "J1201.2",
+      "N_D1201.2",
+      "C1201.2"
+    ],
+    "3V3": [
+      "R1201.1"
+    ],
+    "ADX_P01_EXT_SW": [
+      "R1202.2",
+      "C1201.1"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S11",
+    "parent_ref": "Q1101",
+    "parent_lcsc_id": "C20917",
+    "parent_mpn": "AO3400A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 11,
+    "name": "S11_DRV_BUZZER",
+    "title": "S11: BUZZER PWM DRIVER — Q1101 AO3400A (3M PARENT)",
+    "subtitle": "ADX_P02_BUZZER (TCB1 WO PWM) -> R1102 (10k PD) + R1101 (100R gate) -> Q1101 (AO3400A) -> BUZZER_N"
+  },
+  "components": [
+    {
+      "ref": "Q1101",
+      "value": "AO3400A",
+      "role": "[PARENT] Buzzer low-side PWM driver N-MOSFET (Basic)",
+      "x": 620,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "3",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "3",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C20917",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1101",
+      "value": "100R 1%",
+      "role": "Buzzer MOSFET gate series resistor (0603 Basic)",
+      "x": 460,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C22775",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1102",
+      "value": "10k 1%",
+      "role": "P02 buzzer gate pull-down (0603 Basic, guarantees silent OFF at reset)",
+      "x": 380,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ADX_P02_BUZZER",
+      "dir": "IN",
+      "net": "ADX_P02_BUZZER",
+      "x": 270,
+      "y": 480,
+      "rot": 0
+    },
+    {
+      "id": "P_BUZZER_N",
+      "dir": "IN",
+      "net": "BUZZER_N",
+      "x": 760,
+      "y": 540,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_R1102_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 380.0,
+      "y": 380.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_Q1101_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 630.0,
+      "y": 415.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "ADX_P02_BUZZER": [
+      "PORT:P_ADX_P02_BUZZER",
+      "R1101.1",
+      "R1102.1"
+    ],
+    "GND": [
+      "FLAG:F_GND_R1102_2",
+      "R1102.2",
+      "FLAG:F_GND_Q1101_2",
+      "Q1101.2"
+    ],
+    "BUZZER_GATE": [
+      "R1101.2",
+      "Q1101.1"
+    ],
+    "BUZZER_N": [
+      "PORT:P_BUZZER_N",
+      "Q1101.3"
+    ]
+  },
+  "wires": [
+    {
+      "net": "ADX_P02_BUZZER",
+      "path": [
+        "PORT:P_ADX_P02_BUZZER",
+        [
+          380.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P02_BUZZER",
+      "path": [
+        [
+          380.0,
+          480.0
+        ],
+        "R1101.1"
+      ]
+    },
+    {
+      "net": "ADX_P02_BUZZER",
+      "path": [
+        "R1102.1",
+        [
+          380.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_R1102_2",
+        "R1102.2"
+      ]
+    },
+    {
+      "net": "BUZZER_GATE",
+      "path": [
+        "R1101.2",
+        "Q1101.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_Q1101_2",
+        "Q1101.2"
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "path": [
+        "Q1101.3",
+        [
+          630.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "path": [
+        [
+          630.0,
+          540.0
+        ],
+        "PORT:P_BUZZER_N"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S11_DRV_BUZZER — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "ADX_P02_BUZZER (TCB1 WO PWM) -> R1102 (10k PD) + R1101 (100R gate) -> Q1101 (AO3400A) -> BUZZER_N",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "P02 (EXTCLK / TCB1 WO) drives Q1101 with 2.7kHz square wave (50% duty; FW must hold LOW when idle).",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

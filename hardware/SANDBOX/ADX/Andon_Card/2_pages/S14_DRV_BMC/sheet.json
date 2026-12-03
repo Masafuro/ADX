@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S14",
+    "parent_ref": "Q1401",
+    "parent_lcsc_id": "C20917",
+    "parent_mpn": "AO3400A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 14,
+    "name": "S14_DRV_BMC",
+    "title": "S14: BMC OUTPUT MOSFET DRIVER — Q1401 AO3400A (3M PARENT)",
+    "subtitle": "ADX_P04_BMC_CTRL -> R1402 (10k PD: fail-safe OPEN) + R1401 (100R) -> Q1401 -> BMC_LED_K (0mA OFF / 0.33mA ON Core 3V3)"
+  },
+  "components": [
+    {
+      "ref": "Q1401",
+      "value": "AO3400A",
+      "role": "[PARENT] BMC PhotoMOS low-side driver N-MOSFET (Basic)",
+      "x": 610,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "3",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "3",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C20917",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1401",
+      "value": "100R 1%",
+      "role": "BMC MOSFET gate series resistor (0603 Basic)",
+      "x": 460,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C22775",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1402",
+      "value": "10k 1%",
+      "role": "Mandatory P04 pull-down (0603 Basic, guarantees BMC OPEN at boot/reset)",
+      "x": 380,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ADX_P04_BMC_CTRL",
+      "dir": "IN",
+      "net": "ADX_P04_BMC_CTRL",
+      "x": 270,
+      "y": 480,
+      "rot": 0
+    },
+    {
+      "id": "P_BMC_LED_K",
+      "dir": "IN",
+      "net": "BMC_LED_K",
+      "x": 760,
+      "y": 540,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_R1402_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 380.0,
+      "y": 380.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_Q1401_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 620.0,
+      "y": 415.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "ADX_P04_BMC_CTRL": [
+      "PORT:P_ADX_P04_BMC_CTRL",
+      "R1401.1",
+      "R1402.1"
+    ],
+    "GND": [
+      "FLAG:F_GND_R1402_2",
+      "R1402.2",
+      "FLAG:F_GND_Q1401_2",
+      "Q1401.2"
+    ],
+    "BMC_GATE": [
+      "R1401.2",
+      "Q1401.1"
+    ],
+    "BMC_LED_K": [
+      "PORT:P_BMC_LED_K",
+      "Q1401.3"
+    ]
+  },
+  "wires": [
+    {
+      "net": "ADX_P04_BMC_CTRL",
+      "path": [
+        "PORT:P_ADX_P04_BMC_CTRL",
+        [
+          380.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P04_BMC_CTRL",
+      "path": [
+        [
+          380.0,
+          480.0
+        ],
+        "R1401.1"
+      ]
+    },
+    {
+      "net": "ADX_P04_BMC_CTRL",
+      "path": [
+        "R1402.1",
+        [
+          380.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_R1402_2",
+        "R1402.2"
+      ]
+    },
+    {
+      "net": "BMC_GATE",
+      "path": [
+        "R1401.2",
+        "Q1401.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_Q1401_2",
+        "Q1401.2"
+      ]
+    },
+    {
+      "net": "BMC_LED_K",
+      "path": [
+        "Q1401.3",
+        [
+          620.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "BMC_LED_K",
+      "path": [
+        [
+          620.0,
+          540.0
+        ],
+        "PORT:P_BMC_LED_K"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S14_DRV_BMC — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "ADX_P04_BMC_CTRL -> R1402 (10k PD: fail-safe OPEN) + R1401 (100R) -> Q1401 -> BMC_LED_K (0mA OFF / 0.33mA ON Core 3V3)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "Fail-safe default: R1402 (10k PD) keeps Q1401 OFF and BMC contact OPEN during MCU reset/UPDI flashing.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

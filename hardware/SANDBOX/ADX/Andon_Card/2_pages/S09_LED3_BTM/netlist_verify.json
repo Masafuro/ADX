@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "expectedNetCount": 3,
+  "actualNetCount": 3,
+  "actualNetToPins": {
+    "VBUS_LED": [
+      "LED0901.1",
+      "N_C0901.1"
+    ],
+    "GND": [
+      "LED0901.3",
+      "N_C0901.2"
+    ],
+    "LED2_TO_LED3": [
+      "LED0901.4"
+    ]
+  },
+  "errors": []
+}

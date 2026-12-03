@@ -1,0 +1,480 @@
+{
+    "version": "2.0.0",
+    "projectId": "886ccd0821f1b54d3ac4a8b80d45c289ab0b16b1ae80ca2c32269bee3955a709",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "cb9aa023e70b4461",
+                "PCB Layer": "Default",
+                "Symbol": "2fa007d0988afdde",
+                "Designator": "CN0101",
+                "Footprint": "66ab59fa384a8cac",
+                "Supplier": "LCSC",
+                "Manufacturer": "BOOMELE(博穆精密)",
+                "Manufacturer Part": "2.54-2*10P直牛角",
+                "Supplier Part": "C9039",
+                "JLCPCB Part Class": "Extended Part",
+                "LCSC Part Name": "2.54mm 2x10P 排数:2 每排P数:10",
+                "Supplier Footprint": "插件,P=2.54mm",
+                "Datasheet": "https://item.szlcsc.com/datasheet/2.54-2*10P%25E7%259B%25B4%25E7%2589%259B%25E8%25A7%2592/9559.html",
+                "3D Model": "a7a49939f4c04825861a93c156cce86e|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "IDC-TH_HORNBUCKLE-2.54MM-20",
+                "3D Model Transform": "1755.902,322.834,0,0,0,0,0,0,-137.795",
+                "Connector Type": "IDC Header",
+                "Pitch": "2.54mm",
+                "Number of Positions or Pins": "2x10P",
+                "Current Rating": "3A",
+                "Holder Type": "Through Hole",
+                "Row Spacing": "2.54mm",
+                "Number of Rows": "2",
+                "Number of PINs Per Row": "10",
+                "Contact Material": "Brass",
+                "Contact Plating": "Gold",
+                "Operating Temperature": "-55℃~+105℃",
+                "Color": "Black",
+                "Name": "={Manufacturer Part}",
+                "Description": "Connector Type:IDC Header Pitch:2.54mm Number of Positions or Pins:2x10P Current Rating:3A Holder Type:Through Hole Row Spacing:2.54mm Number of Rows:2 Number of PINs Per Row:10 Contact Material:Brass Contact Plating:Gold Operating Temperature:-55℃~+105℃",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "2.54-2*10P直牛角",
+                "FootprintName": "IDC-TH_HORNBUCKLE-2.54MM-20"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "ADX_P01_EXT_SW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "ADX_P02_BUZZER",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "ADX_P03_LED_DATA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "7",
+                    "number": "7",
+                    "net": "ADX_P04_BMC_CTRL",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "8",
+                    "number": "8",
+                    "net": "ADX_P05_W5500_RST",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                },
+                "9": {
+                    "name": "9",
+                    "number": "9",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "9"
+                    }
+                },
+                "10": {
+                    "name": "10",
+                    "number": "10",
+                    "net": "",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "10"
+                    }
+                },
+                "11": {
+                    "name": "11",
+                    "number": "11",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "11"
+                    }
+                },
+                "12": {
+                    "name": "12",
+                    "number": "12",
+                    "net": "ADX_P08_W5500_CS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "12"
+                    }
+                },
+                "13": {
+                    "name": "13",
+                    "number": "13",
+                    "net": "ADX_P09_SPI_MOSI",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "13"
+                    }
+                },
+                "14": {
+                    "name": "14",
+                    "number": "14",
+                    "net": "ADX_P10_SPI_MISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "14"
+                    }
+                },
+                "15": {
+                    "name": "15",
+                    "number": "15",
+                    "net": "ADX_P11_SPI_SCK",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "15"
+                    }
+                },
+                "16": {
+                    "name": "16",
+                    "number": "16",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "16"
+                    }
+                },
+                "17": {
+                    "name": "17",
+                    "number": "17",
+                    "net": "VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "17"
+                    }
+                },
+                "18": {
+                    "name": "18",
+                    "number": "18",
+                    "net": "VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "18"
+                    }
+                },
+                "19": {
+                    "name": "19",
+                    "number": "19",
+                    "net": "VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "19"
+                    }
+                },
+                "20": {
+                    "name": "20",
+                    "number": "20",
+                    "net": "VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "20"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "64b3b3a7dbde2602",
+                "Footprint": "cd7ced72b87359a9",
+                "PCB Layer": "Default",
+                "Symbol": "21a862c75d791556",
+                "Designator": "N_D0101",
+                "LCSC Part Name": "单向TVS 12V截止 峰值浪涌电流：10.1A@10/1000us",
+                "Supplier Part": "C178259",
+                "Manufacturer": "晶导微电子",
+                "Manufacturer Part": "SMF12A",
+                "Supplier Footprint": "SOD-123FL",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/SMF12A/189651.html",
+                "Supplier": "LCSC",
+                "3D Model": "858e95e7ed44456bb25fc1e35e1d1bc8|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SOD-123FL_L2.8-W1.8-LS3.7-RD-1",
+                "3D Model Transform": "145.669,70.866,0,0,0,0,0,0.276,0",
+                "Polarity": "Unidirectional",
+                "Reverse Stand-Off Voltage (Vrwm)": "12V",
+                "Clamping Voltage": "19.9V",
+                "Peak Pulse Current (Ipp)": "10.1A@10/1000us",
+                "Peak Pulse Power Dissipation (Ppp)": "200W@10/1000us",
+                "Voltage - Breakdown": "14.7V",
+                "Reverse Leakage Current (Ir)": "2.5uA",
+                "Number of Channels": "1",
+                "Operating Temperature": "-55℃~+150℃",
+                "Type": "TVS",
+                "Name": "={Manufacturer Part}",
+                "Description": "Polarity:Unidirectional Reverse Stand-Off Voltage (Vrwm):12V Clamping Voltage:19.9V Peak Pulse Current (Ipp):10.1A@10/1000us Peak Pulse Power Dissipation (Ppp):200W@10/1000us Voltage - Breakdown:14.7V Reverse Leakage Current (Ir):2.5uA Number of Channels:",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "SMF12A_C178259",
+                "FootprintName": "SOD-123F_L2.8-W1.8-LS3.7-RD"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "C",
+                    "number": "1",
+                    "net": "VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Unique ID": "gge3",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "a6c3852bc9d212ba",
+                "Footprint": "79ae4fe6fa4fe193",
+                "PCB Layer": "Default",
+                "Symbol": "1c46a4b070885066",
+                "Designator": "C0101",
+                "LCSC Part Name": "10uF ±10% 25V",
+                "Supplier Part": "C15850",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Manufacturer Part": "CL21A106KAYNNNE",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+                "Supplier": "LCSC",
+                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "10uF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "25V",
+                "Temperature Coefficient": "X5R",
+                "Name": "={Value}",
+                "Description": "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:25V Temperature Coefficient:X5R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "DeviceName": "CL21A106KAYNNNE_C15850",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P04_BMC_CTRL": {
+                "net": "ADX_P04_BMC_CTRL",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P09_SPI_MOSI": {
+                "net": "ADX_P09_SPI_MOSI",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P11_SPI_SCK": {
+                "net": "ADX_P11_SPI_SCK",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P01_EXT_SW": {
+                "net": "ADX_P01_EXT_SW",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P02_BUZZER": {
+                "net": "ADX_P02_BUZZER",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P03_LED_DATA": {
+                "net": "ADX_P03_LED_DATA",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P05_W5500_RST": {
+                "net": "ADX_P05_W5500_RST",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P08_W5500_CS": {
+                "net": "ADX_P08_W5500_CS",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "ADX_P10_SPI_MISO": {
+                "net": "ADX_P10_SPI_MISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "VBUS": {
+                "net": "VBUS",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

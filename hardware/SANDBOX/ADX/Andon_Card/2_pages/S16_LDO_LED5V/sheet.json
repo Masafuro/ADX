@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S16",
+    "parent_ref": "U1601",
+    "parent_lcsc_id": "C174327",
+    "parent_mpn": "TPS7B6950DBVR",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v2.1"
+  },
+  "page": {
+    "index": 16,
+    "name": "S16_LDO_LED5V",
+    "title": "S16: LED 5.0V PROTECTION LDO — U1601 TPS7B6950DBVR (3M PARENT + NT1601)",
+    "subtitle": "VBUS -> NT1601 (1.50->0.40mm) -> TPS7B6950 (40V op / 45V AMR, 5.0V 150mA) -> VBUS_LED (SMF12A Vc=19.9V coordinated)"
+  },
+  "components": [
+    {
+      "ref": "NT1601",
+      "value": "1.50->0.40mm",
+      "role": "[REDUCER PAD] VBUS (POWER_2A) -> VBUS_LED_IN (POWER_3V3 0.40mm for U1601 0.49mm pad)",
+      "x": 290,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "reducer_device": "ADX_RED_150_040",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C1601",
+      "value": "4.7uF 50V X7R",
+      "role": "[NEAR] TPS7B6950 input cap (TI SLVSDI2 Fig.19 rec 4.7uF, 50V > 19.9V SMF12A clamp)",
+      "x": 390,
+      "y": 455,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C29823",
+      "add_into_bom": true
+    },
+    {
+      "ref": "U1601",
+      "value": "TPS7B6950DBVR",
+      "role": "[PARENT] TI 40V (45V AMR) 5.0V 150mA Ultra-Low-Iq LDO (SOT-23-5, -40~+105C Ta)",
+      "x": 540,
+      "y": 490,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "5",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C174327",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1602",
+      "value": "10uF 25V X5R",
+      "role": "[NEAR] TPS7B6950 output cap (TI SLVSDI2 Fig.19 rec 10uF, eff ~6uF in 2.2-100uF range)",
+      "x": 695,
+      "y": 455,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_VBUS_LED_OUT",
+      "dir": "OUT",
+      "net": "VBUS_LED",
+      "x": 805,
+      "y": 500,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_VBUS_LED_LDO",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 220,
+      "y": 535,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C1601_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 390.0,
+      "y": 410.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_U1601_L",
+      "type": "Ground",
+      "net": "GND",
+      "x": 470,
+      "y": 425,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_U1601_R",
+      "type": "Ground",
+      "net": "GND",
+      "x": 610,
+      "y": 425,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C1602_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 695.0,
+      "y": 405.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U1601",
+      "pin": "2",
+      "reason": "TPS7B6950 Pin 2 (NC): No internal connection per TI SLVSDI2 p.3; leave unconnected."
+    }
+  ],
+  "connections": {
+    "VBUS": [
+      "FLAG:F_VBUS_LED_LDO",
+      "NT1601.1"
+    ],
+    "VBUS_LED": [
+      "PORT:P_VBUS_LED_OUT",
+      "U1601.5",
+      "N_C1602.1"
+    ],
+    "VBUS_LED_IN": [
+      "NT1601.2",
+      "U1601.1",
+      "N_C1601.1"
+    ],
+    "GND": [
+      "FLAG:F_GND_N_C1601_2",
+      "N_C1601.2",
+      "FLAG:F_GND_U1601_L",
+      "U1601.3",
+      "FLAG:F_GND_U1601_R",
+      "U1601.4",
+      "FLAG:F_GND_N_C1602_2",
+      "N_C1602.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          220.0,
+          500.0
+        ],
+        "FLAG:F_VBUS_LED_LDO"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          220.0,
+          500.0
+        ],
+        "NT1601.1"
+      ]
+    },
+    {
+      "net": "VBUS_LED_IN",
+      "path": [
+        "NT1601.2",
+        [
+          390.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED_IN",
+      "path": [
+        [
+          390.0,
+          500.0
+        ],
+        "U1601.1"
+      ]
+    },
+    {
+      "net": "VBUS_LED_IN",
+      "path": [
+        "N_C1601.1",
+        [
+          390.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C1601_2",
+        "N_C1601.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          470.0,
+          480.0
+        ],
+        "U1601.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_U1601_L",
+        [
+          470.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U1601.4",
+        [
+          610.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_U1601_R",
+        [
+          610.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "U1601.5",
+        [
+          695.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        [
+          695.0,
+          500.0
+        ],
+        "PORT:P_VBUS_LED_OUT"
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "N_C1602.1",
+        [
+          695.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C1602_2",
+        "N_C1602.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S16_LDO_LED5V — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "VBUS -> NT1601 (1.50->0.40mm) -> TPS7B6950 (40V op / 45V AMR, 5.0V 150mA) -> VBUS_LED (SMF12A Vc=19.9V coordinated)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "TPS7B6950DBVR (40V op / 45V AMR): Coordinates 100% w/ SMF12A (Vc=19.9V); caps VBUS_LED<=5.15V at VBUS=5.5V & >=3.63V at VBUS=4.5V/109mA.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

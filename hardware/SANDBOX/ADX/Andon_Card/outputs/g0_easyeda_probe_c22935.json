@@ -1,0 +1,73 @@
+{
+  "probed_at": "2026-12-03T09:45:34.138Z",
+  "bridge_version": "4.1.105.0339a6cd",
+  "count": 1,
+  "results": [
+    {
+      "lcsc_id": "C22935",
+      "found": true,
+      "name": "0603WAF1004T5E",
+      "device_uuid": "60479e0364284da4a2720dc86428b721",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    }
+  ]
+}

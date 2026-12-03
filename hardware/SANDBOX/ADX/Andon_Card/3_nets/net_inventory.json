@@ -1,0 +1,3850 @@
+{
+  "schema_version": "1.1",
+  "project": "Sandbox_ADX_Andon_Card_INTEGRATED",
+  "projectUuid": "0be5d8f9940ea0185b08cf008bcf32df6f70cb871bbc783a45a5720d74cc27b3",
+  "source_sheets_sha256": {
+    "S01_BUS_IDC20P": "ac0d3ead41e6da95588cb7d117c855aeca8f43854628bd8d23dba20972c31956",
+    "S02_BUCK_TPS54202": "804cd114888d8cd2eeefa82d2e15c25aebe88eb40443a666ab390aa7f969b89a",
+    "S03_ETH_W5500": "a22a6fe0bed4eb526ea9f4761faea21a91efa0d930fd19296a04cce2fc4133c4",
+    "S04_XTAL_25MHZ": "12ff2d55625ddf9cbb2ec37d76438a3498dd885b31de2232f72ee068e16be4ce",
+    "S05_RJ45_HR911105A": "31932075058ed94a4ac6f347512ee1402ddffc2fb324c4d1bb6c9d599d19b577",
+    "S06_LVL_SN74LVC1T45": "4bd9c73f37e9fc9d4492c7cfd650cb927c4a59641e93f0995bd261c7329c769a",
+    "S07_LED1_TOP": "a272e67f75d740f533da7c584bfff8416ab78ae5d36bf2cb6186928301b9d4ac",
+    "S08_LED2_MID": "d415069812c945a52a391cbc239f0dd4f5df8b83491a12bc0a076c6044e790d6",
+    "S09_LED3_BTM": "8093a41c09c1d333d389c2a7fdb8797ed3747ebd95f128104f5d76e36b4201ee",
+    "S10_BUZZER_MLT8530": "a673202682ad90ce2dec4e6c37dee68e9b60af56a260c7e786b01898c02d6ad7",
+    "S11_DRV_BUZZER": "46b19c58eedfb97944bf954d0f7e68e62bc3f499bc5421067a6d60ef6cfe37c9",
+    "S12_IO_EXT_SW": "8fec271cc38205ec424f1b0d9c23ce812c7da32d8535df7c0320df281e8661a7",
+    "S13_BMC_PHOTOMOS": "911d77865b5c5c5a94760777d59accceaecd5b4e17af937408f9168055c1b0d5",
+    "S14_DRV_BMC": "77642283f63f5994aac4c0ade6dc9acb6aef23efd9a23330c994a68c08cd9965",
+    "S15_IO_BMC_OUT": "7d91762fc59945a43366f6873fbccbedd01fe8016ff8309593affb0612e5fcdc",
+    "S16_LDO_LED5V": "d5137df2d6d2648736278e03b0fc1ac371e0acc1152726333ff688a7ec28a40c"
+  },
+  "summary": {
+    "total_pages": 16,
+    "total_real_components": 78,
+    "total_reducer_pads": 4,
+    "total_pcb_footprints": 82,
+    "total_bom_components": 78,
+    "total_intentional_nc_pins": 22,
+    "total_nets": 50,
+    "total_connected_pins": 243,
+    "global_flag_nets": 4,
+    "cross_page_port_nets": 25,
+    "intra_page_nets": 21
+  },
+  "nets": [
+    {
+      "net": "3V3",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 7,
+      "pages": [
+        "S02_BUCK_TPS54202",
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A",
+        "S06_LVL_SN74LVC1T45",
+        "S10_BUZZER_MLT8530",
+        "S12_IO_EXT_SW",
+        "S13_BMC_PHOTOMOS"
+      ],
+      "pin_count": 21,
+      "pins": [
+        "BZ1001.1",
+        "C1001.1",
+        "FB0301.1",
+        "N_C0204.1",
+        "N_C0205.1",
+        "N_C0206.1",
+        "N_C0207.1",
+        "N_C0601.1",
+        "N_D1001.1",
+        "N_L0201.2",
+        "N_NT0301.1",
+        "R0201.1",
+        "R0302.1",
+        "R0303.1",
+        "R0304.1",
+        "R0505.2",
+        "R0506.2",
+        "R1201.1",
+        "R1301.1",
+        "U0601.1",
+        "U0601.5"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ADX_FP_RED_040_020",
+        "SMD,4x4mm",
+        "SMD,8.5x8.5mm",
+        "SOD-323",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 13,
+      "pin_details": [
+        {
+          "pin": "BZ1001.1",
+          "page": "S10_BUZZER_MLT8530",
+          "lcsc_id": "C94599",
+          "is_reducer": false,
+          "mpn": "MLT-8530",
+          "package": "SMD,8.5x8.5mm",
+          "pin_name": "+"
+        },
+        {
+          "pin": "C1001.1",
+          "page": "S10_BUZZER_MLT8530",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "FB0301.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C74333",
+          "is_reducer": false,
+          "mpn": "PZ1608U221-1R4TF",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0204.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C45783",
+          "is_reducer": false,
+          "mpn": "CL21A226MAQNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0205.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C45783",
+          "is_reducer": false,
+          "mpn": "CL21A226MAQNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0206.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0207.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C1676",
+          "is_reducer": false,
+          "mpn": "0603CG560J500NT",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0601.1",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_D1001.1",
+          "page": "S10_BUZZER_MLT8530",
+          "lcsc_id": "C124205",
+          "is_reducer": false,
+          "mpn": "BAT54WS-7-F",
+          "package": "SOD-323",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_L0201.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C98364",
+          "is_reducer": false,
+          "mpn": "WPN4020H100MT",
+          "package": "SMD,4x4mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_NT0301.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "R0201.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C25803",
+          "is_reducer": false,
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0302.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0303.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0304.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0505.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0506.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1201.1",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1301.1",
+          "page": "S13_BMC_PHOTOMOS",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0601.1",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C7843",
+          "is_reducer": false,
+          "mpn": "SN74LVC1T45DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "VCCA"
+        },
+        {
+          "pin": "U0601.5",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C7843",
+          "is_reducer": false,
+          "mpn": "SN74LVC1T45DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "DIR"
+        }
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 7,
+      "pins": [
+        "C0301.1",
+        "FB0301.2",
+        "J0501.4",
+        "N_C0501.1",
+        "N_NT0302.1",
+        "N_R0501.1",
+        "N_R0502.2"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ADX_FP_RED_040_020",
+        "Plugin"
+      ],
+      "ports": [],
+      "flag_count": 2,
+      "pin_details": [
+        {
+          "pin": "C0301.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "FB0301.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C74333",
+          "is_reducer": false,
+          "mpn": "PZ1608U221-1R4TF",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "J0501.4",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "4"
+        },
+        {
+          "pin": "N_C0501.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_NT0302.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "N_R0501.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_R0502.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "group": "G1B_W5500_POWER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 11,
+      "pins": [
+        "N_C0302.1",
+        "N_C0303.1",
+        "N_C0304.1",
+        "N_C0305.1",
+        "N_NT0302.2",
+        "U0301.11",
+        "U0301.15",
+        "U0301.17",
+        "U0301.21",
+        "U0301.4",
+        "U0301.8"
+      ],
+      "packages": [
+        "0603",
+        "ADX_FP_RED_040_020",
+        "LQFP-48_7x7"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0302.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0303.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0304.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0305.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C57112",
+          "is_reducer": false,
+          "mpn": "0603B103K500NT",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_NT0302.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U0301.11",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AVDD"
+        },
+        {
+          "pin": "U0301.15",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AVDD"
+        },
+        {
+          "pin": "U0301.17",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AVDD"
+        },
+        {
+          "pin": "U0301.21",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AVDD"
+        },
+        {
+          "pin": "U0301.4",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AVDD"
+        },
+        {
+          "pin": "U0301.8",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AVDD"
+        }
+      ]
+    },
+    {
+      "net": "3V3_W5500_VDD",
+      "group": "G1B_W5500_POWER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "N_C0306.1",
+        "N_NT0301.2",
+        "U0301.28"
+      ],
+      "packages": [
+        "0603",
+        "ADX_FP_RED_040_020",
+        "LQFP-48_7x7"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0306.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_NT0301.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "U0301.28",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "VDD"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P01_EXT_SW",
+      "group": "G5_ADX_BUS_COPLANAR",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S12_IO_EXT_SW"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "C1201.1",
+        "CN0101.2",
+        "R1202.2"
+      ],
+      "packages": [
+        "0603",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P01_EXT_SW",
+          "dir": "IN"
+        },
+        {
+          "page": "S12_IO_EXT_SW",
+          "id": "P_ADX_P01_EXT_SW",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C1201.1",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "CN0101.2",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1202.2",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P02_BUZZER",
+      "group": "G5_ADX_BUS_COPLANAR",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S11_DRV_BUZZER"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.4",
+        "R1101.1",
+        "R1102.1"
+      ],
+      "packages": [
+        "0603",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P02_BUZZER",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DRV_BUZZER",
+          "id": "P_ADX_P02_BUZZER",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.4",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "4"
+        },
+        {
+          "pin": "R1101.1",
+          "page": "S11_DRV_BUZZER",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1102.1",
+          "page": "S11_DRV_BUZZER",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P03_LED_DATA",
+      "group": "G7_PATLITE_RGB_LED",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S06_LVL_SN74LVC1T45"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.6",
+        "R0601.1",
+        "U0601.3"
+      ],
+      "packages": [
+        "0603",
+        "Plugin,P=2.54mm",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P03_LED_DATA",
+          "dir": "OUT"
+        },
+        {
+          "page": "S06_LVL_SN74LVC1T45",
+          "id": "P_ADX_P03_LED_DATA",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.6",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "6"
+        },
+        {
+          "pin": "R0601.1",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0601.3",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C7843",
+          "is_reducer": false,
+          "mpn": "SN74LVC1T45DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "A"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P04_BMC_CTRL",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S14_DRV_BMC"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.7",
+        "R1401.1",
+        "R1402.1"
+      ],
+      "packages": [
+        "0603",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P04_BMC_CTRL",
+          "dir": "OUT"
+        },
+        {
+          "page": "S14_DRV_BMC",
+          "id": "P_ADX_P04_BMC_CTRL",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.7",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "7"
+        },
+        {
+          "pin": "R1401.1",
+          "page": "S14_DRV_BMC",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1402.1",
+          "page": "S14_DRV_BMC",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P05_W5500_RST",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "C0309.2",
+        "CN0101.8",
+        "R0303.2",
+        "U0301.37"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P05_W5500_RST",
+          "dir": "OUT"
+        },
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ADX_P05_W5500_RST",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C0309.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "CN0101.8",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "8"
+        },
+        {
+          "pin": "R0303.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.37",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "RSTn"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P08_W5500_CS",
+      "group": "G6_SPI_5MHZ_W5500",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.12",
+        "R0302.2",
+        "U0301.32"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P08_W5500_CS",
+          "dir": "OUT"
+        },
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ADX_P08_W5500_CS",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.12",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "12"
+        },
+        {
+          "pin": "R0302.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.32",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "SCSn"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P09_SPI_MOSI",
+      "group": "G6_SPI_5MHZ_W5500",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN0101.13",
+        "U0301.35"
+      ],
+      "packages": [
+        "LQFP-48_7x7",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P09_SPI_MOSI",
+          "dir": "OUT"
+        },
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ADX_P09_SPI_MOSI",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.13",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "13"
+        },
+        {
+          "pin": "U0301.35",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "MOSI"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P10_SPI_MISO",
+      "group": "G6_SPI_5MHZ_W5500",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN0101.14",
+        "U0301.34"
+      ],
+      "packages": [
+        "LQFP-48_7x7",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P10_SPI_MISO",
+          "dir": "IN"
+        },
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ADX_P10_SPI_MISO",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.14",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "14"
+        },
+        {
+          "pin": "U0301.34",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "MISO"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P11_SPI_SCK",
+      "group": "G6_SPI_5MHZ_W5500",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "CN0101.15",
+        "U0301.33"
+      ],
+      "packages": [
+        "LQFP-48_7x7",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P11_SPI_SCK",
+          "dir": "OUT"
+        },
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ADX_P11_SPI_SCK",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.15",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "15"
+        },
+        {
+          "pin": "U0301.33",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "SCLK"
+        }
+      ]
+    },
+    {
+      "net": "BMC_GATE",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S14_DRV_BMC"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "Q1401.1",
+        "R1401.2"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "Q1401.1",
+          "page": "S14_DRV_BMC",
+          "lcsc_id": "C20917",
+          "is_reducer": false,
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "G"
+        },
+        {
+          "pin": "R1401.2",
+          "page": "S14_DRV_BMC",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "BMC_ISO_A",
+      "group": "G4_BMC_ISOLATED_3K75V",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S13_BMC_PHOTOMOS",
+        "S15_IO_BMC_OUT"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "J1501.1",
+        "N_D1501.2",
+        "U1301.4"
+      ],
+      "packages": [
+        "Push-Pull,P=5.08mm",
+        "SMD-4P",
+        "SOD-123FL"
+      ],
+      "ports": [
+        {
+          "page": "S13_BMC_PHOTOMOS",
+          "id": "P_BMC_ISO_A",
+          "dir": "OUT"
+        },
+        {
+          "page": "S15_IO_BMC_OUT",
+          "id": "P_BMC_ISO_A",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J1501.1",
+          "page": "S15_IO_BMC_OUT",
+          "lcsc_id": "C2898709",
+          "is_reducer": false,
+          "mpn": "DB142R-5.08-2P-GN",
+          "package": "Push-Pull,P=5.08mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_D1501.2",
+          "page": "S15_IO_BMC_OUT",
+          "lcsc_id": "C353287",
+          "is_reducer": false,
+          "mpn": "SMF33CA",
+          "package": "SOD-123FL",
+          "pin_name": "A1"
+        },
+        {
+          "pin": "U1301.4",
+          "page": "S13_BMC_PHOTOMOS",
+          "lcsc_id": "C194713",
+          "is_reducer": false,
+          "mpn": "KAQY212A",
+          "package": "SMD-4P",
+          "pin_name": "4"
+        }
+      ]
+    },
+    {
+      "net": "BMC_ISO_B",
+      "group": "G4_BMC_ISOLATED_3K75V",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S13_BMC_PHOTOMOS",
+        "S15_IO_BMC_OUT"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "J1501.2",
+        "N_D1501.1",
+        "U1301.3"
+      ],
+      "packages": [
+        "Push-Pull,P=5.08mm",
+        "SMD-4P",
+        "SOD-123FL"
+      ],
+      "ports": [
+        {
+          "page": "S13_BMC_PHOTOMOS",
+          "id": "P_BMC_ISO_B",
+          "dir": "OUT"
+        },
+        {
+          "page": "S15_IO_BMC_OUT",
+          "id": "P_BMC_ISO_B",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J1501.2",
+          "page": "S15_IO_BMC_OUT",
+          "lcsc_id": "C2898709",
+          "is_reducer": false,
+          "mpn": "DB142R-5.08-2P-GN",
+          "package": "Push-Pull,P=5.08mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_D1501.1",
+          "page": "S15_IO_BMC_OUT",
+          "lcsc_id": "C353287",
+          "is_reducer": false,
+          "mpn": "SMF33CA",
+          "package": "SOD-123FL",
+          "pin_name": "A2"
+        },
+        {
+          "pin": "U1301.3",
+          "page": "S13_BMC_PHOTOMOS",
+          "lcsc_id": "C194713",
+          "is_reducer": false,
+          "mpn": "KAQY212A",
+          "package": "SMD-4P",
+          "pin_name": "3"
+        }
+      ]
+    },
+    {
+      "net": "BMC_LED_A",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S13_BMC_PHOTOMOS"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1301.2",
+        "U1301.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD-4P"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1301.2",
+          "page": "S13_BMC_PHOTOMOS",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U1301.1",
+          "page": "S13_BMC_PHOTOMOS",
+          "lcsc_id": "C194713",
+          "is_reducer": false,
+          "mpn": "KAQY212A",
+          "package": "SMD-4P",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "BMC_LED_K",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S13_BMC_PHOTOMOS",
+        "S14_DRV_BMC"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "Q1401.3",
+        "U1301.2"
+      ],
+      "packages": [
+        "SMD-4P",
+        "SOT-23"
+      ],
+      "ports": [
+        {
+          "page": "S13_BMC_PHOTOMOS",
+          "id": "P_BMC_LED_K",
+          "dir": "OUT"
+        },
+        {
+          "page": "S14_DRV_BMC",
+          "id": "P_BMC_LED_K",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "Q1401.3",
+          "page": "S14_DRV_BMC",
+          "lcsc_id": "C20917",
+          "is_reducer": false,
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "D"
+        },
+        {
+          "pin": "U1301.2",
+          "page": "S13_BMC_PHOTOMOS",
+          "lcsc_id": "C194713",
+          "is_reducer": false,
+          "mpn": "KAQY212A",
+          "package": "SMD-4P",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "BUCK_BOOT",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_BUCK_TPS54202"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "N_C0203.2",
+        "U0201.6"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0203.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0201.6",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C191884",
+          "is_reducer": false,
+          "mpn": "TPS54202DDCR",
+          "package": "SOT-23-6",
+          "pin_name": "BOOT"
+        }
+      ]
+    },
+    {
+      "net": "BUCK_FB",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_BUCK_TPS54202"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "N_C0207.2",
+        "R0201.2",
+        "R0202.1",
+        "U0201.4"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0207.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C1676",
+          "is_reducer": false,
+          "mpn": "0603CG560J500NT",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0201.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C25803",
+          "is_reducer": false,
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0202.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C31850",
+          "is_reducer": false,
+          "mpn": "0603WAF2202T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0201.4",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C191884",
+          "is_reducer": false,
+          "mpn": "TPS54202DDCR",
+          "package": "SOT-23-6",
+          "pin_name": "FB"
+        }
+      ]
+    },
+    {
+      "net": "BUCK_SW",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_BUCK_TPS54202"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "N_C0203.1",
+        "N_L0201.1",
+        "U0201.2"
+      ],
+      "packages": [
+        "0603",
+        "SMD,4x4mm",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0203.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_L0201.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C98364",
+          "is_reducer": false,
+          "mpn": "WPN4020H100MT",
+          "package": "SMD,4x4mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0201.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C191884",
+          "is_reducer": false,
+          "mpn": "TPS54202DDCR",
+          "package": "SOT-23-6",
+          "pin_name": "SW"
+        }
+      ]
+    },
+    {
+      "net": "BUZZER_GATE",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_DRV_BUZZER"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "Q1101.1",
+        "R1101.2"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "Q1101.1",
+          "page": "S11_DRV_BUZZER",
+          "lcsc_id": "C20917",
+          "is_reducer": false,
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "G"
+        },
+        {
+          "pin": "R1101.2",
+          "page": "S11_DRV_BUZZER",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S10_BUZZER_MLT8530",
+        "S11_DRV_BUZZER"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "BZ1001.2",
+        "N_D1001.2",
+        "Q1101.3"
+      ],
+      "packages": [
+        "SMD,8.5x8.5mm",
+        "SOD-323",
+        "SOT-23"
+      ],
+      "ports": [
+        {
+          "page": "S10_BUZZER_MLT8530",
+          "id": "P_BUZZER_N",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DRV_BUZZER",
+          "id": "P_BUZZER_N",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "BZ1001.2",
+          "page": "S10_BUZZER_MLT8530",
+          "lcsc_id": "C94599",
+          "is_reducer": false,
+          "mpn": "MLT-8530",
+          "package": "SMD,8.5x8.5mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_D1001.2",
+          "page": "S10_BUZZER_MLT8530",
+          "lcsc_id": "C124205",
+          "is_reducer": false,
+          "mpn": "BAT54WS-7-F",
+          "package": "SOD-323",
+          "pin_name": "2"
+        },
+        {
+          "pin": "Q1101.3",
+          "page": "S11_DRV_BUZZER",
+          "lcsc_id": "C20917",
+          "is_reducer": false,
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "D"
+        }
+      ]
+    },
+    {
+      "net": "ETH_RXN",
+      "group": "G2_ETHERNET_100BASETX",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "J0501.6",
+        "N_R0504.1",
+        "U0301.5"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7",
+        "Plugin"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ETH_RXN",
+          "dir": "IN"
+        },
+        {
+          "page": "S05_RJ45_HR911105A",
+          "id": "P_ETH_RXN",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.6",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "RD-"
+        },
+        {
+          "pin": "N_R0504.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.5",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "RXN"
+        }
+      ]
+    },
+    {
+      "net": "ETH_RXP",
+      "group": "G2_ETHERNET_100BASETX",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "J0501.3",
+        "N_R0503.2",
+        "U0301.6"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7",
+        "Plugin"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ETH_RXP",
+          "dir": "IN"
+        },
+        {
+          "page": "S05_RJ45_HR911105A",
+          "id": "P_ETH_RXP",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.3",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "RD+"
+        },
+        {
+          "pin": "N_R0503.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.6",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "RXP"
+        }
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "group": "G2_ETHERNET_100BASETX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "J0501.5",
+        "N_C0502.2",
+        "N_R0503.1",
+        "N_R0504.2"
+      ],
+      "packages": [
+        "0603",
+        "Plugin"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.5",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "5"
+        },
+        {
+          "pin": "N_C0502.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_R0503.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_R0504.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "ETH_SHIELD",
+      "group": "G2_ETHERNET_100BASETX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "C0503.1",
+        "J0501.SH1",
+        "J0501.SH2"
+      ],
+      "packages": [
+        "1206",
+        "Plugin"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C0503.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C9196",
+          "is_reducer": false,
+          "mpn": "1206B102K202NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "J0501.SH1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "SH1"
+        },
+        {
+          "pin": "J0501.SH2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "SH2"
+        }
+      ]
+    },
+    {
+      "net": "ETH_TXN",
+      "group": "G2_ETHERNET_100BASETX",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "J0501.2",
+        "N_R0502.1",
+        "U0301.1"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7",
+        "Plugin"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ETH_TXN",
+          "dir": "OUT"
+        },
+        {
+          "page": "S05_RJ45_HR911105A",
+          "id": "P_ETH_TXN",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "TD-"
+        },
+        {
+          "pin": "N_R0502.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "TXN"
+        }
+      ]
+    },
+    {
+      "net": "ETH_TXP",
+      "group": "G2_ETHERNET_100BASETX",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "J0501.1",
+        "N_R0501.2",
+        "U0301.2"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7",
+        "Plugin"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_ETH_TXP",
+          "dir": "OUT"
+        },
+        {
+          "page": "S05_RJ45_HR911105A",
+          "id": "P_ETH_TXP",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "TD+"
+        },
+        {
+          "pin": "N_R0501.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C269902",
+          "is_reducer": false,
+          "mpn": "RMC060349.91%N",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "TXP"
+        }
+      ]
+    },
+    {
+      "net": "EXT_SW_TERM",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S12_IO_EXT_SW"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "J1201.1",
+        "N_D1201.1",
+        "R1201.2",
+        "R1202.1"
+      ],
+      "packages": [
+        "0603",
+        "Push-Pull,P=5.08mm",
+        "SOD-323"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J1201.1",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C2898709",
+          "is_reducer": false,
+          "mpn": "DB142R-5.08-2P-GN",
+          "package": "Push-Pull,P=5.08mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_D1201.1",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C51450",
+          "is_reducer": false,
+          "mpn": "PESD3V3L1BA,115",
+          "package": "SOD-323",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1201.2",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1202.1",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 14,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUCK_TPS54202",
+        "S03_ETH_W5500",
+        "S04_XTAL_25MHZ",
+        "S05_RJ45_HR911105A",
+        "S06_LVL_SN74LVC1T45",
+        "S07_LED1_TOP",
+        "S08_LED2_MID",
+        "S09_LED3_BTM",
+        "S10_BUZZER_MLT8530",
+        "S11_DRV_BUZZER",
+        "S12_IO_EXT_SW",
+        "S14_DRV_BMC",
+        "S16_LDO_LED5V"
+      ],
+      "pin_count": 64,
+      "pins": [
+        "C0101.2",
+        "C0301.2",
+        "C0309.1",
+        "C0503.2",
+        "C0603.2",
+        "C1001.2",
+        "C1201.2",
+        "CN0101.1",
+        "CN0101.11",
+        "CN0101.16",
+        "CN0101.3",
+        "CN0101.5",
+        "J0501.8",
+        "J1201.2",
+        "LED0701.3",
+        "LED0801.3",
+        "LED0901.3",
+        "N_C0201.2",
+        "N_C0202.2",
+        "N_C0204.2",
+        "N_C0205.2",
+        "N_C0206.2",
+        "N_C0302.2",
+        "N_C0303.2",
+        "N_C0304.2",
+        "N_C0305.2",
+        "N_C0306.2",
+        "N_C0307.2",
+        "N_C0308.2",
+        "N_C0401.2",
+        "N_C0402.2",
+        "N_C0501.2",
+        "N_C0502.1",
+        "N_C0601.2",
+        "N_C0602.2",
+        "N_C0701.2",
+        "N_C0801.2",
+        "N_C0901.2",
+        "N_C1601.2",
+        "N_C1602.2",
+        "N_D0101.2",
+        "N_D1201.2",
+        "N_R0301.2",
+        "Q1101.2",
+        "Q1401.2",
+        "R0202.2",
+        "R0601.2",
+        "R0603.2",
+        "R1102.2",
+        "R1402.2",
+        "U0201.1",
+        "U0301.14",
+        "U0301.16",
+        "U0301.19",
+        "U0301.23",
+        "U0301.29",
+        "U0301.3",
+        "U0301.48",
+        "U0301.9",
+        "U0601.2",
+        "U1601.3",
+        "U1601.4",
+        "Y0401.2",
+        "Y0401.4"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "1206",
+        "LQFP-48_7x7",
+        "Plugin",
+        "Plugin,P=2.54mm",
+        "Push-Pull,P=5.08mm",
+        "SMD3225-4P",
+        "SMD5050-4P",
+        "SOD-123FL",
+        "SOD-323",
+        "SOT-23",
+        "SOT-23-5",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 56,
+      "pin_details": [
+        {
+          "pin": "C0101.2",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C0301.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C0309.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "C0503.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C9196",
+          "is_reducer": false,
+          "mpn": "1206B102K202NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C0603.2",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C1001.2",
+          "page": "S10_BUZZER_MLT8530",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C1201.2",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "CN0101.1",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "CN0101.11",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "11"
+        },
+        {
+          "pin": "CN0101.16",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "16"
+        },
+        {
+          "pin": "CN0101.3",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "3"
+        },
+        {
+          "pin": "CN0101.5",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "5"
+        },
+        {
+          "pin": "J0501.8",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "CHS GND"
+        },
+        {
+          "pin": "J1201.2",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C2898709",
+          "is_reducer": false,
+          "mpn": "DB142R-5.08-2P-GN",
+          "package": "Push-Pull,P=5.08mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "LED0701.3",
+          "page": "S07_LED1_TOP",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "LED0801.3",
+          "page": "S08_LED2_MID",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "LED0901.3",
+          "page": "S09_LED3_BTM",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "N_C0201.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0202.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0204.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C45783",
+          "is_reducer": false,
+          "mpn": "CL21A226MAQNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0205.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C45783",
+          "is_reducer": false,
+          "mpn": "CL21A226MAQNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0206.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0302.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0303.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0304.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0305.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C57112",
+          "is_reducer": false,
+          "mpn": "0603B103K500NT",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0306.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0307.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0308.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C57112",
+          "is_reducer": false,
+          "mpn": "0603B103K500NT",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0401.2",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0402.2",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0501.2",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0502.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0601.2",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0602.2",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0701.2",
+          "page": "S07_LED1_TOP",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0801.2",
+          "page": "S08_LED2_MID",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0901.2",
+          "page": "S09_LED3_BTM",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1601.2",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1602.2",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_D0101.2",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C178259",
+          "is_reducer": false,
+          "mpn": "SMF12A",
+          "package": "SOD-123FL",
+          "pin_name": "A"
+        },
+        {
+          "pin": "N_D1201.2",
+          "page": "S12_IO_EXT_SW",
+          "lcsc_id": "C51450",
+          "is_reducer": false,
+          "mpn": "PESD3V3L1BA,115",
+          "package": "SOD-323",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_R0301.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C22865",
+          "is_reducer": false,
+          "mpn": "0603WAF1242T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "Q1101.2",
+          "page": "S11_DRV_BUZZER",
+          "lcsc_id": "C20917",
+          "is_reducer": false,
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "S"
+        },
+        {
+          "pin": "Q1401.2",
+          "page": "S14_DRV_BMC",
+          "lcsc_id": "C20917",
+          "is_reducer": false,
+          "mpn": "AO3400A",
+          "package": "SOT-23",
+          "pin_name": "S"
+        },
+        {
+          "pin": "R0202.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C31850",
+          "is_reducer": false,
+          "mpn": "0603WAF2202T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0601.2",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0603.2",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1102.2",
+          "page": "S11_DRV_BUZZER",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1402.2",
+          "page": "S14_DRV_BMC",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0201.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C191884",
+          "is_reducer": false,
+          "mpn": "TPS54202DDCR",
+          "package": "SOT-23-6",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U0301.14",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AGND"
+        },
+        {
+          "pin": "U0301.16",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AGND"
+        },
+        {
+          "pin": "U0301.19",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AGND"
+        },
+        {
+          "pin": "U0301.23",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "RSVD"
+        },
+        {
+          "pin": "U0301.29",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U0301.3",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AGND"
+        },
+        {
+          "pin": "U0301.48",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AGND"
+        },
+        {
+          "pin": "U0301.9",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "AGND"
+        },
+        {
+          "pin": "U0601.2",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C7843",
+          "is_reducer": false,
+          "mpn": "SN74LVC1T45DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U1601.3",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C174327",
+          "is_reducer": false,
+          "mpn": "TPS7B6950DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U1601.4",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C174327",
+          "is_reducer": false,
+          "mpn": "TPS7B6950DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "Y0401.2",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C9006",
+          "is_reducer": false,
+          "mpn": "X322525MOB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "Y0401.4",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C9006",
+          "is_reducer": false,
+          "mpn": "X322525MOB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "GND"
+        }
+      ]
+    },
+    {
+      "net": "LED1_TO_LED2",
+      "group": "G7_PATLITE_RGB_LED",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S07_LED1_TOP",
+        "S08_LED2_MID"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED0701.2",
+        "LED0801.4"
+      ],
+      "packages": [
+        "SMD5050-4P"
+      ],
+      "ports": [
+        {
+          "page": "S07_LED1_TOP",
+          "id": "P_LED1_TO_LED2",
+          "dir": "OUT"
+        },
+        {
+          "page": "S08_LED2_MID",
+          "id": "P_LED1_TO_LED2",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED0701.2",
+          "page": "S07_LED1_TOP",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "DOU"
+        },
+        {
+          "pin": "LED0801.4",
+          "page": "S08_LED2_MID",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "DIN"
+        }
+      ]
+    },
+    {
+      "net": "LED2_TO_LED3",
+      "group": "G7_PATLITE_RGB_LED",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_LED2_MID",
+        "S09_LED3_BTM"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED0801.2",
+        "LED0901.4"
+      ],
+      "packages": [
+        "SMD5050-4P"
+      ],
+      "ports": [
+        {
+          "page": "S08_LED2_MID",
+          "id": "P_LED2_TO_LED3",
+          "dir": "OUT"
+        },
+        {
+          "page": "S09_LED3_BTM",
+          "id": "P_LED2_TO_LED3",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED0801.2",
+          "page": "S08_LED2_MID",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "DOU"
+        },
+        {
+          "pin": "LED0901.4",
+          "page": "S09_LED3_BTM",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "DIN"
+        }
+      ]
+    },
+    {
+      "net": "LED_DIN_5V",
+      "group": "G7_PATLITE_RGB_LED",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S06_LVL_SN74LVC1T45",
+        "S07_LED1_TOP"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED0701.4",
+        "R0602.2"
+      ],
+      "packages": [
+        "0603",
+        "SMD5050-4P"
+      ],
+      "ports": [
+        {
+          "page": "S06_LVL_SN74LVC1T45",
+          "id": "P_LED_DIN_5V",
+          "dir": "OUT"
+        },
+        {
+          "page": "S07_LED1_TOP",
+          "id": "P_LED_DIN_5V",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED0701.4",
+          "page": "S07_LED1_TOP",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "DIN"
+        },
+        {
+          "pin": "R0602.2",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_DIN_5V_RAW",
+      "group": "G7_PATLITE_RGB_LED",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S06_LVL_SN74LVC1T45"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R0602.1",
+        "R0603.1",
+        "U0601.4"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0602.1",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0603.1",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0601.4",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C7843",
+          "is_reducer": false,
+          "mpn": "SN74LVC1T45DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "B"
+        }
+      ]
+    },
+    {
+      "net": "RJ45_LED_GRN_A",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J0501.9",
+        "R0505.1"
+      ],
+      "packages": [
+        "0603",
+        "Plugin"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.9",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "9"
+        },
+        {
+          "pin": "R0505.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "RJ45_LED_YEL_A",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J0501.12",
+        "R0506.1"
+      ],
+      "packages": [
+        "0603",
+        "Plugin"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.12",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "12"
+        },
+        {
+          "pin": "R0506.1",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C22808",
+          "is_reducer": false,
+          "mpn": "0603WAF1500T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "VBUS",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 3,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUCK_TPS54202",
+        "S16_LDO_LED5V"
+      ],
+      "pin_count": 8,
+      "pins": [
+        "C0101.1",
+        "CN0101.17",
+        "CN0101.18",
+        "CN0101.19",
+        "CN0101.20",
+        "NT0201.1",
+        "NT1601.1",
+        "N_D0101.1"
+      ],
+      "packages": [
+        "0805",
+        "ADX_FP_RED_150_040",
+        "Plugin,P=2.54mm",
+        "SOD-123FL"
+      ],
+      "ports": [],
+      "flag_count": 3,
+      "pin_details": [
+        {
+          "pin": "C0101.1",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "CN0101.17",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "17"
+        },
+        {
+          "pin": "CN0101.18",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "18"
+        },
+        {
+          "pin": "CN0101.19",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "19"
+        },
+        {
+          "pin": "CN0101.20",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "20"
+        },
+        {
+          "pin": "NT0201.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT1601.1",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "W"
+        },
+        {
+          "pin": "N_D0101.1",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C178259",
+          "is_reducer": false,
+          "mpn": "SMF12A",
+          "package": "SOD-123FL",
+          "pin_name": "C"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_BUCK_IN",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_BUCK_TPS54202"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "NT0201.2",
+        "N_C0201.1",
+        "N_C0202.1",
+        "U0201.3"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ADX_FP_RED_150_040",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT0201.2",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "T"
+        },
+        {
+          "pin": "N_C0201.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0202.1",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0201.3",
+          "page": "S02_BUCK_TPS54202",
+          "lcsc_id": "C191884",
+          "is_reducer": false,
+          "mpn": "TPS54202DDCR",
+          "package": "SOT-23-6",
+          "pin_name": "VIN"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "group": "G1_POWER_AND_GND",
+      "scope": "cross_page_port",
+      "page_count": 5,
+      "pages": [
+        "S06_LVL_SN74LVC1T45",
+        "S07_LED1_TOP",
+        "S08_LED2_MID",
+        "S09_LED3_BTM",
+        "S16_LDO_LED5V"
+      ],
+      "pin_count": 11,
+      "pins": [
+        "C0603.1",
+        "LED0701.1",
+        "LED0801.1",
+        "LED0901.1",
+        "N_C0602.1",
+        "N_C0701.1",
+        "N_C0801.1",
+        "N_C0901.1",
+        "N_C1602.1",
+        "U0601.6",
+        "U1601.5"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "SMD5050-4P",
+        "SOT-23-5",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S06_LVL_SN74LVC1T45",
+          "id": "P_VBUS_LED_IN",
+          "dir": "IN"
+        },
+        {
+          "page": "S07_LED1_TOP",
+          "id": "P_VBUS_LED_IN",
+          "dir": "IN"
+        },
+        {
+          "page": "S08_LED2_MID",
+          "id": "P_VBUS_LED_IN",
+          "dir": "IN"
+        },
+        {
+          "page": "S09_LED3_BTM",
+          "id": "P_VBUS_LED_IN",
+          "dir": "IN"
+        },
+        {
+          "page": "S16_LDO_LED5V",
+          "id": "P_VBUS_LED_OUT",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C0603.1",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "LED0701.1",
+          "page": "S07_LED1_TOP",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "VDD"
+        },
+        {
+          "pin": "LED0801.1",
+          "page": "S08_LED2_MID",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "VDD"
+        },
+        {
+          "pin": "LED0901.1",
+          "page": "S09_LED3_BTM",
+          "lcsc_id": "C2843785",
+          "is_reducer": false,
+          "mpn": "XL-5050RGBC-2812B",
+          "package": "SMD5050-4P",
+          "pin_name": "VDD"
+        },
+        {
+          "pin": "N_C0602.1",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0701.1",
+          "page": "S07_LED1_TOP",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0801.1",
+          "page": "S08_LED2_MID",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0901.1",
+          "page": "S09_LED3_BTM",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1602.1",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0601.6",
+          "page": "S06_LVL_SN74LVC1T45",
+          "lcsc_id": "C7843",
+          "is_reducer": false,
+          "mpn": "SN74LVC1T45DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "VCCB"
+        },
+        {
+          "pin": "U1601.5",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C174327",
+          "is_reducer": false,
+          "mpn": "TPS7B6950DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "OUT"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_LED_IN",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S16_LDO_LED5V"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "NT1601.2",
+        "N_C1601.1",
+        "U1601.1"
+      ],
+      "packages": [
+        "1206",
+        "ADX_FP_RED_150_040",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT1601.2",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "T"
+        },
+        {
+          "pin": "N_C1601.1",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1601.1",
+          "page": "S16_LDO_LED5V",
+          "lcsc_id": "C174327",
+          "is_reducer": false,
+          "mpn": "TPS7B6950DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN"
+        }
+      ]
+    },
+    {
+      "net": "W5500_1V2O",
+      "group": "G1B_W5500_POWER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "N_C0308.1",
+        "U0301.22"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0308.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C57112",
+          "is_reducer": false,
+          "mpn": "0603B103K500NT",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.22",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "1V2O"
+        }
+      ]
+    },
+    {
+      "net": "W5500_ACTLED",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J0501.11",
+        "U0301.27"
+      ],
+      "packages": [
+        "LQFP-48_7x7",
+        "Plugin"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_W5500_ACTLED",
+          "dir": "OUT"
+        },
+        {
+          "page": "S05_RJ45_HR911105A",
+          "id": "P_W5500_ACTLED",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.11",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "11"
+        },
+        {
+          "pin": "U0301.27",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "ACTLED"
+        }
+      ]
+    },
+    {
+      "net": "W5500_EXRES1",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "N_R0301.1",
+        "U0301.10"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_R0301.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C22865",
+          "is_reducer": false,
+          "mpn": "0603WAF1242T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.10",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "EXRES1"
+        }
+      ]
+    },
+    {
+      "net": "W5500_LINKLED",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S05_RJ45_HR911105A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J0501.10",
+        "U0301.25"
+      ],
+      "packages": [
+        "LQFP-48_7x7",
+        "Plugin"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_W5500_LINKLED",
+          "dir": "OUT"
+        },
+        {
+          "page": "S05_RJ45_HR911105A",
+          "id": "P_W5500_LINKLED",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0501.10",
+          "page": "S05_RJ45_HR911105A",
+          "lcsc_id": "C12074",
+          "is_reducer": false,
+          "mpn": "HR911105A",
+          "package": "Plugin",
+          "pin_name": "10"
+        },
+        {
+          "pin": "U0301.25",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "LINKLED"
+        }
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "group": "G8_CTRL_AND_LOCAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "R0304.2",
+        "U0301.43",
+        "U0301.44",
+        "U0301.45"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0304.2",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.43",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "PMODE2"
+        },
+        {
+          "pin": "U0301.44",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "PMODE1"
+        },
+        {
+          "pin": "U0301.45",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "PMODE0"
+        }
+      ]
+    },
+    {
+      "net": "W5500_TOCAP",
+      "group": "G1B_W5500_POWER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_ETH_W5500"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "N_C0307.1",
+        "U0301.20"
+      ],
+      "packages": [
+        "1206",
+        "LQFP-48_7x7"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0307.1",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.20",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "TOCAP"
+        }
+      ]
+    },
+    {
+      "net": "W5500_XI",
+      "group": "G3_XTAL_25MHZ",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S04_XTAL_25MHZ"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "N_C0401.1",
+        "N_R0401.1",
+        "U0301.30",
+        "Y0401.1"
+      ],
+      "packages": [
+        "0603",
+        "LQFP-48_7x7",
+        "SMD3225-4P"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_W5500_XI",
+          "dir": "BI"
+        },
+        {
+          "page": "S04_XTAL_25MHZ",
+          "id": "P_W5500_XI",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0401.1",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_R0401.1",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C22935",
+          "is_reducer": false,
+          "mpn": "0603WAF1004T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.30",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "XI/CLKIN"
+        },
+        {
+          "pin": "Y0401.1",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C9006",
+          "is_reducer": false,
+          "mpn": "X322525MOB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "OSC1"
+        }
+      ]
+    },
+    {
+      "net": "W5500_XO",
+      "group": "G3_XTAL_25MHZ",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S03_ETH_W5500",
+        "S04_XTAL_25MHZ"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "N_R0401.2",
+        "R0402.2",
+        "U0301.31"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "LQFP-48_7x7"
+      ],
+      "ports": [
+        {
+          "page": "S03_ETH_W5500",
+          "id": "P_W5500_XO",
+          "dir": "BI"
+        },
+        {
+          "page": "S04_XTAL_25MHZ",
+          "id": "P_W5500_XO",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_R0401.2",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C22935",
+          "is_reducer": false,
+          "mpn": "0603WAF1004T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0402.2",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C17477",
+          "is_reducer": false,
+          "mpn": "0805W8F0000T5E",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.31",
+          "page": "S03_ETH_W5500",
+          "lcsc_id": "C32843",
+          "is_reducer": false,
+          "mpn": "W5500",
+          "package": "LQFP-48_7x7",
+          "pin_name": "XO"
+        }
+      ]
+    },
+    {
+      "net": "XTAL_XO_PIN",
+      "group": "G3_XTAL_25MHZ",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S04_XTAL_25MHZ"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "N_C0402.1",
+        "R0402.1",
+        "Y0401.3"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "SMD3225-4P"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0402.1",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0402.1",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C17477",
+          "is_reducer": false,
+          "mpn": "0805W8F0000T5E",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "Y0401.3",
+          "page": "S04_XTAL_25MHZ",
+          "lcsc_id": "C9006",
+          "is_reducer": false,
+          "mpn": "X322525MOB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "OSC2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "expectedNetCount": 5,
+  "actualNetCount": 5,
+  "actualNetToPins": {
+    "BMC_LED_A": [
+      "U1301.1",
+      "R1301.2"
+    ],
+    "BMC_LED_K": [
+      "U1301.2"
+    ],
+    "BMC_ISO_B": [
+      "U1301.3"
+    ],
+    "BMC_ISO_A": [
+      "U1301.4"
+    ],
+    "3V3": [
+      "R1301.1"
+    ]
+  },
+  "errors": []
+}

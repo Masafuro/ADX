@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S13",
+    "parent_ref": "U1301",
+    "parent_lcsc_id": "C194713",
+    "parent_mpn": "KAQY212A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 13,
+    "name": "S13_BMC_PHOTOMOS",
+    "title": "S13: ISOLATED BMC PHOTOMOS RELAY — U1301 KAQY212A (3M PARENT)",
+    "subtitle": "Cosmo KAQY212A (3.75kVrms UL1577, +/-60V, 250mA@+70C, -40~+85C) | Primary LED 3.3V/150R (~14mA) | Secondary -> S15"
+  },
+  "components": [
+    {
+      "ref": "U1301",
+      "value": "KAQY212A",
+      "role": "[PARENT] 3.75kV Isolated PhotoMOS Relay (60V 400mA@25C / 275mA@70C, -40~+85C)",
+      "x": 560,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "4",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C194713",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1301",
+      "value": "150R 1%",
+      "role": "PhotoMOS LED current-limit resistor (3.3V -> ~14mA, 0603 Basic)",
+      "x": 410,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C22808",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_BMC_LED_K",
+      "dir": "OUT",
+      "net": "BMC_LED_K",
+      "x": 330,
+      "y": 460,
+      "rot": 180
+    },
+    {
+      "id": "P_BMC_ISO_A",
+      "dir": "OUT",
+      "net": "BMC_ISO_A",
+      "x": 760,
+      "y": 500,
+      "rot": 0
+    },
+    {
+      "id": "P_BMC_ISO_B",
+      "dir": "OUT",
+      "net": "BMC_ISO_B",
+      "x": 760,
+      "y": 460,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_3V3_BMC",
+      "type": "Power",
+      "net": "3V3",
+      "x": 330,
+      "y": 535,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3": [
+      "FLAG:F_3V3_BMC",
+      "R1301.1"
+    ],
+    "BMC_LED_A": [
+      "R1301.2",
+      "U1301.1"
+    ],
+    "BMC_LED_K": [
+      "PORT:P_BMC_LED_K",
+      "U1301.2"
+    ],
+    "BMC_ISO_A": [
+      "PORT:P_BMC_ISO_A",
+      "U1301.4"
+    ],
+    "BMC_ISO_B": [
+      "PORT:P_BMC_ISO_B",
+      "U1301.3"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3",
+      "path": [
+        [
+          330.0,
+          500.0
+        ],
+        "FLAG:F_3V3_BMC"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          330.0,
+          500.0
+        ],
+        "R1301.1"
+      ]
+    },
+    {
+      "net": "BMC_LED_A",
+      "path": [
+        "R1301.2",
+        "U1301.1"
+      ]
+    },
+    {
+      "net": "BMC_LED_K",
+      "path": [
+        "PORT:P_BMC_LED_K",
+        "U1301.2"
+      ]
+    },
+    {
+      "net": "BMC_ISO_A",
+      "path": [
+        "U1301.4",
+        "PORT:P_BMC_ISO_A"
+      ]
+    },
+    {
+      "net": "BMC_ISO_B",
+      "path": [
+        "U1301.3",
+        "PORT:P_BMC_ISO_B"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S13_BMC_PHOTOMOS — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "Cosmo KAQY212A (3.75kVrms UL1577, +/-60V, 250mA@+70C, -40~+85C) | Primary LED 3.3V/150R (~14mA) | Secondary -> S15",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "ISOLATION BARRIER (3.75 kVrms): Primary (Pins 1-2) and Secondary (Pins 3-4) MUST keep >= 2.0mm copper/GND void in PCB.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

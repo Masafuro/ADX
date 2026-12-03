@@ -1,0 +1,990 @@
+{
+  "schema_version": "2.0",
+  "pbp_version": "3.0",
+  "andon_gate": "G4",
+  "project": "Sandbox_ADX_Andon_Card_INTEGRATED",
+  "projectUuid": "0be5d8f9940ea0185b08cf008bcf32df6f70cb871bbc783a45a5720d74cc27b3",
+  "pcbUuid": "e579b845eeee1092",
+  "source_sheets_sha256": {
+    "S01_BUS_IDC20P": "ac0d3ead41e6da95588cb7d117c855aeca8f43854628bd8d23dba20972c31956",
+    "S02_BUCK_TPS54202": "804cd114888d8cd2eeefa82d2e15c25aebe88eb40443a666ab390aa7f969b89a",
+    "S03_ETH_W5500": "a22a6fe0bed4eb526ea9f4761faea21a91efa0d930fd19296a04cce2fc4133c4",
+    "S04_XTAL_25MHZ": "12ff2d55625ddf9cbb2ec37d76438a3498dd885b31de2232f72ee068e16be4ce",
+    "S05_RJ45_HR911105A": "31932075058ed94a4ac6f347512ee1402ddffc2fb324c4d1bb6c9d599d19b577",
+    "S06_LVL_SN74LVC1T45": "4bd9c73f37e9fc9d4492c7cfd650cb927c4a59641e93f0995bd261c7329c769a",
+    "S07_LED1_TOP": "a272e67f75d740f533da7c584bfff8416ab78ae5d36bf2cb6186928301b9d4ac",
+    "S08_LED2_MID": "d415069812c945a52a391cbc239f0dd4f5df8b83491a12bc0a076c6044e790d6",
+    "S09_LED3_BTM": "8093a41c09c1d333d389c2a7fdb8797ed3747ebd95f128104f5d76e36b4201ee",
+    "S10_BUZZER_MLT8530": "a673202682ad90ce2dec4e6c37dee68e9b60af56a260c7e786b01898c02d6ad7",
+    "S11_DRV_BUZZER": "46b19c58eedfb97944bf954d0f7e68e62bc3f499bc5421067a6d60ef6cfe37c9",
+    "S12_IO_EXT_SW": "8fec271cc38205ec424f1b0d9c23ce812c7da32d8535df7c0320df281e8661a7",
+    "S13_BMC_PHOTOMOS": "911d77865b5c5c5a94760777d59accceaecd5b4e17af937408f9168055c1b0d5",
+    "S14_DRV_BMC": "77642283f63f5994aac4c0ade6dc9acb6aef23efd9a23330c994a68c08cd9965",
+    "S15_IO_BMC_OUT": "7d91762fc59945a43366f6873fbccbedd01fe8016ff8309593affb0612e5fcdc",
+    "S16_LDO_LED5V": "d5137df2d6d2648736278e03b0fc1ac371e0acc1152726333ff688a7ec28a40c"
+  },
+  "mechanical": {
+    "form_factor": "ADX 8858",
+    "width_mm": 88.0,
+    "height_mm": 58.0,
+    "corners": "C0",
+    "origin": "bottom-left (0,0)",
+    "m3_mounting_holes": [
+      {
+        "name": "MH0001",
+        "x_mm": 6.0,
+        "y_mm": 6.0,
+        "drill_mm": 3.3,
+        "purpose": "8858 M3 BL"
+      },
+      {
+        "name": "MH0002",
+        "x_mm": 6.0,
+        "y_mm": 52.0,
+        "drill_mm": 3.3,
+        "purpose": "8858 M3 TL"
+      },
+      {
+        "name": "MH0003",
+        "x_mm": 82.0,
+        "y_mm": 6.0,
+        "drill_mm": 3.3,
+        "purpose": "8858 M3 BR"
+      },
+      {
+        "name": "MH0004",
+        "x_mm": 82.0,
+        "y_mm": 52.0,
+        "drill_mm": 3.3,
+        "purpose": "8858 M3 TR"
+      }
+    ],
+    "lightpipe_mounting_holes": [
+      {
+        "name": "MH0005",
+        "x_mm": 12.4,
+        "y_mm": 13.8,
+        "drill_mm": 2.2,
+        "purpose": "Patlite light-pipe mount Left (15.6mm symmetric pitch)"
+      },
+      {
+        "name": "MH0006",
+        "x_mm": 28.0,
+        "y_mm": 13.8,
+        "drill_mm": 2.2,
+        "purpose": "Patlite light-pipe mount Right (15.6mm symmetric pitch)"
+      }
+    ],
+    "optical_markers_official": [
+      {
+        "name": "M1",
+        "x_mm": 6.0,
+        "y_mm": 44.0,
+        "size_mm": 6.0
+      },
+      {
+        "name": "M2",
+        "x_mm": 82.0,
+        "y_mm": 44.0,
+        "size_mm": 6.0
+      },
+      {
+        "name": "M3",
+        "x_mm": 6.0,
+        "y_mm": 14.0,
+        "size_mm": 6.0
+      },
+      {
+        "name": "M4",
+        "x_mm": 82.0,
+        "y_mm": 14.0,
+        "size_mm": 6.0
+      }
+    ],
+    "bmc_isolation_moat_bars": [
+      {
+        "name": "ADX_BMC_ISO_MOAT_TOP",
+        "layer": 12,
+        "rules": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "rect_mm": [
+          44.2,
+          20.7,
+          58.25,
+          26.1
+        ],
+        "desc": "Primary-to-Secondary >=5.4mm L1/L2 copper/GND moat beneath U1301 (KAQY212A 7.95mm inner gap)"
+      },
+      {
+        "name": "ADX_BMC_ISO_MOAT_LEFT",
+        "layer": 12,
+        "rules": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "rect_mm": [
+          44.2,
+          0.508,
+          47.4,
+          26.1
+        ],
+        "desc": "Left >=3.2mm L1/L2 copper/GND moat separating J1201 (EXT_SW) from J1501 (BMC_ISO)"
+      },
+      {
+        "name": "ADX_BMC_ISO_MOAT_RIGHT",
+        "layer": 12,
+        "rules": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "rect_mm": [
+          56.15,
+          0.508,
+          58.25,
+          26.1
+        ],
+        "desc": "Right >=2.1mm L1/L2 copper/GND moat separating J1501 (BMC_ISO) from J0501 (HR911105A)"
+      }
+    ],
+    "mech_body_local_mm": {
+      "CN0101": [
+        -22.23,
+        22.23,
+        -4.0,
+        4.0
+      ],
+      "J0501": [
+        -8.02,
+        8.02,
+        -12.9,
+        7.5
+      ],
+      "J1201": [
+        -5.14,
+        7.56,
+        -8.62,
+        5.58
+      ],
+      "J1501": [
+        -5.14,
+        7.56,
+        -8.62,
+        5.58
+      ],
+      "LED0701": [
+        -2.5,
+        2.5,
+        -3.25,
+        3.25
+      ],
+      "LED0801": [
+        -2.5,
+        2.5,
+        -3.25,
+        3.25
+      ],
+      "LED0901": [
+        -2.5,
+        2.5,
+        -3.25,
+        3.25
+      ],
+      "BZ1001": [
+        -4.8,
+        4.8,
+        -4.8,
+        4.8
+      ],
+      "U0301": [
+        -5.0,
+        5.0,
+        -5.0,
+        5.0
+      ],
+      "U1301": [
+        -5.78,
+        5.78,
+        -2.3,
+        2.3
+      ],
+      "N_L0201": [
+        -2.4,
+        2.4,
+        -2.2,
+        2.2
+      ],
+      "Y0401": [
+        -1.8,
+        1.8,
+        -1.45,
+        1.45
+      ]
+    }
+  },
+  "validation_summary": {
+    "footprint_count": 82,
+    "errors": 0,
+    "warnings": [
+      "Tight gap: N_D0101 <-> NT0201 gap=0.49mm",
+      "Tight gap: C0101 <-> NT1601 gap=0.48mm",
+      "Tight gap: R0202 <-> N_C0207 gap=0.54mm",
+      "Tight gap: N_D1501 <-> U1301 gap=0.52mm"
+    ],
+    "non_gnd_mst_mm": 855.82,
+    "min_bmc_iso_pad_center_dist_mm": 6.007,
+    "min_bmc_iso_pair": [
+      "N_D1501.2(BMC_ISO_A)",
+      "J0501.SH1(ETH_SHIELD)",
+      6.007
+    ],
+    "y0401_to_w5500_xixo_mm": 5.37
+  },
+  "placements": [
+    {
+      "ref": "CN0101",
+      "x": 44.0,
+      "y": 51.0,
+      "rot": 0,
+      "lock": "hard",
+      "group": "S01_BUS",
+      "note": "ADX 8858 \u00a74.1 Hard Lock (20P IDC)"
+    },
+    {
+      "ref": "N_D0101",
+      "x": 54.5,
+      "y": 45.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S01_BUS",
+      "note": "SMF12A TVS first in VBUS surge path (TOPO-01)"
+    },
+    {
+      "ref": "C0101",
+      "x": 54.5,
+      "y": 42.7,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S01_BUS",
+      "note": "10uF VBUS entry bulk cap after N_D0101"
+    },
+    {
+      "ref": "NT0201",
+      "x": 57.8,
+      "y": 43.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "ADX_RED_150_040 VBUS -> VBUS_BUCK_IN"
+    },
+    {
+      "ref": "N_C0201",
+      "x": 60.8,
+      "y": 45.1,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "10uF Buck input bulk cap"
+    },
+    {
+      "ref": "N_C0202",
+      "x": 60.8,
+      "y": 43.3,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "100nF HF Buck input decoupling next to U0201.3"
+    },
+    {
+      "ref": "U0201",
+      "x": 64.4,
+      "y": 43.8,
+      "rot": 180,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "TPS54202DDCR: VBUS_IN top-L, SW top-M, FB btm-L"
+    },
+    {
+      "ref": "N_C0203",
+      "x": 66.8,
+      "y": 40.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "100nF BOOT cap between U0201.6 and BUCK_SW"
+    },
+    {
+      "ref": "N_L0201",
+      "x": 69.5,
+      "y": 44.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "4.7uH Buck inductor tight to U0201.2 BUCK_SW"
+    },
+    {
+      "ref": "N_C0204",
+      "x": 74.4,
+      "y": 45.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "22uF 3V3 Buck output cap #1"
+    },
+    {
+      "ref": "N_C0205",
+      "x": 74.4,
+      "y": 43.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "22uF 3V3 Buck output cap #2"
+    },
+    {
+      "ref": "N_C0206",
+      "x": 74.4,
+      "y": 41.5,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "100nF 3V3 Buck HF output cap"
+    },
+    {
+      "ref": "R0201",
+      "x": 61.2,
+      "y": 41.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "FB upper 100k quiet side away from SW"
+    },
+    {
+      "ref": "R0202",
+      "x": 61.2,
+      "y": 39.4,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "FB lower 22.1k quiet side to GND"
+    },
+    {
+      "ref": "N_C0207",
+      "x": 64.0,
+      "y": 39.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S02_BUCK",
+      "note": "75pF FB feedforward cap across R0201"
+    },
+    {
+      "ref": "NT1601",
+      "x": 54.5,
+      "y": 40.6,
+      "rot": 270,
+      "lock": "soft",
+      "group": "S16_LDO5V",
+      "note": "ADX_RED_150_040 VBUS -> VBUS_LED_IN"
+    },
+    {
+      "ref": "U1601",
+      "x": 54.5,
+      "y": 37.5,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S16_LDO5V",
+      "note": "TPS7B6950DBVR: IN right, OUT left, GND top"
+    },
+    {
+      "ref": "N_C1601",
+      "x": 57.8,
+      "y": 37.2,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S16_LDO5V",
+      "note": "4.7uF 50V 1206 LDO input cap <=3mm to U1601.1"
+    },
+    {
+      "ref": "N_C1602",
+      "x": 51.4,
+      "y": 37.2,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S16_LDO5V",
+      "note": "10uF 0805 LDO output cap <=3mm to U1601.5"
+    },
+    {
+      "ref": "U0301",
+      "x": 70.6,
+      "y": 31.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "W5500 LQFP-48: ETH down, SPI/XTAL up, PWR right"
+    },
+    {
+      "ref": "N_R0301",
+      "x": 74.5,
+      "y": 24.2,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "12.4k 1% EXRES1 tight to U0301.10"
+    },
+    {
+      "ref": "R0302",
+      "x": 66.6,
+      "y": 37.4,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "10k W5500 CS pull-up near U0301.32"
+    },
+    {
+      "ref": "R0303",
+      "x": 63.2,
+      "y": 34.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "10k W5500 RST pull-up near U0301.37"
+    },
+    {
+      "ref": "C0309",
+      "x": 63.2,
+      "y": 32.4,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "100nF W5500 RST RC cap near U0301.37"
+    },
+    {
+      "ref": "R0304",
+      "x": 63.2,
+      "y": 30.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "10k PMODE[2:0] pull-up near U0301.43-45"
+    },
+    {
+      "ref": "N_NT0301",
+      "x": 77.6,
+      "y": 35.8,
+      "rot": 180,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "ADX_RED_040_020 3V3 -> 3V3_W5500_VDD"
+    },
+    {
+      "ref": "N_C0306",
+      "x": 77.6,
+      "y": 34.4,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "100nF W5500 VDD cap near Pin 28"
+    },
+    {
+      "ref": "N_C0308",
+      "x": 77.6,
+      "y": 32.8,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "100nF W5500 1V2O internal LDO cap near Pin 22"
+    },
+    {
+      "ref": "N_C0307",
+      "x": 79.4,
+      "y": 30.8,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "4.7uF 1206 W5500 TOCAP near Pin 20"
+    },
+    {
+      "ref": "N_C0302",
+      "x": 77.6,
+      "y": 28.8,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "100nF W5500 AVDD decoupling #1"
+    },
+    {
+      "ref": "N_C0303",
+      "x": 77.6,
+      "y": 27.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "100nF W5500 AVDD decoupling #2"
+    },
+    {
+      "ref": "N_C0304",
+      "x": 77.6,
+      "y": 25.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "100nF W5500 AVDD decoupling #3"
+    },
+    {
+      "ref": "N_C0305",
+      "x": 77.6,
+      "y": 24.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "100nF W5500 AVDD decoupling #4"
+    },
+    {
+      "ref": "N_NT0302",
+      "x": 81.6,
+      "y": 27.6,
+      "rot": 180,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "ADX_RED_040_020 3V3_AVDD -> 3V3_W5500_AVDD"
+    },
+    {
+      "ref": "C0301",
+      "x": 81.8,
+      "y": 25.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "10uF 0805 3V3_AVDD bulk cap after FB0301"
+    },
+    {
+      "ref": "FB0301",
+      "x": 82.0,
+      "y": 34.2,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S03_ETH",
+      "note": "Ferrite bead 3V3 -> 3V3_AVDD filter"
+    },
+    {
+      "ref": "Y0401",
+      "x": 74.8,
+      "y": 38.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S04_XTAL",
+      "note": "25MHz 3225 crystal <=6mm from U0301.30/31"
+    },
+    {
+      "ref": "N_R0401",
+      "x": 70.6,
+      "y": 37.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S04_XTAL",
+      "note": "1M bias resistor across XI/XO"
+    },
+    {
+      "ref": "R0402",
+      "x": 70.6,
+      "y": 39.2,
+      "rot": 180,
+      "lock": "soft",
+      "group": "S04_XTAL",
+      "note": "0R/series damping on XO"
+    },
+    {
+      "ref": "N_C0401",
+      "x": 78.2,
+      "y": 37.7,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S04_XTAL",
+      "note": "18pF XTAL XI load cap"
+    },
+    {
+      "ref": "N_C0402",
+      "x": 78.2,
+      "y": 40.5,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S04_XTAL",
+      "note": "18pF XTAL XO load cap"
+    },
+    {
+      "ref": "J0501",
+      "x": 67.5,
+      "y": 14.0,
+      "rot": 0,
+      "lock": "hard",
+      "group": "S05_RJ45",
+      "note": "HR911105A RJ45 front=+1.10mm (>0.508mm V-cut, 0 DRC), clear of M3 BR"
+    },
+    {
+      "ref": "N_C0501",
+      "x": 62.2,
+      "y": 23.9,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "100nF TX CT 3V3_AVDD bypass behind J0501"
+    },
+    {
+      "ref": "N_R0501",
+      "x": 64.2,
+      "y": 23.9,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "49.9R 1% ETH_TXP termination (AVDD down, TXP up)"
+    },
+    {
+      "ref": "N_R0502",
+      "x": 66.2,
+      "y": 23.9,
+      "rot": 270,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "49.9R 1% ETH_TXN termination (AVDD down, TXN up)"
+    },
+    {
+      "ref": "N_R0503",
+      "x": 68.4,
+      "y": 23.9,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "49.9R 1% ETH_RXP termination (RX_CT down, RXP up)"
+    },
+    {
+      "ref": "N_R0504",
+      "x": 70.4,
+      "y": 23.9,
+      "rot": 270,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "49.9R 1% ETH_RXN termination (RX_CT down, RXN up)"
+    },
+    {
+      "ref": "N_C0502",
+      "x": 72.4,
+      "y": 23.9,
+      "rot": 270,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "100nF ETH_RX_CT AC termination cap (RX_CT down, GND up)"
+    },
+    {
+      "ref": "C0503",
+      "x": 80.8,
+      "y": 19.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "1nF 2kV 1206 ETH_SHIELD -> GND (clear of M4)"
+    },
+    {
+      "ref": "R0505",
+      "x": 60.2,
+      "y": 23.9,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "330R RJ45 Green LED anode series resistor"
+    },
+    {
+      "ref": "R0506",
+      "x": 78.5,
+      "y": 22.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S05_RJ45",
+      "note": "330R RJ45 Yellow LED anode series resistor"
+    },
+    {
+      "ref": "U0601",
+      "x": 21.5,
+      "y": 22.2,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S06_LVL",
+      "note": "SN74LVC1T45DBVR: A=3V3 right, B=VBUS_LED left"
+    },
+    {
+      "ref": "N_C0601",
+      "x": 25.5,
+      "y": 21.2,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S06_LVL",
+      "note": "100nF U0601 VCCA (3V3) decoupling"
+    },
+    {
+      "ref": "N_C0602",
+      "x": 17.5,
+      "y": 21.2,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S06_LVL",
+      "note": "100nF U0601 VCCB (VBUS_LED) decoupling"
+    },
+    {
+      "ref": "C0603",
+      "x": 14.2,
+      "y": 17.8,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S06_LVL",
+      "note": "10uF 0805 VBUS_LED local bulk cap for Patlite"
+    },
+    {
+      "ref": "R0601",
+      "x": 25.5,
+      "y": 24.4,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S06_LVL",
+      "note": "10k ADX_P03_LED_DATA pull-down"
+    },
+    {
+      "ref": "R0603",
+      "x": 17.5,
+      "y": 24.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S06_LVL",
+      "note": "10k LED_DIN_5V_RAW pull-down"
+    },
+    {
+      "ref": "R0602",
+      "x": 14.0,
+      "y": 22.2,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S06_LVL",
+      "note": "33R LED_DIN_5V series damping straight to LED0701"
+    },
+    {
+      "ref": "LED0701",
+      "x": 14.0,
+      "y": 5.5,
+      "rot": 0,
+      "lock": "hard",
+      "group": "S07_LED1",
+      "note": "Patlite Tier 1 (Top) XL-5050RGBC-2812B rot=0"
+    },
+    {
+      "ref": "N_C0701",
+      "x": 14.0,
+      "y": 10.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S07_LED1",
+      "note": "100nF local bypass behind LED0701"
+    },
+    {
+      "ref": "LED0801",
+      "x": 20.2,
+      "y": 5.5,
+      "rot": 0,
+      "lock": "hard",
+      "group": "S08_LED2",
+      "note": "Patlite Tier 2 (Mid) 6.2mm pitch rot=0"
+    },
+    {
+      "ref": "N_C0801",
+      "x": 20.2,
+      "y": 10.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S08_LED2",
+      "note": "100nF local bypass behind LED0801"
+    },
+    {
+      "ref": "LED0901",
+      "x": 26.4,
+      "y": 5.5,
+      "rot": 0,
+      "lock": "hard",
+      "group": "S09_LED3",
+      "note": "Patlite Tier 3 (Btm) 6.2mm pitch rot=0"
+    },
+    {
+      "ref": "N_C0901",
+      "x": 26.4,
+      "y": 10.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S09_LED3",
+      "note": "100nF local bypass behind LED0901"
+    },
+    {
+      "ref": "BZ1001",
+      "x": 17.5,
+      "y": 36.8,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S10_BUZZER",
+      "note": "MLT-8530 away from V-cut, clear of M1 & CN0101 latch"
+    },
+    {
+      "ref": "N_D1001",
+      "x": 17.5,
+      "y": 29.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S10_BUZZER",
+      "note": "1N5819WS flyback diode tight across BZ1001.1/2"
+    },
+    {
+      "ref": "C1001",
+      "x": 12.6,
+      "y": 29.6,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S10_BUZZER",
+      "note": "10uF 0805 local 3V3 buzzer pulse bulk cap"
+    },
+    {
+      "ref": "Q1101",
+      "x": 25.5,
+      "y": 33.5,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S11_BUZZER",
+      "note": "AO3400A buzzer low-side MOSFET next to BZ1001.2"
+    },
+    {
+      "ref": "R1101",
+      "x": 29.8,
+      "y": 33.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S11_BUZZER",
+      "note": "100R buzzer gate series resistor"
+    },
+    {
+      "ref": "R1102",
+      "x": 29.8,
+      "y": 35.6,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S11_BUZZER",
+      "note": "10k ADX_P02_BUZZER pull-down (failsafe off)"
+    },
+    {
+      "ref": "J1201",
+      "x": 37.5,
+      "y": 6.5,
+      "rot": 180,
+      "lock": "hard",
+      "group": "S12_EXTSW",
+      "note": "DB142R-5.08-2P-GN EXT_SW front wire-entry at Y=+0.92mm (rot=180)"
+    },
+    {
+      "ref": "N_D1201",
+      "x": 39.2,
+      "y": 16.5,
+      "rot": 180,
+      "lock": "soft",
+      "group": "S12_EXTSW",
+      "note": "SMF5.0A ESD clamp first behind J1201.1 (TOPO-06)"
+    },
+    {
+      "ref": "R1201",
+      "x": 36.6,
+      "y": 18.8,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S12_EXTSW",
+      "note": "10k EXT_SW 3V3 pull-up"
+    },
+    {
+      "ref": "R1202",
+      "x": 40.0,
+      "y": 20.8,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S12_EXTSW",
+      "note": "1k EXT_SW series RC filter resistor"
+    },
+    {
+      "ref": "C1201",
+      "x": 39.2,
+      "y": 24.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S12_EXTSW",
+      "note": "100nF EXT_SW RC debounce cap"
+    },
+    {
+      "ref": "J1501",
+      "x": 52.2,
+      "y": 6.5,
+      "rot": 180,
+      "lock": "hard",
+      "group": "S15_BMCISO",
+      "note": "DB142R-5.08-2P-GN BMC_OUT front wire-entry Y=+0.92mm (rot=180, zero-cross!)"
+    },
+    {
+      "ref": "N_D1501",
+      "x": 52.2,
+      "y": 16.4,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S15_BMCISO",
+      "note": "SMBJ33CA bidirectional TVS (Pin1 B left, Pin2 A right: zero crossing!)"
+    },
+    {
+      "ref": "U1301",
+      "x": 52.2,
+      "y": 23.4,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S13_BMC",
+      "note": "KAQY212A straddling >=5.4mm Top isolation moat"
+    },
+    {
+      "ref": "R1301",
+      "x": 54.8,
+      "y": 31.6,
+      "rot": 90,
+      "lock": "soft",
+      "group": "S13_BMC",
+      "note": "470R PhotoMOS LED current-limiting resistor"
+    },
+    {
+      "ref": "Q1401",
+      "x": 48.8,
+      "y": 31.8,
+      "rot": 180,
+      "lock": "soft",
+      "group": "S14_BMCDRV",
+      "note": "AO3400A BMC primary LED driver next to U1301.2"
+    },
+    {
+      "ref": "R1401",
+      "x": 44.5,
+      "y": 31.8,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S14_BMCDRV",
+      "note": "100R BMC gate series resistor"
+    },
+    {
+      "ref": "R1402",
+      "x": 44.5,
+      "y": 34.0,
+      "rot": 0,
+      "lock": "soft",
+      "group": "S14_BMCDRV",
+      "note": "10k ADX_P04_BMC_CTRL pull-down (failsafe off)"
+    }
+  ]
+}

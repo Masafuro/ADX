@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S08",
+    "parent_ref": "LED0801",
+    "parent_lcsc_id": "C2843785",
+    "parent_mpn": "XL-5050RGBC-2812B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 8,
+    "name": "S08_LED2_MID",
+    "title": "S08: 3-TIER PATLITE RGB LED [TIER 2 (MID / YELLOW)] — LED0801 XL-5050RGBC-2812B (3M PARENT)",
+    "subtitle": "5050 3.5~5.5V (-40~+85C, 4kHz PWM, 12mA/ch = 36mA max, built-in POR) | LED1_TO_LED2 -> LED2_TO_LED3"
+  },
+  "components": [
+    {
+      "ref": "LED0801",
+      "value": "XL-5050RGBC-2812B",
+      "role": "[PARENT] 5050 Addressable Full-Color RGB LED [TIER 2 (MID / YELLOW)] (3.5~5.5V, 4kHz PWM, -40~+85C)",
+      "x": 580,
+      "y": 480,
+      "rot": 0,
+      "mirror": true,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "1",
+          "b": "4"
+        },
+        {
+          "type": "above",
+          "a": "4",
+          "b": "3"
+        }
+      ],
+      "lcsc_id": "C2843785",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0801",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] LED0801 local 5V PWM decoupling MLCC (0603 Basic, datasheet p.8)",
+      "x": 690,
+      "y": 550,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_VBUS_LED_IN",
+      "dir": "IN",
+      "net": "VBUS_LED",
+      "x": 350,
+      "y": 590,
+      "rot": 0
+    },
+    {
+      "id": "P_LED1_TO_LED2",
+      "dir": "IN",
+      "net": "LED1_TO_LED2",
+      "x": 350,
+      "y": 485,
+      "rot": 0
+    },
+    {
+      "id": "P_LED2_TO_LED3",
+      "dir": "OUT",
+      "net": "LED2_TO_LED3",
+      "x": 780,
+      "y": 475,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_N_C0801_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 690.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_LED0801",
+      "type": "Ground",
+      "net": "GND",
+      "x": 505,
+      "y": 435,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "VBUS_LED": [
+      "PORT:P_VBUS_LED_IN",
+      "N_C0801.1",
+      "LED0801.1"
+    ],
+    "GND": [
+      "FLAG:F_GND_N_C0801_2",
+      "N_C0801.2",
+      "FLAG:F_GND_LED0801",
+      "LED0801.3"
+    ],
+    "LED1_TO_LED2": [
+      "PORT:P_LED1_TO_LED2",
+      "LED0801.4"
+    ],
+    "LED2_TO_LED3": [
+      "PORT:P_LED2_TO_LED3",
+      "LED0801.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "PORT:P_VBUS_LED_IN",
+        [
+          645.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        [
+          645.0,
+          590.0
+        ],
+        [
+          690.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "N_C0801.1",
+        [
+          690.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        [
+          645.0,
+          485.0
+        ],
+        [
+          645.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LED",
+      "path": [
+        "LED0801.1",
+        [
+          645.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0801_2",
+        "N_C0801.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          505.0,
+          475.0
+        ],
+        "LED0801.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_LED0801",
+        [
+          505.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "LED1_TO_LED2",
+      "path": [
+        "PORT:P_LED1_TO_LED2",
+        "LED0801.4"
+      ]
+    },
+    {
+      "net": "LED2_TO_LED3",
+      "path": [
+        "LED0801.2",
+        "PORT:P_LED2_TO_LED3"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S08_LED2_MID — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "5050 3.5~5.5V (-40~+85C, 4kHz PWM, 12mA/ch = 36mA max, built-in POR) | LED1_TO_LED2 -> LED2_TO_LED3",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "XL-5050RGBC-2812B (GRB 24-bit, 800kbps, 12mA/ch): Placed in 1x3 Patlite column (pitch 6.2mm, 1.2mm baffle). MSL-5, reflow 240+/-5C.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

@@ -191,7 +191,7 @@ hardware/SANDBOX/ADX/Andon_Card/
 - **主要タスク**:
   1. **4 ペルソナ多角 UX レビュー**をシルク実装前に先行実施：
      - **初見セットアップ者**: `ADX-BUS v5.0`（`v4.2` 混挿警告）、`VBUS 5V / GPIO 3.3V`、縦置き上下向き識別。
-     - **現場配線作業者**: 縦置き正立ラベル（`LED1 [TOP]` / `LED2 [BTM]`、`EXT_SW 2P (NO/NC)`、`BMC_OUT 2P (ISO / MAX 30V 0.5A)`、`LAN`）、端子間絶縁境界ライン。
+     - **現場配線作業者**: 縦置き正立ラベル（`LED1 [TOP]` / `LED2 [BTM]`、`EXT_SW 2P (NO/NC)`、`BMC_OUT 2P (ISO / MAX 30V 300mA)`、`LAN`）、端子間絶縁境界ライン。
      - **FW / MCP 開発者**: 裏面 20P ピン対応表、`74HC595` ビット順、`P01..P11` 機能割当、`W5500` SPI / `P05 RST` 対応。
      - **製造・検査担当**: `8858` 光学マーカー `M1〜M4`（表面および裏面キラル配置・DataMatrix Board ID 生成）、JLCPCB 注文番号枠（`JLCJLCJLCJLC`）、極性マーク。
   2. Hero / Assembly 仕分け（Designator 文字列自体は非改変）＋ Top / Bottom シルク実実装 ＋ 3 ビュー実レンダリング目視検証。
@@ -238,8 +238,8 @@ hardware/SANDBOX/ADX/Andon_Card/
 
 ## 5. 進捗トラッカー（G0 → G10）
 
-- [ ] **G0**：`concept.md` 6 項目確定（済）・開発計画立案（済）・専用部品棚 `parts_db/` 構築（PDF＋実測）・環境プリフライト → **G0 凍結**（`plan/approval.md`）
-- [ ] **G1**：`1_architecture/` 全体契約・3M 親頁マニフェスト・初期記名規約・`NT*` マップ・絶縁/EMC/光柱契約 → **G1 凍結**（`1_architecture/approval.md`）
+- [x] **G0**：`concept.md` 6 項目確定・開発計画立案・専用部品棚 `parts_db/` 構築（39/39 PDF＆実測・異常 0）・環境プリフライト → **G0 凍結**（[plan/approval.md](approval.md)）
+- [x] **G1**：`1_architecture/` 全体契約・3M 親頁マニフェスト・初期記名規約・`NT*` マップ・絶縁/EMC/光柱契約 → **G1 凍結**（[1_architecture/approval.md](../1_architecture/approval.md)）
 - [ ] **G2**：`2_pages/` PBP 回路図自律連続生成・毎頁独立 Read-Only PDF 監査・バッチ人間検収 → **G2 凍結**（`2_pages/approval.md`）
 - [ ] **G3**：`3_nets/` 統合・`One Net, One Rule`・全パッド幅事前監査・3-Way PCBA BOM ロック・Priority Tier・独立横断監査 → **G3 凍結**（`3_nets/approval.md`）
 - [ ] **G4**：`4_preplace/` 8858 禁止帯 8/8・`M1〜M4`・光柱 NPTH 穴・人間 `Lock` 協働 Pre-Place（配線ゼロ） → **G4 凍結**（`4_preplace/approval.md`）

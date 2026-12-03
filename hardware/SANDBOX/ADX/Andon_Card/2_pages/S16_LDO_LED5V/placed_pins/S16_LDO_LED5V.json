@@ -1,0 +1,127 @@
+[
+  {
+    "ref": "NT1601",
+    "lcsc_id": null,
+    "reducer_device": "ADX_RED_150_040",
+    "add_into_bom": false,
+    "pid": "ce329e7f194fc459",
+    "x": 290,
+    "y": 500,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "ce329e7f194fc459-e1",
+        "number": "1",
+        "name": "W",
+        "x": 270,
+        "y": 500
+      },
+      "2": {
+        "primitiveId": "ce329e7f194fc459-e5",
+        "number": "2",
+        "name": "T",
+        "x": 310,
+        "y": 500
+      }
+    }
+  },
+  {
+    "ref": "N_C1601",
+    "lcsc_id": "C29823",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "362d9513ea99f9e3",
+    "x": 390,
+    "y": 455,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "362d9513ea99f9e3-e5",
+        "number": "1",
+        "name": "1",
+        "x": 390,
+        "y": 470
+      },
+      "2": {
+        "primitiveId": "362d9513ea99f9e3-e9",
+        "number": "2",
+        "name": "2",
+        "x": 390,
+        "y": 440
+      }
+    }
+  },
+  {
+    "ref": "U1601",
+    "lcsc_id": "C174327",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "8de63d183ae21a62",
+    "x": 540,
+    "y": 490,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "8de63d183ae21a62-e5",
+        "number": "1",
+        "name": "IN",
+        "x": 500,
+        "y": 500
+      },
+      "2": {
+        "primitiveId": "8de63d183ae21a62-e9",
+        "number": "2",
+        "name": "NC",
+        "x": 500,
+        "y": 490
+      },
+      "3": {
+        "primitiveId": "8de63d183ae21a62-e13",
+        "number": "3",
+        "name": "GND",
+        "x": 500,
+        "y": 480
+      },
+      "4": {
+        "primitiveId": "8de63d183ae21a62-e17",
+        "number": "4",
+        "name": "GND",
+        "x": 580,
+        "y": 480
+      },
+      "5": {
+        "primitiveId": "8de63d183ae21a62-e21",
+        "number": "5",
+        "name": "OUT",
+        "x": 580,
+        "y": 500
+      }
+    }
+  },
+  {
+    "ref": "N_C1602",
+    "lcsc_id": "C15850",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "d1db613f0c8d504d",
+    "x": 695,
+    "y": 455,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "d1db613f0c8d504d-e10",
+        "number": "1",
+        "name": "1",
+        "x": 695,
+        "y": 475
+      },
+      "2": {
+        "primitiveId": "d1db613f0c8d504d-e4",
+        "number": "2",
+        "name": "2",
+        "x": 695,
+        "y": 435
+      }
+    }
+  }
+]

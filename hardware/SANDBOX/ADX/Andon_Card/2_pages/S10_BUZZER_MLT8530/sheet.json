@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S10",
+    "parent_ref": "BZ1001",
+    "parent_lcsc_id": "C94599",
+    "parent_mpn": "MLT-8530",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 10,
+    "name": "S10_BUZZER_MLT8530",
+    "title": "S10: PASSIVE BUZZER — BZ1001 MLT-8530 (3M PARENT)",
+    "subtitle": "Card 3.3V driven (2.5~4.5Vo-p, 2.7kHz, 95mA max, -20~+70C) + N_D1001 (BAT54WS flyback) + C1001 (10uF local bypass)"
+  },
+  "components": [
+    {
+      "ref": "BZ1001",
+      "value": "MLT-8530",
+      "role": "[PARENT] 3.6V 2.7kHz SMD Electromagnetic Passive Buzzer (Card 3.3V driven)",
+      "x": 620,
+      "y": 495,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C94599",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_D1001",
+      "value": "BAT54WS-7-F",
+      "role": "[NEAR] Flyback Schottky diode across buzzer coil (Pin1=K->3V3, Pin2=A->BUZZER_N, IO=100mA / IFRM=300mA)",
+      "x": 460,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C124205",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1001",
+      "value": "10uF 25V X5R",
+      "role": "Local 3.3V decoupling cap for 95mA buzzer PWM switching (0805 Basic)",
+      "x": 360,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_BUZZER_N",
+      "dir": "OUT",
+      "net": "BUZZER_N",
+      "x": 760,
+      "y": 430,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_3V3_BUZ",
+      "type": "Power",
+      "net": "3V3",
+      "x": 360,
+      "y": 570,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C1001_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 360.0,
+      "y": 425.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "BZ1001",
+      "pin": "3",
+      "reason": "MLT-8530 Dummy Pad #1 (mechanical solder pad only per datasheet p.2/p.4)."
+    },
+    {
+      "ref": "BZ1001",
+      "pin": "4",
+      "reason": "MLT-8530 Dummy Pad #2 (mechanical solder pad only per datasheet p.2/p.4)."
+    }
+  ],
+  "connections": {
+    "3V3": [
+      "FLAG:F_3V3_BUZ",
+      "BZ1001.1",
+      "C1001.1",
+      "N_D1001.1"
+    ],
+    "GND": [
+      "FLAG:F_GND_C1001_2",
+      "C1001.2"
+    ],
+    "BUZZER_N": [
+      "PORT:P_BUZZER_N",
+      "BZ1001.2",
+      "N_D1001.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3",
+      "path": [
+        [
+          360.0,
+          535.0
+        ],
+        "FLAG:F_3V3_BUZ"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          360.0,
+          535.0
+        ],
+        [
+          460.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          460.0,
+          535.0
+        ],
+        [
+          575.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          575.0,
+          500.0
+        ],
+        [
+          575.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          575.0,
+          500.0
+        ],
+        "BZ1001.1"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "C1001.1",
+        [
+          360.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_D1001.1",
+        [
+          460.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_C1001_2",
+        "C1001.2"
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "path": [
+        [
+          565.0,
+          490.0
+        ],
+        "BZ1001.2"
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "path": [
+        [
+          565.0,
+          430.0
+        ],
+        [
+          565.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "path": [
+        [
+          565.0,
+          430.0
+        ],
+        "PORT:P_BUZZER_N"
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "path": [
+        [
+          460.0,
+          430.0
+        ],
+        [
+          565.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZZER_N",
+      "path": [
+        [
+          460.0,
+          430.0
+        ],
+        "N_D1001.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S10_BUZZER_MLT8530 — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "Card 3.3V driven (2.5~4.5Vo-p, 2.7kHz, 95mA max, -20~+70C) + N_D1001 (BAT54WS flyback) + C1001 (10uF local bypass)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "CRITICAL: MLT-8530 max operating voltage is 4.5Vo-p — MUST run on Card 3.3V (NOT 5V VBUS). Reflow max 250C, No-Clean.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

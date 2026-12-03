@@ -1,0 +1,1043 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S05",
+    "parent_ref": "J0501",
+    "parent_lcsc_id": "C12074",
+    "parent_mpn": "HR911105A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 5,
+    "name": "S05_RJ45_HR911105A",
+    "title": "S05: RJ45 100BASE-TX MAGJACK — J0501 HR911105A (3M PARENT)",
+    "subtitle": "HanRun HR911105A (0~+70C, 1500Vrms, internal 4x75R+1nF2kV) | Separate-CT 49.9R 1% x4 | Link/Act LEDs | Shield 1nF 2kV"
+  },
+  "components": [
+    {
+      "ref": "J0501",
+      "value": "HR911105A",
+      "role": "[PARENT] RJ45 MagJack w/ LEDs (0~+70C, separate TCT/RCT, internal Bob Smith)",
+      "x": 740,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "6",
+          "b": "1"
+        },
+        {
+          "type": "right_of",
+          "a": "SH1",
+          "b": "8"
+        }
+      ],
+      "lcsc_id": "C12074",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_R0504",
+      "value": "49.9R 1%",
+      "role": "[NEAR] 100BASE-TX RXN 49.9R 1% termination to RCT",
+      "x": 460,
+      "y": 645,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C269902",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_R0503",
+      "value": "49.9R 1%",
+      "role": "[NEAR] 100BASE-TX RXP 49.9R 1% termination to RCT",
+      "x": 460,
+      "y": 585,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C269902",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0502",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] RX center-tap AC GND bypass (0603 Basic)",
+      "x": 340,
+      "y": 645,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_R0502",
+      "value": "49.9R 1%",
+      "role": "[NEAR] 100BASE-TX TXN 49.9R 1% pull-up to 3V3_AVDD",
+      "x": 460,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C269902",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_R0501",
+      "value": "49.9R 1%",
+      "role": "[NEAR] 100BASE-TX TXP 49.9R 1% pull-up to 3V3_AVDD",
+      "x": 460,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C269902",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0501",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] TX center-tap 3V3_AVDD decoupling (0603 Basic)",
+      "x": 340,
+      "y": 415,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0505",
+      "value": "150R 1%",
+      "role": "RJ45 Green Link LED resistor (3.3V -> ~8mA, 0603 Basic)",
+      "x": 480,
+      "y": 330,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C22808",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0506",
+      "value": "150R 1%",
+      "role": "RJ45 Yellow Act LED resistor (3.3V -> ~8mA, 0603 Basic)",
+      "x": 555,
+      "y": 330,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C22808",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0503",
+      "value": "1nF 2kV X7R",
+      "role": "RJ45 metal shield AC-coupling cap to GND (1206 Basic, W5500-EVB-Pico)",
+      "x": 920,
+      "y": 370,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C9196",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ETH_RXN",
+      "dir": "OUT",
+      "net": "ETH_RXN",
+      "x": 230,
+      "y": 675,
+      "rot": 180
+    },
+    {
+      "id": "P_ETH_RXP",
+      "dir": "OUT",
+      "net": "ETH_RXP",
+      "x": 230,
+      "y": 555,
+      "rot": 180
+    },
+    {
+      "id": "P_ETH_TXN",
+      "dir": "IN",
+      "net": "ETH_TXN",
+      "x": 230,
+      "y": 510,
+      "rot": 0
+    },
+    {
+      "id": "P_ETH_TXP",
+      "dir": "IN",
+      "net": "ETH_TXP",
+      "x": 230,
+      "y": 390,
+      "rot": 0
+    },
+    {
+      "id": "P_W5500_LINKLED",
+      "dir": "IN",
+      "net": "W5500_LINKLED",
+      "x": 230,
+      "y": 345,
+      "rot": 0
+    },
+    {
+      "id": "P_W5500_ACTLED",
+      "dir": "IN",
+      "net": "W5500_ACTLED",
+      "x": 230,
+      "y": 265,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_RCT",
+      "type": "Ground",
+      "net": "GND",
+      "x": 340,
+      "y": 690,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_AVDD_TCT",
+      "type": "Power",
+      "net": "3V3_AVDD",
+      "x": 340,
+      "y": 485,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0501_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 340.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CHS",
+      "type": "Ground",
+      "net": "GND",
+      "x": 590,
+      "y": 460,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_LGRN",
+      "type": "Power",
+      "net": "3V3",
+      "x": 480,
+      "y": 285,
+      "rot": 180
+    },
+    {
+      "id": "F_3V3_LYEL",
+      "type": "Power",
+      "net": "3V3",
+      "x": 555,
+      "y": 285,
+      "rot": 180
+    },
+    {
+      "id": "F_GND_C0503_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 920.0,
+      "y": 325.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "J0501",
+      "pin": "7",
+      "reason": "HR911105A Pin 7 is internally N.C. per HanRun datasheet page 1."
+    }
+  ],
+  "connections": {
+    "ETH_RXN": [
+      "PORT:P_ETH_RXN",
+      "J0501.6",
+      "N_R0504.1"
+    ],
+    "ETH_RXP": [
+      "PORT:P_ETH_RXP",
+      "J0501.3",
+      "N_R0503.2"
+    ],
+    "ETH_RX_CT": [
+      "J0501.5",
+      "N_R0504.2",
+      "N_R0503.1",
+      "N_C0502.2"
+    ],
+    "GND": [
+      "FLAG:F_GND_RCT",
+      "N_C0502.1",
+      "FLAG:F_GND_N_C0501_2",
+      "N_C0501.2",
+      "FLAG:F_GND_CHS",
+      "J0501.8",
+      "FLAG:F_GND_C0503_2",
+      "C0503.2"
+    ],
+    "ETH_TXN": [
+      "PORT:P_ETH_TXN",
+      "J0501.2",
+      "N_R0502.1"
+    ],
+    "ETH_TXP": [
+      "PORT:P_ETH_TXP",
+      "J0501.1",
+      "N_R0501.2"
+    ],
+    "3V3_AVDD": [
+      "J0501.4",
+      "N_R0502.2",
+      "N_R0501.1",
+      "FLAG:F_3V3_AVDD_TCT",
+      "N_C0501.1"
+    ],
+    "RJ45_LED_GRN_A": [
+      "J0501.9",
+      "R0505.1"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_LGRN",
+      "R0505.2",
+      "FLAG:F_3V3_LYEL",
+      "R0506.2"
+    ],
+    "W5500_LINKLED": [
+      "PORT:P_W5500_LINKLED",
+      "J0501.10"
+    ],
+    "RJ45_LED_YEL_A": [
+      "J0501.12",
+      "R0506.1"
+    ],
+    "W5500_ACTLED": [
+      "PORT:P_W5500_ACTLED",
+      "J0501.11"
+    ],
+    "ETH_SHIELD": [
+      "J0501.SH1",
+      "C0503.1",
+      "J0501.SH2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "ETH_RXN",
+      "path": [
+        [
+          590.0,
+          550.0
+        ],
+        "J0501.6"
+      ]
+    },
+    {
+      "net": "ETH_RXN",
+      "path": [
+        [
+          590.0,
+          550.0
+        ],
+        [
+          590.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RXN",
+      "path": [
+        "PORT:P_ETH_RXN",
+        [
+          460.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RXN",
+      "path": [
+        [
+          460.0,
+          675.0
+        ],
+        [
+          590.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "path": [
+        [
+          570.0,
+          540.0
+        ],
+        "J0501.5"
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "path": [
+        [
+          570.0,
+          540.0
+        ],
+        [
+          570.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "path": [
+        [
+          340.0,
+          615.0
+        ],
+        [
+          460.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "path": [
+        [
+          460.0,
+          615.0
+        ],
+        [
+          570.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RXP",
+      "path": [
+        [
+          550.0,
+          530.0
+        ],
+        "J0501.3"
+      ]
+    },
+    {
+      "net": "ETH_RXP",
+      "path": [
+        [
+          550.0,
+          530.0
+        ],
+        [
+          550.0,
+          555.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RXP",
+      "path": [
+        "PORT:P_ETH_RXP",
+        [
+          460.0,
+          555.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RXP",
+      "path": [
+        [
+          460.0,
+          555.0
+        ],
+        [
+          550.0,
+          555.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RXN",
+      "path": [
+        "N_R0504.1",
+        [
+          460.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "path": [
+        [
+          460.0,
+          615.0
+        ],
+        "N_R0504.2"
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "path": [
+        "N_R0503.1",
+        [
+          460.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_RXP",
+      "path": [
+        [
+          460.0,
+          555.0
+        ],
+        "N_R0503.2"
+      ]
+    },
+    {
+      "net": "ETH_RX_CT",
+      "path": [
+        [
+          340.0,
+          615.0
+        ],
+        "N_C0502.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0502.1",
+        "FLAG:F_GND_RCT"
+      ]
+    },
+    {
+      "net": "ETH_TXN",
+      "path": [
+        "PORT:P_ETH_TXN",
+        [
+          460.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_TXN",
+      "path": [
+        [
+          460.0,
+          510.0
+        ],
+        "J0501.2"
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          550.0,
+          500.0
+        ],
+        "J0501.4"
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          550.0,
+          450.0
+        ],
+        [
+          550.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          340.0,
+          450.0
+        ],
+        [
+          460.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          460.0,
+          450.0
+        ],
+        [
+          550.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_TXP",
+      "path": [
+        [
+          570.0,
+          490.0
+        ],
+        "J0501.1"
+      ]
+    },
+    {
+      "net": "ETH_TXP",
+      "path": [
+        [
+          570.0,
+          390.0
+        ],
+        [
+          570.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_TXP",
+      "path": [
+        "PORT:P_ETH_TXP",
+        [
+          460.0,
+          390.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_TXP",
+      "path": [
+        [
+          460.0,
+          390.0
+        ],
+        [
+          570.0,
+          390.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_TXN",
+      "path": [
+        "N_R0502.1",
+        [
+          460.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          460.0,
+          450.0
+        ],
+        "N_R0502.2"
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        "N_R0501.1",
+        [
+          460.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_TXP",
+      "path": [
+        [
+          460.0,
+          390.0
+        ],
+        "N_R0501.2"
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          340.0,
+          450.0
+        ],
+        "FLAG:F_3V3_AVDD_TCT"
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        "N_C0501.1",
+        [
+          340.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0501_2",
+        "N_C0501.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_CHS",
+        "J0501.8"
+      ]
+    },
+    {
+      "net": "RJ45_LED_GRN_A",
+      "path": [
+        [
+          610.0,
+          440.0
+        ],
+        "J0501.9"
+      ]
+    },
+    {
+      "net": "RJ45_LED_GRN_A",
+      "path": [
+        [
+          610.0,
+          365.0
+        ],
+        [
+          610.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "RJ45_LED_GRN_A",
+      "path": [
+        [
+          480.0,
+          365.0
+        ],
+        [
+          610.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "RJ45_LED_GRN_A",
+      "path": [
+        "R0505.1",
+        [
+          480.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "FLAG:F_3V3_LGRN",
+        "R0505.2"
+      ]
+    },
+    {
+      "net": "W5500_LINKLED",
+      "path": [
+        [
+          595.0,
+          430.0
+        ],
+        "J0501.10"
+      ]
+    },
+    {
+      "net": "W5500_LINKLED",
+      "path": [
+        [
+          595.0,
+          345.0
+        ],
+        [
+          595.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_LINKLED",
+      "path": [
+        "PORT:P_W5500_LINKLED",
+        [
+          595.0,
+          345.0
+        ]
+      ]
+    },
+    {
+      "net": "RJ45_LED_YEL_A",
+      "path": [
+        [
+          620.0,
+          410.0
+        ],
+        "J0501.12"
+      ]
+    },
+    {
+      "net": "RJ45_LED_YEL_A",
+      "path": [
+        [
+          620.0,
+          355.0
+        ],
+        [
+          620.0,
+          410.0
+        ]
+      ]
+    },
+    {
+      "net": "RJ45_LED_YEL_A",
+      "path": [
+        [
+          555.0,
+          355.0
+        ],
+        [
+          620.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "RJ45_LED_YEL_A",
+      "path": [
+        "R0506.1",
+        [
+          555.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "FLAG:F_3V3_LYEL",
+        "R0506.2"
+      ]
+    },
+    {
+      "net": "W5500_ACTLED",
+      "path": [
+        [
+          585.0,
+          400.0
+        ],
+        "J0501.11"
+      ]
+    },
+    {
+      "net": "W5500_ACTLED",
+      "path": [
+        [
+          585.0,
+          265.0
+        ],
+        [
+          585.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_ACTLED",
+      "path": [
+        "PORT:P_W5500_ACTLED",
+        [
+          585.0,
+          265.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_SHIELD",
+      "path": [
+        "J0501.SH1",
+        [
+          890.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_SHIELD",
+      "path": [
+        [
+          890.0,
+          400.0
+        ],
+        [
+          890.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_SHIELD",
+      "path": [
+        [
+          890.0,
+          400.0
+        ],
+        [
+          920.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_SHIELD",
+      "path": [
+        "C0503.1",
+        [
+          920.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "net": "ETH_SHIELD",
+      "path": [
+        "J0501.SH2",
+        [
+          890.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_C0503_2",
+        "C0503.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S05_RJ45_HR911105A — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "HanRun HR911105A (0~+70C, 1500Vrms, internal 4x75R+1nF2kV) | Separate-CT 49.9R 1% x4 | Link/Act LEDs | Shield 1nF 2kV",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 230,
+      "text": "WIZnet Separate-CT 100BASE-TX termination. HR911105A embeds 4x75R+1nF2kV Bob Smith to P8 (CHS GND -> GND).",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}

@@ -1,0 +1,1748 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Andon CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S03",
+    "parent_ref": "U0301",
+    "parent_lcsc_id": "C32843",
+    "parent_mpn": "W5500",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 3,
+    "name": "S03_ETH_W5500",
+    "title": "S03: ETHERNET CONTROLLER — U0301 W5500 (3M PARENT + N_NT0301 / N_NT0302)",
+    "subtitle": "W5500 LQFP-48 | 3V3->FB0301->3V3_AVDD->N_NT0302->AVDD | 3V3->N_NT0301->VDD | EXRES1=12.4k | TOCAP=4.7uF | 1V2O=10nF"
+  },
+  "components": [
+    {
+      "ref": "U0301",
+      "value": "W5500",
+      "role": "[PARENT] WIZnet Hardwired TCP/IP Ethernet Controller (LQFP-48, -40~+85C)",
+      "x": 550,
+      "y": 465,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "24"
+        },
+        {
+          "type": "right_of",
+          "a": "48",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C32843",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_R0301",
+      "value": "12.4k 1%",
+      "role": "[NEAR] W5500 EXRES1 (Pin10) analog bias resistor (12.4k 1% to AGND)",
+      "x": 365,
+      "y": 455,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C22865",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0307",
+      "value": "4.7uF 50V X7R",
+      "role": "[NEAR] W5500 TOCAP (Pin20) mandatory 4.7uF cap (1206 Basic)",
+      "x": 305,
+      "y": 355,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C29823",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0308",
+      "value": "10nF 50V X7R",
+      "role": "[NEAR] W5500 1V2O (Pin22) internal 1.2V LDO cap (0603 Basic)",
+      "x": 370,
+      "y": 335,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C57112",
+      "add_into_bom": true
+    },
+    {
+      "ref": "FB0301",
+      "value": "220R@100MHz 1.4A",
+      "role": "W5500 AVDD ferrite bead filter (PZ1608U221-1R4TF)",
+      "x": 200,
+      "y": 695,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C74333",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0301",
+      "value": "10uF 25V X5R",
+      "role": "W5500 3V3_AVDD bulk MLCC (0805 Basic)",
+      "x": 285,
+      "y": 660,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_NT0302",
+      "value": "0.40->0.20mm",
+      "role": "[NEAR] 3V3_AVDD (0.40mm) -> 3V3_W5500_AVDD (0.20mm)",
+      "x": 355,
+      "y": 695,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "reducer_device": "ADX_RED_040_020",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0302",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] W5500 AVDD HF bypass MLCC (100nF 50V X7R)",
+      "x": 445,
+      "y": 660,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0303",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] W5500 AVDD HF bypass MLCC (100nF 50V X7R)",
+      "x": 495,
+      "y": 660,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0304",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] W5500 AVDD HF bypass MLCC (100nF 50V X7R)",
+      "x": 545,
+      "y": 660,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0305",
+      "value": "10nF 50V X7R",
+      "role": "[NEAR] W5500 AVDD HF bypass MLCC (10nF 50V X7R)",
+      "x": 600,
+      "y": 660,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C57112",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0304",
+      "value": "10k 1%",
+      "role": "W5500 PMODE[2:0]=111 (All-capable Auto-Negotiation) PU",
+      "x": 720,
+      "y": 575,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0303",
+      "value": "10k 1%",
+      "role": "W5500 RSTn pull-up (forms ~1ms POR RC with C0309 >= 500us)",
+      "x": 760,
+      "y": 505,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0309",
+      "value": "100nF 50V X7R",
+      "role": "W5500 RSTn POR delay cap (0603 Basic)",
+      "x": 830,
+      "y": 505,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0302",
+      "value": "10k 1%",
+      "role": "W5500 SCSn pull-up (keeps SPI bus deselected during boot)",
+      "x": 980,
+      "y": 455,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0306",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] W5500 digital VDD (Pin28) bypass MLCC (0603 Basic)",
+      "x": 795,
+      "y": 290,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_NT0301",
+      "value": "0.40->0.20mm",
+      "role": "[NEAR] 3V3 (0.40mm) -> 3V3_W5500_VDD (0.20mm for Pin28)",
+      "x": 865,
+      "y": 325,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "reducer_device": "ADX_RED_040_020",
+      "add_into_bom": false
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ETH_TXN",
+      "dir": "OUT",
+      "net": "ETH_TXN",
+      "x": 215,
+      "y": 580.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ETH_TXP",
+      "dir": "OUT",
+      "net": "ETH_TXP",
+      "x": 215,
+      "y": 570.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ETH_RXN",
+      "dir": "IN",
+      "net": "ETH_RXN",
+      "x": 215,
+      "y": 540.0,
+      "rot": 0
+    },
+    {
+      "id": "P_ETH_RXP",
+      "dir": "IN",
+      "net": "ETH_RXP",
+      "x": 215,
+      "y": 530.0,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P05_W5500_RST",
+      "dir": "IN",
+      "net": "ADX_P05_W5500_RST",
+      "x": 865,
+      "y": 470,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P09_SPI_MOSI",
+      "dir": "IN",
+      "net": "ADX_P09_SPI_MOSI",
+      "x": 770,
+      "y": 450.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P10_SPI_MISO",
+      "dir": "OUT",
+      "net": "ADX_P10_SPI_MISO",
+      "x": 770,
+      "y": 440.0,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P11_SPI_SCK",
+      "dir": "IN",
+      "net": "ADX_P11_SPI_SCK",
+      "x": 770,
+      "y": 430.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P08_W5500_CS",
+      "dir": "IN",
+      "net": "ADX_P08_W5500_CS",
+      "x": 1010,
+      "y": 420,
+      "rot": 180
+    },
+    {
+      "id": "P_W5500_XO",
+      "dir": "BI",
+      "net": "W5500_XO",
+      "x": 770,
+      "y": 410.0,
+      "rot": 0
+    },
+    {
+      "id": "P_W5500_XI",
+      "dir": "BI",
+      "net": "W5500_XI",
+      "x": 770,
+      "y": 400.0,
+      "rot": 0
+    },
+    {
+      "id": "P_W5500_ACTLED",
+      "dir": "OUT",
+      "net": "W5500_ACTLED",
+      "x": 740,
+      "y": 370,
+      "rot": 0
+    },
+    {
+      "id": "P_W5500_LINKLED",
+      "dir": "OUT",
+      "net": "W5500_LINKLED",
+      "x": 740,
+      "y": 350,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_AGND_L",
+      "type": "Ground",
+      "net": "GND",
+      "x": 445,
+      "y": 300,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_R0301_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 365.0,
+      "y": 410.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0307_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 305.0,
+      "y": 315.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0308_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 370.0,
+      "y": 290.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_FB",
+      "type": "Power",
+      "net": "3V3",
+      "x": 150,
+      "y": 720,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_AVDD_OUT",
+      "type": "Power",
+      "net": "3V3_AVDD",
+      "x": 285,
+      "y": 720,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C0301_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 285.0,
+      "y": 620.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0302_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 445.0,
+      "y": 620.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0303_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 495.0,
+      "y": 620.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0304_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 545.0,
+      "y": 620.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0305_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 600.0,
+      "y": 620.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_P48",
+      "type": "Ground",
+      "net": "GND",
+      "x": 670,
+      "y": 580,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_R0304_1",
+      "type": "Power",
+      "net": "3V3",
+      "x": 720.0,
+      "y": 620.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_R0303_1",
+      "type": "Power",
+      "net": "3V3",
+      "x": 760.0,
+      "y": 550.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C0309",
+      "type": "Ground",
+      "net": "GND",
+      "x": 830,
+      "y": 550,
+      "rot": 180
+    },
+    {
+      "id": "F_3V3_R0302_1",
+      "type": "Power",
+      "net": "3V3",
+      "x": 980.0,
+      "y": 495.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_P29",
+      "type": "Ground",
+      "net": "GND",
+      "x": 680,
+      "y": 390,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_N_C0306_2",
+      "type": "Ground",
+      "net": "GND",
+      "x": 795.0,
+      "y": 250.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_VDD",
+      "type": "Power",
+      "net": "3V3",
+      "x": 925,
+      "y": 355,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0301",
+      "pin": "7",
+      "reason": "W5500 Pin 7 (DNC): Do Not Connect per Datasheet Table 2."
+    },
+    {
+      "ref": "U0301",
+      "pin": "12",
+      "reason": "W5500 Pin 12 (NC): Internally not connected."
+    },
+    {
+      "ref": "U0301",
+      "pin": "13",
+      "reason": "W5500 Pin 13 (NC): Internally not connected."
+    },
+    {
+      "ref": "U0301",
+      "pin": "18",
+      "reason": "W5500 Pin 18 (VBG): Bandgap output 1.2V; MUST be left floating per Datasheet Table 2."
+    },
+    {
+      "ref": "U0301",
+      "pin": "24",
+      "reason": "W5500 Pin 24 (SPDLED): Unused status LED output."
+    },
+    {
+      "ref": "U0301",
+      "pin": "26",
+      "reason": "W5500 Pin 26 (DUPLED): Unused status LED output."
+    },
+    {
+      "ref": "U0301",
+      "pin": "36",
+      "reason": "W5500 Pin 36 (INTn): Polling mode per G0 decision #5 (P06/P07 kept free for I2C)."
+    },
+    {
+      "ref": "U0301",
+      "pin": "38",
+      "reason": "W5500 Pin 38 (RSVD): Internal pull-down, leave NC per Datasheet Table 2."
+    },
+    {
+      "ref": "U0301",
+      "pin": "39",
+      "reason": "W5500 Pin 39 (RSVD): Internal pull-down, leave NC per Datasheet Table 2."
+    },
+    {
+      "ref": "U0301",
+      "pin": "40",
+      "reason": "W5500 Pin 40 (RSVD): Internal pull-down, leave NC per Datasheet Table 2."
+    },
+    {
+      "ref": "U0301",
+      "pin": "41",
+      "reason": "W5500 Pin 41 (RSVD): Internal pull-down, leave NC per Datasheet Table 2."
+    },
+    {
+      "ref": "U0301",
+      "pin": "42",
+      "reason": "W5500 Pin 42 (RSVD): Internal pull-down, leave NC per Datasheet Table 2."
+    },
+    {
+      "ref": "U0301",
+      "pin": "46",
+      "reason": "W5500 Pin 46 (NC): Internally not connected."
+    },
+    {
+      "ref": "U0301",
+      "pin": "47",
+      "reason": "W5500 Pin 47 (NC): Internally not connected."
+    }
+  ],
+  "connections": {
+    "ETH_TXN": [
+      "PORT:P_ETH_TXN",
+      "U0301.1"
+    ],
+    "ETH_TXP": [
+      "PORT:P_ETH_TXP",
+      "U0301.2"
+    ],
+    "ETH_RXN": [
+      "PORT:P_ETH_RXN",
+      "U0301.5"
+    ],
+    "ETH_RXP": [
+      "PORT:P_ETH_RXP",
+      "U0301.6"
+    ],
+    "GND": [
+      "U0301.3",
+      "U0301.9",
+      "U0301.14",
+      "U0301.16",
+      "U0301.19",
+      "U0301.23",
+      "FLAG:F_GND_AGND_L",
+      "FLAG:F_GND_N_R0301_2",
+      "N_R0301.2",
+      "FLAG:F_GND_N_C0307_2",
+      "N_C0307.2",
+      "FLAG:F_GND_N_C0308_2",
+      "N_C0308.2",
+      "FLAG:F_GND_C0301_2",
+      "C0301.2",
+      "FLAG:F_GND_N_C0302_2",
+      "N_C0302.2",
+      "FLAG:F_GND_N_C0303_2",
+      "N_C0303.2",
+      "FLAG:F_GND_N_C0304_2",
+      "N_C0304.2",
+      "FLAG:F_GND_N_C0305_2",
+      "N_C0305.2",
+      "FLAG:F_GND_P48",
+      "U0301.48",
+      "FLAG:F_GND_C0309",
+      "C0309.1",
+      "FLAG:F_GND_P29",
+      "U0301.29",
+      "FLAG:F_GND_N_C0306_2",
+      "N_C0306.2"
+    ],
+    "3V3_W5500_AVDD": [
+      "U0301.4",
+      "U0301.8",
+      "U0301.11",
+      "U0301.15",
+      "U0301.17",
+      "U0301.21",
+      "N_NT0302.2",
+      "N_C0302.1",
+      "N_C0303.1",
+      "N_C0304.1",
+      "N_C0305.1"
+    ],
+    "W5500_EXRES1": [
+      "U0301.10",
+      "N_R0301.1"
+    ],
+    "W5500_TOCAP": [
+      "U0301.20",
+      "N_C0307.1"
+    ],
+    "W5500_1V2O": [
+      "U0301.22",
+      "N_C0308.1"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_FB",
+      "FB0301.1",
+      "FLAG:F_3V3_R0304_1",
+      "R0304.1",
+      "FLAG:F_3V3_R0303_1",
+      "R0303.1",
+      "FLAG:F_3V3_R0302_1",
+      "R0302.1",
+      "FLAG:F_3V3_VDD",
+      "N_NT0301.1"
+    ],
+    "3V3_AVDD": [
+      "FLAG:F_3V3_AVDD_OUT",
+      "FB0301.2",
+      "N_NT0302.1",
+      "C0301.1"
+    ],
+    "W5500_PMODE_HI": [
+      "U0301.43",
+      "U0301.45",
+      "U0301.44",
+      "R0304.2"
+    ],
+    "ADX_P05_W5500_RST": [
+      "PORT:P_ADX_P05_W5500_RST",
+      "U0301.37",
+      "R0303.2",
+      "C0309.2"
+    ],
+    "ADX_P09_SPI_MOSI": [
+      "PORT:P_ADX_P09_SPI_MOSI",
+      "U0301.35"
+    ],
+    "ADX_P10_SPI_MISO": [
+      "PORT:P_ADX_P10_SPI_MISO",
+      "U0301.34"
+    ],
+    "ADX_P11_SPI_SCK": [
+      "PORT:P_ADX_P11_SPI_SCK",
+      "U0301.33"
+    ],
+    "ADX_P08_W5500_CS": [
+      "PORT:P_ADX_P08_W5500_CS",
+      "U0301.32",
+      "R0302.2"
+    ],
+    "W5500_XO": [
+      "PORT:P_W5500_XO",
+      "U0301.31"
+    ],
+    "W5500_XI": [
+      "PORT:P_W5500_XI",
+      "U0301.30"
+    ],
+    "3V3_W5500_VDD": [
+      "U0301.28",
+      "N_NT0301.2",
+      "N_C0306.1"
+    ],
+    "W5500_ACTLED": [
+      "PORT:P_W5500_ACTLED",
+      "U0301.27"
+    ],
+    "W5500_LINKLED": [
+      "PORT:P_W5500_LINKLED",
+      "U0301.25"
+    ]
+  },
+  "wires": [
+    {
+      "net": "ETH_TXN",
+      "path": [
+        "PORT:P_ETH_TXN",
+        "U0301.1"
+      ]
+    },
+    {
+      "net": "ETH_TXP",
+      "path": [
+        "PORT:P_ETH_TXP",
+        "U0301.2"
+      ]
+    },
+    {
+      "net": "ETH_RXN",
+      "path": [
+        "PORT:P_ETH_RXN",
+        "U0301.5"
+      ]
+    },
+    {
+      "net": "ETH_RXP",
+      "path": [
+        "PORT:P_ETH_RXP",
+        "U0301.6"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          560.0
+        ],
+        "U0301.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          500.0
+        ],
+        "U0301.9"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          450.0
+        ],
+        "U0301.14"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          430.0
+        ],
+        "U0301.16"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          400.0
+        ],
+        "U0301.19"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          360.0
+        ],
+        "U0301.23"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          320.0
+        ],
+        [
+          445.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          360.0
+        ],
+        [
+          445.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          400.0
+        ],
+        [
+          445.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          430.0
+        ],
+        [
+          445.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          450.0
+        ],
+        [
+          445.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          445.0,
+          500.0
+        ],
+        [
+          445.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_AGND_L",
+        [
+          445.0,
+          320.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          550.0
+        ],
+        "U0301.4"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        "U0301.8"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          480.0
+        ],
+        "U0301.11"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          440.0
+        ],
+        "U0301.15"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          420.0
+        ],
+        "U0301.17"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          380.0
+        ],
+        "U0301.21"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          380.0
+        ],
+        [
+          420.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          420.0
+        ],
+        [
+          420.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          440.0
+        ],
+        [
+          420.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          480.0
+        ],
+        [
+          420.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        [
+          420.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          550.0
+        ],
+        [
+          420.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_EXRES1",
+      "path": [
+        [
+          365.0,
+          490.0
+        ],
+        "U0301.10"
+      ]
+    },
+    {
+      "net": "W5500_EXRES1",
+      "path": [
+        "N_R0301.1",
+        [
+          365.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_R0301_2",
+        "N_R0301.2"
+      ]
+    },
+    {
+      "net": "W5500_TOCAP",
+      "path": [
+        [
+          305.0,
+          390.0
+        ],
+        "U0301.20"
+      ]
+    },
+    {
+      "net": "W5500_TOCAP",
+      "path": [
+        "N_C0307.1",
+        [
+          305.0,
+          390.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0307_2",
+        "N_C0307.2"
+      ]
+    },
+    {
+      "net": "W5500_1V2O",
+      "path": [
+        [
+          370.0,
+          370.0
+        ],
+        "U0301.22"
+      ]
+    },
+    {
+      "net": "W5500_1V2O",
+      "path": [
+        "N_C0308.1",
+        [
+          370.0,
+          370.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0308_2",
+        "N_C0308.2"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          150.0,
+          695.0
+        ],
+        "FLAG:F_3V3_FB"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          150.0,
+          695.0
+        ],
+        "FB0301.1"
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        "FB0301.2",
+        [
+          285.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          285.0,
+          695.0
+        ],
+        "N_NT0302.1"
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        "C0301.1",
+        [
+          285.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_AVDD",
+      "path": [
+        [
+          285.0,
+          695.0
+        ],
+        "FLAG:F_3V3_AVDD_OUT"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_C0301_2",
+        "C0301.2"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        "N_NT0302.2",
+        [
+          420.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          420.0,
+          695.0
+        ],
+        [
+          445.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          445.0,
+          695.0
+        ],
+        [
+          495.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          495.0,
+          695.0
+        ],
+        [
+          545.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        [
+          545.0,
+          695.0
+        ],
+        [
+          600.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        "N_C0302.1",
+        [
+          445.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0302_2",
+        "N_C0302.2"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        "N_C0303.1",
+        [
+          495.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0303_2",
+        "N_C0303.2"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        "N_C0304.1",
+        [
+          545.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0304_2",
+        "N_C0304.2"
+      ]
+    },
+    {
+      "net": "3V3_W5500_AVDD",
+      "path": [
+        "N_C0305.1",
+        [
+          600.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0305_2",
+        "N_C0305.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U0301.48",
+        "FLAG:F_GND_P48"
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "path": [
+        "U0301.43",
+        [
+          660.0,
+          530.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "path": [
+        [
+          660.0,
+          530.0
+        ],
+        [
+          660.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "path": [
+        [
+          660.0,
+          540.0
+        ],
+        [
+          660.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "path": [
+        "U0301.45",
+        [
+          660.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "path": [
+        "U0301.44",
+        [
+          660.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "path": [
+        [
+          660.0,
+          540.0
+        ],
+        [
+          720.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "W5500_PMODE_HI",
+      "path": [
+        [
+          720.0,
+          540.0
+        ],
+        "R0304.2"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R0304.1",
+        "FLAG:F_3V3_R0304_1"
+      ]
+    },
+    {
+      "net": "ADX_P05_W5500_RST",
+      "path": [
+        "U0301.37",
+        [
+          760.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P05_W5500_RST",
+      "path": [
+        [
+          760.0,
+          470.0
+        ],
+        [
+          830.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P05_W5500_RST",
+      "path": [
+        [
+          830.0,
+          470.0
+        ],
+        "PORT:P_ADX_P05_W5500_RST"
+      ]
+    },
+    {
+      "net": "ADX_P05_W5500_RST",
+      "path": [
+        [
+          760.0,
+          470.0
+        ],
+        "R0303.2"
+      ]
+    },
+    {
+      "net": "ADX_P05_W5500_RST",
+      "path": [
+        [
+          830.0,
+          470.0
+        ],
+        "C0309.2"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R0303.1",
+        "FLAG:F_3V3_R0303_1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "C0309.1",
+        "FLAG:F_GND_C0309"
+      ]
+    },
+    {
+      "net": "ADX_P09_SPI_MOSI",
+      "path": [
+        "U0301.35",
+        "PORT:P_ADX_P09_SPI_MOSI"
+      ]
+    },
+    {
+      "net": "ADX_P10_SPI_MISO",
+      "path": [
+        "U0301.34",
+        "PORT:P_ADX_P10_SPI_MISO"
+      ]
+    },
+    {
+      "net": "ADX_P11_SPI_SCK",
+      "path": [
+        "U0301.33",
+        "PORT:P_ADX_P11_SPI_SCK"
+      ]
+    },
+    {
+      "net": "ADX_P08_W5500_CS",
+      "path": [
+        "U0301.32",
+        [
+          980.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "ADX_P08_W5500_CS",
+      "path": [
+        [
+          980.0,
+          420.0
+        ],
+        "PORT:P_ADX_P08_W5500_CS"
+      ]
+    },
+    {
+      "net": "ADX_P08_W5500_CS",
+      "path": [
+        [
+          980.0,
+          420.0
+        ],
+        "R0302.2"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R0302.1",
+        "FLAG:F_3V3_R0302_1"
+      ]
+    },
+    {
+      "net": "W5500_XO",
+      "path": [
+        "U0301.31",
+        "PORT:P_W5500_XO"
+      ]
+    },
+    {
+      "net": "W5500_XI",
+      "path": [
+        "U0301.30",
+        "PORT:P_W5500_XI"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U0301.29",
+        "FLAG:F_GND_P29"
+      ]
+    },
+    {
+      "net": "3V3_W5500_VDD",
+      "path": [
+        "U0301.28",
+        [
+          845.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_VDD",
+      "path": [
+        "N_NT0301.2",
+        [
+          845.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_W5500_VDD",
+      "path": [
+        [
+          795.0,
+          325.0
+        ],
+        "N_NT0301.2"
+      ]
+    },
+    {
+      "net": "3V3_W5500_VDD",
+      "path": [
+        "N_C0306.1",
+        [
+          795.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "FLAG:F_GND_N_C0306_2",
+        "N_C0306.2"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "N_NT0301.1",
+        [
+          925.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          925.0,
+          325.0
+        ],
+        "FLAG:F_3V3_VDD"
+      ]
+    },
+    {
+      "net": "W5500_ACTLED",
+      "path": [
+        "U0301.27",
+        "PORT:P_W5500_ACTLED"
+      ]
+    },
+    {
+      "net": "W5500_LINKLED",
+      "path": [
+        "U0301.25",
+        "PORT:P_W5500_LINKLED"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 765,
+      "text": "S03_ETH_W5500 — ADX Andon CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 742,
+      "text": "W5500 LQFP-48 | 3V3->FB0301->3V3_AVDD->N_NT0302->AVDD | 3V3->N_NT0301->VDD | EXRES1=12.4k | TOCAP=4.7uF | 1V2O=10nF",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 235,
+      "text": "W5500 Datasheet v1.1.0: Pin 23 RSVD=GND (MANDATORY), Pin 18 VBG=FLOAT, Pin 20 TOCAP=4.7uF, Pin 22 1V2O=10nF, Pin 10 EXRES1=12.4k 1%.",
+      "size": 8,
+      "color": "#335533",
+      "bold": false
+    }
+  ]
+}
