@@ -1,0 +1,343 @@
+{
+    "version": "2.0.0",
+    "projectId": "930c1c55040c46eff27600e5d9e913fc051cb2dc453ec6ce6f6ecf09bc3db3a3",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "ac061a3784071bbb",
+                "Footprint": "669f463a59ae7c4f",
+                "PCB Layer": "Default",
+                "Symbol": "a0bdb0cbf780aaa8",
+                "Designator": "J0401",
+                "LCSC Part Name": "2x5P 间距:2.54mm 方针 直插",
+                "Supplier Part": "C225520",
+                "Manufacturer": "CJT(长江连接器)",
+                "Manufacturer Part": "A2541WV-2x5P",
+                "Supplier Footprint": "插件,P=2.54mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/A2541WV-2x5P/225803.html",
+                "Supplier": "LCSC",
+                "3D Model": "3331c3365ac7443ebcf508130b63aeaa|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "HDR2.54-M-LI-2X5P",
+                "3D Model Transform": "499.999,200,0,0,0,0,0,0,-118.11",
+                "Pin Structure": "2x5P",
+                "Pitch": "2.54mm",
+                "Row Spacing": "2.54mm",
+                "Circluar Pins/Square Pins": "Pin Header",
+                "Mounting Type": "Through Hole",
+                "Number of Rows": "2",
+                "Number of Pins": "10P",
+                "Current Rating": "3A",
+                "Voltage Rating (Max)": "250V",
+                "Length of Mating Pin": "6mm",
+                "Insulation Height": "2.54mm",
+                "Length of End Connection Pin": "3mm",
+                "Contact Material": "Brass",
+                "Contact Plating": "Gold",
+                "Operating Temperature": "-40℃~+105℃",
+                "Color": "Black",
+                "Name": "={Manufacturer Part}",
+                "Description": "Pin Structure:2x5P Pitch:2.54mm Row Spacing:2.54mm Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:2 Number of Pins:10P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6mm Insulation Height:2.54mm Length of",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "A2541WV-2x5P",
+                "FootprintName": "HDR-TH_10P-P2.54-V-M-R2-C5-S2.54-1"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "7",
+                    "number": "7",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "8",
+                    "number": "8",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                },
+                "9": {
+                    "name": "9",
+                    "number": "9",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "9"
+                    }
+                },
+                "10": {
+                    "name": "10",
+                    "number": "10",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "10"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "cec94b781fd65484",
+                "Footprint": "85f23345e2275207",
+                "PCB Layer": "Default",
+                "Symbol": "2f2147492058a88a",
+                "Designator": "R0401",
+                "LCSC Part Name": "1kΩ ±1% 100mW 厚膜电阻",
+                "Supplier Part": "C21190",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "0603WAF1001T5E",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1001T5E/21904.html",
+                "Supplier": "LCSC",
+                "3D Model": "112863783b5b41f1b5254f87eedc7932|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "R0603",
+                "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+                "Type": "Thick Film Resistor",
+                "Value": "1kΩ",
+                "Tolerance": "±1%",
+                "Power(Watts)": "100mW",
+                "Voltage-Supply(Max)": "75V",
+                "Temperature Coefficient": "±100ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "Type:Thick Film Resistor Resistance:1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "0603WAF1001T5E",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "LED_3V3_ANODE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Unique ID": "gge3",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "5ce4a42daaf3026c",
+                "Footprint": "1f7db7f2fa767add",
+                "PCB Layer": "Default",
+                "Symbol": "6e5f4077a41534de",
+                "Designator": "LED0401",
+                "LCSC Part Name": "0805 黄灯 高亮",
+                "Supplier Part": "C2296",
+                "Manufacturer": "KENTO",
+                "Manufacturer Part": "KT-0805Y",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/KT-0805Y/2669.html",
+                "Supplier": "LCSC",
+                "3D Model": "167045bb0eae412b9d5564860e113a91|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "LED0805-RD",
+                "3D Model Transform": "79.527,49.2125,0,0,0,0,0,0,0",
+                "Lamp Holder Type": "-",
+                "Illumination Color": "Yellow",
+                "Voltage - Forward(Vf)": "1.8V~2.4V",
+                "Power(Watts)": "40mW",
+                "Forward Current": "-",
+                "Wavelength - Dominant": "584nm~594nm",
+                "Peak Wavelength": "596nm",
+                "Diode Configuration": "Discrete Diode",
+                "Lens Color": "Water Clear",
+                "Color Temperature": "-",
+                "Luminous Intensity": "175mcd",
+                "Viewing Angle": "120°",
+                "Mounting Style": "-",
+                "Operating Temperature": "-40℃~+85℃",
+                "Name": "={Manufacturer Part}",
+                "Description": "Lamp Holder Type:- Illumination Color:Yellow Voltage - Forward(Vf):1.8V~2.4V Voltage - Forward(Vf):1.8V~2.4V Power(Watts):40mW Forward Current:- Wavelength - Dominant:584nm~594nm Wavelength - Dominant:584nm~594nm Peak Wavelength:596nm Peak Wavelength:596n",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "DeviceName": "KT-0805Y",
+                "FootprintName": "LED0805-R-RD"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "+",
+                    "number": "1",
+                    "net": "LED_3V3_ANODE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "-",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "GND": {
+                "net": "GND",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "3V3": {
+                "net": "3V3",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LED_3V3_ANODE": {
+                "net": "LED_3V3_ANODE",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

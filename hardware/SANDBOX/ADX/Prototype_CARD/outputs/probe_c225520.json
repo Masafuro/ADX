@@ -1,0 +1,280 @@
+{
+  "probed_at": "2026-12-03T00:39:10.191Z",
+  "bridge_version": "4.1.105.0339a6cd",
+  "count": 1,
+  "results": [
+    {
+      "lcsc_id": "C225520",
+      "found": true,
+      "name": "A2541WV-2x5P",
+      "device_uuid": "6d1567caad0645afacab3cb9c107582e",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "HDR-TH_10P-P2.54-V-M-R2-C5-S2.54-1",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -40,
+          "dy": 20
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 40,
+          "dy": 20
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "dx": -40,
+          "dy": 10
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "dx": 40,
+          "dy": 10
+        },
+        {
+          "number": "5",
+          "name": "5",
+          "dx": -40,
+          "dy": 0
+        },
+        {
+          "number": "6",
+          "name": "6",
+          "dx": 40,
+          "dy": 0
+        },
+        {
+          "number": "7",
+          "name": "7",
+          "dx": -40,
+          "dy": -10
+        },
+        {
+          "number": "8",
+          "name": "8",
+          "dx": 40,
+          "dy": -10
+        },
+        {
+          "number": "9",
+          "name": "9",
+          "dx": -40,
+          "dy": -20
+        },
+        {
+          "number": "10",
+          "name": "10",
+          "dx": 40,
+          "dy": -20
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -5.08,
+          "dy_mm": -1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "RECT",
+            70.9,
+            70.9,
+            0
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "2",
+          "dx_mm": -5.08,
+          "dy_mm": 1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "3",
+          "dx_mm": -2.54,
+          "dy_mm": -1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "4",
+          "dx_mm": -2.54,
+          "dy_mm": 1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "5",
+          "dx_mm": 0,
+          "dy_mm": -1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "6",
+          "dx_mm": 0,
+          "dy_mm": 1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "7",
+          "dx_mm": 2.54,
+          "dy_mm": -1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "8",
+          "dx_mm": 2.54,
+          "dy_mm": 1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "9",
+          "dx_mm": 5.08,
+          "dy_mm": -1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        },
+        {
+          "number": "10",
+          "dx_mm": 5.08,
+          "dy_mm": 1.27,
+          "w_mm": 1.801,
+          "h_mm": 1.801,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            70.9,
+            70.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.7244,
+            4.7244
+          ]
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -5.98,
+        "max_x": 5.98,
+        "min_y": -2.17,
+        "max_y": 2.17,
+        "width": 11.961,
+        "depth": 4.341
+      }
+    }
+  ]
+}

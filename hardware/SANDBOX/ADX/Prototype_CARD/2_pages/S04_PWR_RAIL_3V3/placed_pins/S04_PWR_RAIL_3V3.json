@@ -1,0 +1,136 @@
+[
+  {
+    "ref": "J0401",
+    "lcsc_id": "C225520",
+    "reducer_device": null,
+    "add_into_bom": false,
+    "pid": "f17e864d8d44e1c6",
+    "x": 430,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "f17e864d8d44e1c6-e3",
+        "number": "1",
+        "name": "1",
+        "x": 390,
+        "y": 500
+      },
+      "2": {
+        "primitiveId": "f17e864d8d44e1c6-e7",
+        "number": "2",
+        "name": "2",
+        "x": 470,
+        "y": 500
+      },
+      "3": {
+        "primitiveId": "f17e864d8d44e1c6-e11",
+        "number": "3",
+        "name": "3",
+        "x": 390,
+        "y": 490
+      },
+      "4": {
+        "primitiveId": "f17e864d8d44e1c6-e15",
+        "number": "4",
+        "name": "4",
+        "x": 470,
+        "y": 490
+      },
+      "5": {
+        "primitiveId": "f17e864d8d44e1c6-e19",
+        "number": "5",
+        "name": "5",
+        "x": 390,
+        "y": 480
+      },
+      "6": {
+        "primitiveId": "f17e864d8d44e1c6-e23",
+        "number": "6",
+        "name": "6",
+        "x": 470,
+        "y": 480
+      },
+      "7": {
+        "primitiveId": "f17e864d8d44e1c6-e27",
+        "number": "7",
+        "name": "7",
+        "x": 390,
+        "y": 470
+      },
+      "8": {
+        "primitiveId": "f17e864d8d44e1c6-e31",
+        "number": "8",
+        "name": "8",
+        "x": 470,
+        "y": 470
+      },
+      "9": {
+        "primitiveId": "f17e864d8d44e1c6-e35",
+        "number": "9",
+        "name": "9",
+        "x": 390,
+        "y": 460
+      },
+      "10": {
+        "primitiveId": "f17e864d8d44e1c6-e39",
+        "number": "10",
+        "name": "10",
+        "x": 470,
+        "y": 460
+      }
+    }
+  },
+  {
+    "ref": "R0401",
+    "lcsc_id": "C21190",
+    "reducer_device": null,
+    "add_into_bom": false,
+    "pid": "4b94288adc6f99c2",
+    "x": 710,
+    "y": 500,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "4b94288adc6f99c2-e7",
+        "number": "1",
+        "name": "1",
+        "x": 710,
+        "y": 520
+      },
+      "2": {
+        "primitiveId": "4b94288adc6f99c2-e3",
+        "number": "2",
+        "name": "2",
+        "x": 710,
+        "y": 480
+      }
+    }
+  },
+  {
+    "ref": "LED0401",
+    "lcsc_id": "C2296",
+    "reducer_device": null,
+    "add_into_bom": false,
+    "pid": "b66a4c1bd1265898",
+    "x": 820,
+    "y": 445,
+    "actualRot": 270,
+    "pins": {
+      "1": {
+        "primitiveId": "b66a4c1bd1265898-e11",
+        "number": "1",
+        "name": "+",
+        "x": 820,
+        "y": 465
+      },
+      "2": {
+        "primitiveId": "b66a4c1bd1265898-e5",
+        "number": "2",
+        "name": "-",
+        "x": 820,
+        "y": 425
+      }
+    }
+  }
+]

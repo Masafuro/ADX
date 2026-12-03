@@ -1,0 +1,1604 @@
+{
+  "schema_version": "1.1",
+  "project": "Sandbox_ADX_Prototype_CARD_INTEGRATED",
+  "projectUuid": "cd61f6af4f14df52a1f1dc348ccf43990fcd16feb9dfc5ef799582ccbef78a7b",
+  "source_sheets_sha256": {
+    "S01_BUS_IDC20P": "9beadc8bcd67e4245e441efddaf828b14cca149c6d919970a41ea32c6f797c73",
+    "S02_BUS_BREAKOUT_40P": "6ff4b4f517b64ba785677e0f9ab6f4e15c33db5dbc458549d75705166fc16055",
+    "S03_LDO_TPS70933": "8508ad770e2216060c7c31f5f972f888b83a3cee0508e102648e6fff633aa408",
+    "S04_PWR_RAIL_3V3": "7f18908b35204b4ea73dba9b23348d22af73770c8f9e8ee2fce628f3808c4667"
+  },
+  "summary": {
+    "total_pages": 4,
+    "total_real_components": 15,
+    "total_reducer_pads": 2,
+    "total_pcb_footprints": 17,
+    "total_bom_components": 0,
+    "total_nets": 19,
+    "total_connected_pins": 99,
+    "global_flag_nets": 3,
+    "cross_page_port_nets": 11,
+    "intra_page_nets": 5
+  },
+  "nets": [
+    {
+      "net": "3V3",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 3,
+      "pages": [
+        "S02_BUS_BREAKOUT_40P",
+        "S03_LDO_TPS70933",
+        "S04_PWR_RAIL_3V3"
+      ],
+      "pin_count": 9,
+      "pins": [
+        "J0401.10",
+        "J0401.2",
+        "J0401.4",
+        "J0401.6",
+        "J0401.8",
+        "R0201.1",
+        "R0202.1",
+        "R0301.2",
+        "R0401.1"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [],
+      "flag_count": 5,
+      "pin_details": [
+        {
+          "pin": "J0401.10",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "10"
+        },
+        {
+          "pin": "J0401.2",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "J0401.4",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "4"
+        },
+        {
+          "pin": "J0401.6",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "6"
+        },
+        {
+          "pin": "J0401.8",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "8"
+        },
+        {
+          "pin": "R0201.1",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C4190",
+          "is_reducer": false,
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0202.1",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C4190",
+          "is_reducer": false,
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0301.2",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C17477",
+          "is_reducer": false,
+          "mpn": "0805W8F0000T5E",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0401.1",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "3V3_LDO_OUT",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_LDO_TPS70933"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "N_C0302.1",
+        "N_C0303.1",
+        "R0301.1",
+        "U0301.5"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "1206",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0302.1",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0303.1",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0301.1",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C17477",
+          "is_reducer": false,
+          "mpn": "0805W8F0000T5E",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.5",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C89347",
+          "is_reducer": false,
+          "mpn": "TPS70933DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "OUT"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P01_AIN",
+      "group": "G2_ADX_BUS_COPLANAR",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.2",
+        "J0201.3",
+        "J0201.4"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P01_AIN",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P01_AIN_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P01_AIN_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.2",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "J0201.3",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "3"
+        },
+        {
+          "pin": "J0201.4",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "4"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P02_EXTCLK",
+      "group": "G2_ADX_BUS_COPLANAR",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.4",
+        "J0201.7",
+        "J0201.8"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P02_EXTCLK",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P02_EXTCLK_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P02_EXTCLK_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.4",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "4"
+        },
+        {
+          "pin": "J0201.7",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "7"
+        },
+        {
+          "pin": "J0201.8",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "8"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "CN0101.6",
+        "J0201.11",
+        "J0201.12",
+        "R0203.1"
+      ],
+      "packages": [
+        "0603",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P03_DE",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P03_DE_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P03_DE_R",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P03_DE_OPT",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.6",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "6"
+        },
+        {
+          "pin": "J0201.11",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "11"
+        },
+        {
+          "pin": "J0201.12",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "12"
+        },
+        {
+          "pin": "R0203.1",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.7",
+        "J0201.13",
+        "J0201.14"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P04_TX",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P04_TX_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P04_TX_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.7",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "7"
+        },
+        {
+          "pin": "J0201.13",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "13"
+        },
+        {
+          "pin": "J0201.14",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "14"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.8",
+        "J0201.15",
+        "J0201.16"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P05_RX",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P05_RX_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P05_RX_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.8",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "8"
+        },
+        {
+          "pin": "J0201.15",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "15"
+        },
+        {
+          "pin": "J0201.16",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "16"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "CN0101.9",
+        "J0201.17",
+        "J0201.18",
+        "R0201.2"
+      ],
+      "packages": [
+        "0603",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P06_SCL",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P06_SCL_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P06_SCL_R",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P06_SCL_OPT",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.9",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "9"
+        },
+        {
+          "pin": "J0201.17",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "17"
+        },
+        {
+          "pin": "J0201.18",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "18"
+        },
+        {
+          "pin": "R0201.2",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C4190",
+          "is_reducer": false,
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "CN0101.10",
+        "J0201.19",
+        "J0201.20",
+        "R0202.2"
+      ],
+      "packages": [
+        "0603",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P07_SDA",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P07_SDA_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P07_SDA_R",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P07_SDA_OPT",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.10",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "10"
+        },
+        {
+          "pin": "J0201.19",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "19"
+        },
+        {
+          "pin": "J0201.20",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "20"
+        },
+        {
+          "pin": "R0202.2",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C4190",
+          "is_reducer": false,
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.12",
+        "J0201.23",
+        "J0201.24"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P08_CS",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P08_CS_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P08_CS_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.12",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "12"
+        },
+        {
+          "pin": "J0201.23",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "23"
+        },
+        {
+          "pin": "J0201.24",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "24"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.13",
+        "J0201.25",
+        "J0201.26"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P09_MOSI",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P09_MOSI_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P09_MOSI_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.13",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "13"
+        },
+        {
+          "pin": "J0201.25",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "25"
+        },
+        {
+          "pin": "J0201.26",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "26"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.14",
+        "J0201.27",
+        "J0201.28"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P10_MISO",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P10_MISO_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P10_MISO_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.14",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "14"
+        },
+        {
+          "pin": "J0201.27",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "27"
+        },
+        {
+          "pin": "J0201.28",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "28"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "group": "G3_ADX_BUS_STD_IO",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "CN0101.15",
+        "J0201.29",
+        "J0201.30"
+      ],
+      "packages": [
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [
+        {
+          "page": "S01_BUS_IDC20P",
+          "id": "P_ADX_P11_SCK",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P11_SCK_L",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_BUS_BREAKOUT_40P",
+          "id": "P_ADX_P11_SCK_R",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "CN0101.15",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "15"
+        },
+        {
+          "pin": "J0201.29",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "29"
+        },
+        {
+          "pin": "J0201.30",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "30"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 4,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P",
+        "S03_LDO_TPS70933",
+        "S04_PWR_RAIL_3V3"
+      ],
+      "pin_count": 27,
+      "pins": [
+        "CN0101.1",
+        "CN0101.11",
+        "CN0101.16",
+        "CN0101.3",
+        "CN0101.5",
+        "J0201.1",
+        "J0201.10",
+        "J0201.2",
+        "J0201.21",
+        "J0201.22",
+        "J0201.31",
+        "J0201.32",
+        "J0201.5",
+        "J0201.6",
+        "J0201.9",
+        "J0401.1",
+        "J0401.3",
+        "J0401.5",
+        "J0401.7",
+        "J0401.9",
+        "LED0201.2",
+        "LED0401.2",
+        "N_C0301.2",
+        "N_C0302.2",
+        "N_C0303.2",
+        "R0203.2",
+        "U0301.2"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "1206",
+        "Plugin,P=2.54mm",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 13,
+      "pin_details": [
+        {
+          "pin": "CN0101.1",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "CN0101.11",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "11"
+        },
+        {
+          "pin": "CN0101.16",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "16"
+        },
+        {
+          "pin": "CN0101.3",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "3"
+        },
+        {
+          "pin": "CN0101.5",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "5"
+        },
+        {
+          "pin": "J0201.1",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "J0201.10",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "10"
+        },
+        {
+          "pin": "J0201.2",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "J0201.21",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "21"
+        },
+        {
+          "pin": "J0201.22",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "22"
+        },
+        {
+          "pin": "J0201.31",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "31"
+        },
+        {
+          "pin": "J0201.32",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "32"
+        },
+        {
+          "pin": "J0201.5",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "5"
+        },
+        {
+          "pin": "J0201.6",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "6"
+        },
+        {
+          "pin": "J0201.9",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "9"
+        },
+        {
+          "pin": "J0401.1",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "J0401.3",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "3"
+        },
+        {
+          "pin": "J0401.5",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "5"
+        },
+        {
+          "pin": "J0401.7",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "7"
+        },
+        {
+          "pin": "J0401.9",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C225520",
+          "is_reducer": false,
+          "mpn": "A2541WV-2x5P",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "9"
+        },
+        {
+          "pin": "LED0201.2",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C2297",
+          "is_reducer": false,
+          "mpn": "KT-0805G",
+          "package": "0805",
+          "pin_name": "K"
+        },
+        {
+          "pin": "LED0401.2",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C2296",
+          "is_reducer": false,
+          "mpn": "KT-0805Y",
+          "package": "0805",
+          "pin_name": "-"
+        },
+        {
+          "pin": "N_C0301.2",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0302.2",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0303.2",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0203.2",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.2",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C89347",
+          "is_reducer": false,
+          "mpn": "TPS70933DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "GND"
+        }
+      ]
+    },
+    {
+      "net": "LED_3V3_ANODE",
+      "group": "G4_LED_INDICATORS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S04_PWR_RAIL_3V3"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED0401.1",
+        "R0401.2"
+      ],
+      "packages": [
+        "0603",
+        "0805"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED0401.1",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C2296",
+          "is_reducer": false,
+          "mpn": "KT-0805Y",
+          "package": "0805",
+          "pin_name": "+"
+        },
+        {
+          "pin": "R0401.2",
+          "page": "S04_PWR_RAIL_3V3",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_5V_ANODE",
+      "group": "G4_LED_INDICATORS",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED0201.1",
+        "R0204.2"
+      ],
+      "packages": [
+        "0603",
+        "0805"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED0201.1",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C2297",
+          "is_reducer": false,
+          "mpn": "KT-0805G",
+          "package": "0805",
+          "pin_name": "A"
+        },
+        {
+          "pin": "R0204.2",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C4190",
+          "is_reducer": false,
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "VBUS",
+      "group": "G1_POWER_AND_GND",
+      "scope": "global_flag",
+      "page_count": 3,
+      "pages": [
+        "S01_BUS_IDC20P",
+        "S02_BUS_BREAKOUT_40P",
+        "S03_LDO_TPS70933"
+      ],
+      "pin_count": 14,
+      "pins": [
+        "CN0101.17",
+        "CN0101.18",
+        "CN0101.19",
+        "CN0101.20",
+        "J0201.33",
+        "J0201.34",
+        "J0201.35",
+        "J0201.36",
+        "J0201.37",
+        "J0201.38",
+        "J0201.39",
+        "J0201.40",
+        "NT0201.1",
+        "NT0301.1"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_025",
+        "ADX_FP_RED_150_040",
+        "Plugin,P=2.54mm"
+      ],
+      "ports": [],
+      "flag_count": 5,
+      "pin_details": [
+        {
+          "pin": "CN0101.17",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "17"
+        },
+        {
+          "pin": "CN0101.18",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "18"
+        },
+        {
+          "pin": "CN0101.19",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "19"
+        },
+        {
+          "pin": "CN0101.20",
+          "page": "S01_BUS_IDC20P",
+          "lcsc_id": "C9039",
+          "is_reducer": false,
+          "mpn": "2.54-2*10PStraight Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "20"
+        },
+        {
+          "pin": "J0201.33",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "33"
+        },
+        {
+          "pin": "J0201.34",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "34"
+        },
+        {
+          "pin": "J0201.35",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "35"
+        },
+        {
+          "pin": "J0201.36",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "36"
+        },
+        {
+          "pin": "J0201.37",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "37"
+        },
+        {
+          "pin": "J0201.38",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "38"
+        },
+        {
+          "pin": "J0201.39",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "39"
+        },
+        {
+          "pin": "J0201.40",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C50980",
+          "is_reducer": false,
+          "mpn": "2.54mm 2*20PStraight Pin Header",
+          "package": "Plugin,P=2.54mm",
+          "pin_name": "40"
+        },
+        {
+          "pin": "NT0201.1",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "W"
+        },
+        {
+          "pin": "NT0301.1",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "W"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "group": "G1_POWER_AND_GND",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_LDO_TPS70933"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "NT0301.2",
+        "N_C0301.1",
+        "U0301.1"
+      ],
+      "packages": [
+        "1206",
+        "ADX_FP_RED_150_040",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT0301.2",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_040",
+          "package": "ADX_FP_RED_150_040",
+          "pin_name": "T"
+        },
+        {
+          "pin": "N_C0301.1",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C29823",
+          "is_reducer": false,
+          "mpn": "1206B475K500NT",
+          "package": "1206",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.1",
+          "page": "S03_LDO_TPS70933",
+          "lcsc_id": "C89347",
+          "is_reducer": false,
+          "mpn": "TPS70933DBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_LED_5V",
+      "group": "G1B_REDUCER_BRANCHES",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S02_BUS_BREAKOUT_40P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "NT0201.2",
+        "R0204.1"
+      ],
+      "packages": [
+        "0603",
+        "ADX_FP_RED_150_025"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "NT0201.2",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_025",
+          "package": "ADX_FP_RED_150_025",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R0204.1",
+          "page": "S02_BUS_BREAKOUT_40P",
+          "lcsc_id": "C4190",
+          "is_reducer": false,
+          "mpn": "0603WAF2201T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    }
+  ]
+}

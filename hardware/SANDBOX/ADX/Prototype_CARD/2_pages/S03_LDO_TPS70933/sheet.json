@@ -1,0 +1,409 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Prototype CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S03",
+    "parent_ref": "U0301",
+    "parent_lcsc_id": "C89347",
+    "parent_mpn": "TPS70933DBVR",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 3,
+    "name": "S03_LDO_TPS70933",
+    "title": "S03: SMART ZONE 3.3V PoL LDO — U0301 TPS70933DBVR (3M PARENT + NT0301)",
+    "subtitle": "VBUS -> NT0301 (1.50->0.40mm) -> VBUS_LDO_IN -> N_C0301 (4.7uF) -> TPS70933DBVR (30V 150mA) -> N_C0302/N_C0303 -> R0301 (0R) -> 3V3"
+  },
+  "components": [
+    {
+      "ref": "NT0301",
+      "reducer_device": "ADX_RED_150_040",
+      "add_into_bom": false,
+      "value": "1.50->0.40mm",
+      "role": "[REDUCER PAD] One-Net-One-Rule branch entry: VBUS (POWER_2A, Pin 1 Wide) -> VBUS_LDO_IN (POWER_LOGIC 0.40mm, Pin 2 Thin)",
+      "x": 280,
+      "y": 510,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ]
+    },
+    {
+      "ref": "N_C0301",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "[NEAR] TPS70933 IN bulk input MLCC (1206 Basic, 4.7uF 50V X7R, <=2mm to U0301.1 per TI Sec 8.1.1)",
+      "x": 390,
+      "y": 465,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "U0301",
+      "lcsc_id": "C89347",
+      "value": "TPS70933DBVR",
+      "role": "[PARENT] TI 30V 150mA 1uA Iq 3.3V fixed PoL LDO with reverse-current blocking (SOT-23-5, -40~+125C, ADX-BUS v5.0 Sec 4.5)",
+      "x": 540,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "5",
+          "b": "1"
+        },
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0302",
+      "lcsc_id": "C29823",
+      "value": "4.7uF 50V X7R",
+      "role": "[NEAR] TPS70933 OUT stability MLCC (1206 Basic, 4.7uF 50V X7R; effective ~3.06uF >> 1.5uF min)",
+      "x": 665,
+      "y": 465,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0303",
+      "lcsc_id": "C14663",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] TPS70933 OUT high-frequency bypass MLCC (0603 Basic, 100nF 50V X7R)",
+      "x": 745,
+      "y": 460,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "R0301",
+      "lcsc_id": "C17477",
+      "value": "0R (Jumper)",
+      "role": "3V3 LDO output disconnect jumper (0805 Basic 0 Ohm; remove for external 3.3V supply or current probe)",
+      "x": 845,
+      "y": 470,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    }
+  ],
+  "net_ports": [],
+  "net_flags": [
+    {
+      "id": "F_VBUS_LDO",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 195,
+      "y": 545,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C0301",
+      "type": "Ground",
+      "net": "GND",
+      "x": 390,
+      "y": 405,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_U0301",
+      "type": "Ground",
+      "net": "GND",
+      "x": 465,
+      "y": 445,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C0302",
+      "type": "Ground",
+      "net": "GND",
+      "x": 665,
+      "y": 405,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C0303",
+      "type": "Ground",
+      "net": "GND",
+      "x": 745,
+      "y": 405,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_OUT",
+      "type": "Power",
+      "net": "3V3",
+      "x": 945,
+      "y": 470,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0301",
+      "pin": "3",
+      "reason": "TPS70933 EN has 7V Abs Max and internal 300nA pull-up; MUST remain floating per TI SBVS186G Sec 7.4 (DO NOT tie to IN)."
+    },
+    {
+      "ref": "U0301",
+      "pin": "4",
+      "reason": "TPS70933 Pin 4 is internally N.C. per TI SBVS186G Table 5; native EasyEDA N.C. flag applied."
+    }
+  ],
+  "connections": {
+    "VBUS": [
+      "FLAG:F_VBUS_LDO",
+      "NT0301.1"
+    ],
+    "VBUS_LDO_IN": [
+      "NT0301.2",
+      "N_C0301.1",
+      "U0301.1"
+    ],
+    "3V3_LDO_OUT": [
+      "U0301.5",
+      "N_C0302.1",
+      "N_C0303.1",
+      "R0301.1"
+    ],
+    "3V3": [
+      "R0301.2",
+      "FLAG:F_3V3_OUT"
+    ],
+    "GND": [
+      "N_C0301.2",
+      "FLAG:F_GND_C0301",
+      "U0301.2",
+      "FLAG:F_GND_U0301",
+      "N_C0302.2",
+      "FLAG:F_GND_C0302",
+      "N_C0303.2",
+      "FLAG:F_GND_C0303"
+    ]
+  },
+  "wires": [
+    {
+      "net": "VBUS",
+      "path": [
+        "FLAG:F_VBUS_LDO",
+        [
+          195,
+          510
+        ],
+        "NT0301.1"
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        "NT0301.2",
+        [
+          390,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        [
+          390,
+          510
+        ],
+        "N_C0301.1"
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        [
+          390,
+          510
+        ],
+        "U0301.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0301.2",
+        "FLAG:F_GND_C0301"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U0301.2",
+        [
+          465,
+          500
+        ],
+        "FLAG:F_GND_U0301"
+      ]
+    },
+    {
+      "net": "3V3_LDO_OUT",
+      "path": [
+        "U0301.5",
+        [
+          665,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "3V3_LDO_OUT",
+      "path": [
+        [
+          665,
+          510
+        ],
+        "N_C0302.1"
+      ]
+    },
+    {
+      "net": "3V3_LDO_OUT",
+      "path": [
+        [
+          665,
+          510
+        ],
+        [
+          745,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "3V3_LDO_OUT",
+      "path": [
+        [
+          745,
+          510
+        ],
+        "N_C0303.1"
+      ]
+    },
+    {
+      "net": "3V3_LDO_OUT",
+      "path": [
+        [
+          745,
+          510
+        ],
+        [
+          845,
+          510
+        ],
+        "R0301.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0302.2",
+        "FLAG:F_GND_C0302"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0303.2",
+        "FLAG:F_GND_C0303"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R0301.2",
+        [
+          845,
+          435
+        ],
+        [
+          945,
+          435
+        ],
+        "FLAG:F_3V3_OUT"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S03_LDO_TPS70933 — ADX Prototype CARD (ANDON G2 / 3M Parent + NT0301)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "BARE PCB TARGET (ALL ADD_INTO_BOM=FALSE): Hand solder U0301 + N_C0301..03 + R0301 (0R) for onboard 3.3V PoL",
+      "size": 10,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 180,
+      "y": 605,
+      "text": "CRITICAL (TI SBVS186G Sec 7.4): Leave Pin 3 (EN) FLOATING (7V abs max, internal 300nA PU) — DO NOT tie EN to IN!",
+      "size": 8,
+      "color": "#993300",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 345,
+      "text": "BARE PCB TARGET (ALL ADD_INTO_BOM=FALSE): Hand solder U0301 + N_C0301..03 + R0301 (0R) for onboard 3.3V PoL",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    }
+  ]
+}

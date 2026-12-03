@@ -1,0 +1,1427 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Prototype CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S02",
+    "parent_ref": "J0201",
+    "parent_lcsc_id": "C50980",
+    "parent_mpn": "2.54mm 2*20PStraight Pin Header",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 2,
+    "name": "S02_BUS_BREAKOUT_40P",
+    "title": "S02: 2x20P ADX-BUS v5.0 BREAKOUT + BUS OPTIONS & 5V LED — J0201 (3M PARENT + NT0201)",
+    "subtitle": "2x20P Wire-Order Breakout (C50980 DNP) | Opt I2C PU (R0201/R0202 DNP) | Opt P03 PD (R0203 DNP) | NT0201 -> 5V Green LED (LED0201)"
+  },
+  "components": [
+    {
+      "ref": "J0201",
+      "lcsc_id": "C50980",
+      "value": "2x20P Breakout (DNP)",
+      "role": "[PARENT] 2.54mm 2x20P THT Breakout Header Footprint (BOOMELE C50980, DNP by default; 2 holes per ADX-BUS v5.0 wire)",
+      "x": 345,
+      "y": 475,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        },
+        {
+          "type": "above",
+          "a": "1",
+          "b": "39"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "R0201",
+      "lcsc_id": "C4190",
+      "value": "2.2k 1% (DNP)",
+      "role": "Optional I2C SCL (P06) pull-up resistor to 3V3 (0603 Basic, DNP by default to avoid Core PU conflict)",
+      "x": 760,
+      "y": 585,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "R0202",
+      "lcsc_id": "C4190",
+      "value": "2.2k 1% (DNP)",
+      "role": "Optional I2C SDA (P07) pull-up resistor to 3V3 (0603 Basic, DNP by default to avoid Core PU conflict)",
+      "x": 910,
+      "y": 585,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "R0203",
+      "lcsc_id": "C25804",
+      "value": "10k 1% (DNP)",
+      "role": "Optional RS-485 P03 (UART_DE) pull-down resistor to GND per ADX-BUS-SPEC-v5.0 Sec 4.3.2 (0603 Basic, DNP by default)",
+      "x": 760,
+      "y": 460,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "NT0201",
+      "reducer_device": "ADX_RED_150_025",
+      "add_into_bom": false,
+      "value": "1.50->0.25mm",
+      "role": "[REDUCER PAD] One-Net-One-Rule branch entry: VBUS (POWER_2A, Pin 1 Wide) -> VBUS_LED_5V (POWER_BRANCH 0.25mm, Pin 2 Thin)",
+      "x": 805,
+      "y": 375,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ]
+    },
+    {
+      "ref": "R0204",
+      "lcsc_id": "C4190",
+      "value": "2.2k 1%",
+      "role": "VBUS 5V Green LED current-limiting resistor (0603 Basic; If=0.75-1.32mA across 4.5-5.5V VBUS)",
+      "x": 885,
+      "y": 350,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "LED0201",
+      "lcsc_id": "C2297",
+      "value": "KT-0805G (Green)",
+      "role": "VBUS 5V Power Indicator LED (0805 Emerald Green, JLCPCB Basic, Pin 1=Anode, Pin 2=Cathode, Vf=2.6-3.1V)",
+      "x": 965,
+      "y": 290,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ADX_P01_AIN_L",
+      "dir": "BI",
+      "net": "ADX_P01_AIN",
+      "x": 140,
+      "y": 630,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P01_AIN_R",
+      "dir": "BI",
+      "net": "ADX_P01_AIN",
+      "x": 550,
+      "y": 630,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P02_EXTCLK_L",
+      "dir": "BI",
+      "net": "ADX_P02_EXTCLK",
+      "x": 140,
+      "y": 610,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P02_EXTCLK_R",
+      "dir": "BI",
+      "net": "ADX_P02_EXTCLK",
+      "x": 550,
+      "y": 610,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P03_DE_L",
+      "dir": "BI",
+      "net": "ADX_P03_DE",
+      "x": 140,
+      "y": 590,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P03_DE_R",
+      "dir": "BI",
+      "net": "ADX_P03_DE",
+      "x": 550,
+      "y": 590,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P04_TX_L",
+      "dir": "BI",
+      "net": "ADX_P04_TX",
+      "x": 140,
+      "y": 570,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P04_TX_R",
+      "dir": "BI",
+      "net": "ADX_P04_TX",
+      "x": 550,
+      "y": 570,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P05_RX_L",
+      "dir": "BI",
+      "net": "ADX_P05_RX",
+      "x": 140,
+      "y": 550,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P05_RX_R",
+      "dir": "BI",
+      "net": "ADX_P05_RX",
+      "x": 550,
+      "y": 550,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P06_SCL_L",
+      "dir": "BI",
+      "net": "ADX_P06_SCL",
+      "x": 140,
+      "y": 530,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P06_SCL_R",
+      "dir": "BI",
+      "net": "ADX_P06_SCL",
+      "x": 550,
+      "y": 530,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P07_SDA_L",
+      "dir": "BI",
+      "net": "ADX_P07_SDA",
+      "x": 140,
+      "y": 510,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P07_SDA_R",
+      "dir": "BI",
+      "net": "ADX_P07_SDA",
+      "x": 550,
+      "y": 510,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P08_CS_L",
+      "dir": "BI",
+      "net": "ADX_P08_CS",
+      "x": 140,
+      "y": 490,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P08_CS_R",
+      "dir": "BI",
+      "net": "ADX_P08_CS",
+      "x": 550,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P09_MOSI_L",
+      "dir": "BI",
+      "net": "ADX_P09_MOSI",
+      "x": 140,
+      "y": 470,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P09_MOSI_R",
+      "dir": "BI",
+      "net": "ADX_P09_MOSI",
+      "x": 550,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P10_MISO_L",
+      "dir": "BI",
+      "net": "ADX_P10_MISO",
+      "x": 140,
+      "y": 450,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P10_MISO_R",
+      "dir": "BI",
+      "net": "ADX_P10_MISO",
+      "x": 550,
+      "y": 450,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P11_SCK_L",
+      "dir": "BI",
+      "net": "ADX_P11_SCK",
+      "x": 140,
+      "y": 430,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P11_SCK_R",
+      "dir": "BI",
+      "net": "ADX_P11_SCK",
+      "x": 550,
+      "y": 430,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P06_SCL_OPT",
+      "dir": "BI",
+      "net": "ADX_P06_SCL",
+      "x": 795,
+      "y": 540,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P07_SDA_OPT",
+      "dir": "BI",
+      "net": "ADX_P07_SDA",
+      "x": 945,
+      "y": 540,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P03_DE_OPT",
+      "dir": "BI",
+      "net": "ADX_P03_DE",
+      "x": 795,
+      "y": 495,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_J02_L",
+      "type": "Ground",
+      "net": "GND",
+      "x": 270,
+      "y": 670,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_J02_R",
+      "type": "Ground",
+      "net": "GND",
+      "x": 420,
+      "y": 670,
+      "rot": 0
+    },
+    {
+      "id": "F_VBUS_J02_L",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 260,
+      "y": 355,
+      "rot": 0
+    },
+    {
+      "id": "F_VBUS_J02_R",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 430,
+      "y": 355,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_R0201",
+      "type": "Power",
+      "net": "3V3",
+      "x": 760,
+      "y": 640,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_R0202",
+      "type": "Power",
+      "net": "3V3",
+      "x": 910,
+      "y": 640,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R0203",
+      "type": "Ground",
+      "net": "GND",
+      "x": 760,
+      "y": 420,
+      "rot": 0
+    },
+    {
+      "id": "F_VBUS_LED",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 735,
+      "y": 400,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_LED0201",
+      "type": "Ground",
+      "net": "GND",
+      "x": 965,
+      "y": 225,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "GND": [
+      "FLAG:F_GND_J02_L",
+      "FLAG:F_GND_J02_R",
+      "R0203.2",
+      "FLAG:F_GND_R0203",
+      "LED0201.2",
+      "FLAG:F_GND_LED0201",
+      "J0201.1",
+      "J0201.2",
+      "J0201.5",
+      "J0201.6",
+      "J0201.9",
+      "J0201.10",
+      "J0201.21",
+      "J0201.22",
+      "J0201.31",
+      "J0201.32"
+    ],
+    "VBUS": [
+      "FLAG:F_VBUS_J02_L",
+      "FLAG:F_VBUS_J02_R",
+      "FLAG:F_VBUS_LED",
+      "NT0201.1",
+      "J0201.33",
+      "J0201.34",
+      "J0201.35",
+      "J0201.36",
+      "J0201.37",
+      "J0201.38",
+      "J0201.39",
+      "J0201.40"
+    ],
+    "VBUS_LED_5V": [
+      "NT0201.2",
+      "R0204.1"
+    ],
+    "LED_5V_ANODE": [
+      "R0204.2",
+      "LED0201.1"
+    ],
+    "3V3": [
+      "FLAG:F_3V3_R0201",
+      "R0201.1",
+      "FLAG:F_3V3_R0202",
+      "R0202.1"
+    ],
+    "ADX_P01_AIN": [
+      "J0201.3",
+      "PORT:P_ADX_P01_AIN_L",
+      "J0201.4",
+      "PORT:P_ADX_P01_AIN_R"
+    ],
+    "ADX_P02_EXTCLK": [
+      "J0201.7",
+      "PORT:P_ADX_P02_EXTCLK_L",
+      "J0201.8",
+      "PORT:P_ADX_P02_EXTCLK_R"
+    ],
+    "ADX_P03_DE": [
+      "J0201.11",
+      "PORT:P_ADX_P03_DE_L",
+      "J0201.12",
+      "PORT:P_ADX_P03_DE_R",
+      "R0203.1",
+      "PORT:P_ADX_P03_DE_OPT"
+    ],
+    "ADX_P04_TX": [
+      "J0201.13",
+      "PORT:P_ADX_P04_TX_L",
+      "J0201.14",
+      "PORT:P_ADX_P04_TX_R"
+    ],
+    "ADX_P05_RX": [
+      "J0201.15",
+      "PORT:P_ADX_P05_RX_L",
+      "J0201.16",
+      "PORT:P_ADX_P05_RX_R"
+    ],
+    "ADX_P06_SCL": [
+      "J0201.17",
+      "PORT:P_ADX_P06_SCL_L",
+      "J0201.18",
+      "PORT:P_ADX_P06_SCL_R",
+      "R0201.2",
+      "PORT:P_ADX_P06_SCL_OPT"
+    ],
+    "ADX_P07_SDA": [
+      "J0201.19",
+      "PORT:P_ADX_P07_SDA_L",
+      "J0201.20",
+      "PORT:P_ADX_P07_SDA_R",
+      "R0202.2",
+      "PORT:P_ADX_P07_SDA_OPT"
+    ],
+    "ADX_P08_CS": [
+      "J0201.23",
+      "PORT:P_ADX_P08_CS_L",
+      "J0201.24",
+      "PORT:P_ADX_P08_CS_R"
+    ],
+    "ADX_P09_MOSI": [
+      "J0201.25",
+      "PORT:P_ADX_P09_MOSI_L",
+      "J0201.26",
+      "PORT:P_ADX_P09_MOSI_R"
+    ],
+    "ADX_P10_MISO": [
+      "J0201.27",
+      "PORT:P_ADX_P10_MISO_L",
+      "J0201.28",
+      "PORT:P_ADX_P10_MISO_R"
+    ],
+    "ADX_P11_SCK": [
+      "J0201.29",
+      "PORT:P_ADX_P11_SCK_L",
+      "J0201.30",
+      "PORT:P_ADX_P11_SCK_R"
+    ]
+  },
+  "wires": [
+    {
+      "net": "ADX_P01_AIN",
+      "path": [
+        "J0201.3",
+        [
+          285,
+          560
+        ],
+        [
+          285,
+          630
+        ],
+        "PORT:P_ADX_P01_AIN_L"
+      ]
+    },
+    {
+      "net": "ADX_P01_AIN",
+      "path": [
+        "J0201.4",
+        [
+          405,
+          560
+        ],
+        [
+          405,
+          630
+        ],
+        "PORT:P_ADX_P01_AIN_R"
+      ]
+    },
+    {
+      "net": "ADX_P02_EXTCLK",
+      "path": [
+        "J0201.7",
+        [
+          275,
+          540
+        ],
+        [
+          275,
+          610
+        ],
+        "PORT:P_ADX_P02_EXTCLK_L"
+      ]
+    },
+    {
+      "net": "ADX_P02_EXTCLK",
+      "path": [
+        "J0201.8",
+        [
+          415,
+          540
+        ],
+        [
+          415,
+          610
+        ],
+        "PORT:P_ADX_P02_EXTCLK_R"
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "path": [
+        "J0201.11",
+        [
+          265,
+          520
+        ],
+        [
+          265,
+          590
+        ],
+        "PORT:P_ADX_P03_DE_L"
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "path": [
+        "J0201.12",
+        [
+          425,
+          520
+        ],
+        [
+          425,
+          590
+        ],
+        "PORT:P_ADX_P03_DE_R"
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "path": [
+        "J0201.13",
+        [
+          255,
+          510
+        ],
+        [
+          255,
+          570
+        ],
+        "PORT:P_ADX_P04_TX_L"
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "path": [
+        "J0201.14",
+        [
+          435,
+          510
+        ],
+        [
+          435,
+          570
+        ],
+        "PORT:P_ADX_P04_TX_R"
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "path": [
+        "J0201.15",
+        [
+          245,
+          500
+        ],
+        [
+          245,
+          550
+        ],
+        "PORT:P_ADX_P05_RX_L"
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "path": [
+        "J0201.16",
+        [
+          445,
+          500
+        ],
+        [
+          445,
+          550
+        ],
+        "PORT:P_ADX_P05_RX_R"
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "path": [
+        "J0201.17",
+        [
+          235,
+          490
+        ],
+        [
+          235,
+          530
+        ],
+        "PORT:P_ADX_P06_SCL_L"
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "path": [
+        "J0201.18",
+        [
+          455,
+          490
+        ],
+        [
+          455,
+          530
+        ],
+        "PORT:P_ADX_P06_SCL_R"
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "path": [
+        "J0201.19",
+        [
+          225,
+          480
+        ],
+        [
+          225,
+          510
+        ],
+        "PORT:P_ADX_P07_SDA_L"
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "path": [
+        "J0201.20",
+        [
+          465,
+          480
+        ],
+        [
+          465,
+          510
+        ],
+        "PORT:P_ADX_P07_SDA_R"
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "path": [
+        "J0201.23",
+        [
+          215,
+          460
+        ],
+        [
+          215,
+          490
+        ],
+        "PORT:P_ADX_P08_CS_L"
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "path": [
+        "J0201.24",
+        [
+          475,
+          460
+        ],
+        [
+          475,
+          490
+        ],
+        "PORT:P_ADX_P08_CS_R"
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "path": [
+        "J0201.25",
+        [
+          205,
+          450
+        ],
+        [
+          205,
+          470
+        ],
+        "PORT:P_ADX_P09_MOSI_L"
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "path": [
+        "J0201.26",
+        [
+          485,
+          450
+        ],
+        [
+          485,
+          470
+        ],
+        "PORT:P_ADX_P09_MOSI_R"
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "path": [
+        "J0201.27",
+        [
+          195,
+          440
+        ],
+        [
+          195,
+          450
+        ],
+        "PORT:P_ADX_P10_MISO_L"
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "path": [
+        "J0201.28",
+        [
+          495,
+          440
+        ],
+        [
+          495,
+          450
+        ],
+        "PORT:P_ADX_P10_MISO_R"
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "path": [
+        "J0201.29",
+        "PORT:P_ADX_P11_SCK_L"
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "path": [
+        "J0201.30",
+        "PORT:P_ADX_P11_SCK_R"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.1",
+        [
+          300,
+          570
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.5",
+        [
+          300,
+          550
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.9",
+        [
+          300,
+          530
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.21",
+        [
+          300,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.31",
+        [
+          300,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          300,
+          570
+        ],
+        [
+          300,
+          550
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          300,
+          550
+        ],
+        [
+          300,
+          530
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          300,
+          530
+        ],
+        [
+          300,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          300,
+          470
+        ],
+        [
+          300,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          300,
+          570
+        ],
+        [
+          300,
+          680
+        ],
+        [
+          270,
+          680
+        ],
+        "FLAG:F_GND_J02_L"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.2",
+        [
+          390,
+          570
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.6",
+        [
+          390,
+          550
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.10",
+        [
+          390,
+          530
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.22",
+        [
+          390,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0201.32",
+        [
+          390,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          390,
+          570
+        ],
+        [
+          390,
+          550
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          390,
+          550
+        ],
+        [
+          390,
+          530
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          390,
+          530
+        ],
+        [
+          390,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          390,
+          470
+        ],
+        [
+          390,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          390,
+          570
+        ],
+        [
+          390,
+          680
+        ],
+        [
+          420,
+          680
+        ],
+        "FLAG:F_GND_J02_R"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.33",
+        [
+          295,
+          410
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.35",
+        [
+          295,
+          400
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.37",
+        [
+          295,
+          390
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.39",
+        [
+          295,
+          380
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          295,
+          410
+        ],
+        [
+          295,
+          400
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          295,
+          400
+        ],
+        [
+          295,
+          390
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          295,
+          390
+        ],
+        [
+          295,
+          380
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          295,
+          380
+        ],
+        [
+          295,
+          345
+        ],
+        [
+          260,
+          345
+        ],
+        "FLAG:F_VBUS_J02_L"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.34",
+        [
+          395,
+          410
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.36",
+        [
+          395,
+          400
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.38",
+        [
+          395,
+          390
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "J0201.40",
+        [
+          395,
+          380
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          395,
+          410
+        ],
+        [
+          395,
+          400
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          395,
+          400
+        ],
+        [
+          395,
+          390
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          395,
+          390
+        ],
+        [
+          395,
+          380
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          395,
+          380
+        ],
+        [
+          395,
+          345
+        ],
+        [
+          430,
+          345
+        ],
+        "FLAG:F_VBUS_J02_R"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "FLAG:F_3V3_R0201",
+        "R0201.1"
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "path": [
+        "R0201.2",
+        [
+          760,
+          540
+        ],
+        "PORT:P_ADX_P06_SCL_OPT"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "FLAG:F_3V3_R0202",
+        "R0202.1"
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "path": [
+        "R0202.2",
+        [
+          910,
+          540
+        ],
+        "PORT:P_ADX_P07_SDA_OPT"
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "path": [
+        "PORT:P_ADX_P03_DE_OPT",
+        [
+          760,
+          495
+        ],
+        "R0203.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0203.2",
+        "FLAG:F_GND_R0203"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "FLAG:F_VBUS_LED",
+        [
+          735,
+          375
+        ],
+        "NT0201.1"
+      ]
+    },
+    {
+      "net": "VBUS_LED_5V",
+      "path": [
+        "NT0201.2",
+        [
+          885,
+          375
+        ],
+        "R0204.1"
+      ]
+    },
+    {
+      "net": "LED_5V_ANODE",
+      "path": [
+        "R0204.2",
+        [
+          965,
+          330
+        ],
+        "LED0201.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "LED0201.2",
+        "FLAG:F_GND_LED0201"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S02_BUS_BREAKOUT_40P — ADX Prototype CARD (ANDON G2 / 3M Parent + NT0201)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "Parent: J0201 2x20P Breakout (C50980 DNP) + 5 Two-Pin Passives/LED + NT0201 (ADX_RED_150_025, BOM=No)",
+      "size": 10,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 725,
+      "y": 670,
+      "text": "BUS OPTIONS (ALL PARTS ADD_INTO_BOM=FALSE / BARE PCB): HAND SOLDER AS NEEDED",
+      "size": 8,
+      "color": "#336633",
+      "bold": true
+    },
+    {
+      "x": 680,
+      "y": 185,
+      "text": "5V PWR LED: NT0201 (1.50->0.25mm) -> R0204 (2.2k) -> LED0201 (KT-0805G, ~1.0mA @ 5V)",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    }
+  ]
+}

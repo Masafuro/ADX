@@ -1,0 +1,648 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Prototype CARD (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S01",
+    "parent_ref": "CN0101",
+    "parent_lcsc_id": "C9039",
+    "parent_mpn": "2.54-2*10PStraight Header",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 1,
+    "name": "S01_BUS_IDC20P",
+    "title": "S01: ADX-BUS v5.0 20P IDC HEADER — CN0101 (3M PARENT)",
+    "subtitle": "BOOMELE 2.54mm 2x10P THT Eject Header (C9039, 3A/pin, -55~+105C) | P01-P11 (3.3V BI) | GND x5 Shield | VBUS x4 (4.5~5.5V 2A)"
+  },
+  "components": [
+    {
+      "ref": "CN0101",
+      "lcsc_id": "C9039",
+      "value": "ADX-BUS 20P (C9039)",
+      "role": "[PARENT] 2.54mm 2x10P THT Eject/Latch Box Header (BOOMELE, 3A/pin, -55~+105C, ADX-BUS-SPEC-v5.0)",
+      "x": 580,
+      "y": 475,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        },
+        {
+          "type": "above",
+          "a": "1",
+          "b": "19"
+        }
+      ],
+      "add_into_bom": false
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_ADX_P04_TX",
+      "dir": "BI",
+      "net": "ADX_P04_TX",
+      "x": 340,
+      "y": 500,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P06_SCL",
+      "dir": "BI",
+      "net": "ADX_P06_SCL",
+      "x": 340,
+      "y": 480,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P09_MOSI",
+      "dir": "BI",
+      "net": "ADX_P09_MOSI",
+      "x": 340,
+      "y": 420,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P11_SCK",
+      "dir": "BI",
+      "net": "ADX_P11_SCK",
+      "x": 340,
+      "y": 400,
+      "rot": 180
+    },
+    {
+      "id": "P_ADX_P01_AIN",
+      "dir": "BI",
+      "net": "ADX_P01_AIN",
+      "x": 790,
+      "y": 560,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P02_EXTCLK",
+      "dir": "BI",
+      "net": "ADX_P02_EXTCLK",
+      "x": 790,
+      "y": 540,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P03_DE",
+      "dir": "BI",
+      "net": "ADX_P03_DE",
+      "x": 790,
+      "y": 520,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P05_RX",
+      "dir": "BI",
+      "net": "ADX_P05_RX",
+      "x": 790,
+      "y": 500,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P07_SDA",
+      "dir": "BI",
+      "net": "ADX_P07_SDA",
+      "x": 790,
+      "y": 480,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P08_CS",
+      "dir": "BI",
+      "net": "ADX_P08_CS",
+      "x": 790,
+      "y": 460,
+      "rot": 0
+    },
+    {
+      "id": "P_ADX_P10_MISO",
+      "dir": "BI",
+      "net": "ADX_P10_MISO",
+      "x": 790,
+      "y": 440,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_CN_135",
+      "type": "Ground",
+      "net": "GND",
+      "x": 440,
+      "y": 535,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CN_11",
+      "type": "Ground",
+      "net": "GND",
+      "x": 440,
+      "y": 460,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CN_16",
+      "type": "Ground",
+      "net": "GND",
+      "x": 710,
+      "y": 410,
+      "rot": 0
+    },
+    {
+      "id": "F_VBUS_CN",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 450,
+      "y": 360,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "ADX_P01_AIN": [
+      "CN0101.2",
+      "PORT:P_ADX_P01_AIN"
+    ],
+    "ADX_P02_EXTCLK": [
+      "CN0101.4",
+      "PORT:P_ADX_P02_EXTCLK"
+    ],
+    "ADX_P03_DE": [
+      "CN0101.6",
+      "PORT:P_ADX_P03_DE"
+    ],
+    "ADX_P04_TX": [
+      "CN0101.7",
+      "PORT:P_ADX_P04_TX"
+    ],
+    "ADX_P05_RX": [
+      "CN0101.8",
+      "PORT:P_ADX_P05_RX"
+    ],
+    "ADX_P06_SCL": [
+      "CN0101.9",
+      "PORT:P_ADX_P06_SCL"
+    ],
+    "ADX_P07_SDA": [
+      "CN0101.10",
+      "PORT:P_ADX_P07_SDA"
+    ],
+    "ADX_P08_CS": [
+      "CN0101.12",
+      "PORT:P_ADX_P08_CS"
+    ],
+    "ADX_P09_MOSI": [
+      "CN0101.13",
+      "PORT:P_ADX_P09_MOSI"
+    ],
+    "ADX_P10_MISO": [
+      "CN0101.14",
+      "PORT:P_ADX_P10_MISO"
+    ],
+    "ADX_P11_SCK": [
+      "CN0101.15",
+      "PORT:P_ADX_P11_SCK"
+    ],
+    "GND": [
+      "CN0101.1",
+      "CN0101.3",
+      "CN0101.5",
+      "CN0101.11",
+      "CN0101.16",
+      "FLAG:F_GND_CN_135",
+      "FLAG:F_GND_CN_11",
+      "FLAG:F_GND_CN_16"
+    ],
+    "VBUS": [
+      "CN0101.17",
+      "CN0101.18",
+      "CN0101.19",
+      "CN0101.20",
+      "FLAG:F_VBUS_CN"
+    ]
+  },
+  "wires": [
+    {
+      "net": "GND",
+      "path": [
+        "CN0101.1",
+        [
+          515,
+          520
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "CN0101.3",
+        [
+          515,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "CN0101.5",
+        [
+          515,
+          500
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          515,
+          520
+        ],
+        [
+          515,
+          510
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          515,
+          510
+        ],
+        [
+          515,
+          500
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          515,
+          520
+        ],
+        [
+          515,
+          545
+        ],
+        [
+          440,
+          545
+        ],
+        "FLAG:F_GND_CN_135"
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "path": [
+        "CN0101.7",
+        [
+          495,
+          490
+        ],
+        [
+          495,
+          500
+        ],
+        "PORT:P_ADX_P04_TX"
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "path": [
+        "CN0101.9",
+        "PORT:P_ADX_P06_SCL"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "CN0101.11",
+        [
+          440,
+          470
+        ],
+        "FLAG:F_GND_CN_11"
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "path": [
+        "CN0101.13",
+        [
+          490,
+          460
+        ],
+        [
+          490,
+          420
+        ],
+        "PORT:P_ADX_P09_MOSI"
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "path": [
+        "CN0101.15",
+        [
+          505,
+          450
+        ],
+        [
+          505,
+          400
+        ],
+        "PORT:P_ADX_P11_SCK"
+      ]
+    },
+    {
+      "net": "ADX_P01_AIN",
+      "path": [
+        "CN0101.2",
+        [
+          655,
+          520
+        ],
+        [
+          655,
+          560
+        ],
+        "PORT:P_ADX_P01_AIN"
+      ]
+    },
+    {
+      "net": "ADX_P02_EXTCLK",
+      "path": [
+        "CN0101.4",
+        [
+          670,
+          510
+        ],
+        [
+          670,
+          540
+        ],
+        "PORT:P_ADX_P02_EXTCLK"
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "path": [
+        "CN0101.6",
+        [
+          685,
+          500
+        ],
+        [
+          685,
+          520
+        ],
+        "PORT:P_ADX_P03_DE"
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "path": [
+        "CN0101.8",
+        [
+          700,
+          490
+        ],
+        [
+          700,
+          500
+        ],
+        "PORT:P_ADX_P05_RX"
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "path": [
+        "CN0101.10",
+        "PORT:P_ADX_P07_SDA"
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "path": [
+        "CN0101.12",
+        [
+          700,
+          470
+        ],
+        [
+          700,
+          460
+        ],
+        "PORT:P_ADX_P08_CS"
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "path": [
+        "CN0101.14",
+        [
+          685,
+          460
+        ],
+        [
+          685,
+          440
+        ],
+        "PORT:P_ADX_P10_MISO"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "CN0101.16",
+        [
+          670,
+          450
+        ],
+        [
+          670,
+          420
+        ],
+        [
+          710,
+          420
+        ],
+        "FLAG:F_GND_CN_16"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "CN0101.17",
+        [
+          520,
+          440
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "CN0101.19",
+        [
+          520,
+          430
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          520,
+          440
+        ],
+        [
+          520,
+          430
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          520,
+          430
+        ],
+        [
+          520,
+          345
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          520,
+          345
+        ],
+        [
+          450,
+          345
+        ],
+        "FLAG:F_VBUS_CN"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          520,
+          345
+        ],
+        [
+          645,
+          345
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "CN0101.18",
+        [
+          645,
+          440
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "CN0101.20",
+        [
+          645,
+          430
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          645,
+          440
+        ],
+        [
+          645,
+          430
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          645,
+          430
+        ],
+        [
+          645,
+          345
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S01_BUS_IDC20P — ADX Prototype CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "Parent: CN0101 BOOMELE 2x10P THT Eject Header (C9039, 3A/pin, -55~+105C) | ADX-BUS-SPEC-v5.0",
+      "size": 10,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 140,
+      "y": 620,
+      "text": "ADX-BUS-SPEC-v5.0: S00 OMITTED; P01-P11 ALL 3.3V USER SIGNALS; SILKSCREEN 'ADX-BUS v5.0'",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    },
+    {
+      "x": 140,
+      "y": 605,
+      "text": "COPLANAR SHIELD: PINS 1/3/5 GND GUARD P01(AIN) & P02(EXTCLK) | PIN 11 I2C/SPI BARRIER | PIN 16 VBUS FIREWALL",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    },
+    {
+      "x": 140,
+      "y": 295,
+      "text": "BARE PCB TARGET (ALL PARTS ADD_INTO_BOM=FALSE): HAND SOLDER POST-FAB (PBT 220C 10s MAX)",
+      "size": 8,
+      "color": "#993300",
+      "bold": false
+    }
+  ]
+}

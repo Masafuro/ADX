@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.3",
+  "framework": "ANDON Development (G0-G8)",
+  "project": "ADX Prototype CARD (Sandbox v1)",
+  "profile": "Light CARD (Bare PCB Target / all add_into_bom=false + Reference BOM)",
+  "revision": "v1.1",
+  "bom_policy": {
+    "all_components_add_into_bom": false,
+    "all_components_convert_to_pcb": true,
+    "easyeda_manufacturing_bom_rows_expected": 0,
+    "reference_bom_components": 15
+  },
+  "target_spec": "hardware/SANDBOX/ADX/Prototype_CARD/concept.md (G0 Frozen)",
+  "bus_spec": "ADX-BUS-SPEC-v5.0",
+  "form_factor": "8858 (88.0 x 58.0 mm, M1-M4 omitted)",
+  "naming_convention": "pbp_naming_convention.md v1.0 ([<Tag>_]<Prefix><PP><EE>)",
+  "stackup": {
+    "layers": 2,
+    "material": "FR4-TG155",
+    "thickness_mm": 1.6,
+    "copper_oz": 1.0,
+    "surface_finish": "ENIG"
+  },
+  "parts_db": "hardware/SANDBOX/ADX/Prototype_CARD/parts_db/parts.sqlite",
+  "reducer_pad_library": "hardware/library/reducer_pad/easyeda/adx_reducer_pad.elibz",
+  "global_power_nets": ["GND", "VBUS", "3V3"],
+  "reducer_pads": [
+    {
+      "ref": "NT0201",
+      "page_id": "S02",
+      "device": "ADX_RED_150_025",
+      "pin1_wide_net": "VBUS",
+      "pin2_thin_net": "VBUS_LED_5V",
+      "branch_targets": ["R0204.1"],
+      "add_into_bom": false
+    },
+    {
+      "ref": "NT0301",
+      "page_id": "S03",
+      "device": "ADX_RED_150_040",
+      "pin1_wide_net": "VBUS",
+      "pin2_thin_net": "VBUS_LDO_IN",
+      "branch_targets": ["N_C0301.1", "U0301.1"],
+      "add_into_bom": false
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "S01",
+      "name": "S01_BUS_IDC20P",
+      "parent_ref": "CN0101",
+      "parent_lcsc_id": "C9039",
+      "parent_mpn": "2.54-2*10PStraight Header",
+      "real_components": 1,
+      "reducer_pads": [],
+      "intentional_nc": []
+    },
+    {
+      "page_id": "S02",
+      "name": "S02_BUS_BREAKOUT_40P",
+      "parent_ref": "J0201",
+      "parent_lcsc_id": "C50980",
+      "parent_mpn": "2.54mm 2*20PStraight Pin Header",
+      "real_components": 6,
+      "reducer_pads": ["NT0201"],
+      "intentional_nc": []
+    },
+    {
+      "page_id": "S03",
+      "name": "S03_LDO_TPS70933",
+      "parent_ref": "U0301",
+      "parent_lcsc_id": "C89347",
+      "parent_mpn": "TPS70933DBVR",
+      "real_components": 5,
+      "reducer_pads": ["NT0301"],
+      "intentional_nc": ["U0301.3", "U0301.4"]
+    },
+    {
+      "page_id": "S04",
+      "name": "S04_PWR_RAIL_3V3",
+      "parent_ref": "J0401",
+      "parent_lcsc_id": "C225520",
+      "parent_mpn": "A2541WV-2x5P",
+      "real_components": 3,
+      "reducer_pads": [],
+      "intentional_nc": []
+    }
+  ],
+  "universal_area_contract": {
+    "io_edge_large_tht": {
+      "rows": 2,
+      "cols": 26,
+      "count": 52,
+      "pitch_mm": 2.54,
+      "x_start_mm": 12.25,
+      "y_rows_mm": [2.90, 5.44],
+      "drill_mm": 1.25,
+      "pad_dia_mm": 1.95
+    },
+    "main_tht": {
+      "pitch_mm": 2.54,
+      "x_start_mm": 12.25,
+      "cols": 26,
+      "y_start_mm": 7.98,
+      "y_end_mm": 35.92,
+      "drill_mm": 0.91,
+      "pad_dia_mm": 1.52,
+      "smart_zone_cutout": "top-right under VBUS (finalized in G4)"
+    },
+    "smd_wings_top_only": {
+      "wings": 2,
+      "rows": 26,
+      "cols": 5,
+      "count": 260,
+      "pitch_mm": 1.27,
+      "left_x_start_mm": 4.46,
+      "right_x_start_mm": 78.46,
+      "y_start_mm": 13.125,
+      "pad_size_mm": [0.89, 0.89]
+    }
+  },
+  "totals": {
+    "pages": 4,
+    "real_components": 15,
+    "manufacturing_bom_components": 0,
+    "reference_bom_components": 15,
+    "unique_lcsc_parts_used": 12,
+    "parts_db_total": 13,
+    "reducer_pads": 2,
+    "nets_expected": 19,
+    "intentional_nc_pins": 2
+  }
+}

@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # ADX Prototype CARD 開発計画書（ANDON 開発 G0〜G8 一貫段取り第 1 号）
 
-- **版数**: v0.1（Draft / G0 立ち上げ計画）
+- **版数**: v1.1（Bare PCB 完成目標・全部品 `add_into_bom: false` 同期済）
 - **作成日**: 2026-12-03
 - **対象プロジェクト**: `hardware/SANDBOX/ADX/Prototype_CARD/`
 - **コンセプト仕様書**: [concept.md](../concept.md)
@@ -17,7 +17,7 @@ SPDX-License-Identifier: CC-BY-4.0
   - 意味的記名規約：[hardware/pbp/pbp_naming_convention.md](../../../../pbp/pbp_naming_convention.md)（v1.0）
   - 独立監査プレイブック：[hardware/pbp/pbp_audit_playbook.md](../../../../pbp/pbp_audit_playbook.md)
   - EasyEDA Pro ガイド：[hardware/pbp/pbp_easyeda_guide.md](../../../../pbp/pbp_easyeda_guide.md)
-- **適用プロファイル**: **`Light CARD（Dual-Mode: Bare PCB + Optional Lite PCBA）`**
+- **適用プロファイル**: **`Light CARD（Bare PCB Target / Reference BOM 付き）`**
 
 ---
 
@@ -28,7 +28,7 @@ SPDX-License-Identifier: CC-BY-4.0
 1. **途中増築ゼロの G0 → G8 一気通貫完走**: 記名規約・Reducer Pad・Net Ranking・銅箔ハッシュロック・UX/シルク分離を最初から 1 本のレールに組み込み、無計画な途中改変なしで完走する。
 2. **「G3 パッド幅 vs ネット幅の全数事前監査」の初実証**: `CORE-U_v3` で G5 から G1 へ遡及した `NT*` 不足を G3 時点で事前摘出し、G5 突入後の構造手戻りをゼロにできるか検証する。
 3. **「G7（UX ＆ シルク）→ G8（製造出図 ＆ 独立バイナリ監査）」新順序の初実証**: 銅箔不変ハッシュロックの下で UX レビューとシルク実装を先に確定し、G8 の製造出図＆独立監査を 1 回でクリーンに完結させる。
-4. **ユニバーサル配列 × Dual-Mode（Bare / Lite PCBA）の確立**: 数百点の独立 THT/SMD ユニバーサルパッドをパラメトリックに生成・検証する手法と、ベアボード／オプション PCBA 両用のクリーン製造データ運用を確立する。
+4. **ユニバーサル配列 × Bare PCB（全部品 `add_into_bom: false`）の確立**: 数百点の独立 THT/SMD ユニバーサルパッドをパラメトリックに生成・検証する手法と、工場 SMT 発注 BOM `0` 件証明＋ユーザー向け手はんだ参考 BOM（`reference_bom.csv`）の 2 本立て管理を確立する。
 5. **共通スクリプト基盤の整理・標準化準備**: `CORE-U_v3/scripts/` から流用可能な汎用検証群を見極め、次案件以降の立ち上げコストを劇的に下げる設計知見を抽出する。
 
 ---
@@ -93,14 +93,14 @@ hardware/SANDBOX/ADX/Prototype_CARD/
 
 ---
 
-### Gate 3（G3：`3_nets/`）：統合・`One Net, One Rule`・パッド幅事前監査・BOM・独立横断監査
-- **有限区画**: 統合ネットリスト、NetClass ルール（Constraint Region 0）、Dual-Mode BOM、全パッド出口幅。
+### Gate 3（G3：`3_nets/`）：統合・`One Net, One Rule`・パッド幅事前監査・Reference BOM・独立横断監査
+- **有限区画**: 統合ネットリスト、NetClass ルール（Constraint Region 0）、Bare PCB 発注 BOM `0` 件証明 ＆ 手はんだ参考 BOM（`reference_bom.csv`）、全パッド出口幅。
 - **主要タスク**:
   1. 全頁統合プロジェクト生成・統合 SCH DRC `strictPass = true` 確認。
   2. `One Net, One Rule` ルール注入（`VBUS` 2A 幹線太線、標準信号線、全ビア `>= 0.30 mm` 統一、Constraint Region 0）。
   3. **★ 新設ゲート：パッド幅 vs ネット幅の全数事前監査** — 実フットプリントのパッド寸法と注入ネット幅を自動突合し、`NT*` 漏れや出口幅ブロッカーを G5 前に 100% 摘出する。
-  4. Dual-Mode BOM 確定（`final_bom.csv`：オプション Lite PCBA 用クリーン BOM・`NT*` 0 件 ＋ ベアボード参考部品表の明記）。
-  5. **別コンテキスト Read-Only 独立横断監査**（全頁整合・`ADX-BUS-SPEC-v5.0` 全 20 ピン照合・3-Way BOM 整合）。
+  4. **Bare PCB BOM 契約検証**: EasyEDA 製造 BOM が **0 件**（全 15 実部品＋2 `NT*` すべて `addIntoBom = false`）であることを確認しつつ、ユーザー任意手はんだ用の `reference_bom.csv`（15 実部品、`sheet.json` × `parts.sqlite` 突合、`NT*` 0 件）を凍結生成する。
+  5. **別コンテキスト Read-Only 独立横断監査**（全頁整合・`ADX-BUS-SPEC-v5.0` 全 20 ピン照合・Bare BOM `0` 件 ＆ Reference BOM 整合）。
 - **主な違和感アンドン**: 妥協ルール幅の要求、パッド幅衝突による `NT*` 不足（→ 即 G1/G2 へ正規遡及）、`v5.0` ピン番号 1 ピンずれ、`NT*` BOM リーク。
 - **出口ゲート**: 独立横断監査 `FAIL = 0`・全 R9 SHA-256 `[FRESH]` → `3_nets/approval.md` 凍結。
 
@@ -157,14 +157,14 @@ hardware/SANDBOX/ADX/Prototype_CARD/
 
 ---
 
-### Gate 8（G8：`8_release/` ＆ `release_jlcpcb/`）：製造出図・独立バイナリ監査・発注パック確定
-- **有限区画**: 実製造バイナリ（Gerber / Drill / BOM / CPL）と発注パッケージの最終検疫。
+### Gate 8（G8：`8_release/` ＆ `release_jlcpcb/`）：製造出図・独立バイナリ監査・Bare PCB 発注パック確定
+- **有限区画**: 実製造バイナリ（Gerber / Drill）と Bare PCB 発注パッケージの最終検疫。
 - **主要タスク**:
-  1. 原点 `(0,0)` 正規化済み Gerber + Drill ZIP、オプション Lite PCBA 用クリーン BOM / CPL CSV、および `.epro` アーカイブを一括出力。
-  2. 決定論検証ゲート一括実行：`copper_lock_sha256` 一致、`verify_reducer_pads.py` 全項目 PASS、外形・M3 穴・最小ビア径・Bottom テンティング 100%・BOM/CPL 突合・R9 `[FRESH]`・実 Gerber PNG 描画目視。
+  1. 原点 `(0,0)` 正規化済み Gerber + Drill ZIP（JLCPCB ENIG ベア PCB 発注用）、ユーザー向け手はんだ参考部品表 `reference_bom.csv`、および `.epro` アーカイブを一括出力。
+  2. 決定論検証ゲート一括実行：`copper_lock_sha256` 一致、`verify_reducer_pads.py` 全項目 PASS、外形・M3 穴・最小ビア径・Bottom テンティング 100%・EasyEDA 製造 BOM `0` 件証明・Reference BOM 突合・R9 `[FRESH]`・実 Gerber PNG 描画目視。
   3. **別コンテキスト Read-Only 独立 PCB/DFM 監査 AI** による最終敵対監査（`8_release/pcb_audit.md`）を実行。
   4. 監査所見があれば、銅箔・シルクに照らして **G7 等へ軽量遡及** するか、定量根拠付き **公式 Waiver** を人間が判断・記録。
-  5. `release_jlcpcb/` へ最終発注パッケージ（Bare Board 発注手順＋オプション Lite PCBA 発注手順＋`SHA256SUMS.txt`）を確定。
+  5. `release_jlcpcb/` へ最終発注パッケージ（ENIG Bare PCB 発注用 Gerber ZIP ＋ 発注手順書 ＋ 手はんだ参考 BOM ＋ `.epro` ＋ `SHA256SUMS.txt`）を確定。
 - **主な違和感アンドン**: 銅箔ハッシュ不一致、`NT*` 異常、シルクのパッド接触、Gerber 外形/原点ズレ、独立監査 `FAIL`。
 - **出口ゲート**: 全定量ゲート PASS・独立監査 `CLEARED`（または公式 Waiver 受領）→ `8_release/approval.md` 最終承認・リリース凍結。
 
@@ -188,8 +188,8 @@ hardware/SANDBOX/ADX/Prototype_CARD/
 
 ## 5. 進捗トラッカー（G0 → G8）
 
-- [ ] **G0**：`concept.md` §5 の 5 判断確定・部品棚整備・環境プリフライト・`plan/freeze_ledger.md` 作成 → **G0 凍結**
-- [ ] **G1**：`1_architecture/` 全体契約・3M 親頁マニフェスト・初期記名規約・`NT*` マップ・ユニバーサル仕様確定 → **G1 凍結**
+- [x] **G0**：`concept.md` §5 の 5 判断確定・部品棚整備（13/13 実測済）・環境プリフライト（Bridge `doctor` OK）・`plan/freeze_ledger.md` 作成 → **G0 凍結**（[plan/approval.md](approval.md)）
+- [x] **G1**：`1_architecture/` 全体契約・3M 親頁マニフェスト・初期記名規約・`NT*` マップ・ユニバーサル仕様確定 → **G1 凍結**（[1_architecture/approval.md](../1_architecture/approval.md)）
 - [ ] **G2**：`2_pages/` PBP 自律連続生成・毎頁独立 PDF 監査・バッチ人間検収 → **G2 凍結**
 - [ ] **G3**：`3_nets/` 統合・`One Net, One Rule`・パッド幅事前監査・Dual-Mode BOM・独立横断監査 → **G3 凍結**
 - [ ] **G4**：`4_preplace/` 8858 禁止帯・ユニバーサル配列生成・人間 GUI `Lock` 協働 Pre-Place → **G4 凍結**

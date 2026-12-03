@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "expectedNetCount": 5,
+  "actualNetCount": 5,
+  "actualNetToPins": {
+    "VBUS": [
+      "NT0301.1"
+    ],
+    "VBUS_LDO_IN": [
+      "NT0301.2",
+      "N_C0301.1",
+      "U0301.1"
+    ],
+    "GND": [
+      "N_C0301.2",
+      "U0301.2",
+      "N_C0302.2",
+      "N_C0303.2"
+    ],
+    "3V3_LDO_OUT": [
+      "U0301.5",
+      "N_C0302.1",
+      "N_C0303.1",
+      "R0301.1"
+    ],
+    "3V3": [
+      "R0301.2"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "expectedNetCount": 13,
+  "actualNetCount": 13,
+  "actualNetToPins": {
+    "GND": [
+      "CN0101.1",
+      "CN0101.3",
+      "CN0101.5",
+      "CN0101.11",
+      "CN0101.16"
+    ],
+    "ADX_P01_AIN": [
+      "CN0101.2"
+    ],
+    "ADX_P02_EXTCLK": [
+      "CN0101.4"
+    ],
+    "ADX_P03_DE": [
+      "CN0101.6"
+    ],
+    "ADX_P04_TX": [
+      "CN0101.7"
+    ],
+    "ADX_P05_RX": [
+      "CN0101.8"
+    ],
+    "ADX_P06_SCL": [
+      "CN0101.9"
+    ],
+    "ADX_P07_SDA": [
+      "CN0101.10"
+    ],
+    "ADX_P08_CS": [
+      "CN0101.12"
+    ],
+    "ADX_P09_MOSI": [
+      "CN0101.13"
+    ],
+    "ADX_P10_MISO": [
+      "CN0101.14"
+    ],
+    "ADX_P11_SCK": [
+      "CN0101.15"
+    ],
+    "VBUS": [
+      "CN0101.17",
+      "CN0101.18",
+      "CN0101.19",
+      "CN0101.20"
+    ]
+  },
+  "errors": []
+}

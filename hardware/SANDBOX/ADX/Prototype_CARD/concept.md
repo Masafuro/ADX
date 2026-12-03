@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # ADX Prototype CARD（Sandbox v1）コンセプト仕様書
 
-- **ステータス**: G0 仕様確定・プリフライト実行中（`approval.md` 待ち）
+- **ステータス**: G0 凍結済（v1.1 改訂：PCB ベアボード完成目標・全部品 `add_into_bom: false` 同期済）
 - **作成日**: 2026-12-03
 - **適用開発フレームワーク**: **ANDON 開発（ANDON Development）**
   - 基礎理論編：[ANDON_DEVELOPMENT_FOUNDATION.md](../../../../memo/REPORT/development/ANDON_DEVELOPMENT_FOUNDATION.md)（v0.2）
@@ -38,16 +38,16 @@ SPDX-License-Identifier: CC-BY-4.0
 
 本基板は、単なる穴あきユニバーサル基板ではなく、**「案 B：Smart Bare Board（定番回路の未実装フットプリント付き）」×「案 D：Enclosure-Ready（そのまま筐体投入できる現場試作設計）」** の掛け合わせを核とする。
 
-### 2.1 製造形態の二刀流（Dual-Mode Manufacturing）
-- **標準形態：ENIG ベアボード（PCB のみ・部品実装なし）**
+### 2.1 製造形態：ENIG ベアボード（PCB 完成目標・全部品 `add_into_bom: false`）
+- **本プロジェクトの完成目標：ENIG ベアボード（PCB のみ・工場 SMT 実装ゼロ）**
   - 8858 標準の `2×3`（6 面付け V カット）＋ **ENIG（無電解ニッケル置換金めっき）** により、長期保管・手はんだ適性と超低原価（1 枚あたり約 \$1 クラス）を両立する。
-  - 定番補助スロットは未実装（DNP 土地）のまま出荷し、ユーザーが必要な回路だけ手はんだで載せて使える。
-- **オプション形態：Lite PCBA（定番補助回路のみ片面 SMT 実装）**
-  - 同じ基板設計・製造パッケージ（Gerber / BOM / CPL 3 点セット）のまま、JLCPCB 片面 SMT 実装で「開封 5 分で 3.3V 電源・I2C・ユニバーサル試作が始められる」スターター向け実装版としても発注可能にする。
+  - **CAD / BOM 整合契約**: 回路図・PCB 上の全 15 実部品および 2 点 `NT*`（計 17 要素すべて）を **`add_into_bom = false` / `convert_to_pcb = true`** とし、EasyEDA 生製造 BOM が **意図的に 0 件** となることで工場 SMT 誤発注リスクを構造的に排除する。
+  - **手はんだ参考部品表（Reference BOM）**: ユーザーが必要な補助回路（3.3V LDO・I2C PU・`P03` PD・電源 LED 等）を任意に手はんだ実装できるよう、検証済み部品棚（`parts_db/parts.sqlite`）と 1:1 突合した **参考部品表（`reference_bom.csv`）** を G3/G8 で別途提供する。
+  - **将来の PCBA 派生性**: 全 15 実部品に `lcsc_id` とフットプリント・3D モデルを保持しているため、将来オプション PCBA 版を派生させる場合は対象部品の `add_into_bom` を `true` へ戻すだけで即座に製造データ化できる。
 
 ### 2.2 ANDON 開発プロファイル
-- 適用プロファイル：**`Light CARD（Dual-Mode: Bare PCB + Optional Lite PCBA）`**
-- 回路規模はコンパクト（3〜5 頁・10〜20 部品程度）に抑えつつも、**7 大ローカルノウハウ（部品棚・PBP/3M Parent・意味的記名規約・One Net One Rule/`NT*`・Macro/Micro Gate・Net Ranking 小バッチ配線・銅箔ロック→UX/シルク→独立監査）すべてを 100% フルコースで通し検証**できる構成とする。
+- 適用プロファイル：**`Light CARD（Bare PCB Target / Reference BOM 付き）`**
+- 回路規模はコンパクト（4 頁・15 実部品・2 点 `NT*`）に抑えつつも、**7 大ローカルノウハウ（部品棚・PBP/3M Parent・意味的記名規約・One Net One Rule/`NT*`・Macro/Micro Gate・Net Ranking 小バッチ配線・銅箔ロック→UX/シルク→独立監査）すべてを 100% フルコースで通し検証**できる構成とする。
 
 ---
 

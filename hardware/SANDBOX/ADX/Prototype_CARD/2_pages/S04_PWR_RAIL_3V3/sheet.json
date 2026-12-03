@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Prototype CARD (ANDON G2 / 3M Parent)",
+  "pbp_meta": {
+    "page_id": "S04",
+    "parent_ref": "J0401",
+    "parent_lcsc_id": "C225520",
+    "parent_mpn": "A2541WV-2x5P",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "v1.1"
+  },
+  "page": {
+    "index": 4,
+    "name": "S04_PWR_RAIL_3V3",
+    "title": "S04: SMART ZONE 3V3/GND POWER RAIL TAP & 3V3 LED — J0401 (3M PARENT)",
+    "subtitle": "2x5P Power Rail Tap (C225520 DNP: 5x 3V3 + 5x GND) | 3V3 Yellow Power Indicator LED (R0401 1k + LED0401 KT-0805Y)"
+  },
+  "components": [
+    {
+      "ref": "J0401",
+      "lcsc_id": "C225520",
+      "value": "3V3/GND 2x5P (DNP)",
+      "role": "[PARENT] Smart Zone 2x5P 2.54mm Power Rail Tap (CJT A2541WV-2x5P DNP; Odd=GND x5, Even=3V3 x5 adjacent to universal area)",
+      "x": 430,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        },
+        {
+          "type": "above",
+          "a": "1",
+          "b": "9"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "R0401",
+      "lcsc_id": "C21190",
+      "value": "1k 1%",
+      "role": "3V3 Yellow LED current-limiting resistor (0603 Basic; If=1.20mA typ @ 3.3V, max 1.57mA)",
+      "x": 710,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    },
+    {
+      "ref": "LED0401",
+      "lcsc_id": "C2296",
+      "value": "KT-0805Y (Yellow)",
+      "role": "3V3 PoL Power Indicator LED (0805 Yellow, JLCPCB Basic, Pin 1=Anode(+), Pin 2=Cathode(-), Vf=1.8-2.4V)",
+      "x": 820,
+      "y": 445,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "add_into_bom": false
+    }
+  ],
+  "net_ports": [],
+  "net_flags": [
+    {
+      "id": "F_GND_J0401",
+      "type": "Ground",
+      "net": "GND",
+      "x": 345,
+      "y": 415,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_J0401",
+      "type": "Power",
+      "net": "3V3",
+      "x": 515,
+      "y": 545,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_LED",
+      "type": "Power",
+      "net": "3V3",
+      "x": 710,
+      "y": 555,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_LED0401",
+      "type": "Ground",
+      "net": "GND",
+      "x": 820,
+      "y": 380,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "GND": [
+      "J0401.1",
+      "J0401.3",
+      "J0401.5",
+      "J0401.7",
+      "J0401.9",
+      "FLAG:F_GND_J0401",
+      "LED0401.2",
+      "FLAG:F_GND_LED0401"
+    ],
+    "3V3": [
+      "J0401.2",
+      "J0401.4",
+      "J0401.6",
+      "J0401.8",
+      "J0401.10",
+      "FLAG:F_3V3_J0401",
+      "FLAG:F_3V3_LED",
+      "R0401.1"
+    ],
+    "LED_3V3_ANODE": [
+      "R0401.2",
+      "LED0401.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "GND",
+      "path": [
+        "J0401.1",
+        [
+          345,
+          500
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0401.3",
+        [
+          345,
+          490
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0401.5",
+        [
+          345,
+          480
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0401.7",
+        [
+          345,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0401.9",
+        [
+          345,
+          460
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          345,
+          500
+        ],
+        [
+          345,
+          490
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          345,
+          490
+        ],
+        [
+          345,
+          480
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          345,
+          480
+        ],
+        [
+          345,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          345,
+          470
+        ],
+        [
+          345,
+          460
+        ]
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        [
+          345,
+          460
+        ],
+        [
+          345,
+          415
+        ],
+        "FLAG:F_GND_J0401"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "J0401.2",
+        [
+          515,
+          500
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "J0401.4",
+        [
+          515,
+          490
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "J0401.6",
+        [
+          515,
+          480
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "J0401.8",
+        [
+          515,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "J0401.10",
+        [
+          515,
+          460
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          515,
+          500
+        ],
+        [
+          515,
+          490
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          515,
+          490
+        ],
+        [
+          515,
+          480
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          515,
+          480
+        ],
+        [
+          515,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          515,
+          470
+        ],
+        [
+          515,
+          460
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          515,
+          500
+        ],
+        [
+          515,
+          545
+        ],
+        "FLAG:F_3V3_J0401"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "FLAG:F_3V3_LED",
+        "R0401.1"
+      ]
+    },
+    {
+      "net": "LED_3V3_ANODE",
+      "path": [
+        "R0401.2",
+        [
+          820,
+          480
+        ],
+        "LED0401.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "LED0401.2",
+        "FLAG:F_GND_LED0401"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S04_PWR_RAIL_3V3 — ADX Prototype CARD (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "Parent: J0401 2x5P Power Tap (C225520 DNP: Odd=GND x5, Even=3V3 x5) + R0401 (1k) + LED0401 (KT-0805Y)",
+      "size": 10,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 180,
+      "y": 300,
+      "text": "BARE PCB TARGET (ALL ADD_INTO_BOM=FALSE): J0401 2x5P tap (Odd=GND, Even=3V3); remove R0401 for 0uA dark mode",
+      "size": 8,
+      "color": "#336633",
+      "bold": false
+    }
+  ]
+}

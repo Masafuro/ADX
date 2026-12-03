@@ -1,0 +1,953 @@
+{
+  "schema_version": "2.0",
+  "appliedAt": "2026-12-03T02:07:11.061Z",
+  "project": "Sandbox_ADX_Prototype_CARD_INTEGRATED",
+  "projectUuid": "cd61f6af4f14df52a1f1dc348ccf43990fcd16feb9dfc5ef799582ccbef78a7b",
+  "pcbUuid": "4a0de1a7f0ae4aa8",
+  "source_sheets_sha256": {
+    "S01_BUS_IDC20P": "9beadc8bcd67e4245e441efddaf828b14cca149c6d919970a41ea32c6f797c73",
+    "S02_BUS_BREAKOUT_40P": "6ff4b4f517b64ba785677e0f9ab6f4e15c33db5dbc458549d75705166fc16055",
+    "S03_LDO_TPS70933": "8508ad770e2216060c7c31f5f972f888b83a3cee0508e102648e6fff633aa408",
+    "S04_PWR_RAIL_3V3": "7f18908b35204b4ea73dba9b23348d22af73770c8f9e8ee2fce628f3808c4667"
+  },
+  "result": {
+    "importOk": true,
+    "pcbCompCount": 17,
+    "pcbDesignators": [
+      "CN0101",
+      "J0201",
+      "J0401",
+      "LED0201",
+      "LED0401",
+      "NT0201",
+      "NT0301",
+      "N_C0301",
+      "N_C0302",
+      "N_C0303",
+      "R0201",
+      "R0202",
+      "R0203",
+      "R0204",
+      "R0301",
+      "R0401",
+      "U0301"
+    ],
+    "ntPcbComps": [
+      "NT0201",
+      "NT0301"
+    ],
+    "pcbNetCount": 19,
+    "pcbNetNames": [
+      "3V3",
+      "3V3_LDO_OUT",
+      "ADX_P01_AIN",
+      "ADX_P02_EXTCLK",
+      "ADX_P03_DE",
+      "ADX_P04_TX",
+      "ADX_P05_RX",
+      "ADX_P06_SCL",
+      "ADX_P07_SDA",
+      "ADX_P08_CS",
+      "ADX_P09_MOSI",
+      "ADX_P10_MISO",
+      "ADX_P11_SCK",
+      "GND",
+      "LED_3V3_ANODE",
+      "LED_5V_ANODE",
+      "VBUS",
+      "VBUS_LDO_IN",
+      "VBUS_LED_5V"
+    ],
+    "overwriteCfgOk": true,
+    "saveCfgOk": true,
+    "overwriteNetRulesOk": true,
+    "liveFootprintPadDrcErrorCount": 0,
+    "liveFootprintPadDrcErrors": [],
+    "spacingMatrixSummary": {
+      "copperThickness1oz": {
+        "track_to_track_mm": 0.2,
+        "track_to_smd_pad_mm": 0.15,
+        "smd_pad_to_smd_pad_mm": 0.15,
+        "board_outline_mm": 0.508
+      },
+      "copperThickness2oz": {
+        "track_to_track_mm": 0.203,
+        "track_to_smd_pad_mm": 0.152,
+        "smd_pad_to_smd_pad_mm": 0.152,
+        "board_outline_mm": 0.3
+      },
+      "CLR_GND": {
+        "track_to_track_mm": 0.2,
+        "track_to_smd_pad_mm": 0.15,
+        "smd_pad_to_smd_pad_mm": 0.15,
+        "board_outline_mm": 0.508
+      },
+      "CLR_POWER_2A": {
+        "track_to_track_mm": 0.25,
+        "track_to_smd_pad_mm": 0.15,
+        "smd_pad_to_smd_pad_mm": 0.15,
+        "board_outline_mm": 0.508
+      },
+      "CLR_POWER_LOGIC": {
+        "track_to_track_mm": 0.2,
+        "track_to_smd_pad_mm": 0.15,
+        "smd_pad_to_smd_pad_mm": 0.15,
+        "board_outline_mm": 0.508
+      },
+      "CLR_POWER_BRANCH": {
+        "track_to_track_mm": 0.2,
+        "track_to_smd_pad_mm": 0.15,
+        "smd_pad_to_smd_pad_mm": 0.15,
+        "board_outline_mm": 0.508
+      },
+      "CLR_COPLANAR_SIG": {
+        "track_to_track_mm": 0.3,
+        "track_to_smd_pad_mm": 0.15,
+        "smd_pad_to_smd_pad_mm": 0.15,
+        "board_outline_mm": 0.508
+      },
+      "CLR_STD_SIG": {
+        "track_to_track_mm": 0.2,
+        "track_to_smd_pad_mm": 0.15,
+        "smd_pad_to_smd_pad_mm": 0.15,
+        "board_outline_mm": 0.508
+      }
+    },
+    "classCreateResults": [
+      {
+        "name": "GND",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "name": "POWER_2A",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "name": "POWER_LOGIC",
+        "count": 3,
+        "ok": true
+      },
+      {
+        "name": "POWER_BRANCH",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "name": "COPLANAR_SIG",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "name": "STD_SIG",
+        "count": 11,
+        "ok": true
+      }
+    ],
+    "colorOkCount": 19,
+    "colorFailList": [],
+    "readbackClasses": [
+      {
+        "name": "GND",
+        "nets": [
+          "GND"
+        ],
+        "color": {
+          "r": 11730,
+          "g": 31875,
+          "b": 12750,
+          "alpha": 1
+        }
+      },
+      {
+        "name": "POWER_2A",
+        "nets": [
+          "VBUS"
+        ],
+        "color": {
+          "r": 53805,
+          "g": 11985,
+          "b": 11985,
+          "alpha": 1
+        }
+      },
+      {
+        "name": "POWER_LOGIC",
+        "nets": [
+          "VBUS_LDO_IN",
+          "3V3_LDO_OUT",
+          "3V3"
+        ],
+        "color": {
+          "r": 62475,
+          "g": 31620,
+          "b": 0,
+          "alpha": 1
+        }
+      },
+      {
+        "name": "POWER_BRANCH",
+        "nets": [
+          "VBUS_LED_5V"
+        ],
+        "color": {
+          "r": 64005,
+          "g": 35700,
+          "b": 0,
+          "alpha": 1
+        }
+      },
+      {
+        "name": "COPLANAR_SIG",
+        "nets": [
+          "ADX_P01_AIN",
+          "ADX_P02_EXTCLK"
+        ],
+        "color": {
+          "r": 0,
+          "g": 33405,
+          "b": 36465,
+          "alpha": 1
+        }
+      },
+      {
+        "name": "STD_SIG",
+        "nets": [
+          "ADX_P03_DE",
+          "ADX_P04_TX",
+          "ADX_P05_RX",
+          "ADX_P06_SCL",
+          "ADX_P07_SDA",
+          "ADX_P08_CS",
+          "ADX_P09_MOSI",
+          "ADX_P10_MISO",
+          "ADX_P11_SCK",
+          "LED_5V_ANODE",
+          "LED_3V3_ANODE"
+        ],
+        "color": {
+          "r": 6375,
+          "g": 30090,
+          "b": 53550,
+          "alpha": 1
+        }
+      }
+    ],
+    "readbackDiffs": [],
+    "readbackCfgName": "自定义配置10",
+    "readbackTrackRuleKeys": [
+      "copperThickness1oz",
+      "copperThickness2oz",
+      "TRK_GND",
+      "TRK_POWER_2A",
+      "TRK_POWER_LOGIC",
+      "TRK_POWER_BRANCH",
+      "TRK_COPLANAR_SIG",
+      "TRK_STD_SIG"
+    ],
+    "readbackViaRuleKeys": [
+      "viaSize",
+      "VIA_GND",
+      "VIA_POWER_2A",
+      "VIA_POWER_LOGIC",
+      "VIA_POWER_BRANCH",
+      "VIA_COPLANAR_SIG",
+      "VIA_STD_SIG"
+    ],
+    "readbackSpacingRuleKeys": [
+      "copperThickness1oz",
+      "copperThickness2oz",
+      "CLR_GND",
+      "CLR_POWER_2A",
+      "CLR_POWER_LOGIC",
+      "CLR_POWER_BRANCH",
+      "CLR_COPLANAR_SIG",
+      "CLR_STD_SIG"
+    ],
+    "readbackTrackRules": {
+      "copperThickness1oz": {
+        "editName": "copperThickness1oz",
+        "unit": "mm",
+        "isSetDefault": true,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 0.19999959999999997,
+              "defaultValue": 0.24999949999999999,
+              "maxValue": 5.00000016
+            }
+          }
+        }
+      },
+      "copperThickness2oz": {
+        "editName": "copperThickness2oz",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 0.20299933999999997,
+              "defaultValue": 0.254,
+              "maxValue": 2.54
+            }
+          }
+        }
+      },
+      "TRK_GND": {
+        "editName": "TRK_GND",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 0.24999949999999999,
+              "defaultValue": 0.39999919999999994,
+              "maxValue": 2.99999908
+            }
+          }
+        }
+      },
+      "TRK_POWER_2A": {
+        "editName": "TRK_POWER_2A",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 1.2000001399999998,
+              "defaultValue": 1.49999954,
+              "maxValue": 5.00000016
+            }
+          }
+        }
+      },
+      "TRK_POWER_LOGIC": {
+        "editName": "TRK_POWER_LOGIC",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 0.39999919999999994,
+              "defaultValue": 0.49999899999999997,
+              "maxValue": 1.49999954
+            }
+          }
+        }
+      },
+      "TRK_POWER_BRANCH": {
+        "editName": "TRK_POWER_BRANCH",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 0.24999949999999999,
+              "defaultValue": 0.29999939999999997,
+              "maxValue": 1.00000054
+            }
+          }
+        }
+      },
+      "TRK_COPLANAR_SIG": {
+        "editName": "TRK_COPLANAR_SIG",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 0.24999949999999999,
+              "defaultValue": 0.29999939999999997,
+              "maxValue": 0.5999987999999999
+            }
+          }
+        }
+      },
+      "TRK_STD_SIG": {
+        "editName": "TRK_STD_SIG",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "status": 1,
+          "data": {
+            "1": {
+              "minValue": 0.24999949999999999,
+              "defaultValue": 0.24999949999999999,
+              "maxValue": 0.5999987999999999
+            }
+          }
+        }
+      }
+    },
+    "readbackViaRules": {
+      "viaSize": {
+        "editName": "viaSize",
+        "unit": "mm",
+        "isSetDefault": true,
+        "form": {
+          "viaOuterdiameterMin": 0.5999987999999999,
+          "viaOuterdiameterMax": 2.99999908,
+          "viaOuterdiameterDefault": 0.5999987999999999,
+          "viaInnerdiameterMin": 0.29999939999999997,
+          "viaInnerdiameterMax": 2.00000108,
+          "viaInnerdiameterDefault": 0.29999939999999997
+        }
+      },
+      "VIA_GND": {
+        "editName": "VIA_GND",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "viaOuterdiameterMin": 0.5999987999999999,
+          "viaOuterdiameterMax": 2.00000108,
+          "viaOuterdiameterDefault": 0.5999987999999999,
+          "viaInnerdiameterMin": 0.29999939999999997,
+          "viaInnerdiameterMax": 0.9999979999999999,
+          "viaInnerdiameterDefault": 0.29999939999999997
+        }
+      },
+      "VIA_POWER_2A": {
+        "editName": "VIA_POWER_2A",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "viaOuterdiameterMin": 0.6999986,
+          "viaOuterdiameterMax": 2.00000108,
+          "viaOuterdiameterDefault": 0.6999986,
+          "viaInnerdiameterMin": 0.35000184,
+          "viaInnerdiameterMax": 0.9999979999999999,
+          "viaInnerdiameterDefault": 0.35000184
+        }
+      },
+      "VIA_POWER_LOGIC": {
+        "editName": "VIA_POWER_LOGIC",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "viaOuterdiameterMin": 0.5999987999999999,
+          "viaOuterdiameterMax": 2.00000108,
+          "viaOuterdiameterDefault": 0.5999987999999999,
+          "viaInnerdiameterMin": 0.29999939999999997,
+          "viaInnerdiameterMax": 0.9999979999999999,
+          "viaInnerdiameterDefault": 0.29999939999999997
+        }
+      },
+      "VIA_POWER_BRANCH": {
+        "editName": "VIA_POWER_BRANCH",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "viaOuterdiameterMin": 0.5999987999999999,
+          "viaOuterdiameterMax": 2.00000108,
+          "viaOuterdiameterDefault": 0.5999987999999999,
+          "viaInnerdiameterMin": 0.29999939999999997,
+          "viaInnerdiameterMax": 0.9999979999999999,
+          "viaInnerdiameterDefault": 0.29999939999999997
+        }
+      },
+      "VIA_COPLANAR_SIG": {
+        "editName": "VIA_COPLANAR_SIG",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "viaOuterdiameterMin": 0.5999987999999999,
+          "viaOuterdiameterMax": 2.00000108,
+          "viaOuterdiameterDefault": 0.5999987999999999,
+          "viaInnerdiameterMin": 0.29999939999999997,
+          "viaInnerdiameterMax": 0.9999979999999999,
+          "viaInnerdiameterDefault": 0.29999939999999997
+        }
+      },
+      "VIA_STD_SIG": {
+        "editName": "VIA_STD_SIG",
+        "unit": "mm",
+        "isSetDefault": false,
+        "form": {
+          "viaOuterdiameterMin": 0.5999987999999999,
+          "viaOuterdiameterMax": 2.00000108,
+          "viaOuterdiameterDefault": 0.5999987999999999,
+          "viaInnerdiameterMin": 0.29999939999999997,
+          "viaInnerdiameterMax": 0.9999979999999999,
+          "viaInnerdiameterDefault": 0.29999939999999997
+        }
+      }
+    },
+    "readbackNetRules": [
+      {
+        "type": "netClass",
+        "name": "GND",
+        "Safe Spacing": "CLR_GND",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Track": "TRK_GND",
+        "Blind/Buried Via": "default",
+        "Via Size": "VIA_GND",
+        "Plane Zone": "default",
+        "Copper Zone": "default",
+        "Solder Mask Expansion": "default",
+        "Paste Mask Expansion": "default",
+        "Net Length Range": "default",
+        "Net Length Tolerance": null,
+        "targetNet": null,
+        "sub": [
+          {
+            "type": "net",
+            "name": "GND",
+            "Safe Spacing": "CLR_GND",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_GND",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_GND",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          }
+        ],
+        "Creepage Distance": null
+      },
+      {
+        "type": "netClass",
+        "name": "POWER_2A",
+        "Safe Spacing": "CLR_POWER_2A",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Track": "TRK_POWER_2A",
+        "Blind/Buried Via": "default",
+        "Via Size": "VIA_POWER_2A",
+        "Plane Zone": "default",
+        "Copper Zone": "default",
+        "Solder Mask Expansion": "default",
+        "Paste Mask Expansion": "default",
+        "Net Length Range": "default",
+        "Net Length Tolerance": null,
+        "targetNet": null,
+        "sub": [
+          {
+            "type": "net",
+            "name": "VBUS",
+            "Safe Spacing": "CLR_POWER_2A",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_POWER_2A",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_POWER_2A",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          }
+        ],
+        "Creepage Distance": null
+      },
+      {
+        "type": "netClass",
+        "name": "POWER_LOGIC",
+        "Safe Spacing": "CLR_POWER_LOGIC",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Track": "TRK_POWER_LOGIC",
+        "Blind/Buried Via": "default",
+        "Via Size": "VIA_POWER_LOGIC",
+        "Plane Zone": "default",
+        "Copper Zone": "default",
+        "Solder Mask Expansion": "default",
+        "Paste Mask Expansion": "default",
+        "Net Length Range": "default",
+        "Net Length Tolerance": null,
+        "targetNet": null,
+        "sub": [
+          {
+            "type": "net",
+            "name": "VBUS_LDO_IN",
+            "Safe Spacing": "CLR_POWER_LOGIC",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_POWER_LOGIC",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_POWER_LOGIC",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "3V3_LDO_OUT",
+            "Safe Spacing": "CLR_POWER_LOGIC",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_POWER_LOGIC",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_POWER_LOGIC",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "3V3",
+            "Safe Spacing": "CLR_POWER_LOGIC",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_POWER_LOGIC",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_POWER_LOGIC",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          }
+        ],
+        "Creepage Distance": null
+      },
+      {
+        "type": "netClass",
+        "name": "POWER_BRANCH",
+        "Safe Spacing": "CLR_POWER_BRANCH",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Track": "TRK_POWER_BRANCH",
+        "Blind/Buried Via": "default",
+        "Via Size": "VIA_POWER_BRANCH",
+        "Plane Zone": "default",
+        "Copper Zone": "default",
+        "Solder Mask Expansion": "default",
+        "Paste Mask Expansion": "default",
+        "Net Length Range": "default",
+        "Net Length Tolerance": null,
+        "targetNet": null,
+        "sub": [
+          {
+            "type": "net",
+            "name": "VBUS_LED_5V",
+            "Safe Spacing": "CLR_POWER_BRANCH",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_POWER_BRANCH",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_POWER_BRANCH",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          }
+        ],
+        "Creepage Distance": null
+      },
+      {
+        "type": "netClass",
+        "name": "COPLANAR_SIG",
+        "Safe Spacing": "CLR_COPLANAR_SIG",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Track": "TRK_COPLANAR_SIG",
+        "Blind/Buried Via": "default",
+        "Via Size": "VIA_COPLANAR_SIG",
+        "Plane Zone": "default",
+        "Copper Zone": "default",
+        "Solder Mask Expansion": "default",
+        "Paste Mask Expansion": "default",
+        "Net Length Range": "default",
+        "Net Length Tolerance": null,
+        "targetNet": null,
+        "sub": [
+          {
+            "type": "net",
+            "name": "ADX_P01_AIN",
+            "Safe Spacing": "CLR_COPLANAR_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_COPLANAR_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_COPLANAR_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P02_EXTCLK",
+            "Safe Spacing": "CLR_COPLANAR_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_COPLANAR_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_COPLANAR_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          }
+        ],
+        "Creepage Distance": null
+      },
+      {
+        "type": "netClass",
+        "name": "STD_SIG",
+        "Safe Spacing": "CLR_STD_SIG",
+        "Copper Safe Spacing": null,
+        "Plane Safe Spacing": null,
+        "Track": "TRK_STD_SIG",
+        "Blind/Buried Via": "default",
+        "Via Size": "VIA_STD_SIG",
+        "Plane Zone": "default",
+        "Copper Zone": "default",
+        "Solder Mask Expansion": "default",
+        "Paste Mask Expansion": "default",
+        "Net Length Range": "default",
+        "Net Length Tolerance": null,
+        "targetNet": null,
+        "sub": [
+          {
+            "type": "net",
+            "name": "ADX_P03_DE",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P04_TX",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P05_RX",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P06_SCL",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P07_SDA",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P08_CS",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P09_MOSI",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P10_MISO",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "ADX_P11_SCK",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "LED_5V_ANODE",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          },
+          {
+            "type": "net",
+            "name": "LED_3V3_ANODE",
+            "Safe Spacing": "CLR_STD_SIG",
+            "Copper Safe Spacing": null,
+            "Plane Safe Spacing": null,
+            "Track": "TRK_STD_SIG",
+            "Net Length Range": "default",
+            "Net Length Tolerance": null,
+            "Blind/Buried Via": "default",
+            "Via Size": "VIA_STD_SIG",
+            "Plane Zone": "default",
+            "Copper Zone": "default",
+            "Solder Mask Expansion": "default",
+            "Paste Mask Expansion": "default",
+            "Creepage Distance": null,
+            "targetNet": null
+          }
+        ],
+        "Creepage Distance": null
+      }
+    ],
+    "readbackNetByNet": {
+      "Safe Spacing": [],
+      "Creepage Distance": []
+    },
+    "readbackColorsCount": 19
+  }
+}

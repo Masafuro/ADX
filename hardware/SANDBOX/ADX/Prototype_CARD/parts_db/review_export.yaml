@@ -4,28 +4,101 @@
 #       Do NOT edit this YAML directly; mutate via tools/parts_db.py and re-export.
 
 review_export_meta:
-  generated_at: "2026-12-03T00:28:13Z"
+  generated_at: "2026-12-03T00:39:10Z"
   schema_version: "1.0"
-  total_parts: 12
-  anomaly_part_count: 3
+  total_parts: 13
+  anomaly_part_count: 1
 integrity_anomalies:
   - lcsc_id: C50980
     mpn: "2.54mm 2*20PStraight Pin Header"
     issues:
-      - unmeasured_footprint_geometry
-      - unmeasured_sch_pins
       - "low_jlcpcb_stock(2130)"
-  - lcsc_id: C2296
-    mpn: KT-0805Y
-    issues:
-      - unmeasured_footprint_geometry
-      - unmeasured_sch_pins
-  - lcsc_id: C2297
-    mpn: KT-0805G
-    issues:
-      - unmeasured_footprint_geometry
-      - unmeasured_sch_pins
 parts:
+  - lcsc_id: C225520
+    mpn: A2541WV-2x5P
+    manufacturer: "CJT(Changjiang Connectors)"
+    status: active
+    role_category: Connector
+    jlcpcb_category: Connectors / Pin Headers
+    package: "Plugin,P=2.54mm"
+    primary_use: "Smart Zone 3V3/GND 2x5P 2.54mm power rail tap (DNP by default)"
+    notes: "THT 2x5P 2.54mm straight pin header footprint; 5 holes 3V3 + 5 holes GND adjacent to universal area (DNP)"
+    operating_temp_c:
+      min: -40.0
+      max: 105.0
+      raw: "-40℃~+105℃"
+    voltage_max_v: null
+    rohs: true
+    latest_supply:
+      fetched_at: "2026-12-03T00:38:45Z"
+      jlcpcb_stock: 8005
+      lcsc_stock: 5820
+      part_class: Extended
+      is_buyable: true
+      unit_price_1pc_usd: 0.1829
+      unit_price_100pc_usd: 0.1424
+      fetch_status: ok
+    datasheet:
+      url: "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_CJT-Changjiang-Connectors-A2541WV-2x5P_C225520.pdf"
+      official_url: null
+      local_path: datasheets/C225520_A2541WV-2x5P.pdf
+      sha256: 86333224b53edd496b82266d962f5aa85fc52961443f873143449a4a19e72e16
+    easyeda:
+      device_uuid: 6d1567caad0645afacab3cb9c107582e
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: HDR-TH_10P-P2.54-V-M-R2-C5-S2.54-1
+      has_3d_model: true
+      sch_pin_count: 10
+      pcb_pad_count: 10
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+        - "3:3"
+        - "4:4"
+        - "5:5"
+        - "6:6"
+        - "7:7"
+        - "8:8"
+        - "9:9"
+        - "10:10"
+    footprint_geometry:
+      source: easyeda_pad_probe
+      units: mm
+      pad_bbox_mm:
+        min_x: -5.98
+        max_x: 5.98
+        min_y: -2.17
+        max_y: 2.17
+        width: 11.96
+        depth: 4.34
+      body_mm: null
+      courtyard_mm:
+        min_x: -6.23
+        max_x: 6.23
+        min_y: -2.42
+        max_y: 2.42
+        width: 12.46
+        depth: 4.84
+      special_keepouts: []
+    specs:
+      Circluar Pins/Square Pins: Square pin
+      Color: Black
+      Connector Type: Through Hole
+      Contact Material: Brass
+      Contact Plating: Gold
+      Current Rating: 3A
+      Insulation Height: 2.54mm
+      Length of End Connection Pin: 3mm
+      Length of Mating Pin: 6mm
+      Mounting Type: Through Hole
+      Number of PINs: 10P
+      Number of Pins: 10P
+      Number of Rows: "2"
+      Operating Temperature: "-40℃~+105℃"
+      Pin Structure: 2x5P
+      Pitch: 2.54mm
+      Row Spacing: 2.54mm
+      "Voltage Rating (Max)": 250V
   - lcsc_id: C50980
     mpn: "2.54mm 2*20PStraight Pin Header"
     manufacturer: "BOOMELE(Boom Precision Elec)"
@@ -56,19 +129,71 @@ parts:
       local_path: datasheets/C50980_2.54mm_2_20PStraight_Pin_Header.pdf
       sha256: 235dd44adbaf51551b9d34e63814bf274849fcafc57816023191333e402fef69
     easyeda:
-      device_uuid: null
-      library_uuid: null
-      footprint_name: null
-      has_3d_model: null
-      sch_pin_count: 0
-      pcb_pad_count: 0
-      sch_pins_summary: []
+      device_uuid: d863921c8cc84fa1b6652e9f849c19a2
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: HDR-TH_40P-P2.54-V-M-R2-C20-S2.54
+      has_3d_model: true
+      sch_pin_count: 40
+      pcb_pad_count: 40
+      sch_pins_summary:
+        - "1:1"
+        - "2:2"
+        - "3:3"
+        - "4:4"
+        - "5:5"
+        - "6:6"
+        - "7:7"
+        - "8:8"
+        - "9:9"
+        - "10:10"
+        - "11:11"
+        - "12:12"
+        - "13:13"
+        - "14:14"
+        - "15:15"
+        - "16:16"
+        - "17:17"
+        - "18:18"
+        - "19:19"
+        - "20:20"
+        - "21:21"
+        - "22:22"
+        - "23:23"
+        - "24:24"
+        - "25:25"
+        - "26:26"
+        - "27:27"
+        - "28:28"
+        - "29:29"
+        - "30:30"
+        - "31:31"
+        - "32:32"
+        - "33:33"
+        - "34:34"
+        - "35:35"
+        - "36:36"
+        - "37:37"
+        - "38:38"
+        - "39:39"
+        - "40:40"
     footprint_geometry:
-      source: unmeasured
+      source: easyeda_pad_probe
       units: mm
-      pad_bbox_mm: null
+      pad_bbox_mm:
+        min_x: -25.03
+        max_x: 25.03
+        min_y: -2.17
+        max_y: 2.17
+        width: 50.06
+        depth: 4.34
       body_mm: null
-      courtyard_mm: null
+      courtyard_mm:
+        min_x: -25.28
+        max_x: 25.28
+        min_y: -2.42
+        max_y: 2.42
+        width: 50.56
+        depth: 4.84
       special_keepouts: []
     specs:
       Circluar Pins/Square Pins: Square pin
@@ -292,19 +417,33 @@ parts:
       local_path: datasheets/C2296_KT-0805Y.pdf
       sha256: 385fde4f7b582e6d160680ffd2f53514df7d787bc04b7e2bd93d99162b19bacf
     easyeda:
-      device_uuid: null
-      library_uuid: null
-      footprint_name: null
-      has_3d_model: null
-      sch_pin_count: 0
-      pcb_pad_count: 0
-      sch_pins_summary: []
+      device_uuid: 0ca737e65e18404eb43378f2259d667f
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: LED0805-R-RD
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:-"
+        - "1:+"
     footprint_geometry:
-      source: unmeasured
+      source: easyeda_pad_probe
       units: mm
-      pad_bbox_mm: null
+      pad_bbox_mm:
+        min_x: -1.549
+        max_x: 1.552
+        min_y: -0.7
+        max_y: 0.7
+        width: 3.101
+        depth: 1.4
       body_mm: null
-      courtyard_mm: null
+      courtyard_mm:
+        min_x: -1.799
+        max_x: 1.802
+        min_y: -0.95
+        max_y: 0.95
+        width: 3.601
+        depth: 1.9
       special_keepouts: []
     specs:
       Diode Configuration: Discrete Diode
@@ -348,19 +487,33 @@ parts:
       local_path: datasheets/C2297_KT-0805G.pdf
       sha256: 853e6752f600e247475ba548092207fa4fc707a3f8a0b1562a834bc9a901a8d9
     easyeda:
-      device_uuid: null
-      library_uuid: null
-      footprint_name: null
-      has_3d_model: null
-      sch_pin_count: 0
-      pcb_pad_count: 0
-      sch_pins_summary: []
+      device_uuid: cabe1100a18642cca4b0bdb071599cef
+      library_uuid: 0819f05c4eef4c71ace90d822a990e87
+      footprint_name: LED0805-R-RD
+      has_3d_model: true
+      sch_pin_count: 2
+      pcb_pad_count: 2
+      sch_pins_summary:
+        - "2:K"
+        - "1:A"
     footprint_geometry:
-      source: unmeasured
+      source: easyeda_pad_probe
       units: mm
-      pad_bbox_mm: null
+      pad_bbox_mm:
+        min_x: -1.549
+        max_x: 1.552
+        min_y: -0.7
+        max_y: 0.7
+        width: 3.101
+        depth: 1.4
       body_mm: null
-      courtyard_mm: null
+      courtyard_mm:
+        min_x: -1.799
+        max_x: 1.802
+        min_y: -0.95
+        max_y: 0.95
+        width: 3.601
+        depth: 1.9
       special_keepouts: []
     specs:
       Diode Configuration: Discrete Diode
@@ -831,6 +984,31 @@ parts:
       Type: Thick Film Resistor
       "Voltage-Supply(Max)": 75V
 recent_audit_log:
+  - id: 18
+    changed_at: "2026-12-03T00:39:10Z"
+    action: import_easyeda
+    lcsc_id: C225520
+    summary: "EasyEDA probe: sch_pins=10, pcb_pads=10, 3d=True"
+  - id: 17
+    changed_at: "2026-12-03T00:38:49Z"
+    action: register
+    lcsc_id: C225520
+    summary: "register A2541WV-2x5P (jlc_stock=8005, pdf=downloaded)"
+  - id: 16
+    changed_at: "2026-12-03T00:37:20Z"
+    action: import_easyeda
+    lcsc_id: C2296
+    summary: "EasyEDA probe: sch_pins=2, pcb_pads=2, 3d=True"
+  - id: 15
+    changed_at: "2026-12-03T00:37:20Z"
+    action: import_easyeda
+    lcsc_id: C2297
+    summary: "EasyEDA probe: sch_pins=2, pcb_pads=2, 3d=True"
+  - id: 14
+    changed_at: "2026-12-03T00:37:20Z"
+    action: import_easyeda
+    lcsc_id: C50980
+    summary: "EasyEDA probe: sch_pins=40, pcb_pads=40, 3d=True"
   - id: 13
     changed_at: "2026-12-03T00:28:13Z"
     action: register
