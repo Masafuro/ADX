@@ -1,0 +1,328 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S20",
+    "parent_ref": "Q2001",
+    "parent_lcsc_id": "C20917",
+    "parent_mpn": "AO3400A",
+    "rank": "#39 Tier C",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 20,
+    "name": "S20_DRV_BUZZER",
+    "title": "S20: CONTINUITY PIEZO BUZZER DRIVER — Q2001 AO3400A (3M PARENT)",
+    "subtitle": "C20917 N-MOSFET | BZ2001 PKLCS1212E4001-R1 (2-pin 84dB piezo, ~2mA, zero OTG ripple) + 1k discharge R | BUZZER_PWM"
+  },
+  "components": [
+    {
+      "ref": "Q2001",
+      "value": "AO3400A",
+      "role": "[PARENT] Low-Side N-MOSFET Driver for Continuity Piezo Buzzer (SOT-23)",
+      "x": 520,
+      "y": 430,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "3",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "3",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C20917",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2001",
+      "value": "220R 1%",
+      "role": "Gate series damping resistor",
+      "x": 340,
+      "y": 430,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2002",
+      "value": "100k 1%",
+      "role": "Gate safe startup pull-down",
+      "x": 430,
+      "y": 385,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "BZ2001",
+      "value": "PKLCS1212E4001-R1",
+      "role": "4kHz 84dB SMD Piezo Buzzer (2-pin child, acoustic coupling via sealed wall)",
+      "x": 530,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C113159",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2003",
+      "value": "1k 1%",
+      "role": "Piezo capacitance parallel discharge resistor",
+      "x": 640,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21190",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_BUZZER_PWM",
+      "dir": "IN",
+      "net": "BUZZER_PWM",
+      "x": 200,
+      "y": 430,
+      "rot": 0
+    },
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 340,
+      "y": 585,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_R2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 430.0,
+      "y": 345.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_SRC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 530.0,
+      "y": 365.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "BUZZER_PWM": [
+      "PORT:P_BUZZER_PWM",
+      "R2001.1"
+    ],
+    "BUZ_GATE": [
+      "R2001.2",
+      "Q2001.1",
+      "R2002.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_R2",
+      "R2002.2",
+      "FLAG:F_GND_SRC",
+      "Q2001.2"
+    ],
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "BZ2001.1",
+      "R2003.1"
+    ],
+    "BUZ_DRAIN": [
+      "Q2001.3",
+      "BZ2001.2",
+      "R2003.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "BUZZER_PWM",
+      "path": [
+        "PORT:P_BUZZER_PWM",
+        "R2001.1"
+      ]
+    },
+    {
+      "net": "BUZ_GATE",
+      "path": [
+        "R2001.2",
+        [
+          430.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZ_GATE",
+      "path": [
+        [
+          430.0,
+          430.0
+        ],
+        "Q2001.1"
+      ]
+    },
+    {
+      "net": "BUZ_GATE",
+      "path": [
+        "R2002.1",
+        [
+          430.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R2",
+        "R2002.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_SRC",
+        "Q2001.2"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "PORT:P_3V3_DIG",
+        [
+          530.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          530.0,
+          585.0
+        ],
+        [
+          640.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "BZ2001.1",
+        [
+          530.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "R2003.1",
+        [
+          640.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZ_DRAIN",
+      "path": [
+        "Q2001.3",
+        [
+          530.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZ_DRAIN",
+      "path": [
+        [
+          530.0,
+          475.0
+        ],
+        [
+          640.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZ_DRAIN",
+      "path": [
+        [
+          530.0,
+          475.0
+        ],
+        "BZ2001.2"
+      ]
+    },
+    {
+      "net": "BUZ_DRAIN",
+      "path": [
+        [
+          640.0,
+          475.0
+        ],
+        "R2003.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S20_DRV_BUZZER [#39 Tier C] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C20917 N-MOSFET | BZ2001 PKLCS1212E4001-R1 (2-pin 84dB piezo, ~2mA, zero OTG ripple) + 1k discharge R | BUZZER_PWM",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 270,
+      "text": "Piezo PKLCS1212 (2-pin): ~2mA @ 4kHz PWM (no inductive flyback, no 100mA OTG spike). R2003 discharges piezo capacitance.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

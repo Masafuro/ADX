@@ -1,0 +1,244 @@
+{
+    "version": "2.0.0",
+    "projectId": "2f94092cf3ab3797a3e650247df5c3744a5f93de7ab49a61e915de14cb194d11",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "431b62956146a194",
+                "Footprint": "43d43842a2bb7725",
+                "PCB Layer": "Default",
+                "Symbol": "0c812af1bc348573",
+                "Designator": "U4201",
+                "LCSC Part Name": "单向ESD 5V截止 峰值脉冲电流：3A",
+                "Supplier Part": "C558418",
+                "Manufacturer": "TECH PUBLIC(台舟)",
+                "Manufacturer Part": "SRV05-4",
+                "Supplier Footprint": "SOT-23-6",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/SRV05-4/581825.html",
+                "Supplier": "LCSC",
+                "3D Model": "1370be37a17e44418ae52e2b4cc1f5e5|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95",
+                "3D Model Transform": "110.236,113.364,0,90,0,0,0.0005,0.0005,0",
+                "Polarity": "Unidirectional",
+                "Reverse Stand-Off Voltage (Vrwm)": "5V",
+                "Clamping Voltage": "20V",
+                "Peak Pulse Current (Ipp)": "3A",
+                "Peak Pulse Power Dissipation (Ppp)": "60W",
+                "Voltage - Breakdown": "6V",
+                "Reverse Leakage Current (Ir)": "500nA",
+                "Number of Channels": "Four channels",
+                "Operating Temperature": "-55℃~+125℃",
+                "level of protection": "IEC 61000-4-2",
+                "Type": "ESD",
+                "Junction Capacitance": "0.8pF；0.3pF",
+                "Name": "={Manufacturer Part}",
+                "Description": "Polarity:Unidirectional Reverse Stand-Off Voltage (Vrwm):5V Clamping Voltage:20V Peak Pulse Current (Ipp):3A Peak Pulse Power Dissipation (Ppp):60W Voltage - Breakdown:6V Reverse Leakage Current (Ir):500nA Number of Channels:Four channels Operating Temper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "SRV05-4_C558418",
+                "FootprintName": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "LA_EXT_D4",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "LA_EXT_D6",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "LA_EXT_D7",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "3V3_DIG",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "LA_EXT_D5",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "389a799b9e181d2f",
+                "Footprint": "28fec4f18f2863fa",
+                "PCB Layer": "Default",
+                "Name": "={Value}",
+                "Designator": "N_C4201",
+                "Symbol": "bafa2d41b2333e80",
+                "LCSC Part Name": "100nF ±10% 50V",
+                "Supplier Part": "C14663",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "CC0603KRX7R9BB104",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+                "Supplier": "LCSC",
+                "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+                "Value": "100nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "CC0603KRX7R9BB104",
+                "FootprintName": "C0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3_DIG",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "3V3_DIG": {
+                "net": "3V3_DIG",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND_ISO": {
+                "net": "GND_ISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LA_EXT_D4": {
+                "net": "LA_EXT_D4",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LA_EXT_D5": {
+                "net": "LA_EXT_D5",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LA_EXT_D6": {
+                "net": "LA_EXT_D6",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "LA_EXT_D7": {
+                "net": "LA_EXT_D7",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

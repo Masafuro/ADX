@@ -1,0 +1,444 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S07",
+    "parent_ref": "U0701",
+    "parent_lcsc_id": "C2862740",
+    "parent_mpn": "TPS7A2033PDBVR",
+    "rank": "#18 Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 7,
+    "name": "S07_LDO_3V3_DIG",
+    "title": "S07: ULTRA-LOW-NOISE 3.3V LDO (3V3_DIG) — U0701 TPS7A2033PDBVR (3M PARENT)",
+    "subtitle": "C2862740 (7uVrms, 300mA, 95dB PSRR, COUT 0.47~200uF) | 5V_ISO -> 3V3_DIG | EN=5V_ISO | 10uF+100nF in, 1uF+10uF out"
+  },
+  "components": [
+    {
+      "ref": "U0701",
+      "value": "TPS7A2033PDBVR",
+      "role": "[PARENT] 300mA 7uVrms Ultra-Low-Noise 3.3V LDO for 3V3_DIG (SOT-23-5, COUT<=200uF)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "5",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C2862740",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0701",
+      "value": "10uF 25V",
+      "role": "LDO input bulk cap (CIN >= 1uF rec)",
+      "x": 310,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0702",
+      "value": "100nF 50V",
+      "role": "LDO input HF bypass",
+      "x": 385,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0703",
+      "value": "1uF 50V",
+      "role": "LDO output 1uF local ceramic cap (COUT min 0.47uF)",
+      "x": 640,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0704",
+      "value": "10uF 25V",
+      "role": "3V3_DIG rail bulk cap (total rail << 200uF max)",
+      "x": 715,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_ISO",
+      "dir": "IN",
+      "net": "5V_ISO",
+      "x": 200,
+      "y": 560,
+      "rot": 0
+    },
+    {
+      "id": "P_3V3_DIG",
+      "dir": "OUT",
+      "net": "3V3_DIG",
+      "x": 840,
+      "y": 560,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 310.0,
+      "y": 480.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 385.0,
+      "y": 480.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460.0,
+      "y": 435.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 640.0,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C4",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 715.0,
+      "y": 480.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0701",
+      "pin": "4",
+      "reason": "N/C per TI TPS7A20 DBV Pin Functions p.4"
+    }
+  ],
+  "connections": {
+    "5V_ISO": [
+      "PORT:P_5V_ISO",
+      "U0701.1",
+      "U0701.3",
+      "C0701.1",
+      "N_C0702.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "C0701.2",
+      "FLAG:F_GND_C2",
+      "N_C0702.2",
+      "FLAG:F_GND_IC",
+      "U0701.2",
+      "FLAG:F_GND_C3",
+      "N_C0703.2",
+      "FLAG:F_GND_C4",
+      "C0704.2"
+    ],
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "U0701.5",
+      "N_C0703.1",
+      "C0704.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_ISO",
+      "path": [
+        "PORT:P_5V_ISO",
+        [
+          310.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          310.0,
+          560.0
+        ],
+        [
+          385.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          385.0,
+          560.0
+        ],
+        [
+          450.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          450.0,
+          490.0
+        ],
+        [
+          450.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          450.0,
+          490.0
+        ],
+        "U0701.1"
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          450.0,
+          470.0
+        ],
+        [
+          450.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          450.0,
+          470.0
+        ],
+        "U0701.3"
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "C0701.1",
+        [
+          310.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "N_C0702.1",
+        [
+          385.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "C0701.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "N_C0702.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          480.0
+        ],
+        "U0701.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          460.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U0701.5",
+        [
+          600.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          600.0,
+          485.0
+        ],
+        [
+          600.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          600.0,
+          560.0
+        ],
+        [
+          640.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          560.0
+        ],
+        [
+          715.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          715.0,
+          560.0
+        ],
+        "PORT:P_3V3_DIG"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C0703.1",
+        [
+          640.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "C0704.1",
+        [
+          715.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "N_C0703.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C4",
+        "C0704.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S07_LDO_3V3_DIG [#18 Tier A] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2862740 (7uVrms, 300mA, 95dB PSRR, COUT 0.47~200uF) | 5V_ISO -> 3V3_DIG | EN=5V_ISO | 10uF+100nF in, 1uF+10uF out",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 280,
+      "text": "Digital 3.3V Rail (TPS7A2033, COUT<=200uF, 300mA): RP2354B, ADUM3160 Side2, 74HC595x2, DRV8837x5, SN74LVC8T245, TPS2553D.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

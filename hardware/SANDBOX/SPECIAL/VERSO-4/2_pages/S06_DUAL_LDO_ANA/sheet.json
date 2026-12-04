@@ -1,0 +1,1051 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S06",
+    "parent_ref": "U0601",
+    "parent_lcsc_id": "C473398",
+    "parent_mpn": "LM27762DSSR",
+    "rank": "#03 Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 6,
+    "name": "S06_DUAL_LDO_ANA",
+    "title": "S06: +-4.0V ANALOG DUAL RAIL — U0601 LM27762DSSR (3M PARENT)",
+    "subtitle": "C473398 | 5V_ISO -> +3.984V (R1=232k/R2=100k) & -3.977V (R3=226k/R4=100k) | N_NT0601/02 Reducer Pads | OPA365 MUST NOT CONNECT"
+  },
+  "components": [
+    {
+      "ref": "U0601",
+      "value": "LM27762DSSR",
+      "role": "[PARENT] Low-Noise +-4.0V Charge Pump + Dual LDO (WSON-12-EP)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "6"
+        },
+        {
+          "type": "right_of",
+          "a": "11",
+          "b": "3"
+        }
+      ],
+      "lcsc_id": "C473398",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_NT0601",
+      "value": "ADX_RED_150_025",
+      "role": "5V_ISO (0.60mm) -> LM27762_VIN (0.25mm) Reducer Pad",
+      "x": 250,
+      "y": 580,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_025",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0601",
+      "value": "4.7uF 50V",
+      "role": "LM27762 VIN input cap (near Pin 3)",
+      "x": 340,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C29823",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0602",
+      "value": "1uF 25V",
+      "role": "Charge pump flying capacitor C1",
+      "x": 615,
+      "y": 415,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0603",
+      "value": "4.7uF 50V",
+      "role": "Charge pump output cap CCPOUT",
+      "x": 360,
+      "y": 430,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C29823",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0604",
+      "value": "4.7uF 50V",
+      "role": "OUT+ stability cap (near Pin 11)",
+      "x": 710,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C29823",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0601",
+      "value": "232k 1%",
+      "role": "FB+ upper resistor (+3.984V)",
+      "x": 770,
+      "y": 560,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C227719",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0602",
+      "value": "100k 1%",
+      "role": "FB+ lower resistor (R2>=50k per PDF)",
+      "x": 770,
+      "y": 490,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_NT0602",
+      "value": "ADX_RED_150_025",
+      "role": "POS_4V0_ANA (0.40mm) -> LM27762_VOUTP (0.25mm) Reducer Pad",
+      "x": 850,
+      "y": 620,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_025",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0605",
+      "value": "4.7uF 50V",
+      "role": "OUT- stability cap (near Pin 6)",
+      "x": 710,
+      "y": 325,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C29823",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0603",
+      "value": "226k 1%",
+      "role": "FB- lower resistor (-3.977V)",
+      "x": 770,
+      "y": 330,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C103432",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0604",
+      "value": "100k 1%",
+      "role": "FB- upper resistor to GND_ISO (R4>=50k)",
+      "x": 770,
+      "y": 400,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_ISO",
+      "dir": "IN",
+      "net": "5V_ISO",
+      "x": 160,
+      "y": 580,
+      "rot": 0
+    },
+    {
+      "id": "P_POS_4V0",
+      "dir": "OUT",
+      "net": "POS_4V0_ANA",
+      "x": 950,
+      "y": 620,
+      "rot": 0
+    },
+    {
+      "id": "P_NEG_4V0",
+      "dir": "OUT",
+      "net": "NEG_4V0_ANA",
+      "x": 950,
+      "y": 290,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_L",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 340,
+      "y": 370,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460,
+      "y": 540,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_EP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 605,
+      "y": 545,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 830,
+      "y": 440,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "5V_ISO": [
+      "PORT:P_5V_ISO",
+      "N_NT0601.1"
+    ],
+    "LM27762_VIN": [
+      "N_NT0601.2",
+      "N_C0601.1",
+      "U0601.3",
+      "U0601.12",
+      "U0601.8"
+    ],
+    "LM27762_C1P": [
+      "U0601.10",
+      "N_C0602.1"
+    ],
+    "LM27762_C1N": [
+      "U0601.9",
+      "N_C0602.2"
+    ],
+    "LM27762_CP": [
+      "U0601.5",
+      "N_C0603.1"
+    ],
+    "POS_4V0_ANA": [
+      "PORT:P_POS_4V0",
+      "N_NT0602.1"
+    ],
+    "LM27762_VOUTP": [
+      "U0601.11",
+      "N_NT0602.2",
+      "N_C0604.1",
+      "R0601.1"
+    ],
+    "LM27762_FBP": [
+      "R0601.2",
+      "R0602.1",
+      "U0601.2"
+    ],
+    "NEG_4V0_ANA": [
+      "PORT:P_NEG_4V0",
+      "U0601.6",
+      "N_C0605.2",
+      "R0603.2"
+    ],
+    "LM27762_FBN": [
+      "R0603.1",
+      "R0604.2",
+      "U0601.7"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_L",
+      "N_C0601.2",
+      "N_C0603.2",
+      "FLAG:F_GND_IC",
+      "U0601.1",
+      "U0601.4",
+      "FLAG:F_GND_EP",
+      "U0601.13",
+      "FLAG:F_GND_R",
+      "N_C0604.2",
+      "R0602.2",
+      "R0604.1",
+      "N_C0605.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_ISO",
+      "path": [
+        "PORT:P_5V_ISO",
+        "N_NT0601.1"
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        "N_NT0601.2",
+        [
+          340.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        [
+          340.0,
+          580.0
+        ],
+        [
+          410.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        [
+          410.0,
+          580.0
+        ],
+        [
+          660.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        "N_C0601.1",
+        [
+          340.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        [
+          410.0,
+          480.0
+        ],
+        [
+          410.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        [
+          410.0,
+          480.0
+        ],
+        "U0601.3"
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        [
+          660.0,
+          500.0
+        ],
+        [
+          660.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        "U0601.12",
+        [
+          660.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        [
+          660.0,
+          460.0
+        ],
+        [
+          660.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VIN",
+      "path": [
+        "U0601.8",
+        [
+          660.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_C1P",
+      "path": [
+        "U0601.10",
+        [
+          600.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_C1P",
+      "path": [
+        "N_C0602.1",
+        [
+          600.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_C1N",
+      "path": [
+        "U0601.9",
+        [
+          630.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_C1N",
+      "path": [
+        "N_C0602.2",
+        [
+          630.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_CP",
+      "path": [
+        [
+          430.0,
+          460.0
+        ],
+        "U0601.5"
+      ]
+    },
+    {
+      "net": "LM27762_CP",
+      "path": [
+        [
+          430.0,
+          445.0
+        ],
+        [
+          430.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_CP",
+      "path": [
+        "N_C0603.1",
+        [
+          430.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VOUTP",
+      "path": [
+        "U0601.11",
+        [
+          680.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VOUTP",
+      "path": [
+        [
+          680.0,
+          490.0
+        ],
+        [
+          680.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VOUTP",
+      "path": [
+        [
+          680.0,
+          620.0
+        ],
+        [
+          710.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VOUTP",
+      "path": [
+        [
+          710.0,
+          620.0
+        ],
+        [
+          770.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VOUTP",
+      "path": [
+        [
+          770.0,
+          620.0
+        ],
+        "N_NT0602.2"
+      ]
+    },
+    {
+      "net": "LM27762_VOUTP",
+      "path": [
+        "N_C0604.1",
+        [
+          710.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_VOUTP",
+      "path": [
+        "R0601.1",
+        [
+          770.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        "N_NT0602.1",
+        "PORT:P_POS_4V0"
+      ]
+    },
+    {
+      "net": "LM27762_FBP",
+      "path": [
+        [
+          770.0,
+          525.0
+        ],
+        "R0601.2"
+      ]
+    },
+    {
+      "net": "LM27762_FBP",
+      "path": [
+        "R0602.1",
+        [
+          770.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBP",
+      "path": [
+        [
+          740.0,
+          525.0
+        ],
+        [
+          770.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBP",
+      "path": [
+        [
+          740.0,
+          525.0
+        ],
+        [
+          740.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBP",
+      "path": [
+        [
+          440.0,
+          660.0
+        ],
+        [
+          740.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBP",
+      "path": [
+        [
+          440.0,
+          490.0
+        ],
+        [
+          440.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBP",
+      "path": [
+        [
+          440.0,
+          490.0
+        ],
+        "U0601.2"
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          450.0,
+          450.0
+        ],
+        "U0601.6"
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          450.0,
+          290.0
+        ],
+        [
+          450.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          450.0,
+          290.0
+        ],
+        [
+          710.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          710.0,
+          290.0
+        ],
+        [
+          770.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          770.0,
+          290.0
+        ],
+        "PORT:P_NEG_4V0"
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          710.0,
+          290.0
+        ],
+        "N_C0605.2"
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          770.0,
+          290.0
+        ],
+        "R0603.2"
+      ]
+    },
+    {
+      "net": "LM27762_FBN",
+      "path": [
+        "R0603.1",
+        [
+          770.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBN",
+      "path": [
+        [
+          770.0,
+          365.0
+        ],
+        "R0604.2"
+      ]
+    },
+    {
+      "net": "LM27762_FBN",
+      "path": [
+        "U0601.7",
+        [
+          660.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBN",
+      "path": [
+        [
+          660.0,
+          365.0
+        ],
+        [
+          660.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "LM27762_FBN",
+      "path": [
+        [
+          660.0,
+          365.0
+        ],
+        [
+          770.0,
+          365.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          340.0,
+          500.0
+        ],
+        "N_C0601.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          310.0,
+          500.0
+        ],
+        [
+          340.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          310.0,
+          390.0
+        ],
+        [
+          310.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          310.0,
+          390.0
+        ],
+        [
+          340.0,
+          390.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          340.0,
+          390.0
+        ],
+        [
+          360.0,
+          390.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_L",
+        [
+          340.0,
+          390.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          360.0,
+          390.0
+        ],
+        "N_C0603.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          500.0
+        ],
+        "U0601.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          500.0
+        ],
+        "FLAG:F_GND_IC"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          470.0
+        ],
+        "U0601.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          470.0
+        ],
+        [
+          460.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U0601.13",
+        [
+          605.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          605.0,
+          510.0
+        ],
+        "FLAG:F_GND_EP"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          710.0,
+          450.0
+        ],
+        "N_C0604.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          710.0,
+          450.0
+        ],
+        [
+          770.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          770.0,
+          450.0
+        ],
+        [
+          830.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R",
+        [
+          830.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          770.0,
+          450.0
+        ],
+        "R0602.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "R0604.1",
+        [
+          770.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C0605.1",
+        [
+          710.0,
+          450.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S06_DUAL_LDO_ANA [#03 Tier S] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C473398 | 5V_ISO -> +3.984V (R1=232k/R2=100k) & -3.977V (R3=226k/R4=100k) | N_NT0601/02 Reducer Pads | OPA365 MUST NOT CONNECT",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 250,
+      "text": "INVARIANT: +-4.0V_ANA supplies ONLY OPA2197, LMH6643MAX, and BAV99 clamps. NEVER connect to OPA365 (+3.3V_ANA max 5.5V)!",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    }
+  ]
+}

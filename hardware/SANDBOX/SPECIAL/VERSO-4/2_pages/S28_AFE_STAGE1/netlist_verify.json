@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "expectedNetCount": 9,
+  "actualNetCount": 9,
+  "actualNetToPins": {
+    "CH1_BUF_OUT": [
+      "U2801.1",
+      "U2801.2",
+      "R2801.2"
+    ],
+    "CH1_CLAMP_OUT": [
+      "U2801.3"
+    ],
+    "NEG_4V0_ANA": [
+      "U2801.4",
+      "N_C2802.2"
+    ],
+    "CH2_CLAMP_OUT": [
+      "U2801.5"
+    ],
+    "CH2_BUF_OUT": [
+      "U2801.6",
+      "U2801.7",
+      "R2803.1"
+    ],
+    "POS_4V0_ANA": [
+      "U2801.8",
+      "N_C2801.1"
+    ],
+    "GND_ISO": [
+      "N_C2801.2",
+      "N_C2802.1",
+      "R2802.2",
+      "R2804.2"
+    ],
+    "CH1_DMM_IN": [
+      "R2801.1",
+      "R2802.1"
+    ],
+    "CH2_DMM_IN": [
+      "R2803.2",
+      "R2804.1"
+    ]
+  },
+  "errors": []
+}

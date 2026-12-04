@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "expectedNetCount": 8,
+  "actualNetCount": 8,
+  "actualNetToPins": {
+    "RLY2_COIL_P": [
+      "K2301.1"
+    ],
+    "CH2_ATT20_IN": [
+      "K2301.2",
+      "R2301.1",
+      "C2301.1"
+    ],
+    "CH2_ACDC_OUT": [
+      "K2301.3"
+    ],
+    "CH2_ATT1_DIRECT": [
+      "K2301.4",
+      "K2301.5",
+      "R2303.1"
+    ],
+    "CH2_ATT_OUT": [
+      "K2301.6"
+    ],
+    "CH2_ATT20_MID": [
+      "K2301.7",
+      "R2301.2",
+      "C2301.2",
+      "R2302.1",
+      "C2302.1"
+    ],
+    "RLY2_COIL_N": [
+      "K2301.8"
+    ],
+    "GND_ISO": [
+      "R2302.2",
+      "C2302.2",
+      "R2303.2"
+    ]
+  },
+  "errors": []
+}

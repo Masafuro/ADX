@@ -1,0 +1,470 @@
+[
+  {
+    "ref": "U3101",
+    "lcsc_id": "C1509021",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "18d31b11d123aa86",
+    "x": 540,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "18d31b11d123aa86-e5",
+        "number": "1",
+        "name": "AVSS",
+        "x": 470,
+        "y": 545
+      },
+      "2": {
+        "primitiveId": "18d31b11d123aa86-e9",
+        "number": "2",
+        "name": "DRVDD",
+        "x": 470,
+        "y": 535
+      },
+      "3": {
+        "primitiveId": "18d31b11d123aa86-e13",
+        "number": "3",
+        "name": "D0",
+        "x": 470,
+        "y": 525
+      },
+      "4": {
+        "primitiveId": "18d31b11d123aa86-e17",
+        "number": "4",
+        "name": "D1",
+        "x": 470,
+        "y": 515
+      },
+      "5": {
+        "primitiveId": "18d31b11d123aa86-e21",
+        "number": "5",
+        "name": "D2",
+        "x": 470,
+        "y": 505
+      },
+      "6": {
+        "primitiveId": "18d31b11d123aa86-e25",
+        "number": "6",
+        "name": "D3",
+        "x": 470,
+        "y": 495
+      },
+      "7": {
+        "primitiveId": "18d31b11d123aa86-e29",
+        "number": "7",
+        "name": "D4",
+        "x": 470,
+        "y": 485
+      },
+      "8": {
+        "primitiveId": "18d31b11d123aa86-e33",
+        "number": "8",
+        "name": "D5",
+        "x": 470,
+        "y": 475
+      },
+      "9": {
+        "primitiveId": "18d31b11d123aa86-e37",
+        "number": "9",
+        "name": "D6",
+        "x": 470,
+        "y": 465
+      },
+      "10": {
+        "primitiveId": "18d31b11d123aa86-e41",
+        "number": "10",
+        "name": "D7",
+        "x": 470,
+        "y": 455
+      },
+      "11": {
+        "primitiveId": "18d31b11d123aa86-e45",
+        "number": "11",
+        "name": "D8",
+        "x": 470,
+        "y": 445
+      },
+      "12": {
+        "primitiveId": "18d31b11d123aa86-e49",
+        "number": "12",
+        "name": "D9",
+        "x": 470,
+        "y": 435
+      },
+      "13": {
+        "primitiveId": "18d31b11d123aa86-e53",
+        "number": "13",
+        "name": "OTR",
+        "x": 470,
+        "y": 425
+      },
+      "14": {
+        "primitiveId": "18d31b11d123aa86-e57",
+        "number": "14",
+        "name": "DRVSS",
+        "x": 470,
+        "y": 415
+      },
+      "15": {
+        "primitiveId": "18d31b11d123aa86-e61",
+        "number": "15",
+        "name": "CLK",
+        "x": 610,
+        "y": 415
+      },
+      "16": {
+        "primitiveId": "18d31b11d123aa86-e65",
+        "number": "16",
+        "name": "THREE_STATE",
+        "x": 610,
+        "y": 425
+      },
+      "17": {
+        "primitiveId": "18d31b11d123aa86-e69",
+        "number": "17",
+        "name": "STBY",
+        "x": 610,
+        "y": 435
+      },
+      "18": {
+        "primitiveId": "18d31b11d123aa86-e73",
+        "number": "18",
+        "name": "REFSENSE",
+        "x": 610,
+        "y": 445
+      },
+      "19": {
+        "primitiveId": "18d31b11d123aa86-e77",
+        "number": "19",
+        "name": "CLAMP",
+        "x": 610,
+        "y": 455
+      },
+      "20": {
+        "primitiveId": "18d31b11d123aa86-e81",
+        "number": "20",
+        "name": "CLAMPIN",
+        "x": 610,
+        "y": 465
+      },
+      "21": {
+        "primitiveId": "18d31b11d123aa86-e85",
+        "number": "21",
+        "name": "REFTS",
+        "x": 610,
+        "y": 475
+      },
+      "22": {
+        "primitiveId": "18d31b11d123aa86-e89",
+        "number": "22",
+        "name": "REFTF",
+        "x": 610,
+        "y": 485
+      },
+      "23": {
+        "primitiveId": "18d31b11d123aa86-e93",
+        "number": "23",
+        "name": "MODE",
+        "x": 610,
+        "y": 495
+      },
+      "24": {
+        "primitiveId": "18d31b11d123aa86-e97",
+        "number": "24",
+        "name": "REFBF",
+        "x": 610,
+        "y": 505
+      },
+      "25": {
+        "primitiveId": "18d31b11d123aa86-e101",
+        "number": "25",
+        "name": "REFBS",
+        "x": 610,
+        "y": 515
+      },
+      "26": {
+        "primitiveId": "18d31b11d123aa86-e105",
+        "number": "26",
+        "name": "VREF",
+        "x": 610,
+        "y": 525
+      },
+      "27": {
+        "primitiveId": "18d31b11d123aa86-e109",
+        "number": "27",
+        "name": "AIN",
+        "x": 610,
+        "y": 535
+      },
+      "28": {
+        "primitiveId": "18d31b11d123aa86-e113",
+        "number": "28",
+        "name": "AVDD",
+        "x": 610,
+        "y": 545
+      }
+    }
+  },
+  {
+    "ref": "N_C3101",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "3e5c1aa930404406",
+    "x": 420,
+    "y": 580,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "3e5c1aa930404406-e1",
+        "number": "1",
+        "name": "1",
+        "x": 420,
+        "y": 600
+      },
+      "2": {
+        "primitiveId": "3e5c1aa930404406-e7",
+        "number": "2",
+        "name": "2",
+        "x": 420,
+        "y": 560
+      }
+    }
+  },
+  {
+    "ref": "N_C3102",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "d126eb7ffc75f36b",
+    "x": 660,
+    "y": 580,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "d126eb7ffc75f36b-e1",
+        "number": "1",
+        "name": "1",
+        "x": 660,
+        "y": 600
+      },
+      "2": {
+        "primitiveId": "d126eb7ffc75f36b-e7",
+        "number": "2",
+        "name": "2",
+        "x": 660,
+        "y": 560
+      }
+    }
+  },
+  {
+    "ref": "C3103",
+    "lcsc_id": "C15850",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "966ef3778b302b9f",
+    "x": 720,
+    "y": 580,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "966ef3778b302b9f-e10",
+        "number": "1",
+        "name": "1",
+        "x": 720,
+        "y": 600
+      },
+      "2": {
+        "primitiveId": "966ef3778b302b9f-e4",
+        "number": "2",
+        "name": "2",
+        "x": 720,
+        "y": 560
+      }
+    }
+  },
+  {
+    "ref": "N_C3104",
+    "lcsc_id": "C28323",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "9f0669528f0b4a98",
+    "x": 820,
+    "y": 495,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "9f0669528f0b4a98-e5",
+        "number": "1",
+        "name": "1",
+        "x": 820,
+        "y": 510
+      },
+      "2": {
+        "primitiveId": "9f0669528f0b4a98-e9",
+        "number": "2",
+        "name": "2",
+        "x": 820,
+        "y": 480
+      }
+    }
+  },
+  {
+    "ref": "N_C3105",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "22ecb721edf8cdda",
+    "x": 870,
+    "y": 495,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "22ecb721edf8cdda-e1",
+        "number": "1",
+        "name": "1",
+        "x": 870,
+        "y": 515
+      },
+      "2": {
+        "primitiveId": "22ecb721edf8cdda-e7",
+        "number": "2",
+        "name": "2",
+        "x": 870,
+        "y": 475
+      }
+    }
+  },
+  {
+    "ref": "N_C3106",
+    "lcsc_id": "C15850",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "5ed187dbcf1a411b",
+    "x": 680,
+    "y": 350,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "5ed187dbcf1a411b-e10",
+        "number": "1",
+        "name": "1",
+        "x": 680,
+        "y": 370
+      },
+      "2": {
+        "primitiveId": "5ed187dbcf1a411b-e4",
+        "number": "2",
+        "name": "2",
+        "x": 680,
+        "y": 330
+      }
+    }
+  },
+  {
+    "ref": "N_C3107",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "158f17f3ec278a09",
+    "x": 730,
+    "y": 350,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "158f17f3ec278a09-e1",
+        "number": "1",
+        "name": "1",
+        "x": 730,
+        "y": 370
+      },
+      "2": {
+        "primitiveId": "158f17f3ec278a09-e7",
+        "number": "2",
+        "name": "2",
+        "x": 730,
+        "y": 330
+      }
+    }
+  },
+  {
+    "ref": "N_C3108",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "6a140932f847bd1e",
+    "x": 790,
+    "y": 350,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "6a140932f847bd1e-e1",
+        "number": "1",
+        "name": "1",
+        "x": 790,
+        "y": 370
+      },
+      "2": {
+        "primitiveId": "6a140932f847bd1e-e7",
+        "number": "2",
+        "name": "2",
+        "x": 790,
+        "y": 330
+      }
+    }
+  },
+  {
+    "ref": "N_C3109",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "57d1d8aeb662a539",
+    "x": 850,
+    "y": 350,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "57d1d8aeb662a539-e1",
+        "number": "1",
+        "name": "1",
+        "x": 850,
+        "y": 370
+      },
+      "2": {
+        "primitiveId": "57d1d8aeb662a539-e7",
+        "number": "2",
+        "name": "2",
+        "x": 850,
+        "y": 330
+      }
+    }
+  },
+  {
+    "ref": "R3101",
+    "lcsc_id": "C23345",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "dd74e7a9e1b68d90",
+    "x": 760,
+    "y": 415,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "dd74e7a9e1b68d90-e7",
+        "number": "1",
+        "name": "1",
+        "x": 740,
+        "y": 415
+      },
+      "2": {
+        "primitiveId": "dd74e7a9e1b68d90-e3",
+        "number": "2",
+        "name": "2",
+        "x": 780,
+        "y": 415
+      }
+    }
+  }
+]

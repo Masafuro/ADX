@@ -1,0 +1,419 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S24",
+    "parent_ref": "K2401",
+    "parent_lcsc_id": "C2153173",
+    "parent_mpn": "G6KU-2F-Y-TR DC5",
+    "rank": "#26 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 24,
+    "name": "S24_RLY_CH2_GEN",
+    "title": "S24: CH2 INPUT / AWG OUTPUT RELAY — K2401 G6KU-2F-Y (3M PARENT)",
+    "subtitle": "C2153173 DPDT (2 poles parallel) | J2401 [CH2/GEN] -> NC(RESET)=CH2 High-Z Input (FAIL-SAFE!) | NO(SET)=AWG_OUT_NODE"
+  },
+  "components": [
+    {
+      "ref": "K2401",
+      "value": "G6KU-2F-Y-TR DC5",
+      "role": "[PARENT] CH2 Input / AWG Output Fail-Safe Latching Relay",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "8",
+          "b": "1"
+        },
+        {
+          "type": "right_of",
+          "a": "5",
+          "b": "8"
+        }
+      ],
+      "lcsc_id": "C2153173",
+      "add_into_bom": true
+    },
+    {
+      "ref": "J2401",
+      "value": "BANANA_CH2_GEN_PAD",
+      "role": "Panel 4mm Safety Banana Jack J3 [CH2/GEN] wire pad",
+      "x": 240,
+      "y": 480,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C81276",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_RLY3_P",
+      "dir": "IN",
+      "net": "RLY3_COIL_P",
+      "x": 240,
+      "y": 415,
+      "rot": 0
+    },
+    {
+      "id": "P_RLY3_N",
+      "dir": "IN",
+      "net": "RLY3_COIL_N",
+      "x": 240,
+      "y": 545,
+      "rot": 0
+    },
+    {
+      "id": "P_CH2_RAW",
+      "dir": "OUT",
+      "net": "CH2_INPUT_RAW",
+      "x": 800,
+      "y": 605,
+      "rot": 0
+    },
+    {
+      "id": "P_AWG_OUT",
+      "dir": "IN",
+      "net": "AWG_OUT_NODE",
+      "x": 800,
+      "y": 480,
+      "rot": 180
+    }
+  ],
+  "net_flags": [],
+  "intentional_nc": [],
+  "connections": {
+    "RLY3_COIL_P": [
+      "PORT:P_RLY3_P",
+      "K2401.1"
+    ],
+    "RLY3_COIL_N": [
+      "PORT:P_RLY3_N",
+      "K2401.8"
+    ],
+    "CH2_GEN_BANANA": [
+      "J2401.1",
+      "K2401.3",
+      "K2401.6"
+    ],
+    "CH2_INPUT_RAW": [
+      "PORT:P_CH2_RAW",
+      "K2401.7",
+      "K2401.2"
+    ],
+    "AWG_OUT_NODE": [
+      "PORT:P_AWG_OUT",
+      "K2401.5",
+      "K2401.4"
+    ]
+  },
+  "wires": [
+    {
+      "net": "RLY3_COIL_P",
+      "path": [
+        "PORT:P_RLY3_P",
+        [
+          530.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY3_COIL_P",
+      "path": [
+        [
+          530.0,
+          415.0
+        ],
+        "K2401.1"
+      ]
+    },
+    {
+      "net": "RLY3_COIL_N",
+      "path": [
+        "PORT:P_RLY3_N",
+        [
+          530.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY3_COIL_N",
+      "path": [
+        "K2401.8",
+        [
+          530.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_GEN_BANANA",
+      "path": [
+        "J2401.1",
+        [
+          480.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_GEN_BANANA",
+      "path": [
+        [
+          480.0,
+          385.0
+        ],
+        [
+          480.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_GEN_BANANA",
+      "path": [
+        [
+          480.0,
+          385.0
+        ],
+        [
+          550.0,
+          385.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_GEN_BANANA",
+      "path": [
+        [
+          550.0,
+          385.0
+        ],
+        "K2401.3"
+      ]
+    },
+    {
+      "net": "CH2_GEN_BANANA",
+      "path": [
+        [
+          480.0,
+          480.0
+        ],
+        [
+          480.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_GEN_BANANA",
+      "path": [
+        [
+          480.0,
+          580.0
+        ],
+        [
+          550.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_GEN_BANANA",
+      "path": [
+        "K2401.6",
+        [
+          550.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        "K2401.7",
+        [
+          540.0,
+          605.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        [
+          540.0,
+          605.0
+        ],
+        [
+          700.0,
+          605.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        [
+          700.0,
+          605.0
+        ],
+        "PORT:P_CH2_RAW"
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        [
+          540.0,
+          355.0
+        ],
+        "K2401.2"
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        [
+          540.0,
+          355.0
+        ],
+        [
+          700.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        [
+          700.0,
+          355.0
+        ],
+        [
+          700.0,
+          605.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        "K2401.5",
+        [
+          560.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        [
+          560.0,
+          540.0
+        ],
+        [
+          640.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        [
+          640.0,
+          480.0
+        ],
+        [
+          640.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        [
+          640.0,
+          480.0
+        ],
+        "PORT:P_AWG_OUT"
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        [
+          560.0,
+          420.0
+        ],
+        "K2401.4"
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        [
+          560.0,
+          420.0
+        ],
+        [
+          640.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        [
+          640.0,
+          420.0
+        ],
+        [
+          640.0,
+          480.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S24_RLY_CH2_GEN [#26 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2153173 DPDT (2 poles parallel) | J2401 [CH2/GEN] -> NC(RESET)=CH2 High-Z Input (FAIL-SAFE!) | NO(SET)=AWG_OUT_NODE",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 280,
+      "text": "FAIL-SAFE: Power-off / boot RESET state connects J3 [CH2/GEN] strictly to CH2 High-Z Input (NC), isolating AWG amp from +-60V.",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    }
+  ]
+}

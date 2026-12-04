@@ -1,0 +1,591 @@
+{
+    "version": "2.0.0",
+    "projectId": "831c1b459bc0b471f4fa8fdf89055196be30f373bed1fafcb16cf531199b16db",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "c9269be9d0f7b605",
+                "Footprint": "aa21246626c5f7f0",
+                "PCB Layer": "Default",
+                "Symbol": "89414b3cd3fe36b0",
+                "Designator": "PS0501",
+                "LCSC Part Name": "4.5V~5.5V 5V 400mA 2W",
+                "Supplier Part": "C7465184",
+                "Manufacturer": "EVISUN(易成)",
+                "Manufacturer Part": "F0505S-2WR3",
+                "Supplier Footprint": "SIP,19.7x7mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/F0505S-2WR3/8505851.html",
+                "Supplier": "LCSC",
+                "3D Model": "9553305307cb459aaedc1f343ae1a55c|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "PWRM-TH_F1212S-2WR3",
+                "3D Model Transform": "773.6205,277.9522,0,0,0,0,0,-104.365,-157.48",
+                "Type": "Plastic encapsulated type",
+                "Number of Outputs": "1",
+                "Output Power": "2W",
+                "Voltage - Supply": "4.5V~5.5V",
+                "Conversion Efficiency": "88%",
+                "Output Voltage": "5V",
+                "Output Current(Max)": "400mA",
+                "Capacitive Load(Max)": "2400uF",
+                "Isolation Voltage(Vrms)": "3kV",
+                "Features": "Short Circuit Protection",
+                "Operating Temperature": "-40℃~+105℃",
+                "Value": "200kHz~340kHz",
+                "Quiescent Supply Current": "-",
+                "Ripple Noise": "75mVp-p",
+                "Length": "19.65mm",
+                "Width": "10.16mm",
+                "Height": "7mm",
+                "Voltage Regulation": "Unregulated type",
+                "Name": "={Value}",
+                "Description": "Type:Plastic encapsulated type Number of Outputs:1 Output Power:2W Voltage - Supply:4.5V~5.5V Voltage - Supply:4.5V~5.5V Conversion Efficiency:88% Conversion Efficiency:88% Output Voltage:5V Output Voltage:5V Output Current(Max):400mA Output Current(Max):",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "F0505S-2WR3_C7465184",
+                "FootprintName": "PWRM-TH_FXXXXS-2WR3"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "VIN",
+                    "number": "1",
+                    "net": "5V_OTG_LIM",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "GND",
+                    "number": "2",
+                    "net": "GND_OTG",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "5": {
+                    "name": "0V",
+                    "number": "5",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "7": {
+                    "name": "+VO",
+                    "number": "7",
+                    "net": "5V_ISO_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "876bf54de44deddb",
+                "Footprint": "35463a1ea28b3aeb",
+                "PCB Layer": "Default",
+                "Symbol": "8296d9a34de47ead",
+                "Designator": "N_C0501",
+                "LCSC Part Name": "4.7uF ±10% 50V",
+                "Supplier Part": "C29823",
+                "Manufacturer": "FH(风华)",
+                "Manufacturer Part": "1206B475K500NT",
+                "Supplier Footprint": "1206",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/1206B475K500NT/30577.html",
+                "Supplier": "LCSC",
+                "3D Model": "c6790e9475e1483991d2c64340b24e96|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+                "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+                "Value": "4.7uF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:4.7uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "1206B475K500NT",
+                "FootprintName": "C1206"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "5V_OTG_LIM",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_OTG",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Unique ID": "gge3",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "55e8e31c48838bd0",
+                "Footprint": "5da393ed38d94fc0",
+                "PCB Layer": "Default",
+                "Name": "={Value}",
+                "Designator": "N_C0502",
+                "Symbol": "58802aeb5f027315",
+                "LCSC Part Name": "100nF ±10% 50V",
+                "Supplier Part": "C14663",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "CC0603KRX7R9BB104",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+                "Supplier": "LCSC",
+                "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+                "Value": "100nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "DeviceName": "CC0603KRX7R9BB104",
+                "FootprintName": "C0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "5V_OTG_LIM",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_OTG",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge4": {
+            "props": {
+                "Unique ID": "gge4",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "7d0f6587229d0a0f",
+                "Footprint": "57fa45fc4f73dc1a",
+                "PCB Layer": "Default",
+                "Symbol": "a8900d013dc035d7",
+                "Designator": "N_C0503",
+                "LCSC Part Name": "10uF ±10% 25V",
+                "Supplier Part": "C15850",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Manufacturer Part": "CL21A106KAYNNNE",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+                "Supplier": "LCSC",
+                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "10uF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "25V",
+                "Temperature Coefficient": "X5R",
+                "Name": "={Value}",
+                "Description": "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:25V Temperature Coefficient:X5R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "DeviceName": "CL21A106KAYNNNE_C15850",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "5V_ISO_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge5": {
+            "props": {
+                "Unique ID": "gge5",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "55e8e31c48838bd0",
+                "Footprint": "5da393ed38d94fc0",
+                "PCB Layer": "Default",
+                "Name": "={Value}",
+                "Designator": "N_C0504",
+                "Symbol": "58802aeb5f027315",
+                "LCSC Part Name": "100nF ±10% 50V",
+                "Supplier Part": "C14663",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "CC0603KRX7R9BB104",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+                "Supplier": "LCSC",
+                "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+                "Value": "100nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "DeviceName": "CC0603KRX7R9BB104",
+                "FootprintName": "C0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "5V_ISO_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge6": {
+            "props": {
+                "Unique ID": "gge6",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "cec518da2fae1245",
+                "Footprint": "053d244785d7a772",
+                "PCB Layer": "Default",
+                "Symbol": "152b97f944a99839",
+                "Designator": "D0501",
+                "LCSC Part Name": "独立式 耐压:5.1V 电流:5uA",
+                "Supplier Part": "C66198",
+                "Manufacturer": "onsemi(安森美)",
+                "Manufacturer Part": "MMSZ5231BT1G",
+                "Supplier Footprint": "SOD-123",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/MMSZ5231BT1G/67278.html",
+                "Supplier": "LCSC",
+                "3D Model": "560a7cf99d0e44cb9af362aaf5d7923d|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SOD-123_L2.8-W1.8-LS3.7-RD",
+                "3D Model Transform": "144.8816,62.992,0,0,0,0,0,0,0",
+                "Diode Configuration": "1 Independent",
+                "Zener Voltage(Nom)": "5.1V",
+                "Reverse Leakage Current (Ir)": "5uA",
+                "Zener Voltage(Range)": "4.85V~5.36V",
+                "Pd - Power Dissipation": "500mW",
+                "Impedance(Zzt)": "17Ω",
+                "Impedance(Zzk)": "1.6kΩ",
+                "Operating Junction Temperature Range": "-55℃~+150℃",
+                "Tolerance": "±5%",
+                "Name": "={Manufacturer Part}",
+                "Description": "Diode Configuration:1 Independent Zener Voltage(Nom):5.1V Reverse Leakage Current (Ir):5uA Zener Voltage(Range):4.85V~5.36V Zener Voltage(Range):4.85V~5.36V Pd - Power Dissipation:500mW Impedance(Zzt):17Ω Impedance(Zzk):1.6kΩ Operating Junction Temperatur",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I7",
+                "DeviceName": "MMSZ5231BT1G",
+                "FootprintName": "SOD-123_L2.8-W1.8-LS3.7-RD"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "K",
+                    "number": "1",
+                    "net": "5V_ISO_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge7": {
+            "props": {
+                "Unique ID": "gge7",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "52a4b15d4f9fd9f2",
+                "Footprint": "8c3104d2995b03ad",
+                "PCB Layer": "Default",
+                "Symbol": "3f090082d4386a83",
+                "Designator": "FB0501",
+                "LCSC Part Name": "单路 0603磁珠 阻抗220Ω@100MHz",
+                "Supplier Part": "C74333",
+                "Manufacturer": "Sunlord(顺络)",
+                "Manufacturer Part": "PZ1608U221-1R4TF",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/PZ1608U221-1R4TF/75452.html",
+                "Supplier": "LCSC",
+                "3D Model": "ece81e7160a84e0c9a4133ba5d41d18a|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "L0603_L1.6-W0.8-H0.5_BEAD",
+                "3D Model Transform": "62.992,31.496,0,180,0,0,0.094,0.629,0",
+                "Impedance @ Frequency": "220Ω@100MHz",
+                "Tolerance": "±25%",
+                "DC Resistance(DCR)": "100mΩ",
+                "Current Rating": "1.4A",
+                "Number of Circuits": "1",
+                "Operating Temperature": "-55℃~+125℃",
+                "Name": "={Manufacturer Part}",
+                "Description": "Impedance @ Frequency:220Ω@100MHz Tolerance:±25% Tolerance:±25% DC Resistance(DCR):100mΩ Current Rating:1.4A Number of Circuits:1 Operating Temperature:-55℃~+125℃ Operating Temperature:-55℃~+125℃",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I8",
+                "DeviceName": "PZ1608U221-1R4TF",
+                "FootprintName": "L0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "5V_ISO_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "5V_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge8": {
+            "props": {
+                "Unique ID": "gge8",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "7d0f6587229d0a0f",
+                "Footprint": "57fa45fc4f73dc1a",
+                "PCB Layer": "Default",
+                "Symbol": "a8900d013dc035d7",
+                "Designator": "C0505",
+                "LCSC Part Name": "10uF ±10% 25V",
+                "Supplier Part": "C15850",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Manufacturer Part": "CL21A106KAYNNNE",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+                "Supplier": "LCSC",
+                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "10uF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "25V",
+                "Temperature Coefficient": "X5R",
+                "Name": "={Value}",
+                "Description": "Capacitance:10uF Tolerance:±10% Tolerance:±10% Voltage Rating:25V Temperature Coefficient:X5R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I9",
+                "DeviceName": "CL21A106KAYNNNE_C15850",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "5V_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "5V_OTG_LIM": {
+                "net": "5V_OTG_LIM",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND_OTG": {
+                "net": "GND_OTG",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "5V_ISO_RAW": {
+                "net": "5V_ISO_RAW",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "5V_ISO": {
+                "net": "5V_ISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND_ISO": {
+                "net": "GND_ISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

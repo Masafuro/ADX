@@ -1,0 +1,859 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S40",
+    "parent_ref": "U4001",
+    "parent_lcsc_id": "C27643",
+    "parent_mpn": "SN74LVC8T245PWR",
+    "rank": "#20 Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 40,
+    "name": "S40_LA_BUF",
+    "title": "S40: 8CH LOGIC ANALYZER BUFFER — U4001 SN74LVC8T245PWR (3M PARENT)",
+    "subtitle": "C27643 (TSSOP-24, VCCA=VCCB=3V3_DIG, 5.5V-tolerant inputs) | LA_DIR 100k PD (B->A Input Safe) | LA_OE_N 100k PU (Hi-Z Safe)"
+  },
+  "components": [
+    {
+      "ref": "U4001",
+      "value": "SN74LVC8T245PWR",
+      "role": "[PARENT] 8ch Bidirectional 1.65V-5.5V Level-Shifting Buffer (TSSOP-24)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "12"
+        },
+        {
+          "type": "right_of",
+          "a": "24",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C27643",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C4001",
+      "value": "100nF 50V",
+      "role": "VCCA HF bypass",
+      "x": 390,
+      "y": 595,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C4002",
+      "value": "100nF 50V",
+      "role": "VCCB HF bypass",
+      "x": 650,
+      "y": 595,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R4001",
+      "value": "100k 1%",
+      "role": "Safe startup PD on DIR (B->A Input mode)",
+      "x": 280,
+      "y": 565,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R4002",
+      "value": "100k 1%",
+      "role": "Safe startup PU on OE# (Hi-Z)",
+      "x": 740,
+      "y": 575,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 300,
+      "y": 635,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_DIR",
+      "dir": "IN",
+      "net": "LA_DIR",
+      "x": 220,
+      "y": 525,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_OE_N",
+      "dir": "IN",
+      "net": "LA_OE_N",
+      "x": 840,
+      "y": 515,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D0",
+      "dir": "BI",
+      "net": "LA_D0",
+      "x": 290,
+      "y": 515.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D1",
+      "dir": "BI",
+      "net": "LA_D1",
+      "x": 290,
+      "y": 505.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D2",
+      "dir": "BI",
+      "net": "LA_D2",
+      "x": 290,
+      "y": 495.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D3",
+      "dir": "BI",
+      "net": "LA_D3",
+      "x": 290,
+      "y": 485.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D4",
+      "dir": "BI",
+      "net": "LA_D4",
+      "x": 290,
+      "y": 475.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D5",
+      "dir": "BI",
+      "net": "LA_D5",
+      "x": 290,
+      "y": 465.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D6",
+      "dir": "BI",
+      "net": "LA_D6",
+      "x": 290,
+      "y": 455.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_D7",
+      "dir": "BI",
+      "net": "LA_D7",
+      "x": 290,
+      "y": 445.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D0",
+      "dir": "BI",
+      "net": "LA_EXT_D0",
+      "x": 760,
+      "y": 505.0,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D1",
+      "dir": "BI",
+      "net": "LA_EXT_D1",
+      "x": 760,
+      "y": 495.0,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D2",
+      "dir": "BI",
+      "net": "LA_EXT_D2",
+      "x": 760,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D3",
+      "dir": "BI",
+      "net": "LA_EXT_D3",
+      "x": 760,
+      "y": 475.0,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D4",
+      "dir": "BI",
+      "net": "LA_EXT_D4",
+      "x": 760,
+      "y": 465.0,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D5",
+      "dir": "BI",
+      "net": "LA_EXT_D5",
+      "x": 760,
+      "y": 455.0,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D6",
+      "dir": "BI",
+      "net": "LA_EXT_D6",
+      "x": 760,
+      "y": 445.0,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D7",
+      "dir": "BI",
+      "net": "LA_EXT_D7",
+      "x": 760,
+      "y": 435.0,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 390.0,
+      "y": 560.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 650.0,
+      "y": 560.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_DIR",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 250.0,
+      "y": 550.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_L",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 440,
+      "y": 380,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 595.0,
+      "y": 380.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "N_C4001.1",
+      "U4001.1",
+      "N_C4002.1",
+      "U4001.24",
+      "U4001.23",
+      "R4002.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "N_C4001.2",
+      "FLAG:F_GND_C2",
+      "N_C4002.2",
+      "FLAG:F_GND_DIR",
+      "R4001.1",
+      "FLAG:F_GND_L",
+      "U4001.11",
+      "U4001.12",
+      "FLAG:F_GND_R",
+      "U4001.13"
+    ],
+    "LA_DIR": [
+      "PORT:P_LA_DIR",
+      "U4001.2",
+      "R4001.2"
+    ],
+    "LA_OE_N": [
+      "PORT:P_LA_OE_N",
+      "U4001.22",
+      "R4002.2"
+    ],
+    "LA_D0": [
+      "PORT:P_LA_D0",
+      "U4001.3"
+    ],
+    "LA_D1": [
+      "PORT:P_LA_D1",
+      "U4001.4"
+    ],
+    "LA_D2": [
+      "PORT:P_LA_D2",
+      "U4001.5"
+    ],
+    "LA_D3": [
+      "PORT:P_LA_D3",
+      "U4001.6"
+    ],
+    "LA_D4": [
+      "PORT:P_LA_D4",
+      "U4001.7"
+    ],
+    "LA_D5": [
+      "PORT:P_LA_D5",
+      "U4001.8"
+    ],
+    "LA_D6": [
+      "PORT:P_LA_D6",
+      "U4001.9"
+    ],
+    "LA_D7": [
+      "PORT:P_LA_D7",
+      "U4001.10"
+    ],
+    "LA_EXT_D0": [
+      "PORT:P_LA_EXT_D0",
+      "U4001.21"
+    ],
+    "LA_EXT_D1": [
+      "PORT:P_LA_EXT_D1",
+      "U4001.20"
+    ],
+    "LA_EXT_D2": [
+      "PORT:P_LA_EXT_D2",
+      "U4001.19"
+    ],
+    "LA_EXT_D3": [
+      "PORT:P_LA_EXT_D3",
+      "U4001.18"
+    ],
+    "LA_EXT_D4": [
+      "PORT:P_LA_EXT_D4",
+      "U4001.17"
+    ],
+    "LA_EXT_D5": [
+      "PORT:P_LA_EXT_D5",
+      "U4001.16"
+    ],
+    "LA_EXT_D6": [
+      "PORT:P_LA_EXT_D6",
+      "U4001.15"
+    ],
+    "LA_EXT_D7": [
+      "PORT:P_LA_EXT_D7",
+      "U4001.14"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "PORT:P_3V3_DIG",
+        [
+          390.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          390.0,
+          635.0
+        ],
+        [
+          440.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          440.0,
+          635.0
+        ],
+        [
+          600.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          600.0,
+          635.0
+        ],
+        [
+          650.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C4001.1",
+        [
+          390.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          440.0,
+          535.0
+        ],
+        [
+          440.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          440.0,
+          535.0
+        ],
+        "U4001.1"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C4002.1",
+        [
+          650.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          600.0,
+          535.0
+        ],
+        [
+          600.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U4001.24",
+        [
+          600.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          600.0,
+          525.0
+        ],
+        [
+          600.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U4001.23",
+        [
+          600.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C4001.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "N_C4002.2"
+      ]
+    },
+    {
+      "net": "LA_DIR",
+      "path": [
+        "PORT:P_LA_DIR",
+        [
+          340.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_DIR",
+      "path": [
+        [
+          340.0,
+          525.0
+        ],
+        "U4001.2"
+      ]
+    },
+    {
+      "net": "LA_DIR",
+      "path": [
+        [
+          340.0,
+          525.0
+        ],
+        [
+          340.0,
+          565.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_DIR",
+      "path": [
+        "R4001.2",
+        [
+          340.0,
+          565.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          250.0,
+          565.0
+        ],
+        "R4001.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_DIR",
+        [
+          250.0,
+          565.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_OE_N",
+      "path": [
+        "U4001.22",
+        [
+          740.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_OE_N",
+      "path": [
+        [
+          740.0,
+          515.0
+        ],
+        "PORT:P_LA_OE_N"
+      ]
+    },
+    {
+      "net": "LA_OE_N",
+      "path": [
+        [
+          740.0,
+          515.0
+        ],
+        "R4002.2"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          650.0,
+          635.0
+        ],
+        [
+          740.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "R4002.1",
+        [
+          740.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_D0",
+      "path": [
+        "PORT:P_LA_D0",
+        "U4001.3"
+      ]
+    },
+    {
+      "net": "LA_D1",
+      "path": [
+        "PORT:P_LA_D1",
+        "U4001.4"
+      ]
+    },
+    {
+      "net": "LA_D2",
+      "path": [
+        "PORT:P_LA_D2",
+        "U4001.5"
+      ]
+    },
+    {
+      "net": "LA_D3",
+      "path": [
+        "PORT:P_LA_D3",
+        "U4001.6"
+      ]
+    },
+    {
+      "net": "LA_D4",
+      "path": [
+        "PORT:P_LA_D4",
+        "U4001.7"
+      ]
+    },
+    {
+      "net": "LA_D5",
+      "path": [
+        "PORT:P_LA_D5",
+        "U4001.8"
+      ]
+    },
+    {
+      "net": "LA_D6",
+      "path": [
+        "PORT:P_LA_D6",
+        "U4001.9"
+      ]
+    },
+    {
+      "net": "LA_D7",
+      "path": [
+        "PORT:P_LA_D7",
+        "U4001.10"
+      ]
+    },
+    {
+      "net": "LA_EXT_D0",
+      "path": [
+        "U4001.21",
+        "PORT:P_LA_EXT_D0"
+      ]
+    },
+    {
+      "net": "LA_EXT_D1",
+      "path": [
+        "U4001.20",
+        "PORT:P_LA_EXT_D1"
+      ]
+    },
+    {
+      "net": "LA_EXT_D2",
+      "path": [
+        "U4001.19",
+        "PORT:P_LA_EXT_D2"
+      ]
+    },
+    {
+      "net": "LA_EXT_D3",
+      "path": [
+        "U4001.18",
+        "PORT:P_LA_EXT_D3"
+      ]
+    },
+    {
+      "net": "LA_EXT_D4",
+      "path": [
+        "U4001.17",
+        "PORT:P_LA_EXT_D4"
+      ]
+    },
+    {
+      "net": "LA_EXT_D5",
+      "path": [
+        "U4001.16",
+        "PORT:P_LA_EXT_D5"
+      ]
+    },
+    {
+      "net": "LA_EXT_D6",
+      "path": [
+        "U4001.15",
+        "PORT:P_LA_EXT_D6"
+      ]
+    },
+    {
+      "net": "LA_EXT_D7",
+      "path": [
+        "U4001.14",
+        "PORT:P_LA_EXT_D7"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          440.0,
+          435.0
+        ],
+        "U4001.11"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          440.0,
+          425.0
+        ],
+        [
+          440.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_L",
+        [
+          440.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          440.0,
+          425.0
+        ],
+        "U4001.12"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U4001.13",
+        [
+          595.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R",
+        [
+          595.0,
+          425.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S40_LA_BUF [#20 Tier A] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C27643 (TSSOP-24, VCCA=VCCB=3V3_DIG, 5.5V-tolerant inputs) | LA_DIR 100k PD (B->A Input Safe) | LA_OE_N 100k PU (Hi-Z Safe)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 280,
+      "text": "SN74LVC8T245: Power-Off Ioff protection + 5.5V-tolerant inputs on B-side. Startup defaults: DIR=LOW (Input), OE#=HIGH (Hi-Z).",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

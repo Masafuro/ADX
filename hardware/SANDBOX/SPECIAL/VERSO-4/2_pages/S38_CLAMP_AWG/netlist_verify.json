@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "expectedNetCount": 3,
+  "actualNetCount": 3,
+  "actualNetToPins": {
+    "NEG_4V0_ANA": [
+      "D3801.1"
+    ],
+    "POS_4V0_ANA": [
+      "D3801.2"
+    ],
+    "AWG_OUT_NODE": [
+      "D3801.3"
+    ]
+  },
+  "errors": []
+}

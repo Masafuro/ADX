@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S35",
+    "parent_ref": "K3501",
+    "parent_lcsc_id": "C2153173",
+    "parent_mpn": "G6KU-2F-Y-TR DC5",
+    "rank": "#07 Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 35,
+    "name": "S35_RLY_SHUNT",
+    "title": "S35: 10R SHUNT BYPASS RELAY — K3501 G6KU-2F-Y-TR DC5 (3M PARENT)",
+    "subtitle": "C2153173 Omron DPDT Latching (2 poles in parallel = 4A, ~35mR, 0nA leakage, 0mW steady) | NC (RESET) = Safe 50mR Bypass"
+  },
+  "components": [
+    {
+      "ref": "K3501",
+      "value": "G6KU-2F-Y-TR DC5",
+      "role": "[PARENT] 5V Single-Winding Latching DPDT Relay (2A/pole -> 4A parallel)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "8",
+          "b": "1"
+        },
+        {
+          "type": "right_of",
+          "a": "5",
+          "b": "8"
+        }
+      ],
+      "lcsc_id": "C2153173",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_RLY5_COIL_P",
+      "dir": "IN",
+      "net": "RLY5_COIL_P",
+      "x": 320,
+      "y": 420,
+      "rot": 0
+    },
+    {
+      "id": "P_RLY5_COIL_N",
+      "dir": "IN",
+      "net": "RLY5_COIL_N",
+      "x": 320,
+      "y": 540,
+      "rot": 0
+    },
+    {
+      "id": "P_I_SHUNT_MID",
+      "dir": "BI",
+      "net": "I_SHUNT_MID",
+      "x": 760,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_NC_B",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460,
+      "y": 565,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_NC_A",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 540,
+      "y": 385,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "K3501",
+      "pin": "4",
+      "reason": "Pole A NO contact open in 10R uA range (0nA isolation)"
+    },
+    {
+      "ref": "K3501",
+      "pin": "5",
+      "reason": "Pole B NO contact open in 10R uA range (0nA isolation)"
+    }
+  ],
+  "connections": {
+    "RLY5_COIL_P": [
+      "PORT:P_RLY5_COIL_P",
+      "K3501.1"
+    ],
+    "RLY5_COIL_N": [
+      "PORT:P_RLY5_COIL_N",
+      "K3501.8"
+    ],
+    "I_SHUNT_MID": [
+      "PORT:P_I_SHUNT_MID",
+      "K3501.6",
+      "K3501.3"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_NC_B",
+      "K3501.7",
+      "FLAG:F_GND_NC_A",
+      "K3501.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "RLY5_COIL_P",
+      "path": [
+        "PORT:P_RLY5_COIL_P",
+        [
+          530.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY5_COIL_P",
+      "path": [
+        [
+          530.0,
+          420.0
+        ],
+        "K3501.1"
+      ]
+    },
+    {
+      "net": "RLY5_COIL_N",
+      "path": [
+        "PORT:P_RLY5_COIL_N",
+        [
+          530.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY5_COIL_N",
+      "path": [
+        "K3501.8",
+        [
+          530.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        "K3501.6",
+        [
+          550.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          550.0,
+          560.0
+        ],
+        [
+          640.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          640.0,
+          480.0
+        ],
+        [
+          640.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          640.0,
+          480.0
+        ],
+        "PORT:P_I_SHUNT_MID"
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          550.0,
+          400.0
+        ],
+        "K3501.3"
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          550.0,
+          400.0
+        ],
+        [
+          640.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          640.0,
+          400.0
+        ],
+        [
+          640.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "K3501.7",
+        [
+          540.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          585.0
+        ],
+        [
+          540.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_NC_B",
+        [
+          460.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_NC_A",
+        "K3501.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S35_RLY_SHUNT [#07 Tier S] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2153173 Omron DPDT Latching (2 poles in parallel = 4A, ~35mR, 0nA leakage, 0mW steady) | NC (RESET) = Safe 50mR Bypass",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 200,
+      "y": 310,
+      "text": "TIER S UPGRADE: Replaced AO3400A FETs with 2-pole parallel G6KU-2F-Y (4A, ~35mR, 0nA leakage on bipolar +-0.7V clamp, 0mW steady).",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

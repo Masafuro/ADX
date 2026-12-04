@@ -1,0 +1,408 @@
+{
+  "project": "VERSO-4",
+  "version": "1.2",
+  "profile": "Full PCBA — 4-Layer Isolated Mixed-Signal Instrument (ANDON v0.5)",
+  "standard_3m_parent": true,
+  "zero_exception_3m_parent": true,
+  "total_pages": 44,
+  "total_nt_reducers": 10,
+  "revision_note": "v1.2 (Tier S human-approved): Replaced YLPTEC C19724332 with EVISUN F0505S-2WR3 (C7465184) on S05; replaced AO3400A shunt bypass on S34/S35 with 5th latching relay DRV8837 (U3401/C39159) + G6KU-2F-Y (K3501/C2153173); aligned MS9280 internal 2V ref (0-2V, 1V0_MID). All 44 page IDs S01..S44 unchanged.",
+  "pages": [
+    {
+      "id": "S01",
+      "folder": "S01_USB_OTG_16P",
+      "parent_ref": "J0101",
+      "parent_lcsc": "C36936538",
+      "parent_mpn": "UC09-0B16F00P11",
+      "zone": "A_HOST_ISO",
+      "nt_count": 0
+    },
+    {
+      "id": "S02",
+      "folder": "S02_USB_ESD",
+      "parent_ref": "U0201",
+      "parent_lcsc": "C2827654",
+      "parent_mpn": "USBLC6-2SC6",
+      "zone": "A_HOST_ISO",
+      "nt_count": 0
+    },
+    {
+      "id": "S03",
+      "folder": "S03_OTG_EFUSE",
+      "parent_ref": "U0301",
+      "parent_lcsc": "C521201",
+      "parent_mpn": "TPS2553DDBVR",
+      "zone": "A_HOST_ISO",
+      "nt_count": 2
+    },
+    {
+      "id": "S04",
+      "folder": "S04_USB_ISOLATOR",
+      "parent_ref": "U0401",
+      "parent_lcsc": "C284149",
+      "parent_mpn": "ADUM3160BRWZ-RL",
+      "zone": "A_HOST_ISO",
+      "nt_count": 0
+    },
+    {
+      "id": "S05",
+      "folder": "S05_ISO_DCDC_2W",
+      "parent_ref": "PS0501",
+      "parent_lcsc": "C7465184",
+      "parent_mpn": "F0505S-2WR3",
+      "zone": "A_HOST_ISO",
+      "nt_count": 0
+    },
+    {
+      "id": "S06",
+      "folder": "S06_DUAL_LDO_ANA",
+      "parent_ref": "U0601",
+      "parent_lcsc": "C473398",
+      "parent_mpn": "LM27762DSSR",
+      "zone": "B_POWER_REF",
+      "nt_count": 2
+    },
+    {
+      "id": "S07",
+      "folder": "S07_LDO_3V3_DIG",
+      "parent_ref": "U0701",
+      "parent_lcsc": "C80670",
+      "parent_mpn": "LP5907MFX-3.3/NOPB",
+      "zone": "B_POWER_REF",
+      "nt_count": 0
+    },
+    {
+      "id": "S08",
+      "folder": "S08_LDO_3V3_ANA",
+      "parent_ref": "U0801",
+      "parent_lcsc": "C80670",
+      "parent_mpn": "LP5907MFX-3.3/NOPB",
+      "zone": "B_POWER_REF",
+      "nt_count": 0
+    },
+    {
+      "id": "S09",
+      "folder": "S09_VREF_2V5",
+      "parent_ref": "U0901",
+      "parent_lcsc": "C2156492",
+      "parent_mpn": "REF5025AIDGKR",
+      "zone": "B_POWER_REF",
+      "nt_count": 0
+    },
+    {
+      "id": "S10",
+      "folder": "S10_OPA_REF_OHM",
+      "parent_ref": "U1001",
+      "parent_lcsc": "C139363",
+      "parent_mpn": "OPA2197IDR",
+      "zone": "B_POWER_REF",
+      "nt_count": 0
+    },
+    {
+      "id": "S11",
+      "folder": "S11_MCU_RP2354B",
+      "parent_ref": "U1101",
+      "parent_lcsc": "C39843328",
+      "parent_mpn": "RP2354B",
+      "zone": "C_MCU_CORE",
+      "nt_count": 2
+    },
+    {
+      "id": "S12",
+      "folder": "S12_XTAL_12MHZ",
+      "parent_ref": "Y1201",
+      "parent_lcsc": "C9002",
+      "parent_mpn": "X322512MSB4SI",
+      "zone": "C_MCU_CORE",
+      "nt_count": 0
+    },
+    {
+      "id": "S13",
+      "folder": "S13_SW_BOOTSEL",
+      "parent_ref": "SW1301",
+      "parent_lcsc": "C318884",
+      "parent_mpn": "TS-1187A-B-A-B",
+      "zone": "C_MCU_CORE",
+      "nt_count": 0
+    },
+    {
+      "id": "S14",
+      "folder": "S14_SR1_RLY_CTRL",
+      "parent_ref": "U1401",
+      "parent_lcsc": "C5947",
+      "parent_mpn": "74HC595D,118",
+      "zone": "D_CTRL_DRV",
+      "nt_count": 0
+    },
+    {
+      "id": "S15",
+      "folder": "S15_SR2_SYS_CTRL",
+      "parent_ref": "U1501",
+      "parent_lcsc": "C5947",
+      "parent_mpn": "74HC595D,118",
+      "zone": "D_CTRL_DRV",
+      "nt_count": 0
+    },
+    {
+      "id": "S16",
+      "folder": "S16_HBR_RLY1",
+      "parent_ref": "U1601",
+      "parent_lcsc": "C39159",
+      "parent_mpn": "DRV8837DSGR",
+      "zone": "D_CTRL_DRV",
+      "nt_count": 0
+    },
+    {
+      "id": "S17",
+      "folder": "S17_HBR_RLY2",
+      "parent_ref": "U1701",
+      "parent_lcsc": "C39159",
+      "parent_mpn": "DRV8837DSGR",
+      "zone": "D_CTRL_DRV",
+      "nt_count": 0
+    },
+    {
+      "id": "S18",
+      "folder": "S18_HBR_RLY3",
+      "parent_ref": "U1801",
+      "parent_lcsc": "C39159",
+      "parent_mpn": "DRV8837DSGR",
+      "zone": "D_CTRL_DRV",
+      "nt_count": 0
+    },
+    {
+      "id": "S19",
+      "folder": "S19_HBR_RLY4",
+      "parent_ref": "U1901",
+      "parent_lcsc": "C39159",
+      "parent_mpn": "DRV8837DSGR",
+      "zone": "D_CTRL_DRV",
+      "nt_count": 0
+    },
+    {
+      "id": "S20",
+      "folder": "S20_DRV_BUZZER",
+      "parent_ref": "Q2001",
+      "parent_lcsc": "C20917",
+      "parent_mpn": "AO3400A",
+      "zone": "D_CTRL_DRV",
+      "nt_count": 0
+    },
+    {
+      "id": "S21",
+      "folder": "S21_RLY_ACDC",
+      "parent_ref": "K2101",
+      "parent_lcsc": "C2153173",
+      "parent_mpn": "G6KU-2F-Y-TR DC5",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S22",
+      "folder": "S22_RLY_CH1_ATT",
+      "parent_ref": "K2201",
+      "parent_lcsc": "C2153173",
+      "parent_mpn": "G6KU-2F-Y-TR DC5",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S23",
+      "folder": "S23_RLY_CH2_ATT",
+      "parent_ref": "K2301",
+      "parent_lcsc": "C2153173",
+      "parent_mpn": "G6KU-2F-Y-TR DC5",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S24",
+      "folder": "S24_RLY_CH2_GEN",
+      "parent_ref": "K2401",
+      "parent_lcsc": "C2153173",
+      "parent_mpn": "G6KU-2F-Y-TR DC5",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S25",
+      "folder": "S25_CLAMP_CH1",
+      "parent_ref": "D2501",
+      "parent_lcsc": "C2500",
+      "parent_mpn": "BAV99,215",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S26",
+      "folder": "S26_CLAMP_CH2",
+      "parent_ref": "D2601",
+      "parent_lcsc": "C2500",
+      "parent_mpn": "BAV99,215",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S27",
+      "folder": "S27_PHOTOMOS_OHM",
+      "parent_ref": "U2701",
+      "parent_lcsc": "C7435107",
+      "parent_mpn": "GAQY212GS",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S28",
+      "folder": "S28_AFE_STAGE1",
+      "parent_ref": "U2801",
+      "parent_lcsc": "C139363",
+      "parent_mpn": "OPA2197IDR",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S29",
+      "folder": "S29_AFE_STG2_CH1",
+      "parent_ref": "U2901",
+      "parent_lcsc": "C96626",
+      "parent_mpn": "OPA365AIDBVR",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S30",
+      "folder": "S30_AFE_STG2_CH2",
+      "parent_ref": "U3001",
+      "parent_lcsc": "C96626",
+      "parent_mpn": "OPA365AIDBVR",
+      "zone": "E_AFE_RELAYS",
+      "nt_count": 0
+    },
+    {
+      "id": "S31",
+      "folder": "S31_ADC_CH1",
+      "parent_ref": "U3101",
+      "parent_lcsc": "C1509021",
+      "parent_mpn": "MS9280",
+      "zone": "F_SCOPE_ADCS",
+      "nt_count": 0
+    },
+    {
+      "id": "S32",
+      "folder": "S32_ADC_CH2",
+      "parent_ref": "U3201",
+      "parent_lcsc": "C1509021",
+      "parent_mpn": "MS9280",
+      "zone": "F_SCOPE_ADCS",
+      "nt_count": 0
+    },
+    {
+      "id": "S33",
+      "folder": "S33_DMM_ADS131M04",
+      "parent_ref": "U3301",
+      "parent_lcsc": "C2862562",
+      "parent_mpn": "ADS131M04IPWR",
+      "zone": "G_DMM_CURRENT",
+      "nt_count": 4
+    },
+    {
+      "id": "S34",
+      "folder": "S34_HBR_RLY5",
+      "parent_ref": "U3401",
+      "parent_lcsc": "C39159",
+      "parent_mpn": "DRV8837DSGR",
+      "zone": "G_DMM_CURRENT",
+      "nt_count": 0
+    },
+    {
+      "id": "S35",
+      "folder": "S35_RLY_SHUNT",
+      "parent_ref": "K3501",
+      "parent_lcsc": "C2153173",
+      "parent_mpn": "G6KU-2F-Y-TR DC5",
+      "zone": "G_DMM_CURRENT",
+      "nt_count": 0
+    },
+    {
+      "id": "S36",
+      "folder": "S36_DAC_MS9708",
+      "parent_ref": "U3601",
+      "parent_lcsc": "C1509022",
+      "parent_mpn": "MS9708",
+      "zone": "H_AWG",
+      "nt_count": 0
+    },
+    {
+      "id": "S37",
+      "folder": "S37_AWG_AMP",
+      "parent_ref": "U3701",
+      "parent_lcsc": "C44880",
+      "parent_mpn": "LMH6643MAX/NOPB",
+      "zone": "H_AWG",
+      "nt_count": 0
+    },
+    {
+      "id": "S38",
+      "folder": "S38_CLAMP_AWG",
+      "parent_ref": "D3801",
+      "parent_lcsc": "C2500",
+      "parent_mpn": "BAV99,215",
+      "zone": "H_AWG",
+      "nt_count": 0
+    },
+    {
+      "id": "S39",
+      "folder": "S39_EXP_IDC20P",
+      "parent_ref": "CN3901",
+      "parent_lcsc": "C9144",
+      "parent_mpn": "2.54-2*10PBent Header",
+      "zone": "I_LOGIC_EXP",
+      "nt_count": 0
+    },
+    {
+      "id": "S40",
+      "folder": "S40_LA_BUF",
+      "parent_ref": "U4001",
+      "parent_lcsc": "C27643",
+      "parent_mpn": "SN74LVC8T245PWR",
+      "zone": "I_LOGIC_EXP",
+      "nt_count": 0
+    },
+    {
+      "id": "S41",
+      "folder": "S41_LA_ESD_LO",
+      "parent_ref": "U4101",
+      "parent_lcsc": "C558418",
+      "parent_mpn": "SRV05-4",
+      "zone": "I_LOGIC_EXP",
+      "nt_count": 0
+    },
+    {
+      "id": "S42",
+      "folder": "S42_LA_ESD_HI",
+      "parent_ref": "U4201",
+      "parent_lcsc": "C558418",
+      "parent_mpn": "SRV05-4",
+      "zone": "I_LOGIC_EXP",
+      "nt_count": 0
+    },
+    {
+      "id": "S43",
+      "folder": "S43_TRIG_ESD",
+      "parent_ref": "U4301",
+      "parent_lcsc": "C2827654",
+      "parent_mpn": "USBLC6-2SC6",
+      "zone": "I_LOGIC_EXP",
+      "nt_count": 0
+    },
+    {
+      "id": "S44",
+      "folder": "S44_POD_PWR_SW",
+      "parent_ref": "U4401",
+      "parent_lcsc": "C55136",
+      "parent_mpn": "SY6280AAC",
+      "zone": "I_LOGIC_EXP",
+      "nt_count": 0
+    }
+  ]
+}

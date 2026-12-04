@@ -1,0 +1,1352 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S36",
+    "parent_ref": "U3601",
+    "parent_lcsc_id": "C1509022",
+    "parent_mpn": "MS9708",
+    "rank": "#10 Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 36,
+    "name": "S36_DAC_MS9708",
+    "title": "S36: 125MSPS 8-BIT AWG DAC — U3601 MS9708 (3M PARENT)",
+    "subtitle": "C1509022 (AD9708 compat, MSB Pin1=DB7..Pin8=DB0, NC->GND per PDF p6) | Rset=3.9k (9.85mA) | 100R term (0~0.985V) + LC LPF"
+  },
+  "components": [
+    {
+      "ref": "U3601",
+      "value": "MS9708",
+      "role": "[PARENT] 8-bit 125MSPS Current-Steering AWG DAC (TSSOP-28)",
+      "x": 500,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "14"
+        },
+        {
+          "type": "right_of",
+          "a": "28",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C1509022",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3601",
+      "value": "22R 1%",
+      "role": "DAC_CLK series damping resistor",
+      "x": 700,
+      "y": 660,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23345",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3601",
+      "value": "100nF 50V",
+      "role": "DVDD HF bypass",
+      "x": 340,
+      "y": 620,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3602",
+      "value": "100nF 50V",
+      "role": "AVDD HF bypass",
+      "x": 410,
+      "y": 620,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C3603",
+      "value": "10uF 25V",
+      "role": "DAC 3V3_ANA bulk cap",
+      "x": 480,
+      "y": 620,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3604",
+      "value": "100nF 50V",
+      "role": "COMP2 internal bias decoupler to ACOM (PDF p7)",
+      "x": 670,
+      "y": 560,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3605",
+      "value": "100nF 50V",
+      "role": "COMP1 bandwidth/noise bypass to AVDD (PDF p7)",
+      "x": 710,
+      "y": 345,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3602",
+      "value": "3.9k 0.1%",
+      "role": "FSADJ full-scale current set (Ioutfs = 9.85mA)",
+      "x": 640,
+      "y": 345,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C728592",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3606",
+      "value": "220nF 25V",
+      "role": "REFIO internal 1.2V ref bypass (0.2uF per PDF p7)",
+      "x": 580,
+      "y": 345,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21120",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3603",
+      "value": "100R 0.1%",
+      "role": "IOUTA 100R load (0~0.985V < 1.25V compliance)",
+      "x": 790,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C122970",
+      "add_into_bom": true
+    },
+    {
+      "ref": "L3601",
+      "value": "1uH 0805",
+      "role": "AWG_DIFF_P LC reconstruction LPF (~17MHz fc)",
+      "x": 855,
+      "y": 580,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1042",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C3607",
+      "value": "82pF C0G",
+      "role": "AWG_DIFF_P LC filter cap",
+      "x": 920,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C107056",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3604",
+      "value": "100R 0.1%",
+      "role": "IOUTB 100R load (0~0.985V < 1.25V compliance)",
+      "x": 790,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C122970",
+      "add_into_bom": true
+    },
+    {
+      "ref": "L3602",
+      "value": "1uH 0805",
+      "role": "AWG_DIFF_N LC reconstruction LPF (~17MHz fc)",
+      "x": 855,
+      "y": 460,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1042",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C3608",
+      "value": "82pF C0G",
+      "role": "AWG_DIFF_N LC filter cap",
+      "x": 920,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C107056",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_DAC_D7",
+      "dir": "IN",
+      "net": "DAC_D7",
+      "x": 310,
+      "y": 545.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_D6",
+      "dir": "IN",
+      "net": "DAC_D6",
+      "x": 310,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_D5",
+      "dir": "IN",
+      "net": "DAC_D5",
+      "x": 310,
+      "y": 525.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_D4",
+      "dir": "IN",
+      "net": "DAC_D4",
+      "x": 310,
+      "y": 515.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_D3",
+      "dir": "IN",
+      "net": "DAC_D3",
+      "x": 310,
+      "y": 505.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_D2",
+      "dir": "IN",
+      "net": "DAC_D2",
+      "x": 310,
+      "y": 495.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_D1",
+      "dir": "IN",
+      "net": "DAC_D1",
+      "x": 310,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_D0",
+      "dir": "IN",
+      "net": "DAC_D0",
+      "x": 310,
+      "y": 475.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_CLK",
+      "dir": "IN",
+      "net": "DAC_CLK",
+      "x": 820,
+      "y": 660,
+      "rot": 180
+    },
+    {
+      "id": "P_3V3_ANA",
+      "dir": "IN",
+      "net": "3V3_ANA",
+      "x": 240,
+      "y": 660,
+      "rot": 0
+    },
+    {
+      "id": "P_DAC_SLEEP",
+      "dir": "IN",
+      "net": "DAC_SLEEP",
+      "x": 820,
+      "y": 290,
+      "rot": 180
+    },
+    {
+      "id": "P_AWG_DIFF_P",
+      "dir": "OUT",
+      "net": "AWG_DIFF_P",
+      "x": 990,
+      "y": 580,
+      "rot": 0
+    },
+    {
+      "id": "P_AWG_DIFF_N",
+      "dir": "OUT",
+      "net": "AWG_DIFF_N",
+      "x": 990,
+      "y": 460,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_NC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 410,
+      "y": 385,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 340.0,
+      "y": 585.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 410.0,
+      "y": 585.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 480.0,
+      "y": 585.0,
+      "rot": 0
+    },
+    {
+      "id": "F_DVDD",
+      "type": "Power",
+      "net": "3V3_ANA",
+      "x": 570.0,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "F_AVDD",
+      "type": "Power",
+      "net": "3V3_ANA",
+      "x": 570.0,
+      "y": 505.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_DCOM",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 570.0,
+      "y": 525.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_NC25",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 570.0,
+      "y": 515.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ACOM",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 570.0,
+      "y": 465.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_REFLO",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 570.0,
+      "y": 425.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_COMP2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 670.0,
+      "y": 525.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_COMP1",
+      "type": "Power",
+      "net": "3V3_ANA",
+      "x": 710.0,
+      "y": 310.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_FSADJ",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 640.0,
+      "y": 310.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_REFIO",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 580.0,
+      "y": 315.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 790.0,
+      "y": 505.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C7",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 920.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R4",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 790.0,
+      "y": 385.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C8",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 920.0,
+      "y": 390.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "DAC_D7": [
+      "PORT:P_DAC_D7",
+      "U3601.1"
+    ],
+    "DAC_D6": [
+      "PORT:P_DAC_D6",
+      "U3601.2"
+    ],
+    "DAC_D5": [
+      "PORT:P_DAC_D5",
+      "U3601.3"
+    ],
+    "DAC_D4": [
+      "PORT:P_DAC_D4",
+      "U3601.4"
+    ],
+    "DAC_D3": [
+      "PORT:P_DAC_D3",
+      "U3601.5"
+    ],
+    "DAC_D2": [
+      "PORT:P_DAC_D2",
+      "U3601.6"
+    ],
+    "DAC_D1": [
+      "PORT:P_DAC_D1",
+      "U3601.7"
+    ],
+    "DAC_D0": [
+      "PORT:P_DAC_D0",
+      "U3601.8"
+    ],
+    "GND_ISO": [
+      "U3601.9",
+      "U3601.10",
+      "U3601.11",
+      "U3601.12",
+      "U3601.13",
+      "U3601.14",
+      "FLAG:F_GND_NC",
+      "FLAG:F_GND_C1",
+      "N_C3601.2",
+      "FLAG:F_GND_C2",
+      "N_C3602.2",
+      "FLAG:F_GND_C3",
+      "C3603.2",
+      "FLAG:F_GND_DCOM",
+      "U3601.26",
+      "FLAG:F_GND_NC25",
+      "U3601.25",
+      "FLAG:F_GND_ACOM",
+      "U3601.20",
+      "FLAG:F_GND_REFLO",
+      "U3601.16",
+      "FLAG:F_GND_COMP2",
+      "N_C3604.2",
+      "FLAG:F_GND_FSADJ",
+      "R3602.2",
+      "FLAG:F_GND_REFIO",
+      "N_C3606.2",
+      "FLAG:F_GND_R3",
+      "R3603.2",
+      "FLAG:F_GND_C7",
+      "C3607.2",
+      "FLAG:F_GND_R4",
+      "R3604.2",
+      "FLAG:F_GND_C8",
+      "C3608.2"
+    ],
+    "DAC_CLK": [
+      "PORT:P_DAC_CLK",
+      "R3601.2"
+    ],
+    "DAC_CLK_DAMP": [
+      "U3601.28",
+      "R3601.1"
+    ],
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "N_C3601.1",
+      "N_C3602.1",
+      "C3603.1",
+      "FLAG:F_DVDD",
+      "U3601.27",
+      "FLAG:F_AVDD",
+      "U3601.24",
+      "FLAG:F_3V3_COMP1",
+      "N_C3605.2"
+    ],
+    "DAC_COMP2": [
+      "U3601.23",
+      "N_C3604.1"
+    ],
+    "DAC_COMP1": [
+      "U3601.19",
+      "N_C3605.1"
+    ],
+    "DAC_FSADJ": [
+      "U3601.18",
+      "R3602.1"
+    ],
+    "DAC_REFIO": [
+      "U3601.17",
+      "N_C3606.1"
+    ],
+    "DAC_SLEEP": [
+      "PORT:P_DAC_SLEEP",
+      "U3601.15"
+    ],
+    "AWG_DIFF_P": [
+      "PORT:P_AWG_DIFF_P",
+      "L3601.2",
+      "C3607.1"
+    ],
+    "DAC_IOUTA": [
+      "U3601.22",
+      "L3601.1",
+      "R3603.1"
+    ],
+    "AWG_DIFF_N": [
+      "PORT:P_AWG_DIFF_N",
+      "L3602.2",
+      "C3608.1"
+    ],
+    "DAC_IOUTB": [
+      "U3601.21",
+      "L3602.1",
+      "R3604.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "DAC_D7",
+      "path": [
+        "PORT:P_DAC_D7",
+        "U3601.1"
+      ]
+    },
+    {
+      "net": "DAC_D6",
+      "path": [
+        "PORT:P_DAC_D6",
+        "U3601.2"
+      ]
+    },
+    {
+      "net": "DAC_D5",
+      "path": [
+        "PORT:P_DAC_D5",
+        "U3601.3"
+      ]
+    },
+    {
+      "net": "DAC_D4",
+      "path": [
+        "PORT:P_DAC_D4",
+        "U3601.4"
+      ]
+    },
+    {
+      "net": "DAC_D3",
+      "path": [
+        "PORT:P_DAC_D3",
+        "U3601.5"
+      ]
+    },
+    {
+      "net": "DAC_D2",
+      "path": [
+        "PORT:P_DAC_D2",
+        "U3601.6"
+      ]
+    },
+    {
+      "net": "DAC_D1",
+      "path": [
+        "PORT:P_DAC_D1",
+        "U3601.7"
+      ]
+    },
+    {
+      "net": "DAC_D0",
+      "path": [
+        "PORT:P_DAC_D0",
+        "U3601.8"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          465.0
+        ],
+        "U3601.9"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          455.0
+        ],
+        "U3601.10"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          445.0
+        ],
+        "U3601.11"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          435.0
+        ],
+        "U3601.12"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          425.0
+        ],
+        "U3601.13"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          415.0
+        ],
+        "U3601.14"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          415.0
+        ],
+        [
+          410.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          425.0
+        ],
+        [
+          410.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          435.0
+        ],
+        [
+          410.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          445.0
+        ],
+        [
+          410.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          455.0
+        ],
+        [
+          410.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_NC",
+        [
+          410.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_CLK_DAMP",
+      "path": [
+        "U3601.28",
+        [
+          630.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_CLK_DAMP",
+      "path": [
+        [
+          630.0,
+          545.0
+        ],
+        [
+          630.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_CLK_DAMP",
+      "path": [
+        [
+          630.0,
+          660.0
+        ],
+        "R3601.1"
+      ]
+    },
+    {
+      "net": "DAC_CLK",
+      "path": [
+        "R3601.2",
+        "PORT:P_DAC_CLK"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "PORT:P_3V3_ANA",
+        [
+          340.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          340.0,
+          660.0
+        ],
+        [
+          410.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          410.0,
+          660.0
+        ],
+        [
+          480.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C3601.1",
+        [
+          340.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C3602.1",
+        [
+          410.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "C3603.1",
+        [
+          480.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C3601.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "N_C3602.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "C3603.2"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "U3601.27",
+        "FLAG:F_DVDD"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "U3601.24",
+        "FLAG:F_AVDD"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U3601.26",
+        "FLAG:F_GND_DCOM"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U3601.25",
+        "FLAG:F_GND_NC25"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U3601.20",
+        "FLAG:F_GND_ACOM"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U3601.16",
+        "FLAG:F_GND_REFLO"
+      ]
+    },
+    {
+      "net": "DAC_COMP2",
+      "path": [
+        "U3601.23",
+        [
+          645.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_COMP2",
+      "path": [
+        [
+          645.0,
+          495.0
+        ],
+        [
+          645.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_COMP2",
+      "path": [
+        [
+          645.0,
+          595.0
+        ],
+        [
+          670.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_COMP2",
+      "path": [
+        "N_C3604.1",
+        [
+          670.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_COMP2",
+        "N_C3604.2"
+      ]
+    },
+    {
+      "net": "DAC_COMP1",
+      "path": [
+        "U3601.19",
+        [
+          710.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_COMP1",
+      "path": [
+        "N_C3605.1",
+        [
+          710.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "FLAG:F_3V3_COMP1",
+        "N_C3605.2"
+      ]
+    },
+    {
+      "net": "DAC_FSADJ",
+      "path": [
+        "U3601.18",
+        [
+          640.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_FSADJ",
+      "path": [
+        "R3602.1",
+        [
+          640.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_FSADJ",
+        "R3602.2"
+      ]
+    },
+    {
+      "net": "DAC_REFIO",
+      "path": [
+        "U3601.17",
+        [
+          580.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_REFIO",
+      "path": [
+        "N_C3606.1",
+        [
+          580.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_REFIO",
+        "N_C3606.2"
+      ]
+    },
+    {
+      "net": "DAC_SLEEP",
+      "path": [
+        "U3601.15",
+        [
+          555.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_SLEEP",
+      "path": [
+        [
+          555.0,
+          290.0
+        ],
+        [
+          555.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_SLEEP",
+      "path": [
+        [
+          555.0,
+          290.0
+        ],
+        "PORT:P_DAC_SLEEP"
+      ]
+    },
+    {
+      "net": "DAC_IOUTA",
+      "path": [
+        "U3601.22",
+        [
+          760.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_IOUTA",
+      "path": [
+        [
+          760.0,
+          485.0
+        ],
+        [
+          760.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_IOUTA",
+      "path": [
+        [
+          760.0,
+          580.0
+        ],
+        [
+          790.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_IOUTA",
+      "path": [
+        [
+          790.0,
+          580.0
+        ],
+        "L3601.1"
+      ]
+    },
+    {
+      "net": "DAC_IOUTA",
+      "path": [
+        "R3603.1",
+        [
+          790.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_DIFF_P",
+      "path": [
+        "L3601.2",
+        [
+          920.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_DIFF_P",
+      "path": [
+        [
+          920.0,
+          580.0
+        ],
+        "PORT:P_AWG_DIFF_P"
+      ]
+    },
+    {
+      "net": "AWG_DIFF_P",
+      "path": [
+        "C3607.1",
+        [
+          920.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R3",
+        "R3603.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C7",
+        "C3607.2"
+      ]
+    },
+    {
+      "net": "DAC_IOUTB",
+      "path": [
+        "U3601.21",
+        [
+          770.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_IOUTB",
+      "path": [
+        [
+          770.0,
+          460.0
+        ],
+        [
+          770.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_IOUTB",
+      "path": [
+        [
+          770.0,
+          460.0
+        ],
+        [
+          790.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_IOUTB",
+      "path": [
+        [
+          790.0,
+          460.0
+        ],
+        "L3602.1"
+      ]
+    },
+    {
+      "net": "DAC_IOUTB",
+      "path": [
+        "R3604.1",
+        [
+          790.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_DIFF_N",
+      "path": [
+        "L3602.2",
+        [
+          920.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "AWG_DIFF_N",
+      "path": [
+        [
+          920.0,
+          460.0
+        ],
+        "PORT:P_AWG_DIFF_N"
+      ]
+    },
+    {
+      "net": "AWG_DIFF_N",
+      "path": [
+        "C3608.1",
+        [
+          920.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R4",
+        "R3604.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C8",
+        "C3608.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S36_DAC_MS9708 [#10 Tier S] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C1509022 (AD9708 compat, MSB Pin1=DB7..Pin8=DB0, NC->GND per PDF p6) | Rset=3.9k (9.85mA) | 100R term (0~0.985V) + LC LPF",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 265,
+      "text": "MS9708 PDF CHECK: Pin1=DB7..Pin8=DB0 (MSB-first!), NC pins 9..14 & 25 tied to GND_ISO, COMP1->AVDD, COMP2->ACOM, REFIO=220nF.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

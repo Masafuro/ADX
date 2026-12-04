@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "expectedNetCount": 5,
+  "actualNetCount": 5,
+  "actualNetToPins": {
+    "RLY3_COIL_P": [
+      "K2401.1"
+    ],
+    "CH2_INPUT_RAW": [
+      "K2401.2",
+      "K2401.7"
+    ],
+    "CH2_GEN_BANANA": [
+      "K2401.3",
+      "K2401.6",
+      "J2401.1"
+    ],
+    "AWG_OUT_NODE": [
+      "K2401.4",
+      "K2401.5"
+    ],
+    "RLY3_COIL_N": [
+      "K2401.8"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,1205 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S33",
+    "parent_ref": "U3301",
+    "parent_lcsc_id": "C2862562",
+    "parent_mpn": "ADS131M04IPWR",
+    "rank": "#05 Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 33,
+    "name": "S33_DMM_ADS131M04",
+    "title": "S33: 24-BIT DMM & DUAL SHUNT — U3301 ADS131M04IPWR (3M PARENT)",
+    "subtitle": "C2862562 (Int 1.200V ref, 220nF CAP) | J3301 [I] -> RL60-300 -> 50mR(3W) + 10R(0.1%) | K_NT3301..04 Kelvin | S3MBx2 low-leak silicon"
+  },
+  "components": [
+    {
+      "ref": "U3301",
+      "value": "ADS131M04IPWR",
+      "role": "[PARENT] 24-bit 4ch Simultaneous Delta-Sigma ADC (TSSOP-20)",
+      "x": 720,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "10"
+        },
+        {
+          "type": "right_of",
+          "a": "20",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C2862562",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3301",
+      "value": "1uF 25V",
+      "role": "AVDD 1uF decoupler per PDF Sec 10.3",
+      "x": 600,
+      "y": 595,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3302",
+      "value": "1uF 25V",
+      "role": "DVDD 1uF decoupler per PDF Sec 10.3",
+      "x": 840,
+      "y": 595,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3303",
+      "value": "220nF 25V",
+      "role": "ADS131M04 internal 1.8V LDO CAP bypass (PDF Sec 10.1)",
+      "x": 865,
+      "y": 525,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21120",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3305",
+      "value": "10k 1%",
+      "role": "SYNC#/RESET# pull-up to 3V3_ANA",
+      "x": 845,
+      "y": 425,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "J3301",
+      "value": "BANANA_I_PAD",
+      "role": "Panel 4mm Safety Banana Jack J4 [I] heavy wire THT solder pad (3A)",
+      "x": 140,
+      "y": 420,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C81276",
+      "add_into_bom": true
+    },
+    {
+      "ref": "F3301",
+      "value": "RL60-300 60V/3A PTC",
+      "role": "Resettable 60V/3A PTC overcurrent protection (sealed enclosure)",
+      "x": 220,
+      "y": 420,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C20859",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3301",
+      "value": "50mR 3W 1%",
+      "role": "High-current shunt (+-3A -> +-150mV, Gain=8 FSR)",
+      "x": 320,
+      "y": 420,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5375474",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3302",
+      "value": "10R 0.1% 25ppm",
+      "role": "Low-current shunt (uA..100mA, bypassed by K3501 in 3A mode)",
+      "x": 420,
+      "y": 420,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C319923",
+      "add_into_bom": true
+    },
+    {
+      "ref": "D3301",
+      "value": "S3MB 3A Si",
+      "role": "10R shunt positive clamp (+0.7V, LOW-LEAK SILICON — NO SCHOTTKY!)",
+      "x": 350,
+      "y": 355,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C47524",
+      "add_into_bom": true
+    },
+    {
+      "ref": "D3302",
+      "value": "S3MB 3A Si",
+      "role": "10R shunt negative clamp (-0.7V, LOW-LEAK SILICON — NO SCHOTTKY!)",
+      "x": 410,
+      "y": 355,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C47524",
+      "add_into_bom": true
+    },
+    {
+      "ref": "K_NT3301",
+      "value": "ADX_RED_150_020",
+      "role": "50mR Shunt Kelvin (+) tap -> AIN2P",
+      "x": 540,
+      "y": 485,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_020",
+      "add_into_bom": false
+    },
+    {
+      "ref": "K_NT3302",
+      "value": "ADX_RED_150_020",
+      "role": "50mR Shunt Kelvin (-) tap -> AIN2N",
+      "x": 540,
+      "y": 465,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_020",
+      "add_into_bom": false
+    },
+    {
+      "ref": "K_NT3303",
+      "value": "ADX_RED_150_020",
+      "role": "10R Shunt Kelvin (+) tap -> AIN3P",
+      "x": 540,
+      "y": 445,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_020",
+      "add_into_bom": false
+    },
+    {
+      "ref": "K_NT3304",
+      "value": "ADX_RED_150_020",
+      "role": "10R Shunt Kelvin (-) tap -> AIN3N",
+      "x": 540,
+      "y": 425,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_020",
+      "add_into_bom": false
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_ANA",
+      "dir": "IN",
+      "net": "3V3_ANA",
+      "x": 600,
+      "y": 620,
+      "rot": 0
+    },
+    {
+      "id": "P_DMM_CLKIN",
+      "dir": "IN",
+      "net": "DMM_CLKIN",
+      "x": 910,
+      "y": 515.0,
+      "rot": 180
+    },
+    {
+      "id": "P_SPI1_MOSI",
+      "dir": "IN",
+      "net": "SPI1_MOSI",
+      "x": 910,
+      "y": 505.0,
+      "rot": 180
+    },
+    {
+      "id": "P_SPI1_MISO",
+      "dir": "OUT",
+      "net": "SPI1_MISO",
+      "x": 910,
+      "y": 495.0,
+      "rot": 0
+    },
+    {
+      "id": "P_SPI1_SCK",
+      "dir": "IN",
+      "net": "SPI1_SCK",
+      "x": 910,
+      "y": 485.0,
+      "rot": 180
+    },
+    {
+      "id": "P_DMM_DRDY_N",
+      "dir": "OUT",
+      "net": "DMM_DRDY_N",
+      "x": 910,
+      "y": 475.0,
+      "rot": 0
+    },
+    {
+      "id": "P_DMM_CS_N",
+      "dir": "IN",
+      "net": "DMM_CS_N",
+      "x": 910,
+      "y": 465.0,
+      "rot": 180
+    },
+    {
+      "id": "P_CH1_DMM",
+      "dir": "IN",
+      "net": "CH1_DMM_IN",
+      "x": 520,
+      "y": 525,
+      "rot": 0
+    },
+    {
+      "id": "P_CH2_DMM",
+      "dir": "IN",
+      "net": "CH2_DMM_IN",
+      "x": 520,
+      "y": 495,
+      "rot": 0
+    },
+    {
+      "id": "P_I_SHUNT_MID",
+      "dir": "BI",
+      "net": "I_SHUNT_MID",
+      "x": 220,
+      "y": 355,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 600.0,
+      "y": 565.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 840.0,
+      "y": 565.0,
+      "rot": 0
+    },
+    {
+      "id": "F_AGND",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 620.0,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "F_DGND",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 820.0,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CAP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 890.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_SYNC",
+      "type": "Power",
+      "net": "3V3_ANA",
+      "x": 845.0,
+      "y": 390.0,
+      "rot": 0
+    },
+    {
+      "id": "F_AIN0N",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 610.0,
+      "y": 515.0,
+      "rot": 0
+    },
+    {
+      "id": "F_AIN1N",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 610.0,
+      "y": 505.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_SHUNT",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460.0,
+      "y": 390.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CLAMP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 380,
+      "y": 305,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "N_C3301.1",
+      "U3301.1",
+      "U3301.20",
+      "N_C3302.1",
+      "FLAG:F_3V3_SYNC",
+      "R3305.2"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "N_C3301.2",
+      "FLAG:F_GND_C2",
+      "N_C3302.2",
+      "FLAG:F_AGND",
+      "U3301.2",
+      "FLAG:F_DGND",
+      "U3301.19",
+      "FLAG:F_GND_CAP",
+      "N_C3303.2",
+      "FLAG:F_AIN0N",
+      "U3301.4",
+      "FLAG:F_AIN1N",
+      "U3301.5",
+      "FLAG:F_GND_SHUNT",
+      "R3302.2",
+      "FLAG:F_GND_CLAMP",
+      "D3301.2",
+      "D3302.1",
+      "K_NT3304.1"
+    ],
+    "DMM_LDO_CAP": [
+      "U3301.18",
+      "N_C3303.1"
+    ],
+    "DMM_CLKIN": [
+      "PORT:P_DMM_CLKIN",
+      "U3301.17"
+    ],
+    "SPI1_MOSI": [
+      "PORT:P_SPI1_MOSI",
+      "U3301.16"
+    ],
+    "SPI1_MISO": [
+      "PORT:P_SPI1_MISO",
+      "U3301.15"
+    ],
+    "SPI1_SCK": [
+      "PORT:P_SPI1_SCK",
+      "U3301.14"
+    ],
+    "DMM_DRDY_N": [
+      "PORT:P_DMM_DRDY_N",
+      "U3301.13"
+    ],
+    "DMM_CS_N": [
+      "PORT:P_DMM_CS_N",
+      "U3301.12"
+    ],
+    "DMM_SYNC_N": [
+      "U3301.11",
+      "R3305.1"
+    ],
+    "CH1_DMM_IN": [
+      "PORT:P_CH1_DMM",
+      "U3301.3"
+    ],
+    "CH2_DMM_IN": [
+      "PORT:P_CH2_DMM",
+      "U3301.6"
+    ],
+    "I_IN_RAW": [
+      "J3301.1",
+      "F3301.1"
+    ],
+    "I_SHUNT_HI_P": [
+      "F3301.2",
+      "R3301.1",
+      "K_NT3301.1"
+    ],
+    "I_SHUNT_MID": [
+      "R3301.2",
+      "R3302.1",
+      "D3301.1",
+      "D3302.2",
+      "PORT:P_I_SHUNT_MID",
+      "K_NT3302.1",
+      "K_NT3303.1"
+    ],
+    "I_SENSE_HI_P": [
+      "K_NT3301.2",
+      "U3301.7"
+    ],
+    "I_SENSE_HI_N": [
+      "K_NT3302.2",
+      "U3301.8"
+    ],
+    "I_SENSE_LO_P": [
+      "K_NT3303.2",
+      "U3301.10"
+    ],
+    "I_SENSE_LO_N": [
+      "K_NT3304.2",
+      "U3301.9"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "PORT:P_3V3_ANA",
+        [
+          625.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          625.0,
+          620.0
+        ],
+        [
+          815.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          815.0,
+          620.0
+        ],
+        [
+          840.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C3301.1",
+        "PORT:P_3V3_ANA"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          625.0,
+          545.0
+        ],
+        [
+          625.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          625.0,
+          545.0
+        ],
+        "U3301.1"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          815.0,
+          545.0
+        ],
+        [
+          815.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "U3301.20",
+        [
+          815.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C3302.1",
+        [
+          840.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C3301.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "N_C3302.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_AGND",
+        "U3301.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U3301.19",
+        "FLAG:F_DGND"
+      ]
+    },
+    {
+      "net": "DMM_LDO_CAP",
+      "path": [
+        "U3301.18",
+        "N_C3303.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C3303.2",
+        [
+          890.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CAP",
+        [
+          890.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "DMM_CLKIN",
+      "path": [
+        "U3301.17",
+        "PORT:P_DMM_CLKIN"
+      ]
+    },
+    {
+      "net": "SPI1_MOSI",
+      "path": [
+        "U3301.16",
+        "PORT:P_SPI1_MOSI"
+      ]
+    },
+    {
+      "net": "SPI1_MISO",
+      "path": [
+        "U3301.15",
+        "PORT:P_SPI1_MISO"
+      ]
+    },
+    {
+      "net": "SPI1_SCK",
+      "path": [
+        "U3301.14",
+        "PORT:P_SPI1_SCK"
+      ]
+    },
+    {
+      "net": "DMM_DRDY_N",
+      "path": [
+        "U3301.13",
+        "PORT:P_DMM_DRDY_N"
+      ]
+    },
+    {
+      "net": "DMM_CS_N",
+      "path": [
+        "U3301.12",
+        "PORT:P_DMM_CS_N"
+      ]
+    },
+    {
+      "net": "DMM_SYNC_N",
+      "path": [
+        "U3301.11",
+        [
+          845.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "DMM_SYNC_N",
+      "path": [
+        "R3305.1",
+        [
+          845.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "FLAG:F_3V3_SYNC",
+        "R3305.2"
+      ]
+    },
+    {
+      "net": "CH1_DMM_IN",
+      "path": [
+        "PORT:P_CH1_DMM",
+        "U3301.3"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_AIN0N",
+        "U3301.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_AIN1N",
+        "U3301.5"
+      ]
+    },
+    {
+      "net": "CH2_DMM_IN",
+      "path": [
+        "PORT:P_CH2_DMM",
+        "U3301.6"
+      ]
+    },
+    {
+      "net": "I_IN_RAW",
+      "path": [
+        "J3301.1",
+        "F3301.1"
+      ]
+    },
+    {
+      "net": "I_SHUNT_HI_P",
+      "path": [
+        "F3301.2",
+        [
+          280.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_HI_P",
+      "path": [
+        [
+          280.0,
+          420.0
+        ],
+        "R3301.1"
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        "R3301.2",
+        [
+          370.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          370.0,
+          420.0
+        ],
+        "R3302.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "R3302.2",
+        [
+          460.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_SHUNT",
+        [
+          460.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          370.0,
+          395.0
+        ],
+        [
+          370.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          350.0,
+          395.0
+        ],
+        [
+          370.0,
+          395.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        "D3301.1",
+        [
+          350.0,
+          395.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          370.0,
+          395.0
+        ],
+        [
+          410.0,
+          395.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        "D3302.2",
+        [
+          410.0,
+          395.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          350.0,
+          325.0
+        ],
+        "D3301.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          350.0,
+          325.0
+        ],
+        [
+          380.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          380.0,
+          325.0
+        ],
+        [
+          410.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          325.0
+        ],
+        "D3302.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CLAMP",
+        [
+          380.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        "PORT:P_I_SHUNT_MID",
+        [
+          280.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          280.0,
+          355.0
+        ],
+        [
+          280.0,
+          395.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          280.0,
+          395.0
+        ],
+        [
+          350.0,
+          395.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_HI_P",
+      "path": [
+        [
+          280.0,
+          420.0
+        ],
+        [
+          280.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_HI_P",
+      "path": [
+        [
+          280.0,
+          485.0
+        ],
+        "K_NT3301.1"
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          370.0,
+          420.0
+        ],
+        [
+          370.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          370.0,
+          465.0
+        ],
+        [
+          485.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          485.0,
+          465.0
+        ],
+        "K_NT3302.1"
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          485.0,
+          445.0
+        ],
+        [
+          485.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SHUNT_MID",
+      "path": [
+        [
+          485.0,
+          445.0
+        ],
+        "K_NT3303.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          420.0
+        ],
+        [
+          460.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          425.0
+        ],
+        "K_NT3304.1"
+      ]
+    },
+    {
+      "net": "I_SENSE_HI_P",
+      "path": [
+        "K_NT3301.2",
+        "U3301.7"
+      ]
+    },
+    {
+      "net": "I_SENSE_HI_N",
+      "path": [
+        "K_NT3302.2",
+        [
+          580.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SENSE_HI_N",
+      "path": [
+        [
+          580.0,
+          465.0
+        ],
+        [
+          580.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SENSE_HI_N",
+      "path": [
+        [
+          580.0,
+          475.0
+        ],
+        "U3301.8"
+      ]
+    },
+    {
+      "net": "I_SENSE_LO_P",
+      "path": [
+        "K_NT3303.2",
+        [
+          600.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SENSE_LO_P",
+      "path": [
+        [
+          600.0,
+          445.0
+        ],
+        [
+          600.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SENSE_LO_P",
+      "path": [
+        [
+          600.0,
+          455.0
+        ],
+        "U3301.10"
+      ]
+    },
+    {
+      "net": "I_SENSE_LO_N",
+      "path": [
+        "K_NT3304.2",
+        [
+          620.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SENSE_LO_N",
+      "path": [
+        [
+          620.0,
+          425.0
+        ],
+        [
+          620.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "I_SENSE_LO_N",
+      "path": [
+        [
+          620.0,
+          465.0
+        ],
+        "U3301.9"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S33_DMM_ADS131M04 [#05 Tier S] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2862562 (Int 1.200V ref, 220nF CAP) | J3301 [I] -> RL60-300 -> 50mR(3W) + 10R(0.1%) | K_NT3301..04 Kelvin | S3MBx2 low-leak silicon",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 130,
+      "y": 260,
+      "text": "INVARIANTS: (1) ADS131M04 uses internal 1.200V ref (220nF on CAP Pin18, NO 2.5V ref). (2) S3MB low-leak Si clamp ONLY (NO Schottky!).",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    }
+  ]
+}

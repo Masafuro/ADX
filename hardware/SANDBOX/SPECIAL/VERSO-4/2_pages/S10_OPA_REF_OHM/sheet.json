@@ -1,0 +1,614 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S10",
+    "parent_ref": "U1001",
+    "parent_lcsc_id": "C139363",
+    "parent_mpn": "OPA2197IDR",
+    "rank": "#14 Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 10,
+    "name": "S10_OPA_REF_OHM",
+    "title": "S10: 1.000V MID & OHM REF BUFFERS — U1001 OPA2197IDR (3M PARENT)",
+    "subtitle": "C139363 (+-4.0V_ANA) | ChA: 2V5_REF -> 15k/10k (0.1%) -> +1.000V (1V0_MID) | ChB: 2V5_REF Unity Buffer -> OHM_REF_SRC"
+  },
+  "components": [
+    {
+      "ref": "U1001",
+      "value": "OPA2197IDR",
+      "role": "[PARENT] Precision Dual Op-Amp 1V0_MID & Ohm Reference Buffers (SOIC-8)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "4"
+        },
+        {
+          "type": "right_of",
+          "a": "8",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C139363",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1001",
+      "value": "100nF 50V",
+      "role": "POS_4V0_ANA HF bypass",
+      "x": 660,
+      "y": 580,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1002",
+      "value": "100nF 50V",
+      "role": "NEG_4V0_ANA HF bypass",
+      "x": 380,
+      "y": 345,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1001",
+      "value": "15k 0.1%",
+      "role": "2V5_REF -> +1.000V upper divider resistor",
+      "x": 260,
+      "y": 475,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C318137",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1002",
+      "value": "10k 0.1%",
+      "role": "2V5_REF -> +1.000V lower divider resistor",
+      "x": 330,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C95204",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1003",
+      "value": "100nF 50V",
+      "role": "1.000V divider noise filter cap",
+      "x": 425,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_POS_4V0",
+      "dir": "IN",
+      "net": "POS_4V0_ANA",
+      "x": 780,
+      "y": 620,
+      "rot": 180
+    },
+    {
+      "id": "P_NEG_4V0",
+      "dir": "IN",
+      "net": "NEG_4V0_ANA",
+      "x": 260,
+      "y": 305,
+      "rot": 0
+    },
+    {
+      "id": "P_2V5_REF",
+      "dir": "IN",
+      "net": "2V5_REF",
+      "x": 160,
+      "y": 475,
+      "rot": 0
+    },
+    {
+      "id": "P_1V0_MID",
+      "dir": "OUT",
+      "net": "1V0_MID",
+      "x": 220,
+      "y": 580,
+      "rot": 180
+    },
+    {
+      "id": "P_OHM_REF_SRC",
+      "dir": "OUT",
+      "net": "OHM_REF_SRC",
+      "x": 860,
+      "y": 485,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_CP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 660.0,
+      "y": 545.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CN",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 380.0,
+      "y": 380.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 330.0,
+      "y": 400.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 425.0,
+      "y": 400.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "POS_4V0_ANA": [
+      "PORT:P_POS_4V0",
+      "U1001.8",
+      "N_C1001.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_CP",
+      "N_C1001.2",
+      "FLAG:F_GND_CN",
+      "N_C1002.1",
+      "FLAG:F_GND_R2",
+      "R1002.2",
+      "FLAG:F_GND_C3",
+      "C1003.2"
+    ],
+    "NEG_4V0_ANA": [
+      "PORT:P_NEG_4V0",
+      "U1001.4",
+      "N_C1002.2"
+    ],
+    "2V5_REF": [
+      "PORT:P_2V5_REF",
+      "R1001.1",
+      "U1001.5"
+    ],
+    "REF_1V0_DIV": [
+      "R1001.2",
+      "U1001.3",
+      "R1002.1",
+      "C1003.1"
+    ],
+    "1V0_MID": [
+      "PORT:P_1V0_MID",
+      "U1001.1",
+      "U1001.2"
+    ],
+    "OHM_REF_SRC": [
+      "PORT:P_OHM_REF_SRC",
+      "U1001.7",
+      "U1001.6"
+    ]
+  },
+  "wires": [
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        "U1001.8",
+        [
+          620.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        [
+          620.0,
+          495.0
+        ],
+        [
+          620.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        [
+          620.0,
+          620.0
+        ],
+        [
+          660.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        [
+          660.0,
+          620.0
+        ],
+        "PORT:P_POS_4V0"
+      ]
+    },
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        "N_C1001.1",
+        [
+          660.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CP",
+        "N_C1001.2"
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        "PORT:P_NEG_4V0",
+        [
+          380.0,
+          305.0
+        ]
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          380.0,
+          305.0
+        ],
+        [
+          455.0,
+          305.0
+        ]
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          455.0,
+          305.0
+        ],
+        [
+          455.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          455.0,
+          465.0
+        ],
+        "U1001.4"
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          380.0,
+          305.0
+        ],
+        "N_C1002.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C1002.1",
+        "FLAG:F_GND_CN"
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        "PORT:P_2V5_REF",
+        [
+          210.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          210.0,
+          475.0
+        ],
+        "R1001.1"
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          210.0,
+          275.0
+        ],
+        [
+          210.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          210.0,
+          275.0
+        ],
+        [
+          640.0,
+          275.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          640.0,
+          275.0
+        ],
+        [
+          640.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        "U1001.5",
+        [
+          640.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "REF_1V0_DIV",
+      "path": [
+        "R1001.2",
+        [
+          330.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "REF_1V0_DIV",
+      "path": [
+        [
+          330.0,
+          475.0
+        ],
+        [
+          425.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "REF_1V0_DIV",
+      "path": [
+        [
+          425.0,
+          475.0
+        ],
+        "U1001.3"
+      ]
+    },
+    {
+      "net": "REF_1V0_DIV",
+      "path": [
+        "R1002.1",
+        [
+          330.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "REF_1V0_DIV",
+      "path": [
+        "C1003.1",
+        [
+          425.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R2",
+        "R1002.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "C1003.2"
+      ]
+    },
+    {
+      "net": "1V0_MID",
+      "path": [
+        [
+          430.0,
+          495.0
+        ],
+        "U1001.1"
+      ]
+    },
+    {
+      "net": "1V0_MID",
+      "path": [
+        [
+          430.0,
+          495.0
+        ],
+        [
+          430.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "1V0_MID",
+      "path": [
+        "PORT:P_1V0_MID",
+        [
+          430.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "1V0_MID",
+      "path": [
+        [
+          430.0,
+          485.0
+        ],
+        "U1001.2"
+      ]
+    },
+    {
+      "net": "1V0_MID",
+      "path": [
+        [
+          430.0,
+          485.0
+        ],
+        [
+          430.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_REF_SRC",
+      "path": [
+        "U1001.7",
+        [
+          680.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_REF_SRC",
+      "path": [
+        [
+          680.0,
+          485.0
+        ],
+        "PORT:P_OHM_REF_SRC"
+      ]
+    },
+    {
+      "net": "OHM_REF_SRC",
+      "path": [
+        "U1001.6",
+        [
+          680.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_REF_SRC",
+      "path": [
+        [
+          680.0,
+          475.0
+        ],
+        [
+          680.0,
+          485.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S10_OPA_REF_OHM [#14 Tier A] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C139363 (+-4.0V_ANA) | ChA: 2V5_REF -> 15k/10k (0.1%) -> +1.000V (1V0_MID) | ChB: 2V5_REF Unity Buffer -> OHM_REF_SRC",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 260,
+      "text": "ChA: 2.500V * 10k/(15k+10k) = +1.000V (1V0_MID for MS9280 Fig 4). ChB: Isolated 2.500V Ohm/Continuity buffer.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

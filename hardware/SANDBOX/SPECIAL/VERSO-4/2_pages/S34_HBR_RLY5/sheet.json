@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S34",
+    "parent_ref": "U3401",
+    "parent_lcsc_id": "C39159",
+    "parent_mpn": "DRV8837DSGR",
+    "rank": "#06 Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 34,
+    "name": "S34_HBR_RLY5",
+    "title": "S34: SHUNT RELAY H-BRIDGE — U3401 DRV8837DSGR (3M PARENT)",
+    "subtitle": "C39159 (5V VM, 3V3_DIG VCC/nSLEEP, 100k safe PD on IN1/IN2) | Drives K3501 (S35) single-coil latching shunt bypass relay"
+  },
+  "components": [
+    {
+      "ref": "U3401",
+      "value": "DRV8837DSGR",
+      "role": "[PARENT] 5V Single-Coil Latching Relay H-Bridge Driver (WSON-8-EP)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "4"
+        },
+        {
+          "type": "right_of",
+          "a": "8",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C39159",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3401",
+      "value": "100nF 50V",
+      "role": "VM 5V_ISO HF bypass",
+      "x": 340,
+      "y": 550,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C3402",
+      "value": "10uF 25V",
+      "role": "VM 5V_ISO relay pulse bulk cap",
+      "x": 400,
+      "y": 550,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C3403",
+      "value": "100nF 50V",
+      "role": "VCC 3V3_DIG logic bypass",
+      "x": 740,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3401",
+      "value": "100k 1%",
+      "role": "Safe startup pull-down on IN1 (coast)",
+      "x": 690,
+      "y": 415,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3402",
+      "value": "100k 1%",
+      "role": "Safe startup pull-down on IN2 (coast)",
+      "x": 750,
+      "y": 415,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_ISO",
+      "dir": "IN",
+      "net": "5V_ISO",
+      "x": 240,
+      "y": 590,
+      "rot": 0
+    },
+    {
+      "id": "P_RLY5_COIL_P",
+      "dir": "OUT",
+      "net": "RLY5_COIL_P",
+      "x": 240,
+      "y": 485,
+      "rot": 180
+    },
+    {
+      "id": "P_RLY5_COIL_N",
+      "dir": "OUT",
+      "net": "RLY5_COIL_N",
+      "x": 240,
+      "y": 475,
+      "rot": 180
+    },
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 840,
+      "y": 560,
+      "rot": 180
+    },
+    {
+      "id": "P_RLY5_IN1",
+      "dir": "IN",
+      "net": "RLY5_IN1",
+      "x": 840,
+      "y": 475,
+      "rot": 180
+    },
+    {
+      "id": "P_RLY5_IN2",
+      "dir": "IN",
+      "net": "RLY5_IN2",
+      "x": 840,
+      "y": 465,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 340.0,
+      "y": 515.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 400.0,
+      "y": 515.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_EP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 540.0,
+      "y": 420.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 740.0,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 690.0,
+      "y": 380.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 750.0,
+      "y": 380.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "5V_ISO": [
+      "PORT:P_5V_ISO",
+      "U3401.1",
+      "N_C3401.1",
+      "C3402.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "N_C3401.2",
+      "FLAG:F_GND_C2",
+      "C3402.2",
+      "FLAG:F_GND_IC",
+      "U3401.4",
+      "FLAG:F_GND_EP",
+      "U3401.9",
+      "FLAG:F_GND_C3",
+      "N_C3403.2",
+      "FLAG:F_GND_R1",
+      "R3401.2",
+      "FLAG:F_GND_R2",
+      "R3402.2"
+    ],
+    "RLY5_COIL_P": [
+      "PORT:P_RLY5_COIL_P",
+      "U3401.2"
+    ],
+    "RLY5_COIL_N": [
+      "PORT:P_RLY5_COIL_N",
+      "U3401.3"
+    ],
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "U3401.8",
+      "U3401.7",
+      "N_C3403.1"
+    ],
+    "RLY5_IN1": [
+      "PORT:P_RLY5_IN1",
+      "U3401.6",
+      "R3401.1"
+    ],
+    "RLY5_IN2": [
+      "PORT:P_RLY5_IN2",
+      "U3401.5",
+      "R3402.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_ISO",
+      "path": [
+        "PORT:P_5V_ISO",
+        [
+          340.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          340.0,
+          590.0
+        ],
+        [
+          400.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          400.0,
+          590.0
+        ],
+        [
+          450.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          450.0,
+          495.0
+        ],
+        [
+          450.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          450.0,
+          495.0
+        ],
+        "U3401.1"
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "N_C3401.1",
+        [
+          340.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "C3402.1",
+        [
+          400.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C3401.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "C3402.2"
+      ]
+    },
+    {
+      "net": "RLY5_COIL_P",
+      "path": [
+        "PORT:P_RLY5_COIL_P",
+        "U3401.2"
+      ]
+    },
+    {
+      "net": "RLY5_COIL_N",
+      "path": [
+        "PORT:P_RLY5_COIL_N",
+        "U3401.3"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          465.0
+        ],
+        "U3401.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          460.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_EP",
+        "U3401.9"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U3401.8",
+        [
+          640.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          495.0
+        ],
+        [
+          640.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          560.0
+        ],
+        [
+          740.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          740.0,
+          560.0
+        ],
+        "PORT:P_3V3_DIG"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U3401.7",
+        [
+          640.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          485.0
+        ],
+        [
+          640.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C3403.1",
+        [
+          740.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "N_C3403.2"
+      ]
+    },
+    {
+      "net": "RLY5_IN1",
+      "path": [
+        "U3401.6",
+        [
+          690.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY5_IN1",
+      "path": [
+        [
+          690.0,
+          475.0
+        ],
+        "PORT:P_RLY5_IN1"
+      ]
+    },
+    {
+      "net": "RLY5_IN1",
+      "path": [
+        "R3401.1",
+        [
+          690.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY5_IN2",
+      "path": [
+        "U3401.5",
+        [
+          750.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY5_IN2",
+      "path": [
+        [
+          750.0,
+          465.0
+        ],
+        "PORT:P_RLY5_IN2"
+      ]
+    },
+    {
+      "net": "RLY5_IN2",
+      "path": [
+        "R3402.1",
+        [
+          750.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R1",
+        "R3401.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R2",
+        "R3402.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S34_HBR_RLY5 [#06 Tier S] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C39159 (5V VM, 3V3_DIG VCC/nSLEEP, 100k safe PD on IN1/IN2) | Drives K3501 (S35) single-coil latching shunt bypass relay",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 180,
+      "y": 310,
+      "text": "SAFE STARTUP: IN1=IN2=LOW (100k PD) -> H-bridge coast (0mA). Latching relay K3501 stays in safe NC (50mR bypass) state.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S05",
+    "parent_ref": "PS0501",
+    "parent_lcsc_id": "C7465184",
+    "parent_mpn": "F0505S-2WR3",
+    "rank": "#01 Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 5,
+    "name": "S05_ISO_DCDC_2W",
+    "title": "S05: 3kV 2W ISOLATED DC-DC — PS0501 F0505S-2WR3 (3M PARENT)",
+    "subtitle": "C7465184 EVISUN (3kV, 400mA, -40~+105C, Pin1=+Vin/2=GND_OTG | 5=GND_ISO/7=+5V_ISO) | Cin=4.7uF | Cout=10uF + 5.1V Zener + FB"
+  },
+  "components": [
+    {
+      "ref": "PS0501",
+      "value": "F0505S-2WR3",
+      "role": "[PARENT] 3kV 2W Isolated DC-DC 5V->5V 400mA (EVISUN)",
+      "x": 500,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        },
+        {
+          "type": "above",
+          "a": "5",
+          "b": "7"
+        }
+      ],
+      "lcsc_id": "C7465184",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0501",
+      "value": "4.7uF 50V",
+      "role": "Primary input filter cap per EVISUN Table 1",
+      "x": 280,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C29823",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0502",
+      "value": "100nF 50V",
+      "role": "Primary HF bypass cap",
+      "x": 350,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0503",
+      "value": "10uF 25V",
+      "role": "Secondary output filter cap per EVISUN Table 1",
+      "x": 600,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0504",
+      "value": "100nF 50V",
+      "role": "Secondary HF bypass cap",
+      "x": 660,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "D0501",
+      "value": "MMSZ5231BT1G 5.1V",
+      "role": "5.1V Zener overvoltage clamp (<5.5V LM27762 max)",
+      "x": 720,
+      "y": 515,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        }
+      ],
+      "lcsc_id": "C66198",
+      "add_into_bom": true
+    },
+    {
+      "ref": "FB0501",
+      "value": "220R@100MHz 1.4A",
+      "role": "5V_ISO EMI filter ferrite bead",
+      "x": 800,
+      "y": 560,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C74333",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0505",
+      "value": "10uF 25V",
+      "role": "Post-FB 5V_ISO bulk cap (total <=220uF)",
+      "x": 870,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_OTG_LIM",
+      "dir": "IN",
+      "net": "5V_OTG_LIM",
+      "x": 200,
+      "y": 560,
+      "rot": 0
+    },
+    {
+      "id": "P_5V_ISO",
+      "dir": "OUT",
+      "net": "5V_ISO",
+      "x": 950,
+      "y": 560,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_OTG_IN",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 280,
+      "y": 440,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 600,
+      "y": 340,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "5V_OTG_LIM": [
+      "PORT:P_5V_OTG_LIM",
+      "PS0501.1",
+      "N_C0501.1",
+      "N_C0502.1"
+    ],
+    "GND_OTG": [
+      "FLAG:F_GND_OTG_IN",
+      "N_C0501.2",
+      "PS0501.2",
+      "N_C0502.2"
+    ],
+    "5V_ISO": [
+      "PORT:P_5V_ISO",
+      "FB0501.2",
+      "C0505.1"
+    ],
+    "5V_ISO_RAW": [
+      "PS0501.7",
+      "FB0501.1",
+      "N_C0503.1",
+      "N_C0504.1",
+      "D0501.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_ISO",
+      "PS0501.5",
+      "N_C0503.2",
+      "N_C0504.2",
+      "D0501.2",
+      "C0505.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        "PORT:P_5V_OTG_LIM",
+        [
+          280.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          280.0,
+          560.0
+        ],
+        [
+          350.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          350.0,
+          560.0
+        ],
+        [
+          430.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          430.0,
+          495.0
+        ],
+        [
+          430.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          430.0,
+          495.0
+        ],
+        "PS0501.1"
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        "N_C0501.1",
+        [
+          280.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        "N_C0502.1",
+        [
+          350.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          280.0,
+          485.0
+        ],
+        "N_C0501.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          280.0,
+          485.0
+        ],
+        [
+          350.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          350.0,
+          485.0
+        ],
+        "PS0501.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          350.0,
+          485.0
+        ],
+        "N_C0502.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_OTG_IN",
+        [
+          280.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          450.0,
+          465.0
+        ],
+        "PS0501.7"
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          450.0,
+          410.0
+        ],
+        [
+          450.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          450.0,
+          410.0
+        ],
+        [
+          560.0,
+          410.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          560.0,
+          410.0
+        ],
+        [
+          560.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          560.0,
+          560.0
+        ],
+        [
+          600.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          600.0,
+          560.0
+        ],
+        [
+          660.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          660.0,
+          560.0
+        ],
+        [
+          720.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        [
+          720.0,
+          560.0
+        ],
+        "FB0501.1"
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        "N_C0503.1",
+        [
+          600.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        "N_C0504.1",
+        [
+          660.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_RAW",
+      "path": [
+        "D0501.1",
+        [
+          720.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "FB0501.2",
+        [
+          870.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          870.0,
+          560.0
+        ],
+        "PORT:P_5V_ISO"
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "C0505.1",
+        [
+          870.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          475.0
+        ],
+        "PS0501.5"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          380.0
+        ],
+        [
+          410.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          380.0
+        ],
+        [
+          600.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          600.0,
+          380.0
+        ],
+        [
+          660.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          660.0,
+          380.0
+        ],
+        [
+          720.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          720.0,
+          380.0
+        ],
+        [
+          870.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          600.0,
+          380.0
+        ],
+        "N_C0503.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          660.0,
+          380.0
+        ],
+        "N_C0504.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          720.0,
+          380.0
+        ],
+        "D0501.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          870.0,
+          380.0
+        ],
+        "C0505.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO",
+        [
+          600.0,
+          380.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S05_ISO_DCDC_2W [#01 Tier S] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C7465184 EVISUN (3kV, 400mA, -40~+105C, Pin1=+Vin/2=GND_OTG | 5=GND_ISO/7=+5V_ISO) | Cin=4.7uF | Cout=10uF + 5.1V Zener + FB",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "ISOLATION BARRIER INVARIANT: GND_OTG (left) and GND_ISO (right) MUST NEVER connect (>=5.0mm slit across all 4 layers).",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 272,
+      "text": "EVISUN F0505S-2WR3 (C7465184): Pin1=+Vin, Pin2=GND_OTG | Pin5=0V(GND_ISO), Pin7=+Vo(5V_ISO_RAW). Min load >=40mA, Zener D0501 clamps light-load rise <=5.1V.",
+      "size": 8,
+      "color": "#225533",
+      "bold": false
+    }
+  ]
+}

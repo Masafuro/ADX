@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "expectedNetCount": 9,
+  "actualNetCount": 9,
+  "actualNetToPins": {
+    "RLY4_COIL_P": [
+      "K2101.1"
+    ],
+    "CH1_ACDC_OUT": [
+      "K2101.2",
+      "C2101.2"
+    ],
+    "CH1_OHM_INJ": [
+      "K2101.3",
+      "J2101.1"
+    ],
+    "CH1_AC_NODE": [
+      "K2101.4",
+      "C2101.1"
+    ],
+    "CH2_AC_NODE": [
+      "K2101.5",
+      "C2102.1"
+    ],
+    "CH2_INPUT_RAW": [
+      "K2101.6"
+    ],
+    "CH2_ACDC_OUT": [
+      "K2101.7",
+      "C2102.2"
+    ],
+    "RLY4_COIL_N": [
+      "K2101.8"
+    ],
+    "GND_ISO": [
+      "J2102.1"
+    ]
+  },
+  "errors": []
+}

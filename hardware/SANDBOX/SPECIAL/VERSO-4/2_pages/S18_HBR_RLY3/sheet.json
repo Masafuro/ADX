@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S18",
+    "parent_ref": "U1801",
+    "parent_lcsc_id": "C39159",
+    "parent_mpn": "DRV8837DSGR",
+    "rank": "#32 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 18,
+    "name": "S18_HBR_RLY3",
+    "title": "S18: RELAY #3 H-BRIDGE (K2401 CH2_GEN) — U1801 DRV8837DSGR (3M PARENT)",
+    "subtitle": "C39159 (5V_ISO VM, 3V3_DIG VCC/nSLEEP, 100k safe PD on IN1/IN2) | Drives K2401 CH2_GEN latching relay"
+  },
+  "components": [
+    {
+      "ref": "U1801",
+      "value": "DRV8837DSGR",
+      "role": "[PARENT] 5V Latching Relay H-Bridge Driver for K2401 CH2_GEN (WSON-8-EP)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "4"
+        },
+        {
+          "type": "right_of",
+          "a": "8",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C39159",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1801",
+      "value": "100nF 50V",
+      "role": "VM 5V_ISO HF bypass",
+      "x": 340,
+      "y": 555,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1802",
+      "value": "10uF 25V",
+      "role": "VM 5V_ISO relay pulse bulk cap",
+      "x": 410,
+      "y": 555,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1803",
+      "value": "100nF 50V",
+      "role": "VCC 3V3_DIG logic bypass",
+      "x": 740,
+      "y": 555,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1801",
+      "value": "100k 1%",
+      "role": "Safe startup PD on IN1 (coast)",
+      "x": 685,
+      "y": 410,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1802",
+      "value": "100k 1%",
+      "role": "Safe startup PD on IN2 (coast)",
+      "x": 765,
+      "y": 410,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_ISO",
+      "dir": "IN",
+      "net": "5V_ISO",
+      "x": 240,
+      "y": 595,
+      "rot": 0
+    },
+    {
+      "id": "P_RLY3_P",
+      "dir": "OUT",
+      "net": "RLY3_COIL_P",
+      "x": 240,
+      "y": 485,
+      "rot": 180
+    },
+    {
+      "id": "P_RLY3_N",
+      "dir": "OUT",
+      "net": "RLY3_COIL_N",
+      "x": 240,
+      "y": 475,
+      "rot": 180
+    },
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 860,
+      "y": 595,
+      "rot": 180
+    },
+    {
+      "id": "P_RLY3_IN1",
+      "dir": "IN",
+      "net": "RLY3_IN1",
+      "x": 860,
+      "y": 475,
+      "rot": 180
+    },
+    {
+      "id": "P_RLY3_IN2",
+      "dir": "IN",
+      "net": "RLY3_IN2",
+      "x": 860,
+      "y": 465,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 340.0,
+      "y": 520.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 410.0,
+      "y": 520.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 450.0,
+      "y": 420.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_EP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 540.0,
+      "y": 410.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 740.0,
+      "y": 520.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 685.0,
+      "y": 375.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 765.0,
+      "y": 375.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "5V_ISO": [
+      "PORT:P_5V_ISO",
+      "U1801.1",
+      "N_C1801.1",
+      "C1802.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "N_C1801.2",
+      "FLAG:F_GND_C2",
+      "C1802.2",
+      "FLAG:F_GND_IC",
+      "U1801.4",
+      "FLAG:F_GND_EP",
+      "U1801.9",
+      "FLAG:F_GND_C3",
+      "N_C1803.2",
+      "FLAG:F_GND_R1",
+      "R1801.2",
+      "FLAG:F_GND_R2",
+      "R1802.2"
+    ],
+    "RLY3_COIL_P": [
+      "PORT:P_RLY3_P",
+      "U1801.2"
+    ],
+    "RLY3_COIL_N": [
+      "PORT:P_RLY3_N",
+      "U1801.3"
+    ],
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "U1801.8",
+      "U1801.7",
+      "N_C1803.1"
+    ],
+    "RLY3_IN1": [
+      "PORT:P_RLY3_IN1",
+      "U1801.6",
+      "R1801.1"
+    ],
+    "RLY3_IN2": [
+      "PORT:P_RLY3_IN2",
+      "U1801.5",
+      "R1802.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_ISO",
+      "path": [
+        "PORT:P_5V_ISO",
+        [
+          340.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          340.0,
+          595.0
+        ],
+        [
+          410.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          410.0,
+          595.0
+        ],
+        [
+          455.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          455.0,
+          495.0
+        ],
+        [
+          455.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          455.0,
+          495.0
+        ],
+        "U1801.1"
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "N_C1801.1",
+        [
+          340.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "C1802.1",
+        [
+          410.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C1801.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "C1802.2"
+      ]
+    },
+    {
+      "net": "RLY3_COIL_P",
+      "path": [
+        "PORT:P_RLY3_P",
+        "U1801.2"
+      ]
+    },
+    {
+      "net": "RLY3_COIL_N",
+      "path": [
+        "PORT:P_RLY3_N",
+        "U1801.3"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          450.0,
+          465.0
+        ],
+        "U1801.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          450.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_EP",
+        "U1801.9"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U1801.8",
+        [
+          640.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          495.0
+        ],
+        [
+          640.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          595.0
+        ],
+        [
+          740.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          740.0,
+          595.0
+        ],
+        "PORT:P_3V3_DIG"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U1801.7",
+        [
+          640.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          485.0
+        ],
+        [
+          640.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C1803.1",
+        [
+          740.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "N_C1803.2"
+      ]
+    },
+    {
+      "net": "RLY3_IN1",
+      "path": [
+        "U1801.6",
+        [
+          685.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY3_IN1",
+      "path": [
+        [
+          685.0,
+          475.0
+        ],
+        "PORT:P_RLY3_IN1"
+      ]
+    },
+    {
+      "net": "RLY3_IN1",
+      "path": [
+        "R1801.1",
+        [
+          685.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY3_IN2",
+      "path": [
+        "U1801.5",
+        [
+          765.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY3_IN2",
+      "path": [
+        [
+          765.0,
+          465.0
+        ],
+        "PORT:P_RLY3_IN2"
+      ]
+    },
+    {
+      "net": "RLY3_IN2",
+      "path": [
+        "R1802.1",
+        [
+          765.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R1",
+        "R1801.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R2",
+        "R1802.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S18_HBR_RLY3 [#32 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C39159 (5V_ISO VM, 3V3_DIG VCC/nSLEEP, 100k safe PD on IN1/IN2) | Drives K2401 CH2_GEN latching relay",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 180,
+      "y": 290,
+      "text": "SAFE STARTUP: IN1=IN2=LOW (100k PD) -> Coast 0mA. Latching relay K2401 CH2_GEN stays in safe state.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

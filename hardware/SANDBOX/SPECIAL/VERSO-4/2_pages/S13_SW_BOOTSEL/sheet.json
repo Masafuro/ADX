@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S13",
+    "parent_ref": "SW1301",
+    "parent_lcsc_id": "C318884",
+    "parent_mpn": "TS-1187A-B-A-B",
+    "rank": "#44 Tier C",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 13,
+    "name": "S13_SW_BOOTSEL",
+    "title": "S13: INTERNAL BOOTSEL SWITCH — SW1301 TS-1187A-B-A-B (3M PARENT)",
+    "subtitle": "C318884 (Internal PCB only, NO enclosure opening!) | PDF p1: A(1)-B(2) short, C(3)-D(4) short | 1k series to BOOTSEL_N"
+  },
+  "components": [
+    {
+      "ref": "SW1301",
+      "value": "TS-1187A-B-A-B",
+      "role": "[PARENT] Internal PCB-Only BOOTSEL Tact Switch (No Enclosure Hole)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C318884",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1301",
+      "value": "1k 1%",
+      "role": "RP235x QSPI_SS BOOTSEL protection resistor",
+      "x": 380,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21190",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_BOOTSEL_N",
+      "dir": "OUT",
+      "net": "BOOTSEL_N",
+      "x": 240,
+      "y": 490,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_SW",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 480.0,
+      "y": 420.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "SW1301",
+      "pin": "2",
+      "reason": "Internally shorted to Pin 1 (A-B pair per XKB PDF p1)"
+    },
+    {
+      "ref": "SW1301",
+      "pin": "4",
+      "reason": "Internally shorted to Pin 3 (C-D pair per XKB PDF p1)"
+    }
+  ],
+  "connections": {
+    "BOOTSEL_N": [
+      "PORT:P_BOOTSEL_N",
+      "R1301.1"
+    ],
+    "BOOTSEL_SW": [
+      "R1301.2",
+      "SW1301.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_SW",
+      "SW1301.3"
+    ]
+  },
+  "wires": [
+    {
+      "net": "BOOTSEL_N",
+      "path": [
+        "PORT:P_BOOTSEL_N",
+        "R1301.1"
+      ]
+    },
+    {
+      "net": "BOOTSEL_SW",
+      "path": [
+        "R1301.2",
+        "SW1301.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          480.0,
+          460.0
+        ],
+        "SW1301.3"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_SW",
+        [
+          480.0,
+          460.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S13_SW_BOOTSEL [#44 Tier C] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C318884 (Internal PCB only, NO enclosure opening!) | PDF p1: A(1)-B(2) short, C(3)-D(4) short | 1k series to BOOTSEL_N",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "ENCLOSURE RULE: SW1301 is internal-only for firmware bring-up (ZERO external button holes on enclosure).",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

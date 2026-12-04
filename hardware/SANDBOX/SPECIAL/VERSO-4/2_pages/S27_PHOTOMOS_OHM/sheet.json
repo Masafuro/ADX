@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S27",
+    "parent_ref": "U2701",
+    "parent_lcsc_id": "C126989",
+    "parent_mpn": "AQY210SX",
+    "rank": "#27 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 27,
+    "name": "S27_PHOTOMOS_OHM",
+    "title": "S27: 350V OHM/CONTINUITY PHOTOMOS — U2701 AQY210SX (3M PARENT)",
+    "subtitle": "C126989 Panasonic (350V, 120mA, 17R, 1.5kV opto) | OHM_SRC_EN -> 220R (~7.5mA) | OHM_REF_SRC -> 10.0k 0.1% -> PhotoMOS -> CH1_OHM_INJ"
+  },
+  "components": [
+    {
+      "ref": "U2701",
+      "value": "AQY210SX",
+      "role": "[PARENT] 350V 120mA Panasonic PhotoMOS Relay for Ohm/Continuity (SOP-4)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "4",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C126989",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2701",
+      "value": "220R 1%",
+      "role": "PhotoMOS LED current limit (~7.5mA @ 3.3V, IFon max 3mA)",
+      "x": 340,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2702",
+      "value": "10.0k 0.1%",
+      "role": "Precision ratiometric Ohm/Diode reference resistor (Isc=0.25mA)",
+      "x": 720,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C95204",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_OHM_EN",
+      "dir": "IN",
+      "net": "OHM_SRC_EN",
+      "x": 200,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_OHM_REF",
+      "dir": "IN",
+      "net": "OHM_REF_SRC",
+      "x": 860,
+      "y": 490,
+      "rot": 180
+    },
+    {
+      "id": "P_CH1_OHM",
+      "dir": "BI",
+      "net": "CH1_OHM_INJ",
+      "x": 860,
+      "y": 470,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_LED",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 445.0,
+      "y": 435.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "OHM_SRC_EN": [
+      "PORT:P_OHM_EN",
+      "R2701.1"
+    ],
+    "OHM_LED_A": [
+      "R2701.2",
+      "U2701.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_LED",
+      "U2701.2"
+    ],
+    "OHM_REF_SRC": [
+      "PORT:P_OHM_REF",
+      "R2702.2"
+    ],
+    "OHM_MOS_IN": [
+      "R2702.1",
+      "U2701.4"
+    ],
+    "CH1_OHM_INJ": [
+      "PORT:P_CH1_OHM",
+      "U2701.3"
+    ]
+  },
+  "wires": [
+    {
+      "net": "OHM_SRC_EN",
+      "path": [
+        "PORT:P_OHM_EN",
+        "R2701.1"
+      ]
+    },
+    {
+      "net": "OHM_LED_A",
+      "path": [
+        "R2701.2",
+        "U2701.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          445.0,
+          470.0
+        ],
+        "U2701.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_LED",
+        [
+          445.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_REF_SRC",
+      "path": [
+        "R2702.2",
+        "PORT:P_OHM_REF"
+      ]
+    },
+    {
+      "net": "OHM_MOS_IN",
+      "path": [
+        "U2701.4",
+        "R2702.1"
+      ]
+    },
+    {
+      "net": "CH1_OHM_INJ",
+      "path": [
+        "U2701.3",
+        "PORT:P_CH1_OHM"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S27_PHOTOMOS_OHM [#27 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C126989 Panasonic (350V, 120mA, 17R, 1.5kV opto) | OHM_SRC_EN -> 220R (~7.5mA) | OHM_REF_SRC -> 10.0k 0.1% -> PhotoMOS -> CH1_OHM_INJ",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "AQY210SX (350V rated, 5.6x margin over 62.5V worst-case at -60V input): blocks +-60V cleanly when OFF; Ron=17R (0.17% of 10k) FW-calibrated.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

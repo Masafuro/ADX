@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S09",
+    "parent_ref": "U0901",
+    "parent_lcsc_id": "C2156492",
+    "parent_mpn": "REF5025AIDGKR",
+    "rank": "#13 Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 9,
+    "name": "S09_VREF_2V5",
+    "title": "S09: PRECISION +2.500V REFERENCE — U0901 REF5025AIDGKR (3M PARENT)",
+    "subtitle": "C2156492 (+-0.1%, 8ppm/C) | 5V_ISO -> +2V5_REF (1uF+10uF) | TRIM/NR 1uF | DNC(1,8), NC(7), TEMP(3) open | NEVER TO ADS131M04"
+  },
+  "components": [
+    {
+      "ref": "U0901",
+      "value": "REF5025AIDGKR",
+      "role": "[PARENT] Precision 2.500V Reference +-0.1% 8ppm/C (VSSOP-8)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "4"
+        },
+        {
+          "type": "right_of",
+          "a": "8",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C2156492",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0901",
+      "value": "1uF 25V",
+      "role": "VIN 1uF bypass per PDF Sec 11",
+      "x": 320,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0902",
+      "value": "100nF 50V",
+      "role": "VIN 100nF HF bypass",
+      "x": 380,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0903",
+      "value": "1uF 25V",
+      "role": "VOUT stability cap",
+      "x": 700,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0904",
+      "value": "10uF 25V",
+      "role": "VOUT noise-reduction cap per PDF Table 10-1",
+      "x": 760,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0905",
+      "value": "1uF 25V",
+      "role": "TRIM/NR noise reduction cap (PDF Table 10-1)",
+      "x": 640,
+      "y": 415,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_ISO",
+      "dir": "IN",
+      "net": "5V_ISO",
+      "x": 220,
+      "y": 560,
+      "rot": 0
+    },
+    {
+      "id": "P_2V5_REF",
+      "dir": "OUT",
+      "net": "2V5_REF",
+      "x": 860,
+      "y": 540,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 320.0,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 380.0,
+      "y": 480.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 440.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 700.0,
+      "y": 465.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C4",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 760.0,
+      "y": 460.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_NR",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 640.0,
+      "y": 380.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0901",
+      "pin": "1",
+      "reason": "DNC per TI REF50xx datasheet Table 6-1"
+    },
+    {
+      "ref": "U0901",
+      "pin": "3",
+      "reason": "TEMP monitor output unused"
+    },
+    {
+      "ref": "U0901",
+      "pin": "7",
+      "reason": "NC per TI REF50xx datasheet Table 6-1"
+    },
+    {
+      "ref": "U0901",
+      "pin": "8",
+      "reason": "DNC per TI REF50xx datasheet Table 6-1"
+    }
+  ],
+  "connections": {
+    "5V_ISO": [
+      "PORT:P_5V_ISO",
+      "U0901.2",
+      "N_C0901.1",
+      "N_C0902.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "N_C0901.2",
+      "FLAG:F_GND_C2",
+      "N_C0902.2",
+      "FLAG:F_GND_IC",
+      "U0901.4",
+      "FLAG:F_GND_C3",
+      "N_C0903.2",
+      "FLAG:F_GND_C4",
+      "C0904.2",
+      "FLAG:F_GND_NR",
+      "N_C0905.2"
+    ],
+    "2V5_REF": [
+      "PORT:P_2V5_REF",
+      "U0901.6",
+      "N_C0903.1",
+      "C0904.1"
+    ],
+    "VREF_NR": [
+      "U0901.5",
+      "N_C0905.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_ISO",
+      "path": [
+        "PORT:P_5V_ISO",
+        [
+          320.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          320.0,
+          560.0
+        ],
+        [
+          380.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          380.0,
+          560.0
+        ],
+        [
+          430.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          430.0,
+          485.0
+        ],
+        [
+          430.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        [
+          430.0,
+          485.0
+        ],
+        "U0901.2"
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "N_C0901.1",
+        [
+          320.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "N_C0902.1",
+        [
+          380.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C0901.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "N_C0902.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          440.0,
+          465.0
+        ],
+        "U0901.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          440.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        "U0901.6",
+        [
+          630.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          630.0,
+          475.0
+        ],
+        [
+          630.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          630.0,
+          540.0
+        ],
+        [
+          700.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          700.0,
+          540.0
+        ],
+        [
+          760.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        [
+          760.0,
+          540.0
+        ],
+        "PORT:P_2V5_REF"
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        "N_C0903.1",
+        [
+          700.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "2V5_REF",
+      "path": [
+        "C0904.1",
+        [
+          760.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "N_C0903.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C4",
+        "C0904.2"
+      ]
+    },
+    {
+      "net": "VREF_NR",
+      "path": [
+        "U0901.5",
+        [
+          640.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "VREF_NR",
+      "path": [
+        "N_C0905.1",
+        [
+          640.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_NR",
+        "N_C0905.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S09_VREF_2V5 [#13 Tier A] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2156492 (+-0.1%, 8ppm/C) | 5V_ISO -> +2V5_REF (1uF+10uF) | TRIM/NR 1uF | DNC(1,8), NC(7), TEMP(3) open | NEVER TO ADS131M04",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 270,
+      "text": "INVARIANT: 2V5_REF feeds ONLY S10 (1V0_MID & Ohm ref buffers). NEVER connect to ADS131M04 (uses internal 1.200V ref).",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    }
+  ]
+}

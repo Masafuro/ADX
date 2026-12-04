@@ -1,0 +1,618 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S44",
+    "parent_ref": "U4401",
+    "parent_lcsc_id": "C521201",
+    "parent_mpn": "TPS2553DDBVR",
+    "rank": "#21 Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 44,
+    "name": "S44_POD_PWR_SW",
+    "title": "S44: 117mA POD POWER SWITCH — U4401 TPS2553DDBVR (3M PARENT)",
+    "subtitle": "C521201 (SOT-23-6, BOM-unified w/ S03) | 3V3_DIG -> 3V3_POD | R_ILIM=232k (99.7~117~137mA, PDF p.15 Eq.1) | EN Active-HIGH 100k PD"
+  },
+  "components": [
+    {
+      "ref": "U4401",
+      "value": "TPS2553DDBVR",
+      "role": "[PARENT] Guaranteed 117mA Programmable Current-Limit Pod Load Switch (SOT-23-6)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "6",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C521201",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C4404",
+      "value": "1uF 50V",
+      "role": "TPS2553D IN local bulk bypass",
+      "x": 290,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C4401",
+      "value": "100nF 50V",
+      "role": "TPS2553D IN HF bypass (PDF mandatory >=0.1uF)",
+      "x": 365,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R4401",
+      "value": "100k 1%",
+      "role": "Safe startup PD on EN (Pod power OFF)",
+      "x": 310,
+      "y": 400,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C4403",
+      "value": "100nF 50V",
+      "role": "3V3_POD HF bypass",
+      "x": 665,
+      "y": 575,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C4402",
+      "value": "10uF 25V",
+      "role": "3V3_POD output bulk cap",
+      "x": 740,
+      "y": 575,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R4402",
+      "value": "232k 1%",
+      "role": "ILIM resistor (TI PDF Eq.1: 99.7mA min / 117mA nom / 137.3mA max)",
+      "x": 665,
+      "y": 405,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C227719",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R4403",
+      "value": "100k 1%",
+      "role": "#FAULT open-drain pull-up to 3V3_DIG",
+      "x": 770,
+      "y": 405,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 180,
+      "y": 580,
+      "rot": 0
+    },
+    {
+      "id": "P_POD_EN",
+      "dir": "IN",
+      "net": "POD_3V3_EN",
+      "x": 180,
+      "y": 440,
+      "rot": 0
+    },
+    {
+      "id": "P_3V3_POD",
+      "dir": "OUT",
+      "net": "3V3_POD",
+      "x": 860,
+      "y": 615,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C4",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 290.0,
+      "y": 505.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 365.0,
+      "y": 500.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 440.0,
+      "y": 415.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_EN",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 310.0,
+      "y": 360.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 665.0,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 740.0,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ILIM",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 665.0,
+      "y": 365.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_FLT",
+      "type": "Power",
+      "net": "3V3_DIG",
+      "x": 770.0,
+      "y": 365.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "U4401.1",
+      "C4404.1",
+      "N_C4401.1",
+      "FLAG:F_3V3_FLT",
+      "R4403.2"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C4",
+      "C4404.2",
+      "FLAG:F_GND_C1",
+      "N_C4401.2",
+      "FLAG:F_GND_IC",
+      "U4401.2",
+      "FLAG:F_GND_EN",
+      "R4401.2",
+      "FLAG:F_GND_C3",
+      "N_C4403.2",
+      "FLAG:F_GND_C2",
+      "C4402.2",
+      "FLAG:F_GND_ILIM",
+      "R4402.2"
+    ],
+    "POD_3V3_EN": [
+      "PORT:P_POD_EN",
+      "U4401.3",
+      "R4401.1"
+    ],
+    "3V3_POD": [
+      "PORT:P_3V3_POD",
+      "U4401.6",
+      "N_C4403.1",
+      "C4402.1"
+    ],
+    "POD_ILIM": [
+      "U4401.5",
+      "R4402.1"
+    ],
+    "POD_FAULT_N": [
+      "U4401.4",
+      "R4403.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "PORT:P_3V3_DIG",
+        [
+          290.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          290.0,
+          580.0
+        ],
+        [
+          365.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          365.0,
+          580.0
+        ],
+        [
+          435.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          435.0,
+          490.0
+        ],
+        [
+          435.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          435.0,
+          490.0
+        ],
+        "U4401.1"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "C4404.1",
+        [
+          290.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C4401.1",
+        [
+          365.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C4",
+        "C4404.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C4401.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          440.0,
+          480.0
+        ],
+        "U4401.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          440.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "POD_3V3_EN",
+      "path": [
+        "PORT:P_POD_EN",
+        [
+          310.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "POD_3V3_EN",
+      "path": [
+        [
+          310.0,
+          440.0
+        ],
+        [
+          420.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "POD_3V3_EN",
+      "path": [
+        [
+          420.0,
+          440.0
+        ],
+        [
+          420.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "POD_3V3_EN",
+      "path": [
+        [
+          420.0,
+          470.0
+        ],
+        "U4401.3"
+      ]
+    },
+    {
+      "net": "POD_3V3_EN",
+      "path": [
+        "R4401.1",
+        [
+          310.0,
+          440.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_EN",
+        "R4401.2"
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        "U4401.6",
+        [
+          615.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          615.0,
+          490.0
+        ],
+        [
+          615.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          615.0,
+          615.0
+        ],
+        [
+          665.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          665.0,
+          615.0
+        ],
+        [
+          740.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          740.0,
+          615.0
+        ],
+        "PORT:P_3V3_POD"
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        "N_C4403.1",
+        [
+          665.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        "C4402.1",
+        [
+          740.0,
+          615.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "N_C4403.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "C4402.2"
+      ]
+    },
+    {
+      "net": "POD_ILIM",
+      "path": [
+        "U4401.5",
+        [
+          665.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "POD_ILIM",
+      "path": [
+        "R4402.1",
+        [
+          665.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ILIM",
+        "R4402.2"
+      ]
+    },
+    {
+      "net": "POD_FAULT_N",
+      "path": [
+        "U4401.4",
+        [
+          770.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "POD_FAULT_N",
+      "path": [
+        "R4403.1",
+        [
+          770.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "FLAG:F_3V3_FLT",
+        "R4403.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S44_POD_PWR_SW [#21 Tier A] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C521201 (SOT-23-6, BOM-unified w/ S03) | 3V3_DIG -> 3V3_POD | R_ILIM=232k (99.7~117~137mA, PDF p.15 Eq.1) | EN Active-HIGH 100k PD",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 260,
+      "text": "TPS2553DDBVR (C521201, shared w/ S03): R_ILIM=232k (15k..232k spec) guarantees 99.7~137.3mA limit + reverse blocking on 3V3_POD.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

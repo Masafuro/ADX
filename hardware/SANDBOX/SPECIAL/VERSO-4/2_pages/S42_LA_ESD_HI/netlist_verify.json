@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "expectedNetCount": 6,
+  "actualNetCount": 6,
+  "actualNetToPins": {
+    "LA_EXT_D4": [
+      "U4201.1"
+    ],
+    "GND_ISO": [
+      "U4201.2",
+      "N_C4201.2"
+    ],
+    "LA_EXT_D6": [
+      "U4201.3"
+    ],
+    "LA_EXT_D7": [
+      "U4201.4"
+    ],
+    "3V3_DIG": [
+      "U4201.5",
+      "N_C4201.1"
+    ],
+    "LA_EXT_D5": [
+      "U4201.6"
+    ]
+  },
+  "errors": []
+}

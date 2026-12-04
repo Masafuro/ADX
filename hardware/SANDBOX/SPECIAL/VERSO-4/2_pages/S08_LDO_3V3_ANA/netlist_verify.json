@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "expectedNetCount": 3,
+  "actualNetCount": 3,
+  "actualNetToPins": {
+    "5V_ISO": [
+      "U0801.1",
+      "U0801.3",
+      "C0801.1",
+      "N_C0802.1"
+    ],
+    "GND_ISO": [
+      "U0801.2",
+      "C0801.2",
+      "N_C0802.2",
+      "N_C0803.2",
+      "C0804.2"
+    ],
+    "3V3_ANA": [
+      "U0801.5",
+      "N_C0803.1",
+      "C0804.1"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "expectedNetCount": 6,
+  "actualNetCount": 6,
+  "actualNetToPins": {
+    "OHM_LED_A": [
+      "U2701.1",
+      "R2701.2"
+    ],
+    "GND_ISO": [
+      "U2701.2"
+    ],
+    "CH1_OHM_INJ": [
+      "U2701.3"
+    ],
+    "OHM_MOS_IN": [
+      "U2701.4",
+      "R2702.1"
+    ],
+    "OHM_SRC_EN": [
+      "R2701.1"
+    ],
+    "OHM_REF_SRC": [
+      "R2702.2"
+    ]
+  },
+  "errors": []
+}

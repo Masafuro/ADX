@@ -1,0 +1,470 @@
+{
+    "version": "2.0.0",
+    "projectId": "30250314219df7df69408b0d7f3923d85c08b8abac9ec0fa7aa9406cc6ff4a7a",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "316f4da1f16a18d5",
+                "Footprint": "57b994d4d1bf7a53",
+                "PCB Layer": "Default",
+                "Symbol": "db34d6e4711f7bee",
+                "Designator": "K2101",
+                "LCSC Part Name": "5V 1A 两组转换:2C(双刀双掷-转换)",
+                "Supplier Part": "C2153173",
+                "Manufacturer": "OMRON(欧姆龙)",
+                "Manufacturer Part": "G6KU-2F-Y-TR DC5",
+                "Supplier Footprint": "SMD,10x6.5mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/G6KU-2F-Y-TR%2520DC5/2245221.html",
+                "Supplier": "LCSC",
+                "3D Model": "60811cdedb7944608834a0b0f45df289|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "RELAY-SMD_G6KU-2F-Y",
+                "3D Model Transform": "393.7,307.086,0,0,0,0,0,0,0",
+                "Coil Voltage": "5V",
+                "Contact Form": "2 Form C: 2C (DPDT-CO)",
+                "Number of Pins": "-",
+                "Contact Rating": "-",
+                "Switching Voltage(Max)": "125V@AC；60V@DC",
+                "Coil Type": "Single Coil",
+                "Contact Material": "Silver + Gold Plated",
+                "Coil Rated Power": "-",
+                "Coil Resistance": "-",
+                "Switching Current(Max)": "1A",
+                "Operate Time": "3ms",
+                "Release Time": "3ms",
+                "Contact Resistance": "-",
+                "Operating Temperature": "-40℃~+70℃",
+                "Length": "10mm",
+                "Width": "6.5mm",
+                "Name": "={Manufacturer Part}",
+                "Description": "Coil Voltage:5V Contact Form:2 Form C: 2C (DPDT-CO) Number of Pins:- Contact Rating:- Switching Voltage(Max):125V@AC；60V@DC Coil Type:Single Coil Contact Material:Silver + Gold Plated Coil Rated Power:- Coil Resistance:- Switching Current(Max):1A Operate",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "G6KU-2F-Y-TR DC5",
+                "FootprintName": "RELAY-SMD_G6KU-2F-Y"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "RLY4_COIL_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "CH1_ACDC_OUT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "3",
+                    "number": "3",
+                    "net": "CH1_OHM_INJ",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "4",
+                    "number": "4",
+                    "net": "CH1_AC_NODE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "5",
+                    "number": "5",
+                    "net": "CH2_AC_NODE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "6",
+                    "number": "6",
+                    "net": "CH2_INPUT_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "7",
+                    "number": "7",
+                    "net": "CH2_ACDC_OUT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "8",
+                    "number": "8",
+                    "net": "RLY4_COIL_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "ae31868d7187959f",
+                "Footprint": "ece0310087620bae",
+                "PCB Layer": "Default",
+                "Symbol": "20d362ec2d37d9ee",
+                "Designator": "J2101",
+                "LCSC Part Name": "1x1P 方针 直插",
+                "Supplier Part": "C81276",
+                "Manufacturer": "BOOMELE(博穆精密)",
+                "Manufacturer Part": "2.54-1*1P针",
+                "Supplier Footprint": "插件,P=2.54mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/2.54-1*1P%25E9%2592%2588/82426.html",
+                "Supplier": "LCSC",
+                "3D Model": "78ee2cec6acf483d85077eb0624e0da7|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "HDR2.54-M-LI-1X1P",
+                "3D Model Transform": "100,100,0,0,0,0,0,0,-118.11",
+                "Pin Structure": "1x1P",
+                "Pitch": "-",
+                "Row Spacing": "-",
+                "Circluar Pins/Square Pins": "Pin Header",
+                "Mounting Type": "Through Hole",
+                "Number of Rows": "1",
+                "Number of Pins": "1P",
+                "Current Rating": "3A",
+                "Voltage Rating (Max)": "-",
+                "Length of Mating Pin": "6mm",
+                "Insulation Height": "2.5mm",
+                "Length of End Connection Pin": "3mm",
+                "Contact Material": "Brass",
+                "Contact Plating": "Gold",
+                "Operating Temperature": "-55℃~+105℃",
+                "Color": "Black",
+                "Name": "={Manufacturer Part}",
+                "Description": "Pin Structure:1x1P Pitch:- Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:1P Current Rating:3A Voltage Rating (Max):- Length of Mating Pin:6mm Insulation Height:2.5mm Length of End Connection",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "2.54-1*1P针",
+                "FootprintName": "HDR-TH_1P-P2.54-V-M"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "CH1_OHM_INJ",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Unique ID": "gge3",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "ae31868d7187959f",
+                "Footprint": "ece0310087620bae",
+                "PCB Layer": "Default",
+                "Symbol": "20d362ec2d37d9ee",
+                "Designator": "J2102",
+                "LCSC Part Name": "1x1P 方针 直插",
+                "Supplier Part": "C81276",
+                "Manufacturer": "BOOMELE(博穆精密)",
+                "Manufacturer Part": "2.54-1*1P针",
+                "Supplier Footprint": "插件,P=2.54mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/2.54-1*1P%25E9%2592%2588/82426.html",
+                "Supplier": "LCSC",
+                "3D Model": "78ee2cec6acf483d85077eb0624e0da7|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "HDR2.54-M-LI-1X1P",
+                "3D Model Transform": "100,100,0,0,0,0,0,0,-118.11",
+                "Pin Structure": "1x1P",
+                "Pitch": "-",
+                "Row Spacing": "-",
+                "Circluar Pins/Square Pins": "Pin Header",
+                "Mounting Type": "Through Hole",
+                "Number of Rows": "1",
+                "Number of Pins": "1P",
+                "Current Rating": "3A",
+                "Voltage Rating (Max)": "-",
+                "Length of Mating Pin": "6mm",
+                "Insulation Height": "2.5mm",
+                "Length of End Connection Pin": "3mm",
+                "Contact Material": "Brass",
+                "Contact Plating": "Gold",
+                "Operating Temperature": "-55℃~+105℃",
+                "Color": "Black",
+                "Name": "={Manufacturer Part}",
+                "Description": "Pin Structure:1x1P Pitch:- Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:1P Current Rating:3A Voltage Rating (Max):- Length of Mating Pin:6mm Insulation Height:2.5mm Length of End Connection",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "DeviceName": "2.54-1*1P针",
+                "FootprintName": "HDR-TH_1P-P2.54-V-M"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge4": {
+            "props": {
+                "Unique ID": "gge4",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "7b56c95955482e1b",
+                "Footprint": "fd37e23895b8329c",
+                "PCB Layer": "Default",
+                "Symbol": "cc2fbbb742f8b3f8",
+                "Designator": "C2101",
+                "LCSC Part Name": "100nF ±10% 100V",
+                "Supplier Part": "C106243",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "CC0805KKX7R0BB104",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CC0805KKX7R0BB104/107458.html",
+                "Supplier": "LCSC",
+                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "100nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "100V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:100V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "DeviceName": "CC0805KKX7R0BB104",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "CH1_AC_NODE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "CH1_ACDC_OUT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge5": {
+            "props": {
+                "Unique ID": "gge5",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "7b56c95955482e1b",
+                "Footprint": "fd37e23895b8329c",
+                "PCB Layer": "Default",
+                "Symbol": "cc2fbbb742f8b3f8",
+                "Designator": "C2102",
+                "LCSC Part Name": "100nF ±10% 100V",
+                "Supplier Part": "C106243",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "CC0805KKX7R0BB104",
+                "Supplier Footprint": "0805",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CC0805KKX7R0BB104/107458.html",
+                "Supplier": "LCSC",
+                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Value": "100nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "100V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:100V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "DeviceName": "CC0805KKX7R0BB104",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "CH2_AC_NODE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "CH2_ACDC_OUT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "RLY4_COIL_P": {
+                "net": "RLY4_COIL_P",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "RLY4_COIL_N": {
+                "net": "RLY4_COIL_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND_ISO": {
+                "net": "GND_ISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH1_OHM_INJ": {
+                "net": "CH1_OHM_INJ",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH1_AC_NODE": {
+                "net": "CH1_AC_NODE",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH1_ACDC_OUT": {
+                "net": "CH1_ACDC_OUT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH2_INPUT_RAW": {
+                "net": "CH2_INPUT_RAW",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH2_AC_NODE": {
+                "net": "CH2_AC_NODE",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH2_ACDC_OUT": {
+                "net": "CH2_ACDC_OUT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

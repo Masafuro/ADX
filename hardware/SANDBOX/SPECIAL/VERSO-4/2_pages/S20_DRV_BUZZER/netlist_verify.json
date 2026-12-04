@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "expectedNetCount": 5,
+  "actualNetCount": 5,
+  "actualNetToPins": {
+    "BUZ_GATE": [
+      "Q2001.1",
+      "R2001.2",
+      "R2002.1"
+    ],
+    "GND_ISO": [
+      "Q2001.2",
+      "R2002.2"
+    ],
+    "BUZ_DRAIN": [
+      "Q2001.3",
+      "BZ2001.2",
+      "R2003.2"
+    ],
+    "BUZZER_PWM": [
+      "R2001.1"
+    ],
+    "3V3_DIG": [
+      "BZ2001.1",
+      "R2003.1"
+    ]
+  },
+  "errors": []
+}

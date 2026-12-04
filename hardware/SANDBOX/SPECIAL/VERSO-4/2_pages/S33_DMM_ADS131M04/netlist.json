@@ -1,0 +1,1251 @@
+{
+    "version": "2.0.0",
+    "projectId": "ab1f15079599c919798c2737065f41e9fcd2ee838620369e00bd3c83977cd76b",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "cd7401a254b6c2ad",
+                "Footprint": "f8ce9540a3fbe62a",
+                "PCB Layer": "Default",
+                "Symbol": "a4f59d58ecf27c23",
+                "Designator": "U3301",
+                "LCSC Part Name": "ADS131M04 4通道，同时采样，24位，Δ-Σ ADC",
+                "Supplier Part": "C2862562",
+                "Manufacturer": "TI(德州仪器)",
+                "Manufacturer Part": "ADS131M04IPWR",
+                "Supplier Footprint": "TSSOP-20",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/ads131m04.pdf",
+                "Supplier": "LCSC",
+                "3D Model": "d00c537554e8428abe371c2c4fe2166f|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "TSSOP-20_L6.5-W4.4-H1.0-LS6.4-P0.65",
+                "3D Model Transform": "251.969,255.906,0,90,0,0,0.0005,0,0",
+                "Resolution (Bits)": "24",
+                "Sampling Rate": "64kHz",
+                "number of channels": "4",
+                "Voltage - Supply": "2.7V~3.6V",
+                "Interface": "SPI",
+                "differential input": "Yes",
+                "Integral non - linearity": "-",
+                "Operating Temperature": "-40℃~+125℃",
+                "Signal-to-Noise Ratio": "79dB",
+                "Clock/Oscillator": "External",
+                "Clock Frequency": "8.192MHz",
+                "Voltage Reference": "Built-in",
+                "Programmable Gain": "Support",
+                "ADC architecture": "Sigma-Delta",
+                "Quiescent Current (Iq)": "4mA",
+                "Features": "Synchronous triggering；Integrated modulator；Input buffer；Simultaneous sampling；Built-in digital filter；Power-on reset",
+                "DNL (LSB)": "-",
+                "Name": "={Manufacturer Part}",
+                "Description": "Resolution (Bits):24 Sampling Rate:64kHz number of channels:4 Voltage - Supply:2.7V~3.6V Voltage - Supply:2.7V~3.6V Interface:SPI differential input:Yes Integral non - linearity:- Integral non - linearity:- Operating Temperature:-40℃~+125℃ Operating Tempe",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "ADS131M04IPWR",
+                "FootprintName": "TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "AVDD",
+                    "number": "1",
+                    "net": "3V3_ANA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "AGND",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "AIN0P",
+                    "number": "3",
+                    "net": "CH1_DMM_IN",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "AIN0N",
+                    "number": "4",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "AIN1N",
+                    "number": "5",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                },
+                "6": {
+                    "name": "AIN1P",
+                    "number": "6",
+                    "net": "CH2_DMM_IN",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "6"
+                    }
+                },
+                "7": {
+                    "name": "AIN2P",
+                    "number": "7",
+                    "net": "I_SENSE_HI_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "7"
+                    }
+                },
+                "8": {
+                    "name": "AIN2N",
+                    "number": "8",
+                    "net": "I_SENSE_HI_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "8"
+                    }
+                },
+                "9": {
+                    "name": "AIN3N",
+                    "number": "9",
+                    "net": "I_SENSE_LO_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "9"
+                    }
+                },
+                "10": {
+                    "name": "AIN3P",
+                    "number": "10",
+                    "net": "I_SENSE_LO_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "10"
+                    }
+                },
+                "11": {
+                    "name": "SYNC#/RESET#",
+                    "number": "11",
+                    "net": "DMM_SYNC_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "11"
+                    }
+                },
+                "12": {
+                    "name": "CS#",
+                    "number": "12",
+                    "net": "DMM_CS_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "12"
+                    }
+                },
+                "13": {
+                    "name": "DRDY#",
+                    "number": "13",
+                    "net": "DMM_DRDY_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "13"
+                    }
+                },
+                "14": {
+                    "name": "SCLK",
+                    "number": "14",
+                    "net": "SPI1_SCK",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "14"
+                    }
+                },
+                "15": {
+                    "name": "DOUT",
+                    "number": "15",
+                    "net": "SPI1_MISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "15"
+                    }
+                },
+                "16": {
+                    "name": "DIN",
+                    "number": "16",
+                    "net": "SPI1_MOSI",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "16"
+                    }
+                },
+                "17": {
+                    "name": "CLKIN",
+                    "number": "17",
+                    "net": "DMM_CLKIN",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "17"
+                    }
+                },
+                "18": {
+                    "name": "CAP",
+                    "number": "18",
+                    "net": "DMM_LDO_CAP",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "18"
+                    }
+                },
+                "19": {
+                    "name": "DGND",
+                    "number": "19",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "19"
+                    }
+                },
+                "20": {
+                    "name": "DVDD",
+                    "number": "20",
+                    "net": "3V3_ANA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "20"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "819101303aecd45e",
+                "PCB Layer": "Default",
+                "Symbol": "ac5c46c82093d359",
+                "Designator": "N_C3301",
+                "Footprint": "7381b16e9f3c8cc6",
+                "Supplier": "LCSC",
+                "Manufacturer Part": "CL21B105KBFNNNE",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Value": "1uF",
+                "Supplier Part": "C28323",
+                "JLCPCB Part Class": "Basic Part",
+                "LCSC Part Name": "1uF ±10% 50V",
+                "Supplier Footprint": "0805",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CL21B105KBFNNNE/29074.html",
+                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:1uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "CL21B105KBFNNNE",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3_ANA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge3": {
+            "props": {
+                "Unique ID": "gge3",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "819101303aecd45e",
+                "PCB Layer": "Default",
+                "Symbol": "ac5c46c82093d359",
+                "Designator": "N_C3302",
+                "Footprint": "7381b16e9f3c8cc6",
+                "Supplier": "LCSC",
+                "Manufacturer Part": "CL21B105KBFNNNE",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Value": "1uF",
+                "Supplier Part": "C28323",
+                "JLCPCB Part Class": "Basic Part",
+                "LCSC Part Name": "1uF ±10% 50V",
+                "Supplier Footprint": "0805",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CL21B105KBFNNNE/29074.html",
+                "3D Model": "8c88e81f49c6409b980720ec8953afb6|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+                "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:1uF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I4",
+                "DeviceName": "CL21B105KBFNNNE",
+                "FootprintName": "C0805"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3_ANA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge4": {
+            "props": {
+                "Unique ID": "gge4",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "7c3fb14a9b43ff01",
+                "Footprint": "42d86ff6c8decdc2",
+                "PCB Layer": "Default",
+                "Symbol": "107eab8001070eed",
+                "Designator": "N_C3303",
+                "LCSC Part Name": "220nF ±10% 25V",
+                "Supplier Part": "C21120",
+                "Manufacturer": "SAMSUNG(三星)",
+                "Manufacturer Part": "CL10B224KA8NNNC",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CL10B224KA8NNNC/21832.html",
+                "Supplier": "LCSC",
+                "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+                "Value": "220nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "25V",
+                "Temperature Coefficient": "X7R",
+                "Name": "={Value}",
+                "Description": "Capacitance:220nF Tolerance:±10% Tolerance:±10% Voltage Rating:25V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I5",
+                "DeviceName": "CL10B224KA8NNNC",
+                "FootprintName": "C0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "DMM_LDO_CAP",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge5": {
+            "props": {
+                "Unique ID": "gge5",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "57179f0dfb138de9",
+                "Footprint": "d7e20e1981b1d562",
+                "PCB Layer": "Default",
+                "Designator": "R3305",
+                "Symbol": "dea64a0ea462a592",
+                "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+                "Supplier Part": "C25804",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Manufacturer Part": "0603WAF1002T5E",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+                "Supplier": "LCSC",
+                "3D Model": "112863783b5b41f1b5254f87eedc7932|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "R0603",
+                "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+                "Type": "Thick Film Resistor",
+                "Value": "10kΩ",
+                "Tolerance": "±1%",
+                "Power(Watts)": "100mW",
+                "Voltage-Supply(Max)": "75V",
+                "Temperature Coefficient": "±100ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I6",
+                "DeviceName": "0603WAF1002T5E",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "DMM_SYNC_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "3V3_ANA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge6": {
+            "props": {
+                "Unique ID": "gge6",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "fff0d1acb6bb6dc0",
+                "Footprint": "d60c7a153afa7056",
+                "PCB Layer": "Default",
+                "Symbol": "d5bbde2584ba7a47",
+                "Designator": "J3301",
+                "LCSC Part Name": "1x1P 方针 直插",
+                "Supplier Part": "C81276",
+                "Manufacturer": "BOOMELE(博穆精密)",
+                "Manufacturer Part": "2.54-1*1P针",
+                "Supplier Footprint": "插件,P=2.54mm",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/2.54-1*1P%25E9%2592%2588/82426.html",
+                "Supplier": "LCSC",
+                "3D Model": "78ee2cec6acf483d85077eb0624e0da7|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "HDR2.54-M-LI-1X1P",
+                "3D Model Transform": "100,100,0,0,0,0,0,0,-118.11",
+                "Pin Structure": "1x1P",
+                "Pitch": "-",
+                "Row Spacing": "-",
+                "Circluar Pins/Square Pins": "Pin Header",
+                "Mounting Type": "Through Hole",
+                "Number of Rows": "1",
+                "Number of Pins": "1P",
+                "Current Rating": "3A",
+                "Voltage Rating (Max)": "-",
+                "Length of Mating Pin": "6mm",
+                "Insulation Height": "2.5mm",
+                "Length of End Connection Pin": "3mm",
+                "Contact Material": "Brass",
+                "Contact Plating": "Gold",
+                "Operating Temperature": "-55℃~+105℃",
+                "Color": "Black",
+                "Name": "={Manufacturer Part}",
+                "Description": "Pin Structure:1x1P Pitch:- Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:1P Current Rating:3A Voltage Rating (Max):- Length of Mating Pin:6mm Insulation Height:2.5mm Length of End Connection",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I7",
+                "DeviceName": "2.54-1*1P针",
+                "FootprintName": "HDR-TH_1P-P2.54-V-M"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "I_IN_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                }
+            }
+        },
+        "gge7": {
+            "props": {
+                "Unique ID": "gge7",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "040a3ffe0d1b6633",
+                "PCB Layer": "Default",
+                "Symbol": "968f1db2f3362ede",
+                "Designator": "F3301",
+                "Footprint": "8a95e35f352d7d20",
+                "Supplier": "LCSC",
+                "Manufacturer Part": "RL60-300",
+                "Manufacturer": "RUILON(瑞隆源)",
+                "Supplier Part": "C20859",
+                "JLCPCB Part Class": "Extended Part",
+                "LCSC Part Name": "60V 3A 插件自恢复",
+                "Supplier Footprint": "插件,P=10.2mm",
+                "Datasheet": "https://item.szlcsc.com/datasheet/RL60-300/21571.html",
+                "3D Model": "4208bc604d42466781146dbfa1d9b3d5|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "FUSE-TH_L21.3-W3.0-H26.4-P10.5-D0.8-S2.00",
+                "3D Model Transform": "838.55013,118.11,0,0,0,0,0,0,-275.591",
+                "Voltage - Max": "60V",
+                "Current - Max": "40A",
+                "Hold Current": "3A",
+                "Trip Current": "6A",
+                "Power Dissipation": "2.8W",
+                "Resistance - Initial (Ri) (Min)": "40mΩ",
+                "Resistance - Post Trip (R1) (Max)": "120mΩ",
+                "Time to Trip(Max)": "19.8s",
+                "Operating Temperature": "-40℃~+85℃",
+                "Length": "24.9mm",
+                "Width": "-",
+                "Height": "-",
+                "Pitch": "-",
+                "Name": "={Manufacturer Part}",
+                "Description": "Voltage - Max:60V Current - Max:40A Hold Current:3A Trip Current:6A Power Dissipation:2.8W Resistance - Initial (Ri) (Min):40mΩ Resistance - Post Trip (R1) (Max):120mΩ Time to Trip(Max):19.8s Operating Temperature:-40℃~+85℃ Operating Temperature:-40℃~+85℃",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I8",
+                "DeviceName": "RL60-300",
+                "FootprintName": "FUSE-TH_L21.3-W3.0-P10.50-D0.8-S2.00"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "I_IN_RAW",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "I_SHUNT_HI_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge8": {
+            "props": {
+                "Unique ID": "gge8",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "a0270596c1448cdb",
+                "Footprint": "55eebb09c9a20fe9",
+                "PCB Layer": "Default",
+                "Symbol": "125a136a54b847a9",
+                "Designator": "R3301",
+                "LCSC Part Name": "50mΩ ±1% 3W",
+                "Supplier Part": "C5375474",
+                "Manufacturer": "Milliohm(毫欧)",
+                "Manufacturer Part": "HoYLR2512-3W-50mR-1%",
+                "Supplier Footprint": "2512",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/HoYLR2512-3W-50mR-1%2525/6233971.html",
+                "Supplier": "LCSC",
+                "3D Model": "c704f12ea0da45b6b9e7d0ddac98e7f7|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "R2512_L6.3-W3.2-H0.6",
+                "3D Model Transform": "248.031,125.984,0,0,0,0,-0.0005,0,0",
+                "Type": "Current Sense Resistor",
+                "Value": "50mΩ",
+                "Tolerance": "±1%",
+                "Power(Watts)": "3W",
+                "Mounting Type": "SMD",
+                "Name": "={Value}",
+                "Description": "Type:Current Sense Resistor Resistance:50mΩ Tolerance:±1% Tolerance:±1% Power(Watts):3W Mounting Type:SMD",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I9",
+                "DeviceName": "HoYLR2512-3W-50mR-1%",
+                "FootprintName": "R2512"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "I_SHUNT_HI_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "I_SHUNT_MID",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge9": {
+            "props": {
+                "Unique ID": "gge9",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "cd88c5451c0090ab",
+                "Footprint": "d7e20e1981b1d562",
+                "PCB Layer": "Default",
+                "Symbol": "70b2fc69af9272bc",
+                "Designator": "R3302",
+                "LCSC Part Name": "薄膜电阻 10Ω ±0.1% 100mW",
+                "Supplier Part": "C319923",
+                "Manufacturer": "Viking(光颉)",
+                "Manufacturer Part": "AR03BTCX0100",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/AR03BTCX0100/300993.html",
+                "Supplier": "LCSC",
+                "3D Model": "112863783b5b41f1b5254f87eedc7932|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "R0603",
+                "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+                "Type": "Thin Film Resistor",
+                "Value": "10Ω",
+                "Tolerance": "±0.1%",
+                "Power(Watts)": "100mW",
+                "Voltage-Supply(Max)": "-",
+                "Temperature Coefficient": "±25ppm/℃",
+                "Operating Temperature": "-55℃~+155℃",
+                "Name": "={Value}",
+                "Description": "Type:Thin Film Resistor Resistance:10Ω Tolerance:±0.1% Tolerance:±0.1% Power(Watts):100mW Voltage-Supply(Max):- Temperature Coefficient:±25ppm/℃ Temperature Coefficient:±25ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I10",
+                "DeviceName": "AR03BTCX0100",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "I_SHUNT_MID",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge10": {
+            "props": {
+                "Unique ID": "gge10",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "b71d1c2cd1da9bcf",
+                "Footprint": "238de4ae305dda18",
+                "PCB Layer": "Default",
+                "Symbol": "c701a98e31839cfb",
+                "Designator": "D3301",
+                "LCSC Part Name": "1kV 3A",
+                "Supplier Part": "C47524",
+                "Manufacturer": "MDD(辰达半导体)",
+                "Manufacturer Part": "S3MB",
+                "Supplier Footprint": "SMB(DO-214AA)",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/S3MB/48529.html",
+                "Supplier": "LCSC",
+                "3D Model": "6383b9be09eb4825906cf4ce91b85cee|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SMB_L4.6-W3.6-LS5.3-RD",
+                "3D Model Transform": "212.598,141.732,0,0,0,0,0,0,0",
+                "Diode Configuration": "Standalone",
+                "Voltage - Forward(Vf@If)": "1.1V@3A",
+                "Voltage - DC Reverse(Vr)": "1kV",
+                "Current - Rectified": "3A",
+                "Reverse Leakage Current (Ir)": "5uA@1kV",
+                "Non-Repetitive Peak Forward Surge Current": "90A",
+                "Operating Junction Temperature Range": "-55℃~+150℃",
+                "Name": "={Manufacturer Part}",
+                "Description": "Diode Configuration:Standalone Voltage - Forward(Vf@If):1.1V@3A Voltage - DC Reverse(Vr):1kV Current - Rectified:3A Reverse Leakage Current (Ir):5uA@1kV Non-Repetitive Peak Forward Surge Current:90A Operating Junction Temperature Range:-55℃~+150℃ Operatin",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I11",
+                "DeviceName": "S3MB_C47524",
+                "FootprintName": "SMB_L4.6-W3.6-LS5.3-RD"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "K",
+                    "number": "1",
+                    "net": "I_SHUNT_MID",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge11": {
+            "props": {
+                "Unique ID": "gge11",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "b71d1c2cd1da9bcf",
+                "Footprint": "238de4ae305dda18",
+                "PCB Layer": "Default",
+                "Symbol": "c701a98e31839cfb",
+                "Designator": "D3302",
+                "LCSC Part Name": "1kV 3A",
+                "Supplier Part": "C47524",
+                "Manufacturer": "MDD(辰达半导体)",
+                "Manufacturer Part": "S3MB",
+                "Supplier Footprint": "SMB(DO-214AA)",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/S3MB/48529.html",
+                "Supplier": "LCSC",
+                "3D Model": "6383b9be09eb4825906cf4ce91b85cee|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SMB_L4.6-W3.6-LS5.3-RD",
+                "3D Model Transform": "212.598,141.732,0,0,0,0,0,0,0",
+                "Diode Configuration": "Standalone",
+                "Voltage - Forward(Vf@If)": "1.1V@3A",
+                "Voltage - DC Reverse(Vr)": "1kV",
+                "Current - Rectified": "3A",
+                "Reverse Leakage Current (Ir)": "5uA@1kV",
+                "Non-Repetitive Peak Forward Surge Current": "90A",
+                "Operating Junction Temperature Range": "-55℃~+150℃",
+                "Name": "={Manufacturer Part}",
+                "Description": "Diode Configuration:Standalone Voltage - Forward(Vf@If):1.1V@3A Voltage - DC Reverse(Vr):1kV Current - Rectified:3A Reverse Leakage Current (Ir):5uA@1kV Non-Repetitive Peak Forward Surge Current:90A Operating Junction Temperature Range:-55℃~+150℃ Operatin",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I12",
+                "DeviceName": "S3MB_C47524",
+                "FootprintName": "SMB_L4.6-W3.6-LS5.3-RD"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "K",
+                    "number": "1",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "A",
+                    "number": "2",
+                    "net": "I_SHUNT_MID",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge12": {
+            "props": {
+                "Unique ID": "gge12",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "59599ce21bf904ed",
+                "Footprint": "eb94d076c113408f",
+                "PCB Layer": "Default",
+                "Designator": "K_NT3301",
+                "Symbol": "20bedd03ed3f9c5f",
+                "Name": "1.50->0.20mm",
+                "Value": "1.50->0.20mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.20",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to Kelvin sense or fine-pitch signal branch (0.20mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I13",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_020",
+                "FootprintName": "ADX_FP_RED_150_020"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "I_SHUNT_HI_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "I_SENSE_HI_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge13": {
+            "props": {
+                "Unique ID": "gge13",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "59599ce21bf904ed",
+                "Footprint": "eb94d076c113408f",
+                "PCB Layer": "Default",
+                "Designator": "K_NT3302",
+                "Symbol": "20bedd03ed3f9c5f",
+                "Name": "1.50->0.20mm",
+                "Value": "1.50->0.20mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.20",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to Kelvin sense or fine-pitch signal branch (0.20mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I14",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_020",
+                "FootprintName": "ADX_FP_RED_150_020"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "I_SHUNT_MID",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "I_SENSE_HI_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge14": {
+            "props": {
+                "Unique ID": "gge14",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "59599ce21bf904ed",
+                "Footprint": "eb94d076c113408f",
+                "PCB Layer": "Default",
+                "Designator": "K_NT3303",
+                "Symbol": "20bedd03ed3f9c5f",
+                "Name": "1.50->0.20mm",
+                "Value": "1.50->0.20mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.20",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to Kelvin sense or fine-pitch signal branch (0.20mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I15",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_020",
+                "FootprintName": "ADX_FP_RED_150_020"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "I_SHUNT_MID",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "I_SENSE_LO_P",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge15": {
+            "props": {
+                "Unique ID": "gge15",
+                "Add into BOM": "no",
+                "Convert to PCB": "yes",
+                "Device": "59599ce21bf904ed",
+                "Footprint": "eb94d076c113408f",
+                "PCB Layer": "Default",
+                "Designator": "K_NT3304",
+                "Symbol": "20bedd03ed3f9c5f",
+                "Name": "1.50->0.20mm",
+                "Value": "1.50->0.20mm",
+                "ADX_Type": "ReducerPad",
+                "ADX_Category": "reducer",
+                "ADX_Wide_mm": "1.50",
+                "ADX_Thin_mm": "0.20",
+                "ADX_Pitch_mm": "1.40",
+                "Description": "2A power trunk (1.50mm) to Kelvin sense or fine-pitch signal branch (0.20mm) | BOM=No | Sync Bridge Copper",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I16",
+                "Manufacturer": "",
+                "Manufacturer Part": "",
+                "Supplier": "",
+                "Supplier Part": "",
+                "DeviceName": "ADX_RED_150_020",
+                "FootprintName": "ADX_FP_RED_150_020"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "W",
+                    "number": "1",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "T",
+                    "number": "2",
+                    "net": "I_SENSE_LO_N",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "3V3_ANA": {
+                "net": "3V3_ANA",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND_ISO": {
+                "net": "GND_ISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "DMM_LDO_CAP": {
+                "net": "DMM_LDO_CAP",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "DMM_CLKIN": {
+                "net": "DMM_CLKIN",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SPI1_MOSI": {
+                "net": "SPI1_MOSI",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SPI1_MISO": {
+                "net": "SPI1_MISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "SPI1_SCK": {
+                "net": "SPI1_SCK",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "DMM_DRDY_N": {
+                "net": "DMM_DRDY_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "DMM_CS_N": {
+                "net": "DMM_CS_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "DMM_SYNC_N": {
+                "net": "DMM_SYNC_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH1_DMM_IN": {
+                "net": "CH1_DMM_IN",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "CH2_DMM_IN": {
+                "net": "CH2_DMM_IN",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "I_IN_RAW": {
+                "net": "I_IN_RAW",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "I_SHUNT_HI_P": {
+                "net": "I_SHUNT_HI_P",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "I_SHUNT_MID": {
+                "net": "I_SHUNT_MID",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "I_SENSE_HI_P": {
+                "net": "I_SENSE_HI_P",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "I_SENSE_HI_N": {
+                "net": "I_SENSE_HI_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "I_SENSE_LO_P": {
+                "net": "I_SENSE_LO_P",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "I_SENSE_LO_N": {
+                "net": "I_SENSE_LO_N",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

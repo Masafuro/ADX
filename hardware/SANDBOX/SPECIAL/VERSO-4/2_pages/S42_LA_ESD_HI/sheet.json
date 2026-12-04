@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S42",
+    "parent_ref": "U4201",
+    "parent_lcsc_id": "C558418",
+    "parent_mpn": "SRV05-4",
+    "rank": "#42 Tier C",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 42,
+    "name": "S42_LA_ESD_HI",
+    "title": "S42: LA D4..D7 LOW-CAP ESD — U4201 SRV05-4 (3M PARENT)",
+    "subtitle": "C558418 SRV05-4 (0.3pF typ, SOT-23-6: Pin2=GND_ISO, Pin5=3V3_DIG, Pins 1/3/4/6 = D4..D7)"
+  },
+  "components": [
+    {
+      "ref": "U4201",
+      "value": "SRV05-4",
+      "role": "[PARENT] 4-Line 0.3pF ESD Array for LA D4..D7 (SOT-23-6)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "5",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "3",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C558418",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C4201",
+      "value": "100nF 50V",
+      "role": "SRV05-4 VDD ESD clamp bypass",
+      "x": 440,
+      "y": 610,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 340,
+      "y": 650,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D4",
+      "dir": "BI",
+      "net": "LA_EXT_D4",
+      "x": 280,
+      "y": 405,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D5",
+      "dir": "BI",
+      "net": "LA_EXT_D5",
+      "x": 280,
+      "y": 550,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D6",
+      "dir": "BI",
+      "net": "LA_EXT_D6",
+      "x": 760,
+      "y": 405,
+      "rot": 0
+    },
+    {
+      "id": "P_LA_EXT_D7",
+      "dir": "BI",
+      "net": "LA_EXT_D7",
+      "x": 760,
+      "y": 550,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 440.0,
+      "y": 575.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 520.0,
+      "y": 395.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "U4201.5",
+      "N_C4201.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "N_C4201.2",
+      "FLAG:F_GND_IC",
+      "U4201.2"
+    ],
+    "LA_EXT_D4": [
+      "PORT:P_LA_EXT_D4",
+      "U4201.1"
+    ],
+    "LA_EXT_D5": [
+      "PORT:P_LA_EXT_D5",
+      "U4201.6"
+    ],
+    "LA_EXT_D6": [
+      "PORT:P_LA_EXT_D6",
+      "U4201.3"
+    ],
+    "LA_EXT_D7": [
+      "PORT:P_LA_EXT_D7",
+      "U4201.4"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "PORT:P_3V3_DIG",
+        [
+          440.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          440.0,
+          650.0
+        ],
+        [
+          520.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U4201.5",
+        [
+          520.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C4201.1",
+        [
+          440.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C4201.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        "U4201.2"
+      ]
+    },
+    {
+      "net": "LA_EXT_D4",
+      "path": [
+        "PORT:P_LA_EXT_D4",
+        [
+          490.0,
+          405.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D4",
+      "path": [
+        [
+          490.0,
+          405.0
+        ],
+        "U4201.1"
+      ]
+    },
+    {
+      "net": "LA_EXT_D5",
+      "path": [
+        "PORT:P_LA_EXT_D5",
+        [
+          490.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D5",
+      "path": [
+        "U4201.6",
+        [
+          490.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D6",
+      "path": [
+        [
+          550.0,
+          405.0
+        ],
+        "U4201.3"
+      ]
+    },
+    {
+      "net": "LA_EXT_D6",
+      "path": [
+        [
+          550.0,
+          405.0
+        ],
+        "PORT:P_LA_EXT_D6"
+      ]
+    },
+    {
+      "net": "LA_EXT_D7",
+      "path": [
+        "U4201.4",
+        [
+          550.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D7",
+      "path": [
+        [
+          550.0,
+          550.0
+        ],
+        "PORT:P_LA_EXT_D7"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S42_LA_ESD_HI [#42 Tier C] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C558418 SRV05-4 (0.3pF typ, SOT-23-6: Pin2=GND_ISO, Pin5=3V3_DIG, Pins 1/3/4/6 = D4..D7)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 280,
+      "text": "SRV05-4 (PDF p1): Pin 2=GND_ISO, Pin 5=3V3_DIG, Pins 1/3/4/6 = 0.3pF ESD protection for D4..D7 (100MSPS safe).",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "expectedNetCount": 5,
+  "actualNetCount": 5,
+  "actualNetToPins": {
+    "TRIG_ESD_NODE": [
+      "U4301.1",
+      "R4301.2"
+    ],
+    "GND_ISO": [
+      "U4301.2",
+      "N_C4301.2"
+    ],
+    "3V3_POD": [
+      "U4301.5",
+      "N_C4301.1"
+    ],
+    "TRIG_AUX": [
+      "U4301.6"
+    ],
+    "TRIG_AUX_EXT": [
+      "R4301.1"
+    ]
+  },
+  "errors": []
+}

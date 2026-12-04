@@ -1,0 +1,702 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S15",
+    "parent_ref": "U1501",
+    "parent_lcsc_id": "C5947",
+    "parent_mpn": "74HC595D,118",
+    "rank": "#29 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 15,
+    "name": "S15_SR2_SYS_CTRL",
+    "title": "S15: SHIFT REG #2 (SYSTEM CTRL & PWR LED) — U1501 74HC595D (3M PARENT)",
+    "subtitle": "C5947 Basic | Q0/Q1=RLY5_IN1/2, Q2=OHM_SRC_EN(PD), Q3=ADC_PWDN(PU), Q4=DAC_SLEEP(PU), Q5=LA_OE_N(PU), Q6=POD_3V3_EN(PD), Q7=LA_DIR(PD) | LED1501 3V3_DIG"
+  },
+  "components": [
+    {
+      "ref": "U1501",
+      "value": "74HC595D,118",
+      "role": "[PARENT] 8-bit Shift Register #2 (System Power-Down & Mode Control, SO-16)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "8"
+        },
+        {
+          "type": "right_of",
+          "a": "16",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C5947",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1501",
+      "value": "100nF 50V",
+      "role": "U1501 VCC HF bypass",
+      "x": 460,
+      "y": 660,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1501",
+      "value": "1k 1%",
+      "role": "3V3_DIG power LED current limit (~0.7mA @ VF~2.6V)",
+      "x": 320,
+      "y": 660,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21190",
+      "add_into_bom": true
+    },
+    {
+      "ref": "LED1501",
+      "value": "KT-0603G Green",
+      "role": "Isolated side 3V3_DIG power-good LED",
+      "x": 320,
+      "y": 585,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C12624",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1502",
+      "value": "100k 1%",
+      "role": "OHM_SRC_EN safe startup PD (PhotoMOS OFF)",
+      "x": 390,
+      "y": 385,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1503",
+      "value": "10k 1%",
+      "role": "ADC_PWDN safe startup PU (beats leakage -> MS9280x2 standby)",
+      "x": 315,
+      "y": 385,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1504",
+      "value": "10k 1%",
+      "role": "DAC_SLEEP safe startup PU (beats MS9708 SLEEP internal PD)",
+      "x": 240,
+      "y": 385,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 240,
+      "y": 700,
+      "rot": 0
+    },
+    {
+      "id": "P_RLY5_IN1",
+      "dir": "OUT",
+      "net": "RLY5_IN1",
+      "x": 800,
+      "y": 505,
+      "rot": 0
+    },
+    {
+      "id": "P_SR_CHAIN",
+      "dir": "IN",
+      "net": "SR_CHAIN_DATA",
+      "x": 800,
+      "y": 495,
+      "rot": 180
+    },
+    {
+      "id": "P_SR_OE_N",
+      "dir": "IN",
+      "net": "SR_OE_N",
+      "x": 800,
+      "y": 485,
+      "rot": 180
+    },
+    {
+      "id": "P_SR_LATCH",
+      "dir": "IN",
+      "net": "SR_LATCH",
+      "x": 800,
+      "y": 475,
+      "rot": 180
+    },
+    {
+      "id": "P_SPI1_SCK",
+      "dir": "IN",
+      "net": "SPI1_SCK",
+      "x": 800,
+      "y": 465,
+      "rot": 180
+    },
+    {
+      "id": "P_RLY5_IN2",
+      "dir": "OUT",
+      "net": "RLY5_IN2",
+      "x": 200,
+      "y": 515.0,
+      "rot": 180
+    },
+    {
+      "id": "P_OHM_SRC_EN",
+      "dir": "OUT",
+      "net": "OHM_SRC_EN",
+      "x": 200,
+      "y": 505.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_PWDN",
+      "dir": "OUT",
+      "net": "ADC_PWDN",
+      "x": 200,
+      "y": 495.0,
+      "rot": 180
+    },
+    {
+      "id": "P_DAC_SLEEP",
+      "dir": "OUT",
+      "net": "DAC_SLEEP",
+      "x": 200,
+      "y": 485.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_OE_N",
+      "dir": "OUT",
+      "net": "LA_OE_N",
+      "x": 200,
+      "y": 475.0,
+      "rot": 180
+    },
+    {
+      "id": "P_POD_3V3_EN",
+      "dir": "OUT",
+      "net": "POD_3V3_EN",
+      "x": 200,
+      "y": 465.0,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_DIR",
+      "dir": "OUT",
+      "net": "LA_DIR",
+      "x": 200,
+      "y": 455.0,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_LED",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 320.0,
+      "y": 550.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460.0,
+      "y": 625.0,
+      "rot": 0
+    },
+    {
+      "id": "F_MR_HIGH",
+      "type": "Power",
+      "net": "3V3_DIG",
+      "x": 590.0,
+      "y": 455.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 455.0,
+      "y": 410.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_OHM_PD",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 390.0,
+      "y": 345.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_ADC_PU",
+      "type": "Power",
+      "net": "3V3_DIG",
+      "x": 315.0,
+      "y": 345.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_DAC_PU",
+      "type": "Power",
+      "net": "3V3_DIG",
+      "x": 240.0,
+      "y": 345.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U1501",
+      "pin": "9",
+      "reason": "End of 16-bit daisy chain (Q7S unused)"
+    }
+  ],
+  "connections": {
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "U1501.16",
+      "R1501.1",
+      "N_C1501.1",
+      "FLAG:F_MR_HIGH",
+      "U1501.10",
+      "FLAG:F_3V3_ADC_PU",
+      "R1503.2",
+      "FLAG:F_3V3_DAC_PU",
+      "R1504.2"
+    ],
+    "PWR_LED_A": [
+      "R1501.2",
+      "LED1501.2"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_LED",
+      "LED1501.1",
+      "FLAG:F_GND_C1",
+      "N_C1501.2",
+      "FLAG:F_GND_IC",
+      "U1501.8",
+      "FLAG:F_GND_OHM_PD",
+      "R1502.2"
+    ],
+    "RLY5_IN1": [
+      "PORT:P_RLY5_IN1",
+      "U1501.15"
+    ],
+    "SR_CHAIN_DATA": [
+      "PORT:P_SR_CHAIN",
+      "U1501.14"
+    ],
+    "SR_OE_N": [
+      "PORT:P_SR_OE_N",
+      "U1501.13"
+    ],
+    "SR_LATCH": [
+      "PORT:P_SR_LATCH",
+      "U1501.12"
+    ],
+    "SPI1_SCK": [
+      "PORT:P_SPI1_SCK",
+      "U1501.11"
+    ],
+    "RLY5_IN2": [
+      "PORT:P_RLY5_IN2",
+      "U1501.1"
+    ],
+    "OHM_SRC_EN": [
+      "PORT:P_OHM_SRC_EN",
+      "U1501.2",
+      "R1502.1"
+    ],
+    "ADC_PWDN": [
+      "PORT:P_ADC_PWDN",
+      "U1501.3",
+      "R1503.1"
+    ],
+    "DAC_SLEEP": [
+      "PORT:P_DAC_SLEEP",
+      "U1501.4",
+      "R1504.1"
+    ],
+    "LA_OE_N": [
+      "PORT:P_LA_OE_N",
+      "U1501.5"
+    ],
+    "POD_3V3_EN": [
+      "PORT:P_POD_3V3_EN",
+      "U1501.6"
+    ],
+    "LA_DIR": [
+      "PORT:P_LA_DIR",
+      "U1501.7"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "PORT:P_3V3_DIG",
+        [
+          320.0,
+          700.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          320.0,
+          700.0
+        ],
+        [
+          460.0,
+          700.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          460.0,
+          700.0
+        ],
+        [
+          600.0,
+          700.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          600.0,
+          515.0
+        ],
+        [
+          600.0,
+          700.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U1501.16",
+        [
+          600.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "R1501.1",
+        [
+          320.0,
+          700.0
+        ]
+      ]
+    },
+    {
+      "net": "PWR_LED_A",
+      "path": [
+        "LED1501.2",
+        "R1501.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_LED",
+        "LED1501.1"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C1501.1",
+        [
+          460.0,
+          700.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C1501.2"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U1501.10",
+        "FLAG:F_MR_HIGH"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          455.0,
+          445.0
+        ],
+        "U1501.8"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          455.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY5_IN1",
+      "path": [
+        "U1501.15",
+        "PORT:P_RLY5_IN1"
+      ]
+    },
+    {
+      "net": "SR_CHAIN_DATA",
+      "path": [
+        "U1501.14",
+        "PORT:P_SR_CHAIN"
+      ]
+    },
+    {
+      "net": "SR_OE_N",
+      "path": [
+        "U1501.13",
+        "PORT:P_SR_OE_N"
+      ]
+    },
+    {
+      "net": "SR_LATCH",
+      "path": [
+        "U1501.12",
+        "PORT:P_SR_LATCH"
+      ]
+    },
+    {
+      "net": "SPI1_SCK",
+      "path": [
+        "U1501.11",
+        "PORT:P_SPI1_SCK"
+      ]
+    },
+    {
+      "net": "RLY5_IN2",
+      "path": [
+        "PORT:P_RLY5_IN2",
+        "U1501.1"
+      ]
+    },
+    {
+      "net": "OHM_SRC_EN",
+      "path": [
+        "PORT:P_OHM_SRC_EN",
+        [
+          390.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_SRC_EN",
+      "path": [
+        [
+          390.0,
+          505.0
+        ],
+        "U1501.2"
+      ]
+    },
+    {
+      "net": "ADC_PWDN",
+      "path": [
+        "PORT:P_ADC_PWDN",
+        [
+          315.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_PWDN",
+      "path": [
+        [
+          315.0,
+          495.0
+        ],
+        "U1501.3"
+      ]
+    },
+    {
+      "net": "DAC_SLEEP",
+      "path": [
+        "PORT:P_DAC_SLEEP",
+        [
+          240.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "DAC_SLEEP",
+      "path": [
+        [
+          240.0,
+          485.0
+        ],
+        "U1501.4"
+      ]
+    },
+    {
+      "net": "LA_OE_N",
+      "path": [
+        "PORT:P_LA_OE_N",
+        "U1501.5"
+      ]
+    },
+    {
+      "net": "POD_3V3_EN",
+      "path": [
+        "PORT:P_POD_3V3_EN",
+        "U1501.6"
+      ]
+    },
+    {
+      "net": "LA_DIR",
+      "path": [
+        "PORT:P_LA_DIR",
+        "U1501.7"
+      ]
+    },
+    {
+      "net": "OHM_SRC_EN",
+      "path": [
+        "R1502.1",
+        [
+          390.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_OHM_PD",
+        "R1502.2"
+      ]
+    },
+    {
+      "net": "ADC_PWDN",
+      "path": [
+        "R1503.1",
+        [
+          315.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "FLAG:F_3V3_ADC_PU",
+        "R1503.2"
+      ]
+    },
+    {
+      "net": "DAC_SLEEP",
+      "path": [
+        "R1504.1",
+        [
+          240.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "FLAG:F_3V3_DAC_PU",
+        "R1504.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S15_SR2_SYS_CTRL [#29 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C5947 Basic | Q0/Q1=RLY5_IN1/2, Q2=OHM_SRC_EN(PD), Q3=ADC_PWDN(PU), Q4=DAC_SLEEP(PU), Q5=LA_OE_N(PU), Q6=POD_3V3_EN(PD), Q7=LA_DIR(PD) | LED1501 3V3_DIG",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 260,
+      "text": "STARTUP IN-RUSH PROTECTION: ADC_PWDN & DAC_SLEEP pulled HIGH via 10k (beats MS9708 internal PD) and OHM_SRC_EN pulled LOW while SR_OE_N=HIGH.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

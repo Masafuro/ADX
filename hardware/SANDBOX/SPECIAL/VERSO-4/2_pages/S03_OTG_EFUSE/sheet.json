@@ -1,0 +1,633 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S03",
+    "parent_ref": "U0301",
+    "parent_lcsc_id": "C521201",
+    "parent_mpn": "TPS2553DDBVR",
+    "rank": "#17 Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 3,
+    "name": "S03_OTG_EFUSE",
+    "title": "S03: OTG 400mA CURRENT LIMIT eFUSE — U0301 TPS2553DDBVR (3M PARENT)",
+    "subtitle": "C521201 (GND_OTG host side!) | EN Active-HIGH | R_ILIM=68k (~400mA limit) | N_NT0301/02 Reducer Pads"
+  },
+  "components": [
+    {
+      "ref": "U0301",
+      "value": "TPS2553DDBVR",
+      "role": "[PARENT] 400mA Programmable Current-Limit OTG Switch (SOT-23-6)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "6",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C521201",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_NT0301",
+      "value": "ADX_RED_150_030",
+      "role": "5V_OTG_RAW (0.80mm) -> OTG_EFUSE_IN (0.30mm) Reducer Pad",
+      "x": 250,
+      "y": 560,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_030",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0301",
+      "value": "100nF 50V",
+      "role": "TPS2553 IN HF bypass (PDF mandatory >=0.1uF)",
+      "x": 330,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0302",
+      "value": "10uF 25V",
+      "role": "TPS2553 IN bulk cap",
+      "x": 390,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0301",
+      "value": "10k 1%",
+      "role": "TPS2553D Active-HIGH EN pull-up",
+      "x": 435,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0303",
+      "value": "100nF 50V",
+      "role": "TPS2553 OUT HF bypass",
+      "x": 650,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C0304",
+      "value": "10uF 25V",
+      "role": "TPS2553 OUT bulk cap",
+      "x": 710,
+      "y": 520,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_NT0302",
+      "value": "ADX_RED_150_030",
+      "role": "5V_OTG_LIM (0.80mm) -> OTG_EFUSE_OUT (0.30mm) Reducer Pad",
+      "x": 800,
+      "y": 560,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_150_030",
+      "add_into_bom": false
+    },
+    {
+      "ref": "R0302",
+      "value": "68k 1%",
+      "role": "ILIM resistor (~400mA OTG current limit per TI Eq.)",
+      "x": 640,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23231",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0303",
+      "value": "100k 1%",
+      "role": "#FAULT open-drain pull-up to OTG_EFUSE_OUT",
+      "x": 755,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25803",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_OTG_RAW",
+      "dir": "IN",
+      "net": "5V_OTG_RAW",
+      "x": 160,
+      "y": 560,
+      "rot": 0
+    },
+    {
+      "id": "P_5V_OTG_LIM",
+      "dir": "OUT",
+      "net": "5V_OTG_LIM",
+      "x": 910,
+      "y": 560,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 330.0,
+      "y": 475.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 390.0,
+      "y": 475.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 450.0,
+      "y": 435.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 650.0,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C4",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 710.0,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ILIM",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 640.0,
+      "y": 380.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "5V_OTG_RAW": [
+      "PORT:P_5V_OTG_RAW",
+      "N_NT0301.1"
+    ],
+    "OTG_EFUSE_IN": [
+      "N_NT0301.2",
+      "U0301.1",
+      "N_C0301.1",
+      "C0302.1",
+      "R0301.1"
+    ],
+    "OTG_EFUSE_EN": [
+      "R0301.2",
+      "U0301.3"
+    ],
+    "5V_OTG_LIM": [
+      "PORT:P_5V_OTG_LIM",
+      "N_NT0302.1"
+    ],
+    "OTG_EFUSE_OUT": [
+      "U0301.6",
+      "N_NT0302.2",
+      "N_C0303.1",
+      "C0304.1",
+      "R0303.1"
+    ],
+    "OTG_EFUSE_ILIM": [
+      "U0301.5",
+      "R0302.1"
+    ],
+    "OTG_EFUSE_FAULT": [
+      "U0301.4",
+      "R0303.2"
+    ],
+    "GND_OTG": [
+      "FLAG:F_GND_C1",
+      "N_C0301.2",
+      "FLAG:F_GND_C2",
+      "C0302.2",
+      "FLAG:F_GND_IC",
+      "U0301.2",
+      "FLAG:F_GND_C3",
+      "N_C0303.2",
+      "FLAG:F_GND_C4",
+      "C0304.2",
+      "FLAG:F_GND_ILIM",
+      "R0302.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        "PORT:P_5V_OTG_RAW",
+        "N_NT0301.1"
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        "N_NT0301.2",
+        [
+          330.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        [
+          330.0,
+          560.0
+        ],
+        [
+          390.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        [
+          390.0,
+          560.0
+        ],
+        [
+          435.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        [
+          435.0,
+          560.0
+        ],
+        [
+          455.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        [
+          455.0,
+          490.0
+        ],
+        [
+          455.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        [
+          455.0,
+          490.0
+        ],
+        "U0301.1"
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        "N_C0301.1",
+        [
+          330.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        "C0302.1",
+        [
+          390.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_IN",
+      "path": [
+        "R0301.1",
+        [
+          435.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_EN",
+      "path": [
+        [
+          435.0,
+          470.0
+        ],
+        "R0301.2"
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_EN",
+      "path": [
+        [
+          435.0,
+          470.0
+        ],
+        "U0301.3"
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        "U0301.6",
+        [
+          610.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        [
+          610.0,
+          490.0
+        ],
+        [
+          610.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        [
+          610.0,
+          560.0
+        ],
+        [
+          650.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        [
+          650.0,
+          560.0
+        ],
+        [
+          710.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        [
+          710.0,
+          560.0
+        ],
+        [
+          755.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        [
+          755.0,
+          560.0
+        ],
+        "N_NT0302.2"
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        "N_C0303.1",
+        [
+          650.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        "C0304.1",
+        [
+          710.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        "N_NT0302.1",
+        "PORT:P_5V_OTG_LIM"
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_ILIM",
+      "path": [
+        "U0301.5",
+        [
+          640.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_ILIM",
+      "path": [
+        "R0302.1",
+        [
+          640.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_OUT",
+      "path": [
+        "R0303.1",
+        [
+          755.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_FAULT",
+      "path": [
+        "U0301.4",
+        [
+          755.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_FAULT",
+      "path": [
+        [
+          755.0,
+          470.0
+        ],
+        "R0303.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C0301.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_C2",
+        "C0302.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          450.0,
+          480.0
+        ],
+        "U0301.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          450.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_C3",
+        "N_C0303.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_C4",
+        "C0304.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_ILIM",
+        "R0302.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S03_OTG_EFUSE [#17 Tier A] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C521201 (GND_OTG host side!) | EN Active-HIGH | R_ILIM=68k (~400mA limit) | N_NT0301/02 Reducer Pads",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 270,
+      "text": "HOST DOMAIN (GND_OTG ONLY): TPS2553D (EN=Active-HIGH) limits OTG inrush/load to ~400mA (R_ILIM=68k) with reverse-current blocking.",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    }
+  ]
+}

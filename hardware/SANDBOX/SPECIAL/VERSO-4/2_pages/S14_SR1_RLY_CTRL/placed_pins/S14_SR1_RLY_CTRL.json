@@ -1,0 +1,178 @@
+[
+  {
+    "ref": "U1401",
+    "lcsc_id": "C5947",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "b92da6d233dd954e",
+    "x": 520,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "b92da6d233dd954e-e5",
+        "number": "1",
+        "name": "Q1",
+        "x": 480,
+        "y": 515
+      },
+      "2": {
+        "primitiveId": "b92da6d233dd954e-e9",
+        "number": "2",
+        "name": "Q2",
+        "x": 480,
+        "y": 505
+      },
+      "3": {
+        "primitiveId": "b92da6d233dd954e-e13",
+        "number": "3",
+        "name": "Q3",
+        "x": 480,
+        "y": 495
+      },
+      "4": {
+        "primitiveId": "b92da6d233dd954e-e17",
+        "number": "4",
+        "name": "Q4",
+        "x": 480,
+        "y": 485
+      },
+      "5": {
+        "primitiveId": "b92da6d233dd954e-e21",
+        "number": "5",
+        "name": "Q5",
+        "x": 480,
+        "y": 475
+      },
+      "6": {
+        "primitiveId": "b92da6d233dd954e-e25",
+        "number": "6",
+        "name": "Q6",
+        "x": 480,
+        "y": 465
+      },
+      "7": {
+        "primitiveId": "b92da6d233dd954e-e29",
+        "number": "7",
+        "name": "Q7",
+        "x": 480,
+        "y": 455
+      },
+      "8": {
+        "primitiveId": "b92da6d233dd954e-e33",
+        "number": "8",
+        "name": "GND",
+        "x": 480,
+        "y": 445
+      },
+      "9": {
+        "primitiveId": "b92da6d233dd954e-e37",
+        "number": "9",
+        "name": "Q7S",
+        "x": 560,
+        "y": 445
+      },
+      "10": {
+        "primitiveId": "b92da6d233dd954e-e41",
+        "number": "10",
+        "name": "MR#",
+        "x": 560,
+        "y": 455
+      },
+      "11": {
+        "primitiveId": "b92da6d233dd954e-e45",
+        "number": "11",
+        "name": "SHCP",
+        "x": 560,
+        "y": 465
+      },
+      "12": {
+        "primitiveId": "b92da6d233dd954e-e49",
+        "number": "12",
+        "name": "STCP",
+        "x": 560,
+        "y": 475
+      },
+      "13": {
+        "primitiveId": "b92da6d233dd954e-e53",
+        "number": "13",
+        "name": "OE#",
+        "x": 560,
+        "y": 485
+      },
+      "14": {
+        "primitiveId": "b92da6d233dd954e-e57",
+        "number": "14",
+        "name": "DS",
+        "x": 560,
+        "y": 495
+      },
+      "15": {
+        "primitiveId": "b92da6d233dd954e-e61",
+        "number": "15",
+        "name": "Q0",
+        "x": 560,
+        "y": 505
+      },
+      "16": {
+        "primitiveId": "b92da6d233dd954e-e65",
+        "number": "16",
+        "name": "VCC",
+        "x": 560,
+        "y": 515
+      }
+    }
+  },
+  {
+    "ref": "N_C1401",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "b55598aa452c758a",
+    "x": 450,
+    "y": 570,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "b55598aa452c758a-e1",
+        "number": "1",
+        "name": "1",
+        "x": 450,
+        "y": 590
+      },
+      "2": {
+        "primitiveId": "b55598aa452c758a-e7",
+        "number": "2",
+        "name": "2",
+        "x": 450,
+        "y": 550
+      }
+    }
+  },
+  {
+    "ref": "R1401",
+    "lcsc_id": "C25804",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "f8df1bac5c4fb3e5",
+    "x": 700,
+    "y": 560,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "f8df1bac5c4fb3e5-e7",
+        "number": "1",
+        "name": "1",
+        "x": 700,
+        "y": 580
+      },
+      "2": {
+        "primitiveId": "f8df1bac5c4fb3e5-e3",
+        "number": "2",
+        "name": "2",
+        "x": 700,
+        "y": 540
+      }
+    }
+  }
+]

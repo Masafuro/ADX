@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S38",
+    "parent_ref": "D3801",
+    "parent_lcsc_id": "C2500",
+    "parent_mpn": "BAV99,215",
+    "rank": "#38 Tier C",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 38,
+    "name": "S38_CLAMP_AWG",
+    "title": "S38: +-4.0V OVERVOLTAGE CLAMP — D3801 BAV99 (3M PARENT)",
+    "subtitle": "C2500 BAV99 (Pin1=A1->NEG_4V0_ANA, Pin2=K2->POS_4V0_ANA, Pin3=Clamp Node) | Clamps AWG_OUT_NODE safely to +-4.0V_ANA"
+  },
+  "components": [
+    {
+      "ref": "D3801",
+      "value": "BAV99,215",
+      "role": "[PARENT] Dual Series High-Speed Clamp Diode to +-4V0_ANA (SOT-23)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "3",
+          "b": "1"
+        },
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C2500",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_POS_4V0",
+      "dir": "IN",
+      "net": "POS_4V0_ANA",
+      "x": 760,
+      "y": 400,
+      "rot": 180
+    },
+    {
+      "id": "P_NEG_4V0",
+      "dir": "IN",
+      "net": "NEG_4V0_ANA",
+      "x": 300,
+      "y": 400,
+      "rot": 0
+    },
+    {
+      "id": "P_AWG_OUT",
+      "dir": "BI",
+      "net": "AWG_OUT_NODE",
+      "x": 540,
+      "y": 580,
+      "rot": 0
+    }
+  ],
+  "net_flags": [],
+  "intentional_nc": [],
+  "connections": {
+    "POS_4V0_ANA": [
+      "PORT:P_POS_4V0",
+      "D3801.2"
+    ],
+    "NEG_4V0_ANA": [
+      "PORT:P_NEG_4V0",
+      "D3801.1"
+    ],
+    "AWG_OUT_NODE": [
+      "PORT:P_AWG_OUT",
+      "D3801.3"
+    ]
+  },
+  "wires": [
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        [
+          560.0,
+          400.0
+        ],
+        "D3801.2"
+      ]
+    },
+    {
+      "net": "POS_4V0_ANA",
+      "path": [
+        [
+          560.0,
+          400.0
+        ],
+        "PORT:P_POS_4V0"
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        "PORT:P_NEG_4V0",
+        [
+          520.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "net": "NEG_4V0_ANA",
+      "path": [
+        [
+          520.0,
+          400.0
+        ],
+        "D3801.1"
+      ]
+    },
+    {
+      "net": "AWG_OUT_NODE",
+      "path": [
+        "D3801.3",
+        "PORT:P_AWG_OUT"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S38_CLAMP_AWG [#38 Tier C] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2500 BAV99 (Pin1=A1->NEG_4V0_ANA, Pin2=K2->POS_4V0_ANA, Pin3=Clamp Node) | Clamps AWG_OUT_NODE safely to +-4.0V_ANA",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 290,
+      "text": "BAV99 Pinning (Nexperia PDF Table 2): Pin 1(A1)->NEG_4V0_ANA, Pin 2(K2)->POS_4V0_ANA, Pin 3(K1/A2)->Signal Node.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

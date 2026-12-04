@@ -1,0 +1,758 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S01",
+    "parent_ref": "J0101",
+    "parent_lcsc_id": "C36936538",
+    "parent_mpn": "UC09-0B16F00P11",
+    "rank": "#34 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 1,
+    "name": "S01_USB_OTG_16P",
+    "title": "S01: USB-C OTG HOST ENTRY — J0101 UC09-0B16F00P11 (3M PARENT)",
+    "subtitle": "C36936538 16P USB-C (GND_OTG HOST DOMAIN ONLY!) | CC1/CC2 5.1k PD (DFP OTG 5V request) | Shield -> GND_OTG"
+  },
+  "components": [
+    {
+      "ref": "J0101",
+      "value": "UC09-0B16F00P11",
+      "role": "[PARENT] 16-Pin USB Type-C Receptacle (Bottom Edge OTG Entry)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "A1",
+          "b": "A12"
+        },
+        {
+          "type": "right_of",
+          "a": "B12",
+          "b": "A1"
+        }
+      ],
+      "lcsc_id": "C36936538",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0101",
+      "value": "100nF 50V",
+      "role": "USB-C VBUS entry HF bypass",
+      "x": 760,
+      "y": 580,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0101",
+      "value": "5.1k 1%",
+      "role": "USB-C CC1 OTG sink 5.1k pull-down",
+      "x": 300,
+      "y": 435,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23186",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0102",
+      "value": "5.1k 1%",
+      "role": "USB-C CC2 OTG sink 5.1k pull-down",
+      "x": 700,
+      "y": 415,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23186",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_OTG_RAW",
+      "dir": "OUT",
+      "net": "5V_OTG_RAW",
+      "x": 880,
+      "y": 620,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_DM_RAW",
+      "dir": "BI",
+      "net": "USB_OTG_DM_RAW",
+      "x": 880,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_DP_RAW",
+      "dir": "BI",
+      "net": "USB_OTG_DP_RAW",
+      "x": 880,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 760.0,
+      "y": 545.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CC1",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 300.0,
+      "y": 395.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CC2",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 700.0,
+      "y": 375.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_A1",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 430.0,
+      "y": 540.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_A12",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 435.0,
+      "y": 405.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_B12",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 610.0,
+      "y": 540.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_B1",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 605.0,
+      "y": 405.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_SH_T",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 520,
+      "y": 595,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_SH_B",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 520,
+      "y": 370,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "J0101",
+      "pin": "A8",
+      "reason": "SBU1 unused in USB 2.0 FS OTG"
+    },
+    {
+      "ref": "J0101",
+      "pin": "B8",
+      "reason": "SBU2 unused in USB 2.0 FS OTG"
+    }
+  ],
+  "connections": {
+    "5V_OTG_RAW": [
+      "PORT:P_5V_OTG_RAW",
+      "J0101.A4",
+      "J0101.A9",
+      "J0101.B9",
+      "J0101.B4",
+      "N_C0101.1"
+    ],
+    "GND_OTG": [
+      "FLAG:F_GND_C1",
+      "N_C0101.2",
+      "FLAG:F_GND_CC1",
+      "R0101.2",
+      "FLAG:F_GND_CC2",
+      "R0102.2",
+      "FLAG:F_GND_A1",
+      "J0101.A1",
+      "FLAG:F_GND_A12",
+      "J0101.A12",
+      "FLAG:F_GND_B12",
+      "J0101.B12",
+      "FLAG:F_GND_B1",
+      "J0101.B1",
+      "FLAG:F_GND_SH_T",
+      "J0101.20",
+      "J0101.19",
+      "FLAG:F_GND_SH_B",
+      "J0101.17",
+      "J0101.18"
+    ],
+    "USB_CC1": [
+      "J0101.A5",
+      "R0101.1"
+    ],
+    "USB_CC2": [
+      "J0101.B5",
+      "R0102.1"
+    ],
+    "USB_OTG_DM_RAW": [
+      "PORT:P_USB_DM_RAW",
+      "J0101.B7",
+      "J0101.A7"
+    ],
+    "USB_OTG_DP_RAW": [
+      "PORT:P_USB_DP_RAW",
+      "J0101.B6",
+      "J0101.A6"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        "J0101.A4"
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        [
+          420.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          420.0,
+          620.0
+        ],
+        [
+          640.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          640.0,
+          620.0
+        ],
+        [
+          760.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          760.0,
+          620.0
+        ],
+        "PORT:P_5V_OTG_RAW"
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          420.0,
+          460.0
+        ],
+        "J0101.A9"
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          420.0,
+          460.0
+        ],
+        [
+          420.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        "J0101.B9",
+        [
+          640.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          640.0,
+          510.0
+        ],
+        [
+          640.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        "J0101.B4",
+        [
+          640.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          640.0,
+          460.0
+        ],
+        [
+          640.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        "N_C0101.1",
+        [
+          760.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C0101.2"
+      ]
+    },
+    {
+      "net": "USB_CC1",
+      "path": [
+        [
+          300.0,
+          500.0
+        ],
+        "J0101.A5"
+      ]
+    },
+    {
+      "net": "USB_CC1",
+      "path": [
+        "R0101.1",
+        [
+          300.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_CC1",
+        "R0101.2"
+      ]
+    },
+    {
+      "net": "USB_CC2",
+      "path": [
+        "J0101.B5",
+        [
+          700.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_CC2",
+      "path": [
+        "R0102.1",
+        [
+          700.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_CC2",
+        "R0102.2"
+      ]
+    },
+    {
+      "net": "USB_OTG_DM_RAW",
+      "path": [
+        "J0101.B7",
+        [
+          790.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM_RAW",
+      "path": [
+        [
+          790.0,
+          490.0
+        ],
+        "PORT:P_USB_DM_RAW"
+      ]
+    },
+    {
+      "net": "USB_OTG_DM_RAW",
+      "path": [
+        [
+          350.0,
+          480.0
+        ],
+        "J0101.A7"
+      ]
+    },
+    {
+      "net": "USB_OTG_DM_RAW",
+      "path": [
+        [
+          350.0,
+          330.0
+        ],
+        [
+          350.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM_RAW",
+      "path": [
+        [
+          350.0,
+          330.0
+        ],
+        [
+          790.0,
+          330.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM_RAW",
+      "path": [
+        [
+          790.0,
+          330.0
+        ],
+        [
+          790.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP_RAW",
+      "path": [
+        "J0101.B6",
+        [
+          770.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP_RAW",
+      "path": [
+        [
+          770.0,
+          480.0
+        ],
+        "PORT:P_USB_DP_RAW"
+      ]
+    },
+    {
+      "net": "USB_OTG_DP_RAW",
+      "path": [
+        [
+          375.0,
+          490.0
+        ],
+        "J0101.A6"
+      ]
+    },
+    {
+      "net": "USB_OTG_DP_RAW",
+      "path": [
+        [
+          375.0,
+          350.0
+        ],
+        [
+          375.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP_RAW",
+      "path": [
+        [
+          375.0,
+          350.0
+        ],
+        [
+          770.0,
+          350.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP_RAW",
+      "path": [
+        [
+          770.0,
+          350.0
+        ],
+        [
+          770.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_A1",
+        "J0101.A1"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          435.0,
+          430.0
+        ],
+        "J0101.A12"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_A12",
+        [
+          435.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "J0101.B12",
+        "FLAG:F_GND_B12"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "J0101.B1",
+        [
+          605.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_B1",
+        [
+          605.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "J0101.20",
+        [
+          500.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          500.0,
+          595.0
+        ],
+        "FLAG:F_GND_SH_T"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_SH_T",
+        [
+          540.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "J0101.19",
+        [
+          540.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          500.0,
+          385.0
+        ],
+        "J0101.17"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          500.0,
+          385.0
+        ],
+        [
+          520.0,
+          385.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          520.0,
+          385.0
+        ],
+        [
+          540.0,
+          385.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          540.0,
+          385.0
+        ],
+        "J0101.18"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_SH_B",
+        [
+          520.0,
+          385.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S01_USB_OTG_16P [#34 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C36936538 16P USB-C (GND_OTG HOST DOMAIN ONLY!) | CC1/CC2 5.1k PD (DFP OTG 5V request) | Shield -> GND_OTG",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 260,
+      "text": "HOST DOMAIN (GND_OTG ONLY): Never tie shield or GND_OTG to GND_ISO. Insulating collar isolates USB-C shell from CNC aluminum enclosure.",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    }
+  ]
+}

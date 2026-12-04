@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S43",
+    "parent_ref": "U4301",
+    "parent_lcsc_id": "C2827654",
+    "parent_mpn": "USBLC6-2SC6",
+    "rank": "#43 Tier C",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 43,
+    "name": "S43_TRIG_ESD",
+    "title": "S43: TRIG_AUX & 3V3_POD ESD — U4301 USBLC6-2SC6 (3M PARENT)",
+    "subtitle": "C2827654 (GND_ISO) | TRIG_AUX_EXT -> 220R -> USBLC6 IO1 -> TRIG_AUX | Pin 5 clamps 3V3_POD"
+  },
+  "components": [
+    {
+      "ref": "U4301",
+      "value": "USBLC6-2SC6",
+      "role": "[PARENT] TRIG_AUX & 3V3_POD ESD Protection (SOT-23-6)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "3"
+        },
+        {
+          "type": "right_of",
+          "a": "6",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C2827654",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R4301",
+      "value": "220R 1%",
+      "role": "TRIG_AUX series protection resistor",
+      "x": 330,
+      "y": 520,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C4301",
+      "value": "100nF 50V",
+      "role": "3V3_POD ESD bypass",
+      "x": 700,
+      "y": 545,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_TRIG_EXT",
+      "dir": "BI",
+      "net": "TRIG_AUX_EXT",
+      "x": 200,
+      "y": 520,
+      "rot": 180
+    },
+    {
+      "id": "P_TRIG_AUX",
+      "dir": "BI",
+      "net": "TRIG_AUX",
+      "x": 800,
+      "y": 520,
+      "rot": 0
+    },
+    {
+      "id": "P_3V3_POD",
+      "dir": "IN",
+      "net": "3V3_POD",
+      "x": 800,
+      "y": 585,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 700.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_IC",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 445.0,
+      "y": 415.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U4301",
+      "pin": "3",
+      "reason": "Unused IO2 channel"
+    },
+    {
+      "ref": "U4301",
+      "pin": "4",
+      "reason": "Unused IO2 channel"
+    }
+  ],
+  "connections": {
+    "TRIG_AUX_EXT": [
+      "PORT:P_TRIG_EXT",
+      "R4301.1"
+    ],
+    "TRIG_AUX": [
+      "PORT:P_TRIG_AUX",
+      "U4301.6"
+    ],
+    "TRIG_ESD_NODE": [
+      "R4301.2",
+      "U4301.1"
+    ],
+    "3V3_POD": [
+      "PORT:P_3V3_POD",
+      "U4301.5",
+      "N_C4301.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C1",
+      "N_C4301.2",
+      "FLAG:F_GND_IC",
+      "U4301.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "TRIG_AUX_EXT",
+      "path": [
+        "PORT:P_TRIG_EXT",
+        "R4301.1"
+      ]
+    },
+    {
+      "net": "TRIG_ESD_NODE",
+      "path": [
+        "R4301.2",
+        [
+          440.0,
+          520.0
+        ]
+      ]
+    },
+    {
+      "net": "TRIG_ESD_NODE",
+      "path": [
+        [
+          440.0,
+          490.0
+        ],
+        [
+          440.0,
+          520.0
+        ]
+      ]
+    },
+    {
+      "net": "TRIG_ESD_NODE",
+      "path": [
+        [
+          440.0,
+          490.0
+        ],
+        "U4301.1"
+      ]
+    },
+    {
+      "net": "TRIG_AUX",
+      "path": [
+        "U4301.6",
+        [
+          620.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "TRIG_AUX",
+      "path": [
+        [
+          620.0,
+          490.0
+        ],
+        [
+          620.0,
+          520.0
+        ]
+      ]
+    },
+    {
+      "net": "TRIG_AUX",
+      "path": [
+        [
+          620.0,
+          520.0
+        ],
+        "PORT:P_TRIG_AUX"
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        "U4301.5",
+        [
+          650.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          650.0,
+          480.0
+        ],
+        [
+          650.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          650.0,
+          585.0
+        ],
+        [
+          700.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          700.0,
+          585.0
+        ],
+        "PORT:P_3V3_POD"
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        "N_C4301.1",
+        [
+          700.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C4301.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          445.0,
+          480.0
+        ],
+        "U4301.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_IC",
+        [
+          445.0,
+          480.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S43_TRIG_ESD [#43 Tier C] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2827654 (GND_ISO) | TRIG_AUX_EXT -> 220R -> USBLC6 IO1 -> TRIG_AUX | Pin 5 clamps 3V3_POD",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 280,
+      "text": "TRIG_AUX & 3V3_POD ESD protection adjacent to right-edge 20P header (CN3901 Pins 17 & 19).",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

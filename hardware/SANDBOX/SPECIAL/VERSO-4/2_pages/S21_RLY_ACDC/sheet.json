@@ -1,0 +1,511 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S21",
+    "parent_ref": "K2101",
+    "parent_lcsc_id": "C2153173",
+    "parent_mpn": "G6KU-2F-Y-TR DC5",
+    "rank": "#23 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 21,
+    "name": "S21_RLY_ACDC",
+    "title": "S21: CH1/CH2 AC-DC COUPLING RELAY & BANANA PADS — K2101 (3M PARENT)",
+    "subtitle": "C2153173 DPDT Latching | J2101 [CH1/VOhm] + J2102 [COM] | PoleA=CH1, PoleB=CH2 | NC=DC Direct (default), NO=100nF 100V AC"
+  },
+  "components": [
+    {
+      "ref": "K2101",
+      "value": "G6KU-2F-Y-TR DC5",
+      "role": "[PARENT] CH1/CH2 AC-DC Coupling DPDT Latching Relay",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "8",
+          "b": "1"
+        },
+        {
+          "type": "right_of",
+          "a": "5",
+          "b": "8"
+        }
+      ],
+      "lcsc_id": "C2153173",
+      "add_into_bom": true
+    },
+    {
+      "ref": "J2101",
+      "value": "BANANA_CH1_PAD",
+      "role": "Panel 4mm Safety Banana Jack J1 [CH1/VOhm] wire pad",
+      "x": 200,
+      "y": 340,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C81276",
+      "add_into_bom": true
+    },
+    {
+      "ref": "J2102",
+      "value": "BANANA_COM_PAD",
+      "role": "Panel 4mm Safety Banana Jack J2 [COM = GND_ISO] wire pad",
+      "x": 200,
+      "y": 290,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C81276",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C2101",
+      "value": "100nF 100V X7R",
+      "role": "CH1 AC-coupling 100V capacitor",
+      "x": 700,
+      "y": 380,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C106243",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C2102",
+      "value": "100nF 100V X7R",
+      "role": "CH2 AC-coupling 100V capacitor",
+      "x": 700,
+      "y": 560,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C106243",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_RLY4_P",
+      "dir": "IN",
+      "net": "RLY4_COIL_P",
+      "x": 220,
+      "y": 410,
+      "rot": 0
+    },
+    {
+      "id": "P_RLY4_N",
+      "dir": "IN",
+      "net": "RLY4_COIL_N",
+      "x": 220,
+      "y": 560,
+      "rot": 0
+    },
+    {
+      "id": "P_CH1_OHM",
+      "dir": "BI",
+      "net": "CH1_OHM_INJ",
+      "x": 350,
+      "y": 300,
+      "rot": 180
+    },
+    {
+      "id": "P_CH1_ACDC",
+      "dir": "OUT",
+      "net": "CH1_ACDC_OUT",
+      "x": 860,
+      "y": 380,
+      "rot": 0
+    },
+    {
+      "id": "P_CH2_RAW",
+      "dir": "IN",
+      "net": "CH2_INPUT_RAW",
+      "x": 220,
+      "y": 620,
+      "rot": 0
+    },
+    {
+      "id": "P_CH2_ACDC",
+      "dir": "OUT",
+      "net": "CH2_ACDC_OUT",
+      "x": 860,
+      "y": 560,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_COM",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 240.0,
+      "y": 265.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "RLY4_COIL_P": [
+      "PORT:P_RLY4_P",
+      "K2101.1"
+    ],
+    "RLY4_COIL_N": [
+      "PORT:P_RLY4_N",
+      "K2101.8"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_COM",
+      "J2102.1"
+    ],
+    "CH1_OHM_INJ": [
+      "PORT:P_CH1_OHM",
+      "J2101.1",
+      "K2101.3"
+    ],
+    "CH1_ACDC_OUT": [
+      "PORT:P_CH1_ACDC",
+      "C2101.2",
+      "K2101.2"
+    ],
+    "CH1_AC_NODE": [
+      "K2101.4",
+      "C2101.1"
+    ],
+    "CH2_INPUT_RAW": [
+      "PORT:P_CH2_RAW",
+      "K2101.6"
+    ],
+    "CH2_ACDC_OUT": [
+      "PORT:P_CH2_ACDC",
+      "C2102.2",
+      "K2101.7"
+    ],
+    "CH2_AC_NODE": [
+      "K2101.5",
+      "C2102.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "RLY4_COIL_P",
+      "path": [
+        "PORT:P_RLY4_P",
+        [
+          530.0,
+          410.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY4_COIL_P",
+      "path": [
+        [
+          530.0,
+          410.0
+        ],
+        "K2101.1"
+      ]
+    },
+    {
+      "net": "RLY4_COIL_N",
+      "path": [
+        "PORT:P_RLY4_N",
+        [
+          530.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY4_COIL_N",
+      "path": [
+        "K2101.8",
+        [
+          530.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "J2102.1",
+        [
+          240.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_COM",
+        [
+          240.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_OHM_INJ",
+      "path": [
+        "J2101.1",
+        [
+          420.0,
+          340.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_OHM_INJ",
+      "path": [
+        [
+          420.0,
+          340.0
+        ],
+        [
+          550.0,
+          340.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_OHM_INJ",
+      "path": [
+        [
+          550.0,
+          340.0
+        ],
+        "K2101.3"
+      ]
+    },
+    {
+      "net": "CH1_OHM_INJ",
+      "path": [
+        "PORT:P_CH1_OHM",
+        [
+          420.0,
+          300.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_OHM_INJ",
+      "path": [
+        [
+          420.0,
+          300.0
+        ],
+        [
+          420.0,
+          340.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_AC_NODE",
+      "path": [
+        [
+          560.0,
+          380.0
+        ],
+        "K2101.4"
+      ]
+    },
+    {
+      "net": "CH1_AC_NODE",
+      "path": [
+        [
+          560.0,
+          380.0
+        ],
+        "C2101.1"
+      ]
+    },
+    {
+      "net": "CH1_ACDC_OUT",
+      "path": [
+        "C2101.2",
+        [
+          780.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ACDC_OUT",
+      "path": [
+        [
+          780.0,
+          380.0
+        ],
+        "PORT:P_CH1_ACDC"
+      ]
+    },
+    {
+      "net": "CH1_ACDC_OUT",
+      "path": [
+        [
+          540.0,
+          360.0
+        ],
+        "K2101.2"
+      ]
+    },
+    {
+      "net": "CH1_ACDC_OUT",
+      "path": [
+        [
+          540.0,
+          360.0
+        ],
+        [
+          780.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ACDC_OUT",
+      "path": [
+        [
+          780.0,
+          360.0
+        ],
+        [
+          780.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        "PORT:P_CH2_RAW",
+        [
+          550.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_INPUT_RAW",
+      "path": [
+        "K2101.6",
+        [
+          550.0,
+          620.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_AC_NODE",
+      "path": [
+        "K2101.5",
+        [
+          560.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_AC_NODE",
+      "path": [
+        [
+          560.0,
+          560.0
+        ],
+        "C2102.1"
+      ]
+    },
+    {
+      "net": "CH2_ACDC_OUT",
+      "path": [
+        "C2102.2",
+        [
+          780.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_ACDC_OUT",
+      "path": [
+        [
+          780.0,
+          560.0
+        ],
+        "PORT:P_CH2_ACDC"
+      ]
+    },
+    {
+      "net": "CH2_ACDC_OUT",
+      "path": [
+        "K2101.7",
+        [
+          540.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_ACDC_OUT",
+      "path": [
+        [
+          540.0,
+          595.0
+        ],
+        [
+          780.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "CH2_ACDC_OUT",
+      "path": [
+        [
+          780.0,
+          560.0
+        ],
+        [
+          780.0,
+          595.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S21_RLY_ACDC [#23 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2153173 DPDT Latching | J2101 [CH1/VOhm] + J2102 [COM] | PoleA=CH1, PoleB=CH2 | NC=DC Direct (default), NO=100nF 100V AC",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 215,
+      "text": "AC/DC Coupling: RESET(NC) = DC direct; SET(NO) = 100nF 100V AC coupling. J2101/J2102 connect to top-wall 4mm safety banana jacks.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

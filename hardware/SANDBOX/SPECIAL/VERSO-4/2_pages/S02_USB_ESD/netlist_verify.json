@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "expectedNetCount": 6,
+  "actualNetCount": 6,
+  "actualNetToPins": {
+    "USB_OTG_DP_RAW": [
+      "U0201.1"
+    ],
+    "GND_OTG": [
+      "U0201.2",
+      "N_C0201.2"
+    ],
+    "USB_OTG_DM_RAW": [
+      "U0201.3"
+    ],
+    "USB_OTG_DM": [
+      "U0201.4"
+    ],
+    "5V_OTG_RAW": [
+      "U0201.5",
+      "N_C0201.1"
+    ],
+    "USB_OTG_DP": [
+      "U0201.6"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,949 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S39",
+    "parent_ref": "CN3901",
+    "parent_lcsc_id": "C9144",
+    "parent_mpn": "2.54-2*10PBent Header",
+    "rank": "#35 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 39,
+    "name": "S39_EXP_IDC20P",
+    "title": "S39: SIDE 20P LOGIC ANALYZER & EXP HEADER — CN3901 (3M PARENT)",
+    "subtitle": "C9144 Right-Angle 2x10P Shrouded Header | Odd: D0..D7 (+220R), TRIG_AUX_EXT, 3V3_POD | Even (2..20): 10x GND_ISO"
+  },
+  "components": [
+    {
+      "ref": "CN3901",
+      "value": "2.54-2*10P RA",
+      "role": "[PARENT] Right-Edge 20P Shrouded Box Header (LA + Expansion Pod)",
+      "x": 560,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "1",
+          "b": "19"
+        },
+        {
+          "type": "right_of",
+          "a": "2",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C9144",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3901",
+      "value": "220R 1%",
+      "role": "LA D0 220R external input series protection",
+      "x": 320,
+      "y": 630,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3902",
+      "value": "220R 1%",
+      "role": "LA D1 220R external input series protection",
+      "x": 320,
+      "y": 585,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3903",
+      "value": "220R 1%",
+      "role": "LA D2 220R external input series protection",
+      "x": 320,
+      "y": 540,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3904",
+      "value": "220R 1%",
+      "role": "LA D3 220R external input series protection",
+      "x": 320,
+      "y": 495,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3905",
+      "value": "220R 1%",
+      "role": "LA D4 220R external input series protection",
+      "x": 320,
+      "y": 450,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3906",
+      "value": "220R 1%",
+      "role": "LA D5 220R external input series protection",
+      "x": 320,
+      "y": 405,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3907",
+      "value": "220R 1%",
+      "role": "LA D6 220R external input series protection",
+      "x": 320,
+      "y": 360,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R3908",
+      "value": "220R 1%",
+      "role": "LA D7 220R external input series protection",
+      "x": 320,
+      "y": 315,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_LA_EXT_D0",
+      "dir": "BI",
+      "net": "LA_EXT_D0",
+      "x": 210,
+      "y": 630,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D1",
+      "dir": "BI",
+      "net": "LA_EXT_D1",
+      "x": 210,
+      "y": 585,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D2",
+      "dir": "BI",
+      "net": "LA_EXT_D2",
+      "x": 210,
+      "y": 540,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D3",
+      "dir": "BI",
+      "net": "LA_EXT_D3",
+      "x": 210,
+      "y": 495,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D4",
+      "dir": "BI",
+      "net": "LA_EXT_D4",
+      "x": 210,
+      "y": 450,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D5",
+      "dir": "BI",
+      "net": "LA_EXT_D5",
+      "x": 210,
+      "y": 405,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D6",
+      "dir": "BI",
+      "net": "LA_EXT_D6",
+      "x": 210,
+      "y": 360,
+      "rot": 180
+    },
+    {
+      "id": "P_LA_EXT_D7",
+      "dir": "BI",
+      "net": "LA_EXT_D7",
+      "x": 210,
+      "y": 315,
+      "rot": 180
+    },
+    {
+      "id": "P_TRIG_EXT",
+      "dir": "BI",
+      "net": "TRIG_AUX_EXT",
+      "x": 760,
+      "y": 360,
+      "rot": 0
+    },
+    {
+      "id": "P_3V3_POD",
+      "dir": "IN",
+      "net": "3V3_POD",
+      "x": 760,
+      "y": 320,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_EVEN",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 640,
+      "y": 395,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "GND_ISO": [
+      "CN3901.2",
+      "CN3901.4",
+      "CN3901.6",
+      "CN3901.8",
+      "CN3901.10",
+      "CN3901.12",
+      "CN3901.14",
+      "CN3901.16",
+      "CN3901.18",
+      "CN3901.20",
+      "FLAG:F_GND_EVEN"
+    ],
+    "LA_EXT_D0": [
+      "PORT:P_LA_EXT_D0",
+      "R3901.1"
+    ],
+    "LA_PIN_D0": [
+      "CN3901.1",
+      "R3901.2"
+    ],
+    "LA_EXT_D1": [
+      "PORT:P_LA_EXT_D1",
+      "R3902.1"
+    ],
+    "LA_PIN_D1": [
+      "CN3901.3",
+      "R3902.2"
+    ],
+    "LA_EXT_D2": [
+      "PORT:P_LA_EXT_D2",
+      "R3903.1"
+    ],
+    "LA_PIN_D2": [
+      "CN3901.5",
+      "R3903.2"
+    ],
+    "LA_EXT_D3": [
+      "PORT:P_LA_EXT_D3",
+      "R3904.1"
+    ],
+    "LA_PIN_D3": [
+      "CN3901.7",
+      "R3904.2"
+    ],
+    "LA_EXT_D4": [
+      "PORT:P_LA_EXT_D4",
+      "R3905.1"
+    ],
+    "LA_PIN_D4": [
+      "CN3901.9",
+      "R3905.2"
+    ],
+    "LA_EXT_D5": [
+      "PORT:P_LA_EXT_D5",
+      "R3906.1"
+    ],
+    "LA_PIN_D5": [
+      "CN3901.11",
+      "R3906.2"
+    ],
+    "LA_EXT_D6": [
+      "PORT:P_LA_EXT_D6",
+      "R3907.1"
+    ],
+    "LA_PIN_D6": [
+      "CN3901.13",
+      "R3907.2"
+    ],
+    "LA_EXT_D7": [
+      "PORT:P_LA_EXT_D7",
+      "R3908.1"
+    ],
+    "LA_PIN_D7": [
+      "CN3901.15",
+      "R3908.2"
+    ],
+    "TRIG_AUX_EXT": [
+      "PORT:P_TRIG_EXT",
+      "CN3901.17"
+    ],
+    "3V3_POD": [
+      "PORT:P_3V3_POD",
+      "CN3901.19"
+    ]
+  },
+  "wires": [
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.2",
+        [
+          640.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.4",
+        [
+          640.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.6",
+        [
+          640.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.8",
+        [
+          640.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.10",
+        [
+          640.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.12",
+        [
+          640.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.14",
+        [
+          640.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.16",
+        [
+          640.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.18",
+        [
+          640.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "CN3901.20",
+        [
+          640.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          435.0
+        ],
+        [
+          640.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          445.0
+        ],
+        [
+          640.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          455.0
+        ],
+        [
+          640.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          465.0
+        ],
+        [
+          640.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          475.0
+        ],
+        [
+          640.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          485.0
+        ],
+        [
+          640.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          495.0
+        ],
+        [
+          640.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          505.0
+        ],
+        [
+          640.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          640.0,
+          515.0
+        ],
+        [
+          640.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_EVEN",
+        [
+          640.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D0",
+      "path": [
+        [
+          485.0,
+          525.0
+        ],
+        "CN3901.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D0",
+      "path": [
+        [
+          485.0,
+          525.0
+        ],
+        [
+          485.0,
+          630.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D0",
+      "path": [
+        "R3901.2",
+        [
+          485.0,
+          630.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D0",
+      "path": [
+        "PORT:P_LA_EXT_D0",
+        "R3901.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D1",
+      "path": [
+        [
+          475.0,
+          515.0
+        ],
+        "CN3901.3"
+      ]
+    },
+    {
+      "net": "LA_PIN_D1",
+      "path": [
+        [
+          475.0,
+          515.0
+        ],
+        [
+          475.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D1",
+      "path": [
+        "R3902.2",
+        [
+          475.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D1",
+      "path": [
+        "PORT:P_LA_EXT_D1",
+        "R3902.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D2",
+      "path": [
+        [
+          465.0,
+          505.0
+        ],
+        "CN3901.5"
+      ]
+    },
+    {
+      "net": "LA_PIN_D2",
+      "path": [
+        [
+          465.0,
+          505.0
+        ],
+        [
+          465.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D2",
+      "path": [
+        "R3903.2",
+        [
+          465.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D2",
+      "path": [
+        "PORT:P_LA_EXT_D2",
+        "R3903.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D3",
+      "path": [
+        [
+          455.0,
+          495.0
+        ],
+        "CN3901.7"
+      ]
+    },
+    {
+      "net": "LA_PIN_D3",
+      "path": [
+        "R3904.2",
+        [
+          455.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D3",
+      "path": [
+        "PORT:P_LA_EXT_D3",
+        "R3904.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D4",
+      "path": [
+        [
+          445.0,
+          485.0
+        ],
+        "CN3901.9"
+      ]
+    },
+    {
+      "net": "LA_PIN_D4",
+      "path": [
+        [
+          445.0,
+          450.0
+        ],
+        [
+          445.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D4",
+      "path": [
+        "R3905.2",
+        [
+          445.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D4",
+      "path": [
+        "PORT:P_LA_EXT_D4",
+        "R3905.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D5",
+      "path": [
+        [
+          435.0,
+          475.0
+        ],
+        "CN3901.11"
+      ]
+    },
+    {
+      "net": "LA_PIN_D5",
+      "path": [
+        [
+          435.0,
+          405.0
+        ],
+        [
+          435.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D5",
+      "path": [
+        "R3906.2",
+        [
+          435.0,
+          405.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D5",
+      "path": [
+        "PORT:P_LA_EXT_D5",
+        "R3906.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D6",
+      "path": [
+        [
+          425.0,
+          465.0
+        ],
+        "CN3901.13"
+      ]
+    },
+    {
+      "net": "LA_PIN_D6",
+      "path": [
+        [
+          425.0,
+          360.0
+        ],
+        [
+          425.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D6",
+      "path": [
+        "R3907.2",
+        [
+          425.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D6",
+      "path": [
+        "PORT:P_LA_EXT_D6",
+        "R3907.1"
+      ]
+    },
+    {
+      "net": "LA_PIN_D7",
+      "path": [
+        [
+          415.0,
+          455.0
+        ],
+        "CN3901.15"
+      ]
+    },
+    {
+      "net": "LA_PIN_D7",
+      "path": [
+        [
+          415.0,
+          315.0
+        ],
+        [
+          415.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_PIN_D7",
+      "path": [
+        "R3908.2",
+        [
+          415.0,
+          315.0
+        ]
+      ]
+    },
+    {
+      "net": "LA_EXT_D7",
+      "path": [
+        "PORT:P_LA_EXT_D7",
+        "R3908.1"
+      ]
+    },
+    {
+      "net": "TRIG_AUX_EXT",
+      "path": [
+        [
+          505.0,
+          445.0
+        ],
+        "CN3901.17"
+      ]
+    },
+    {
+      "net": "TRIG_AUX_EXT",
+      "path": [
+        [
+          505.0,
+          360.0
+        ],
+        [
+          505.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "TRIG_AUX_EXT",
+      "path": [
+        [
+          505.0,
+          360.0
+        ],
+        "PORT:P_TRIG_EXT"
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          515.0,
+          435.0
+        ],
+        "CN3901.19"
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          515.0,
+          320.0
+        ],
+        [
+          515.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_POD",
+      "path": [
+        [
+          515.0,
+          320.0
+        ],
+        "PORT:P_3V3_POD"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S39_EXP_IDC20P [#35 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C9144 Right-Angle 2x10P Shrouded Header | Odd: D0..D7 (+220R), TRIG_AUX_EXT, 3V3_POD | Even (2..20): 10x GND_ISO",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 240,
+      "text": "20P BOX HEADER PINOUT: Odd 1..15=D0..D7 (+220R), 17=TRIG_AUX, 19=3V3_POD (100mA); Even 2..20=10x GND_ISO signal-return pairs.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

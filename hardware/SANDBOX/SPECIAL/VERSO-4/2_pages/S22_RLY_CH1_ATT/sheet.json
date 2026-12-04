@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S22",
+    "parent_ref": "K2201",
+    "parent_lcsc_id": "C2153173",
+    "parent_mpn": "G6KU-2F-Y-TR DC5",
+    "rank": "#24 Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 22,
+    "name": "S22_RLY_CH1_ATT",
+    "title": "S22: CH1 1M OHM 1:1/1:20 ATTENUATOR — K2201 (3M PARENT)",
+    "subtitle": "C2153173 DPDT | RESET(NC)=1:20 (+-60V SAFE DEFAULT: 953k//4.7pF + 50k//82pF) | SET(NO)=1:1 (+-3V: 1M0 to GND)"
+  },
+  "components": [
+    {
+      "ref": "K2201",
+      "value": "G6KU-2F-Y-TR DC5",
+      "role": "[PARENT] CH1 1:1 / 1:20 Range Attenuator Relay (NC=1:20 Safe Default)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "8",
+          "b": "1"
+        },
+        {
+          "type": "right_of",
+          "a": "5",
+          "b": "8"
+        }
+      ],
+      "lcsc_id": "C2153173",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2201",
+      "value": "953k 0.1% 200V",
+      "role": "CH1 1:20 attenuator upper 200V resistor",
+      "x": 680,
+      "y": 415,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C870943",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C2201",
+      "value": "4.7pF 250V C0G",
+      "role": "CH1 1:20 HF phase compensation cap (upper, 250V rated >= 57V DC)",
+      "x": 680,
+      "y": 325,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C2294341",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2202",
+      "value": "50.0k 0.1% 200V",
+      "role": "CH1 1:20 attenuator lower resistor (1:20.06)",
+      "x": 790,
+      "y": 365,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C706417",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C2202",
+      "value": "82pF C0G",
+      "role": "CH1 1:20 HF phase compensation cap (lower)",
+      "x": 855,
+      "y": 365,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C107056",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2203",
+      "value": "1.00M 0.1% 150V",
+      "role": "CH1 1:1 mode 1M Ohm input termination",
+      "x": 630,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C706228",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_RLY1_P",
+      "dir": "IN",
+      "net": "RLY1_COIL_P",
+      "x": 220,
+      "y": 410,
+      "rot": 0
+    },
+    {
+      "id": "P_RLY1_N",
+      "dir": "IN",
+      "net": "RLY1_COIL_N",
+      "x": 220,
+      "y": 550,
+      "rot": 0
+    },
+    {
+      "id": "P_CH1_IN",
+      "dir": "IN",
+      "net": "CH1_ACDC_OUT",
+      "x": 220,
+      "y": 340,
+      "rot": 0
+    },
+    {
+      "id": "P_CH1_OUT",
+      "dir": "OUT",
+      "net": "CH1_ATT_OUT",
+      "x": 860,
+      "y": 625,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_R2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 790.0,
+      "y": 325.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 855.0,
+      "y": 330.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_1M",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 630.0,
+      "y": 480.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "RLY1_COIL_P": [
+      "PORT:P_RLY1_P",
+      "K2201.1"
+    ],
+    "RLY1_COIL_N": [
+      "PORT:P_RLY1_N",
+      "K2201.8"
+    ],
+    "CH1_ACDC_OUT": [
+      "PORT:P_CH1_IN",
+      "K2201.3"
+    ],
+    "CH1_ATT20_IN": [
+      "K2201.2",
+      "R2201.1",
+      "C2201.1"
+    ],
+    "CH1_ATT20_MID": [
+      "R2201.2",
+      "C2201.2",
+      "R2202.1",
+      "C2202.1",
+      "K2201.7"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_R2",
+      "R2202.2",
+      "FLAG:F_GND_C2",
+      "C2202.2",
+      "FLAG:F_GND_1M",
+      "R2203.2"
+    ],
+    "CH1_ATT1_DIRECT": [
+      "K2201.4",
+      "K2201.5",
+      "R2203.1"
+    ],
+    "CH1_ATT_OUT": [
+      "PORT:P_CH1_OUT",
+      "K2201.6"
+    ]
+  },
+  "wires": [
+    {
+      "net": "RLY1_COIL_P",
+      "path": [
+        "PORT:P_RLY1_P",
+        [
+          530.0,
+          410.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY1_COIL_P",
+      "path": [
+        [
+          530.0,
+          410.0
+        ],
+        "K2201.1"
+      ]
+    },
+    {
+      "net": "RLY1_COIL_N",
+      "path": [
+        "PORT:P_RLY1_N",
+        [
+          530.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "RLY1_COIL_N",
+      "path": [
+        "K2201.8",
+        [
+          530.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ACDC_OUT",
+      "path": [
+        "PORT:P_CH1_IN",
+        [
+          550.0,
+          340.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ACDC_OUT",
+      "path": [
+        [
+          550.0,
+          340.0
+        ],
+        "K2201.3"
+      ]
+    },
+    {
+      "net": "CH1_ATT20_IN",
+      "path": [
+        [
+          540.0,
+          380.0
+        ],
+        "K2201.2"
+      ]
+    },
+    {
+      "net": "CH1_ATT20_IN",
+      "path": [
+        [
+          540.0,
+          380.0
+        ],
+        [
+          630.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_IN",
+      "path": [
+        [
+          630.0,
+          380.0
+        ],
+        [
+          630.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_IN",
+      "path": [
+        [
+          630.0,
+          415.0
+        ],
+        "R2201.1"
+      ]
+    },
+    {
+      "net": "CH1_ATT20_IN",
+      "path": [
+        [
+          630.0,
+          325.0
+        ],
+        [
+          630.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_IN",
+      "path": [
+        [
+          630.0,
+          325.0
+        ],
+        "C2201.1"
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        "R2201.2",
+        [
+          740.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        [
+          740.0,
+          415.0
+        ],
+        [
+          790.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        [
+          790.0,
+          415.0
+        ],
+        [
+          855.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        "C2201.2",
+        [
+          740.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        [
+          740.0,
+          325.0
+        ],
+        [
+          740.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        "R2202.1",
+        [
+          790.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        "C2202.1",
+        [
+          855.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        [
+          740.0,
+          415.0
+        ],
+        [
+          740.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        [
+          540.0,
+          595.0
+        ],
+        [
+          740.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT20_MID",
+      "path": [
+        "K2201.7",
+        [
+          540.0,
+          595.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R2",
+        "R2202.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "C2202.2"
+      ]
+    },
+    {
+      "net": "CH1_ATT1_DIRECT",
+      "path": [
+        "K2201.4",
+        [
+          595.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT1_DIRECT",
+      "path": [
+        [
+          595.0,
+          450.0
+        ],
+        [
+          595.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT1_DIRECT",
+      "path": [
+        "K2201.5",
+        [
+          595.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT1_DIRECT",
+      "path": [
+        [
+          595.0,
+          510.0
+        ],
+        [
+          595.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT1_DIRECT",
+      "path": [
+        [
+          595.0,
+          550.0
+        ],
+        [
+          630.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT1_DIRECT",
+      "path": [
+        "R2203.1",
+        [
+          630.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_1M",
+        "R2203.2"
+      ]
+    },
+    {
+      "net": "CH1_ATT_OUT",
+      "path": [
+        "K2201.6",
+        [
+          550.0,
+          625.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_ATT_OUT",
+      "path": [
+        [
+          550.0,
+          625.0
+        ],
+        "PORT:P_CH1_OUT"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S22_RLY_CH1_ATT [#24 Tier B] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C2153173 DPDT | RESET(NC)=1:20 (+-60V SAFE DEFAULT: 953k//4.7pF + 50k//82pF) | SET(NO)=1:1 (+-3V: 1M0 to GND)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 250,
+      "text": "CH1 Attenuator: RESET(NC) = 1:20 (+-60V fail-safe default, 1.003M Ohm); SET(NO) = 1:1 (1.00M Ohm). Keep L2/Top GND clear beneath 1M node.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

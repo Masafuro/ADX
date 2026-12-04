@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "RLY5_COIL_P": [
+      "K3501.1"
+    ],
+    "GND_ISO": [
+      "K3501.2",
+      "K3501.7"
+    ],
+    "I_SHUNT_MID": [
+      "K3501.3",
+      "K3501.6"
+    ],
+    "RLY5_COIL_N": [
+      "K3501.8"
+    ]
+  },
+  "errors": []
+}

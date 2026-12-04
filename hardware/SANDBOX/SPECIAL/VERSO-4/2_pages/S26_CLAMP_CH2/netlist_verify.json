@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "NEG_4V0_ANA": [
+      "D2601.1"
+    ],
+    "POS_4V0_ANA": [
+      "D2601.2"
+    ],
+    "CH2_CLAMP_OUT": [
+      "D2601.3",
+      "R2601.2"
+    ],
+    "CH2_ATT_OUT": [
+      "R2601.1"
+    ]
+  },
+  "errors": []
+}

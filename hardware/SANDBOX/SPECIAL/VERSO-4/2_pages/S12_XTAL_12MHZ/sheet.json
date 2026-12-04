@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S12",
+    "parent_ref": "Y1201",
+    "parent_lcsc_id": "C9002",
+    "parent_mpn": "X322512MSB4SI",
+    "rank": "#22 Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 12,
+    "name": "S12_XTAL_12MHZ",
+    "title": "S12: 12.000MHz SYSTEM CRYSTAL — Y1201 X322512MSB4SI (3M PARENT)",
+    "subtitle": "C9002 (+-10ppm, CL=20pF) | C_L1/C_L2 = 33pF C0G (C1663, 2*(20-3)=34pF) | R1201 1k XOUT damping (RP235x spec)"
+  },
+  "components": [
+    {
+      "ref": "Y1201",
+      "value": "12.000MHz 20pF",
+      "role": "[PARENT] 12MHz +-10ppm 20pF Crystal (SMD3225-4P)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "3",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "3",
+          "b": "1"
+        }
+      ],
+      "lcsc_id": "C9002",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1201",
+      "value": "33pF 50V C0G",
+      "role": "12MHz load cap 1 (CL=20pF -> 33pF)",
+      "x": 390,
+      "y": 425,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1202",
+      "value": "33pF 50V C0G",
+      "role": "12MHz load cap 2 (CL=20pF -> 33pF)",
+      "x": 640,
+      "y": 445,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1201",
+      "value": "1k 1%",
+      "role": "RP235x XOUT series drive damping resistor",
+      "x": 720,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21190",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_XTAL_XIN",
+      "dir": "OUT",
+      "net": "XTAL_XIN",
+      "x": 240,
+      "y": 470,
+      "rot": 180
+    },
+    {
+      "id": "P_XTAL_XOUT",
+      "dir": "IN",
+      "net": "XTAL_XOUT",
+      "x": 840,
+      "y": 490,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_P4",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460,
+      "y": 520,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_P2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 580,
+      "y": 430,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 390.0,
+      "y": 385.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 640.0,
+      "y": 405.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "GND_ISO": [
+      "FLAG:F_GND_P4",
+      "Y1201.4",
+      "FLAG:F_GND_P2",
+      "Y1201.2",
+      "FLAG:F_GND_C1",
+      "N_C1201.2",
+      "FLAG:F_GND_C2",
+      "N_C1202.2"
+    ],
+    "XTAL_XIN": [
+      "PORT:P_XTAL_XIN",
+      "Y1201.1",
+      "N_C1201.1"
+    ],
+    "XTAL_XOUT": [
+      "PORT:P_XTAL_XOUT",
+      "R1201.2"
+    ],
+    "XTAL_OSC2": [
+      "Y1201.3",
+      "R1201.1",
+      "N_C1202.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          490.0
+        ],
+        "Y1201.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          460.0,
+          490.0
+        ],
+        "FLAG:F_GND_P4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "Y1201.2",
+        [
+          580.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_P2",
+        [
+          580.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        "PORT:P_XTAL_XIN",
+        [
+          390.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        [
+          390.0,
+          470.0
+        ],
+        "Y1201.1"
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        "N_C1201.1",
+        [
+          390.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C1201.2"
+      ]
+    },
+    {
+      "net": "XTAL_OSC2",
+      "path": [
+        "Y1201.3",
+        [
+          640.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_OSC2",
+      "path": [
+        [
+          640.0,
+          490.0
+        ],
+        "R1201.1"
+      ]
+    },
+    {
+      "net": "XTAL_OSC2",
+      "path": [
+        "N_C1202.1",
+        [
+          640.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "N_C1202.2"
+      ]
+    },
+    {
+      "net": "XTAL_XOUT",
+      "path": [
+        "R1201.2",
+        "PORT:P_XTAL_XOUT"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S12_XTAL_12MHZ [#22 Tier A] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C9002 (+-10ppm, CL=20pF) | C_L1/C_L2 = 33pF C0G (C1663, 2*(20-3)=34pF) | R1201 1k XOUT damping (RP235x spec)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 280,
+      "text": "YXC X322512MSB4SI (C9002): CL=20pF, ESR<=80R. C1=C2=33pF C0G gives Ceff=16.5pF+~3.5pF stray=20pF exact for USB FS.",
+      "size": 8,
+      "color": "#225533",
+      "bold": true
+    }
+  ]
+}

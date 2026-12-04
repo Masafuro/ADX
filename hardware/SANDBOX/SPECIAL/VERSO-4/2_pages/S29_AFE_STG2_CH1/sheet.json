@@ -1,0 +1,576 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-4 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S29",
+    "parent_ref": "U2901",
+    "parent_lcsc_id": "C96626",
+    "parent_mpn": "OPA365AIDBVR",
+    "rank": "#09 Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.2"
+  },
+  "page": {
+    "index": 29,
+    "name": "S29_AFE_STG2_CH1",
+    "title": "S29: CH1 STAGE 2 AFE — U2901 OPA365AIDBVR (3M PARENT)",
+    "subtitle": "C96626 (50MHz, +3V3_ANA SINGLE SUPPLY ONLY! NEVER +-4V0_ANA) | Gain -1/3 (3k/1k 0.1%) + 1.000V center -> 0.00~2.00V to MS9280"
+  },
+  "components": [
+    {
+      "ref": "U2901",
+      "value": "OPA365AIDBVR",
+      "role": "[PARENT] 50MHz R-R Op-Amp CH1 Stage 2 (+3V3_ANA SINGLE SUPPLY ONLY!)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [
+        {
+          "type": "above",
+          "a": "5",
+          "b": "2"
+        },
+        {
+          "type": "right_of",
+          "a": "1",
+          "b": "4"
+        }
+      ],
+      "lcsc_id": "C96626",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C2901",
+      "value": "100nF 50V",
+      "role": "OPA365 +3V3_ANA HF bypass",
+      "x": 460,
+      "y": 570,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C2902",
+      "value": "1uF 25V",
+      "role": "OPA365 +3V3_ANA bulk bypass",
+      "x": 410,
+      "y": 570,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2901",
+      "value": "3.0k 0.1%",
+      "role": "Stage 2 input resistor (Gain = -1k/3k = -1/3, >25MHz BW)",
+      "x": 340,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C136963",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2902",
+      "value": "1.0k 0.1%",
+      "role": "Stage 2 feedback resistor (exact -1/3 gain)",
+      "x": 540,
+      "y": 560,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C110776",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2903",
+      "value": "1.0k 0.1%",
+      "role": "1V0_MID -> +0.750V bias upper resistor",
+      "x": 340,
+      "y": 420,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C110776",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2904",
+      "value": "3.0k 0.1%",
+      "role": "1V0_MID -> +0.750V bias lower resistor",
+      "x": 420,
+      "y": 380,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C136963",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C2903",
+      "value": "100nF 50V",
+      "role": "+0.750V bias noise filter cap",
+      "x": 470,
+      "y": 380,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R2905",
+      "value": "22R 1%",
+      "role": "ADC SHA kickback isolation resistor",
+      "x": 700,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23345",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_ANA",
+      "dir": "IN",
+      "net": "3V3_ANA",
+      "x": 340,
+      "y": 610,
+      "rot": 0
+    },
+    {
+      "id": "P_CH1_BUF_OUT",
+      "dir": "IN",
+      "net": "CH1_BUF_OUT",
+      "x": 200,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_1V0_MID",
+      "dir": "IN",
+      "net": "1V0_MID",
+      "x": 200,
+      "y": 420,
+      "rot": 0
+    },
+    {
+      "id": "P_CH1_ADC_IN",
+      "dir": "OUT",
+      "net": "CH1_ADC_IN",
+      "x": 840,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_C2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 410.0,
+      "y": 540.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 460.0,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_VS",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 540.0,
+      "y": 405.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_R4",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 420.0,
+      "y": 345.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 470.0,
+      "y": 345.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "U2901.5",
+      "C2902.1",
+      "N_C2901.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_C2",
+      "C2902.2",
+      "FLAG:F_GND_C1",
+      "N_C2901.2",
+      "FLAG:F_GND_VS",
+      "U2901.2",
+      "FLAG:F_GND_R4",
+      "R2904.2",
+      "FLAG:F_GND_C3",
+      "C2903.2"
+    ],
+    "CH1_BUF_OUT": [
+      "PORT:P_CH1_BUF_OUT",
+      "R2901.1"
+    ],
+    "CH1_STG2_SUM": [
+      "R2901.2",
+      "U2901.4",
+      "R2902.1"
+    ],
+    "CH1_STG2_OUT": [
+      "U2901.1",
+      "R2902.2",
+      "R2905.1"
+    ],
+    "1V0_MID": [
+      "PORT:P_1V0_MID",
+      "R2903.1"
+    ],
+    "CH1_STG2_VBIAS": [
+      "R2903.2",
+      "U2901.3",
+      "R2904.1",
+      "C2903.1"
+    ],
+    "CH1_ADC_IN": [
+      "PORT:P_CH1_ADC_IN",
+      "R2905.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "PORT:P_3V3_ANA",
+        [
+          410.0,
+          610.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          410.0,
+          610.0
+        ],
+        [
+          460.0,
+          610.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          460.0,
+          610.0
+        ],
+        [
+          540.0,
+          610.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "U2901.5",
+        [
+          540.0,
+          610.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "C2902.1",
+        [
+          410.0,
+          610.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C2901.1",
+        [
+          460.0,
+          610.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C2",
+        "C2902.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C1",
+        "N_C2901.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_VS",
+        "U2901.2"
+      ]
+    },
+    {
+      "net": "CH1_BUF_OUT",
+      "path": [
+        "PORT:P_CH1_BUF_OUT",
+        "R2901.1"
+      ]
+    },
+    {
+      "net": "CH1_STG2_SUM",
+      "path": [
+        "R2901.2",
+        [
+          480.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_SUM",
+      "path": [
+        [
+          480.0,
+          490.0
+        ],
+        "U2901.4"
+      ]
+    },
+    {
+      "net": "CH1_STG2_SUM",
+      "path": [
+        [
+          480.0,
+          490.0
+        ],
+        [
+          480.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_SUM",
+      "path": [
+        [
+          480.0,
+          560.0
+        ],
+        "R2902.1"
+      ]
+    },
+    {
+      "net": "CH1_STG2_OUT",
+      "path": [
+        "U2901.1",
+        [
+          620.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_OUT",
+      "path": [
+        [
+          620.0,
+          480.0
+        ],
+        [
+          620.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_OUT",
+      "path": [
+        "R2902.2",
+        [
+          620.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "1V0_MID",
+      "path": [
+        "PORT:P_1V0_MID",
+        "R2903.1"
+      ]
+    },
+    {
+      "net": "CH1_STG2_VBIAS",
+      "path": [
+        "R2903.2",
+        [
+          420.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_VBIAS",
+      "path": [
+        [
+          420.0,
+          420.0
+        ],
+        [
+          470.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_VBIAS",
+      "path": [
+        [
+          470.0,
+          420.0
+        ],
+        [
+          470.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_VBIAS",
+      "path": [
+        [
+          470.0,
+          470.0
+        ],
+        "U2901.3"
+      ]
+    },
+    {
+      "net": "CH1_STG2_VBIAS",
+      "path": [
+        "R2904.1",
+        [
+          420.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "CH1_STG2_VBIAS",
+      "path": [
+        "C2903.1",
+        [
+          470.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_R4",
+        "R2904.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_C3",
+        "C2903.2"
+      ]
+    },
+    {
+      "net": "CH1_STG2_OUT",
+      "path": [
+        [
+          620.0,
+          480.0
+        ],
+        "R2905.1"
+      ]
+    },
+    {
+      "net": "CH1_ADC_IN",
+      "path": [
+        "R2905.2",
+        "PORT:P_CH1_ADC_IN"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S29_AFE_STG2_CH1 [#09 Tier S] — VERSO-4 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "C96626 (50MHz, +3V3_ANA SINGLE SUPPLY ONLY! NEVER +-4V0_ANA) | Gain -1/3 (3k/1k 0.1%) + 1.000V center -> 0.00~2.00V to MS9280",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 280,
+      "text": "ABSOLUTE INVARIANT: U2901 (OPA365, max 5.5V) MUST run ONLY on +3V3_ANA single supply. NEVER connect +-4V0_ANA!",
+      "size": 9,
+      "color": "#AA1111",
+      "bold": true
+    },
+    {
+      "x": 150,
+      "y": 262,
+      "text": "Transfer function: Vout = 1.000V - (1/3)*CH1_BUF_OUT (+-3.0V -> 0.00V..2.00V for MS9280 Fig 4; auto-clamps <3.3V on overload).",
+      "size": 8,
+      "color": "#225533",
+      "bold": false
+    }
+  ]
+}
