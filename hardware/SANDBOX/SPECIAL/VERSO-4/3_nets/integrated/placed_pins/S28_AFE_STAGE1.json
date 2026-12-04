@@ -1,0 +1,226 @@
+[
+  {
+    "ref": "U2801",
+    "lcsc_id": "C139363",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "53542e10493958f5",
+    "x": 520,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "53542e10493958f5-e6",
+        "number": "1",
+        "name": "OUT/A",
+        "x": 460,
+        "y": 495
+      },
+      "2": {
+        "primitiveId": "53542e10493958f5-e10",
+        "number": "2",
+        "name": "-IN/A",
+        "x": 460,
+        "y": 485
+      },
+      "3": {
+        "primitiveId": "53542e10493958f5-e14",
+        "number": "3",
+        "name": "+IN/A",
+        "x": 460,
+        "y": 475
+      },
+      "4": {
+        "primitiveId": "53542e10493958f5-e18",
+        "number": "4",
+        "name": "-VS",
+        "x": 460,
+        "y": 465
+      },
+      "5": {
+        "primitiveId": "53542e10493958f5-e22",
+        "number": "5",
+        "name": "+IN/B",
+        "x": 580,
+        "y": 465
+      },
+      "6": {
+        "primitiveId": "53542e10493958f5-e26",
+        "number": "6",
+        "name": "-IN/B",
+        "x": 580,
+        "y": 475
+      },
+      "7": {
+        "primitiveId": "53542e10493958f5-e30",
+        "number": "7",
+        "name": "OUT/B",
+        "x": 580,
+        "y": 485
+      },
+      "8": {
+        "primitiveId": "53542e10493958f5-e34",
+        "number": "8",
+        "name": "+VS",
+        "x": 580,
+        "y": 495
+      }
+    }
+  },
+  {
+    "ref": "N_C2801",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "97aba45e56472397",
+    "x": 640,
+    "y": 590,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "97aba45e56472397-e1",
+        "number": "1",
+        "name": "1",
+        "x": 640,
+        "y": 610
+      },
+      "2": {
+        "primitiveId": "97aba45e56472397-e7",
+        "number": "2",
+        "name": "2",
+        "x": 640,
+        "y": 570
+      }
+    }
+  },
+  {
+    "ref": "N_C2802",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "8c387a05c8665306",
+    "x": 360,
+    "y": 380,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "8c387a05c8665306-e1",
+        "number": "1",
+        "name": "1",
+        "x": 360,
+        "y": 400
+      },
+      "2": {
+        "primitiveId": "8c387a05c8665306-e7",
+        "number": "2",
+        "name": "2",
+        "x": 360,
+        "y": 360
+      }
+    }
+  },
+  {
+    "ref": "R2801",
+    "lcsc_id": "C318137",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "015182d0c0c3dd37",
+    "x": 310,
+    "y": 540,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "015182d0c0c3dd37-e8",
+        "number": "1",
+        "name": "1",
+        "x": 290,
+        "y": 540
+      },
+      "2": {
+        "primitiveId": "015182d0c0c3dd37-e4",
+        "number": "2",
+        "name": "2",
+        "x": 330,
+        "y": 540
+      }
+    }
+  },
+  {
+    "ref": "R2802",
+    "lcsc_id": "C95204",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "5c9a50bee3086105",
+    "x": 250,
+    "y": 500,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "5c9a50bee3086105-e7",
+        "number": "1",
+        "name": "1",
+        "x": 250,
+        "y": 520
+      },
+      "2": {
+        "primitiveId": "5c9a50bee3086105-e3",
+        "number": "2",
+        "name": "2",
+        "x": 250,
+        "y": 480
+      }
+    }
+  },
+  {
+    "ref": "R2803",
+    "lcsc_id": "C318137",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "e427167dc7f2c186",
+    "x": 740,
+    "y": 485,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "e427167dc7f2c186-e8",
+        "number": "1",
+        "name": "1",
+        "x": 720,
+        "y": 485
+      },
+      "2": {
+        "primitiveId": "e427167dc7f2c186-e4",
+        "number": "2",
+        "name": "2",
+        "x": 760,
+        "y": 485
+      }
+    }
+  },
+  {
+    "ref": "R2804",
+    "lcsc_id": "C95204",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "984f7f5d57dae3b6",
+    "x": 810,
+    "y": 445,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "984f7f5d57dae3b6-e7",
+        "number": "1",
+        "name": "1",
+        "x": 810,
+        "y": 465
+      },
+      "2": {
+        "primitiveId": "984f7f5d57dae3b6-e3",
+        "number": "2",
+        "name": "2",
+        "x": 810,
+        "y": 425
+      }
+    }
+  }
+]

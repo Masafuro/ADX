@@ -1,0 +1,705 @@
+{
+  "schema_version": "1.1",
+  "gate": "ANDON_G3_NET_RULES",
+  "project": "Sandbox_VERSO4_INTEGRATED_87021",
+  "projectUuid": "e5c8c265fbdb4aab8196ca2b6d683cf2f2b5d1f0dda0a0642feb01595f47b175",
+  "source_sheets_sha256": {
+    "S01_USB_OTG_16P": "75af14c3ed4f7637d57c4ccf6ae02edeca4fb6fab37844924dc99acc9bf3af83",
+    "S02_USB_ESD": "dc08dafa9745081aa8f4b1c49d14653469e324f2a341dc6cb28ad9a2bc896c78",
+    "S03_OTG_EFUSE": "6124af9d8aa3120db4b92fc78dfa170459703e410a618c0346b1cd85fa7e29f0",
+    "S04_USB_ISOLATOR": "722e7d05e34297dff790a29ffb1ea5bb1f1a6f4b439833cf6d647e149535a6d0",
+    "S05_ISO_DCDC_2W": "ac926e3cd9d5fc924a9dca410a62128367f2be478ffbc245e45a4a140f424eb8",
+    "S06_DUAL_LDO_ANA": "4af0133401ec566c1c71bd9e47c38c509c982d5e5086d0ee3c4c16cab5b73529",
+    "S07_LDO_3V3_DIG": "ebe8e32372c19e30327562ea5e3a55110bd636b8b9c18d934acc50c0b08aae3d",
+    "S08_LDO_3V3_ANA": "dc34be494aa8fb2a5e0d9cdc81aa714a85f94cd236eb688fc5b79b8a9ce81c76",
+    "S09_VREF_2V5": "70b86538dd0cdce3ac474c151c569a0240af6a036db7985d6d2199c5ea59904c",
+    "S10_OPA_REF_OHM": "62db4e6ef7393ae91d152f25b4b7dfb6672e291eab162ca91280dda0f551373e",
+    "S11_MCU_RP2354B": "b3f0a2d4a66fa5abd2a3ab983dc7772fdef33b0d1de599ce33661053872c1439",
+    "S12_XTAL_12MHZ": "f7786d3f66c777af9d59a528c307a82142b3399b6b9b43a630ff4ac0c0e00ecd",
+    "S13_SW_BOOTSEL": "44689711f4e6f5a4fc6d60acb3b5635a321d7f2a2e6f5e302166655627928c63",
+    "S14_SR1_RLY_CTRL": "93f515930a6b3e4a8a85547ae67d66df5920ca0fcad8efcdd632e1ad67817299",
+    "S15_SR2_SYS_CTRL": "09d21c6ee110bdc8464a1d5b3b77c98e142cebf7e464120f33532df2421fddb2",
+    "S16_HBR_RLY1": "c263d5cc6b6c2552166823337ede747a5389f97821c33f4addc92c95d116eb0b",
+    "S17_HBR_RLY2": "fb2c36b048cadb282cb228146f5bb9a749a63bfb93120e1941ab4d0d6d104434",
+    "S18_HBR_RLY3": "82850f1740344f0b76f7194575a8aff4480f25a05285ec554515d5c5844c7f72",
+    "S19_HBR_RLY4": "1b3a3deac8e713c63b51131a2efaf32348d69228b6483c57c573a38903b39a2f",
+    "S20_DRV_BUZZER": "87ded21dae1ad530ce95787a657a771f0fc39dff7049c9d54df00970e1fe22d3",
+    "S21_RLY_ACDC": "a607270adb6cbcf5e33de3b011f3bdb559e756f15a94dd1b8244b5de839ee04e",
+    "S22_RLY_CH1_ATT": "082cdd6c8f3799465b38973e34ef25755c0c6cc07a3ae048de5d822a2d43dcc4",
+    "S23_RLY_CH2_ATT": "59a0d7651d2095bea532ed4200ef82eaaa28fa215f7ffb598172dc99a9511d78",
+    "S24_RLY_CH2_GEN": "36c0289ab9a0402c103b6449b44cc9c70e193ff9b71befb73df3ef964f12380e",
+    "S25_CLAMP_CH1": "6e5d4f5a297a04dc3f811d9f7decdbd88b2a4ed5de78ded991a21365cfeb0804",
+    "S26_CLAMP_CH2": "d6bfba4e7efcf1dd49a4878ac64c661f0617f5604afa3d0f94589dce33a91186",
+    "S27_PHOTOMOS_OHM": "fa74a70f56e39f9d8c553352f2a4fceab7a519784e387b0ab1e7c9de7ececd84",
+    "S28_AFE_STAGE1": "883fbd896ce8de8418b326d3f130a6eb99cd83fe19ad0df012ed1d8187b0b117",
+    "S29_AFE_STG2_CH1": "1d2ae8910795e4f59518aadc17c63c795ce00029a6de1b3a100cf2840168ec9c",
+    "S30_AFE_STG2_CH2": "289a686b13c3e5894085ebde9fdba6c0133805c656c3c7922a71335b0ebfe321",
+    "S31_ADC_CH1": "7fe740bc697763a15c861d0a514e5233ce547dfc70fc7cf22859fd25a0a2dec8",
+    "S32_ADC_CH2": "51cf53159dda28d7a8c8f09277c06dcb5889d87d24e16f57d6edc4ca0ae315b9",
+    "S33_DMM_ADS131M04": "12b0d0bf6d6ef45954dee1524e246826ee2e09f9310797a91d0c108979e364c7",
+    "S34_HBR_RLY5": "11ebb8650d70f58ca53200381bdfb7f164fe5d10cfae2e1121c6c87f7e89fc64",
+    "S35_RLY_SHUNT": "90fbd204d0b0f91ac9395319403a3ed2afe27668176294a5b99a834f84128a9a",
+    "S36_DAC_MS9708": "57edb9e779611900e347ab327257fad97a8ac03ac3e7d96358134567e5402dae",
+    "S37_AWG_AMP": "436e5f32d1b595f46be86584d795b4a666bb6cb1bd6893cccbf725e9b0143b9c",
+    "S38_CLAMP_AWG": "5051ba5ef1bbec9aa243de69cd33c011d7d631f76c0e5b1e80ee98220ddae240",
+    "S39_EXP_IDC20P": "773f46fef5999f834d2c24881e8672fbe2f82836861138db3e11b3d1baf2b8bb",
+    "S40_LA_BUF": "d15c0e7237e03d78d6e73c2734bf78c3a054f0e64973498a9ff1fd59ed2dab10",
+    "S41_LA_ESD_LO": "da3c1de328a1b755dcb347547f89aa460731caa4248a8dbaac8b95960c2f7b01",
+    "S42_LA_ESD_HI": "b5f5fbeafe9f6aa6da474172cb6f87378dbe4a37d5194ba643d2f97970947697",
+    "S43_TRIG_ESD": "59fdf802d0b23bc353b939ff72376e72e9e6c0d38ca5c22f675d1936caa2b347",
+    "S44_POD_PWR_SW": "5674a6d61706000d05b06e6b08b76599267923e4b7c8a4283eda86a83a5de2f5"
+  },
+  "stackup": "JLCPCB 4-Layer JLC04161H-7628 1.6mm FR4-TG155 1oz (L1 Sig / L2 Solid GND / L3 Power+Sig / L4 Sig)",
+  "global_drc_defaults_mm": {
+    "min_trace_width": 0.18,
+    "default_trace_width": 0.22,
+    "min_via_drill": 0.3,
+    "min_via_od": 0.6,
+    "min_clearance": 0.2,
+    "pad_fanout_clearance": 0.15,
+    "copper_to_board_outline": 0.5,
+    "galvanic_barrier_clearance": 5.0
+  },
+  "region_rules_phase4_5": [],
+  "net_classes": [
+    {
+      "name": "GND_ISO",
+      "priority_tier": "T0_PLANE_AND_SANCTUARY",
+      "color": "#2E7D32",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.4,
+        "max": 3.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "GND_ISO"
+      ],
+      "rationale": "Isolated measurement domain continuous solid L2 reference plane (GND_ISO). Strictly separated >=5.0mm (milled isolation slit + copper void on all 4 layers) from HOST GND_OTG. Voided beneath S22/S23 1M Ohm attenuator nodes. min=0.20mm fits RP2354B QFN-80 0.221mm pads."
+    },
+    {
+      "name": "GND_OTG",
+      "priority_tier": "T0_PLANE_AND_SANCTUARY",
+      "color": "#1B5E20",
+      "trace_width_mm": {
+        "min": 0.25,
+        "default": 0.5,
+        "max": 3.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "GND_OTG"
+      ],
+      "rationale": "Host USB-C OTG domain ground plane (S01..S05 ONLY). Intra-domain routing clearance 0.20mm fits J0101 USB-C B1/B12 pad-to-slot 0.236mm geometry cleanly (0 footprint DRC); strictly >=5.0mm galvanic barrier to ALL ISO_MEAS nets across all 4 layers (TOPO-01)."
+    },
+    {
+      "name": "SHUNT_4A",
+      "priority_tier": "T1_CRITICAL_HV_SHUNT_ISO",
+      "color": "#B71C1C",
+      "trace_width_mm": {
+        "min": 1.0,
+        "default": 2.0,
+        "max": 4.0
+      },
+      "via_mm": {
+        "od": 0.8,
+        "drill": 0.4
+      },
+      "routing_clearance_mm": 0.3,
+      "pad_fanout_clearance_mm": 0.2,
+      "nets": [
+        "I_IN_RAW",
+        "I_SHUNT_HI_P"
+      ],
+      "rationale": "4A DMM current measurement primary trunk: I_IN_RAW (J3301 [mA/A] -> F3301 RL60-300 3A PTC, 6A trip) and I_SHUNT_HI_P (F3301 -> R3301 50mR 2512 shunt). Heavy >=2.0mm pour/trace (dT=10.3C @ 4A, 25.8C @ 6A trip); Kelvin K_NT3301 taps inner pad edge."
+    },
+    {
+      "name": "SHUNT_MID_4A",
+      "priority_tier": "T1_CRITICAL_HV_SHUNT_ISO",
+      "color": "#C62828",
+      "trace_width_mm": {
+        "min": 0.8,
+        "default": 1.5,
+        "max": 3.0
+      },
+      "via_mm": {
+        "od": 0.8,
+        "drill": 0.4
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "I_SHUNT_MID"
+      ],
+      "rationale": "4A mid-shunt node between R3301 (50mR), R3302 (10R), D3301/D3302 (S3MB), and K3501 (G6KU-2F-Y 2 poles parallel, 0.800mm pads). Kelvin K_NT3302/K_NT3303 tap inner shunt pads."
+    },
+    {
+      "name": "HV_60V_AFE",
+      "priority_tier": "T1_CRITICAL_HV_SHUNT_ISO",
+      "color": "#AD1457",
+      "trace_width_mm": {
+        "min": 0.25,
+        "default": 0.35,
+        "max": 1.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.5,
+      "pad_fanout_clearance_mm": 0.25,
+      "nets": [
+        "CH1_ACDC_OUT",
+        "CH1_AC_NODE",
+        "CH1_ATT1_DIRECT",
+        "CH1_ATT20_IN",
+        "CH1_ATT20_MID",
+        "CH1_ATT_OUT",
+        "CH1_OHM_INJ",
+        "CH2_ACDC_OUT",
+        "CH2_AC_NODE",
+        "CH2_ATT1_DIRECT",
+        "CH2_ATT20_IN",
+        "CH2_ATT20_MID",
+        "CH2_ATT_OUT",
+        "CH2_GEN_BANANA",
+        "CH2_INPUT_RAW"
+      ],
+      "rationale": "+-60V rated front-end banana/AC-DC/1:20 attenuator/CH2-GEN relay nets (all pads >=0.800mm). >=0.50mm routing clearance (>2x IPC-2221B 60V spec) and L2 GND void beneath 1M Ohm nodes for minimal stray C."
+    },
+    {
+      "name": "USB_DIFF_90R",
+      "priority_tier": "T1_CRITICAL_HV_SHUNT_ISO",
+      "color": "#6A1B9A",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.22,
+        "max": 0.35
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "MCU_USB_DM",
+        "MCU_USB_DP",
+        "USB_ISO_DDM",
+        "USB_ISO_DDP",
+        "USB_ISO_DM",
+        "USB_ISO_DP",
+        "USB_ISO_UDM",
+        "USB_ISO_UDP",
+        "USB_OTG_DM",
+        "USB_OTG_DM_RAW",
+        "USB_OTG_DP",
+        "USB_OTG_DP_RAW"
+      ],
+      "rationale": "USB 2.0 FS 12Mbps 90-ohm differential pairs (Host side over GND_OTG, Isolated side over GND_ISO; 4-layer JLC04161H-7628 0.22mm width / 0.18mm gap, P2P mismatch <=0.5mm)."
+    },
+    {
+      "name": "XTAL_12M",
+      "priority_tier": "T1_CRITICAL_HV_SHUNT_ISO",
+      "color": "#00838F",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.22,
+        "max": 0.35
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.3,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "XTAL_OSC2",
+        "XTAL_XIN",
+        "XTAL_XOUT"
+      ],
+      "rationale": "RP2354B 12MHz fundamental crystal oscillator loop (<=10mm ultra-short, unbroken L2 GND_ISO sanctuary, >=0.30mm guard clearance, zero noisy trace crossings)."
+    },
+    {
+      "name": "KELVIN_SENSE",
+      "priority_tier": "T2_PRECISION_ANALOG",
+      "color": "#00695C",
+      "trace_width_mm": {
+        "min": 0.18,
+        "default": 0.2,
+        "max": 0.4
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "CH1_DMM_IN",
+        "CH2_DMM_IN",
+        "DMM_LDO_CAP",
+        "I_SENSE_HI_N",
+        "I_SENSE_HI_P",
+        "I_SENSE_LO_N",
+        "I_SENSE_LO_P"
+      ],
+      "rationale": "24-bit ADS131M04 4-wire Kelvin differential current-sense pairs (isolated via K_NT3301..04, 0.200mm thin pins) & CH1/CH2 precision DMM inputs. Route as tight matched differential pairs away from switching loops."
+    },
+    {
+      "name": "AFE_AWG_ANALOG",
+      "priority_tier": "T2_PRECISION_ANALOG",
+      "color": "#0097A7",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.25,
+        "max": 0.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "ADC1_REFBF",
+        "ADC1_REFTF",
+        "ADC1_VREF",
+        "ADC2_REFBF",
+        "ADC2_REFTF",
+        "ADC2_VREF",
+        "AWG_BUF_OUT",
+        "AWG_DIFF_N",
+        "AWG_DIFF_P",
+        "AWG_INA_N",
+        "AWG_INA_P",
+        "AWG_INB_N",
+        "AWG_OUT_NODE",
+        "AWG_STG1_OUT",
+        "CH1_ADC_IN",
+        "CH1_BUF_OUT",
+        "CH1_CLAMP_OUT",
+        "CH1_STG2_OUT",
+        "CH1_STG2_SUM",
+        "CH1_STG2_VBIAS",
+        "CH2_ADC_IN",
+        "CH2_BUF_OUT",
+        "CH2_CLAMP_OUT",
+        "CH2_STG2_OUT",
+        "CH2_STG2_SUM",
+        "CH2_STG2_VBIAS",
+        "DAC_COMP1",
+        "DAC_COMP2",
+        "DAC_FSADJ",
+        "DAC_IOUTA",
+        "DAC_IOUTB",
+        "DAC_REFIO",
+        "OHM_MOS_IN"
+      ],
+      "rationale": "Precision 35MSPS oscilloscope AFE (OPA2197 -> OPA365 -> MS9280) and 125MSPS AWG analog signal chain (MS9708 -> LC LPF -> LMH6643 -> 50R). Short low-capacitance paths over quiet L2 GND_ISO."
+    },
+    {
+      "name": "POWER_5V_TRUNK",
+      "priority_tier": "T3_POWER_RAILS",
+      "color": "#D32F2F",
+      "trace_width_mm": {
+        "min": 0.5,
+        "default": 0.8,
+        "max": 2.5
+      },
+      "via_mm": {
+        "od": 0.7,
+        "drill": 0.35
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "5V_ISO_RAW",
+        "5V_OTG_LIM",
+        "POS_4V0_ANA"
+      ],
+      "rationale": "5V primary/secondary filtered trunks (5V_OTG_LIM, 5V_ISO_RAW) and POS_4V0_ANA rail (all pads >=0.574mm). Zero narrow-pad compromise."
+    },
+    {
+      "name": "POWER_OTG_IN",
+      "priority_tier": "T3_POWER_RAILS",
+      "color": "#E53935",
+      "trace_width_mm": {
+        "min": 0.3,
+        "default": 0.8,
+        "max": 2.5
+      },
+      "via_mm": {
+        "od": 0.7,
+        "drill": 0.35
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "5V_OTG_RAW",
+        "USB_ISO_VDD1"
+      ],
+      "rationale": "HOST_OTG 5V raw entry (5V_OTG_RAW, 4x 0.300mm USB-C pins paralleled into >=0.80mm trunk) and U0401 Side-1 internal 3.3V LDO output (USB_ISO_VDD1, 0.574mm pads) — kept strictly in HOST_OTG power class."
+    },
+    {
+      "name": "POWER_ISO_BUS",
+      "priority_tier": "T3_POWER_RAILS",
+      "color": "#F57C00",
+      "trace_width_mm": {
+        "min": 0.24,
+        "default": 0.5,
+        "max": 2.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "3V3_DIG",
+        "3V3_POD",
+        "5V_ISO",
+        "NEG_4V0_ANA"
+      ],
+      "rationale": "Isolated ISO_MEAS power rails (5V_ISO, 3V3_DIG, 3V3_POD, NEG_4V0_ANA — 100% pure ISO domain). Default 0.50mm–1.00mm trunk; min=0.24mm cleanly fits DRV8837 WSON-8 0.249mm pads with zero Constraint Regions."
+    },
+    {
+      "name": "POWER_ANA_3V3",
+      "priority_tier": "T3_POWER_RAILS",
+      "color": "#FF8F00",
+      "trace_width_mm": {
+        "min": 0.3,
+        "default": 0.5,
+        "max": 1.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "1V0_MID",
+        "2V5_REF",
+        "3V3_ANA",
+        "OHM_REF_SRC",
+        "REF_1V0_DIV",
+        "VREF_NR"
+      ],
+      "rationale": "Dedicated ultra-low-noise 3V3_ANA (TPS7A2033 7uVrms), 2V5_REF (REF5025), 1V0_MID, and OHM_REF_SRC rails (all pads >=0.343mm). Star-routed away from digital switching currents."
+    },
+    {
+      "name": "POWER_FINE_MCU",
+      "priority_tier": "T3_POWER_RAILS",
+      "color": "#FB8C00",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.25,
+        "max": 0.8
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.18,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "1V1_DVDD",
+        "LM27762_C1N",
+        "LM27762_C1P",
+        "LM27762_CP",
+        "LM27762_FBN",
+        "LM27762_FBP",
+        "LM27762_VIN",
+        "LM27762_VOUTP",
+        "MCU_IOVDD",
+        "MCU_VREG_LX",
+        "MCU_VREG_VIN",
+        "OTG_EFUSE_IN",
+        "OTG_EFUSE_OUT"
+      ],
+      "rationale": "Fine-pitch IC local power branches isolated downstream of N_NT0301/02 (TPS2553D), N_NT0601/02 (LM27762 WSON-12), and N_NT1101/02 (RP2354B QFN-80 + 1V1 SMPS). Every pin >=0.200mm."
+    },
+    {
+      "name": "HS_ADC_DAC_LA",
+      "priority_tier": "T4_HS_PARALLEL_BUS",
+      "color": "#3949AB",
+      "trace_width_mm": {
+        "min": 0.18,
+        "default": 0.2,
+        "max": 0.4
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "ADC1_CLK_DAMP",
+        "ADC1_D0",
+        "ADC1_D1",
+        "ADC1_D2",
+        "ADC1_D3",
+        "ADC1_D4",
+        "ADC1_D5",
+        "ADC1_D6",
+        "ADC1_D7",
+        "ADC1_D8",
+        "ADC1_D9",
+        "ADC2_CLK_DAMP",
+        "ADC2_D0",
+        "ADC2_D1",
+        "ADC2_D2",
+        "ADC2_D3",
+        "ADC2_D4",
+        "ADC2_D5",
+        "ADC2_D6",
+        "ADC2_D7",
+        "ADC2_D8",
+        "ADC2_D9",
+        "ADC_CLK",
+        "DAC_CLK",
+        "DAC_CLK_DAMP",
+        "DAC_D0",
+        "DAC_D1",
+        "DAC_D2",
+        "DAC_D3",
+        "DAC_D4",
+        "DAC_D5",
+        "DAC_D6",
+        "DAC_D7",
+        "DMM_CLKIN",
+        "DMM_CS_N",
+        "DMM_DRDY_N",
+        "LA_D0",
+        "LA_D1",
+        "LA_D2",
+        "LA_D3",
+        "LA_D4",
+        "LA_D5",
+        "LA_D6",
+        "LA_D7",
+        "LA_DIR",
+        "LA_EXT_D0",
+        "LA_EXT_D1",
+        "LA_EXT_D2",
+        "LA_EXT_D3",
+        "LA_EXT_D4",
+        "LA_EXT_D5",
+        "LA_EXT_D6",
+        "LA_EXT_D7",
+        "LA_PIN_D0",
+        "LA_PIN_D1",
+        "LA_PIN_D2",
+        "LA_PIN_D3",
+        "LA_PIN_D4",
+        "LA_PIN_D5",
+        "LA_PIN_D6",
+        "LA_PIN_D7",
+        "SPI1_MISO",
+        "SPI1_MOSI",
+        "SPI1_SCK",
+        "TRIG_AUX",
+        "TRIG_AUX_EXT",
+        "TRIG_ESD_NODE"
+      ],
+      "rationale": "35MSPS ADC1/2 parallel buses, 125MSPS DAC bus, 100MSPS 8ch LA bus, SPI1 (ADS131M04 + 74HC595x2), and TRIG_AUX. Cleanly fits RP2354B 0.221mm pads; keep clock nets shielded/length-conscious."
+    },
+    {
+      "name": "CTRL_RELAY_STD",
+      "priority_tier": "T5_CTRL_RELAY_LOCAL",
+      "color": "#1976D2",
+      "trace_width_mm": {
+        "min": 0.18,
+        "default": 0.22,
+        "max": 0.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "ADC_PWDN",
+        "BOOTSEL_N",
+        "BOOTSEL_SW",
+        "BUZZER_PWM",
+        "BUZ_DRAIN",
+        "BUZ_GATE",
+        "DAC_SLEEP",
+        "DMM_SYNC_N",
+        "LA_OE_N",
+        "MCU_RUN",
+        "MCU_SWCLK",
+        "MCU_SWDIO",
+        "OHM_LED_A",
+        "OHM_SRC_EN",
+        "OTG_EFUSE_EN",
+        "OTG_EFUSE_FAULT",
+        "OTG_EFUSE_ILIM",
+        "POD_3V3_EN",
+        "POD_FAULT_N",
+        "POD_ILIM",
+        "PWR_LED_A",
+        "RLY1_COIL_N",
+        "RLY1_COIL_P",
+        "RLY1_IN1",
+        "RLY1_IN2",
+        "RLY2_COIL_N",
+        "RLY2_COIL_P",
+        "RLY2_IN1",
+        "RLY2_IN2",
+        "RLY3_COIL_N",
+        "RLY3_COIL_P",
+        "RLY3_IN1",
+        "RLY3_IN2",
+        "RLY4_COIL_N",
+        "RLY4_COIL_P",
+        "RLY4_IN1",
+        "RLY4_IN2",
+        "RLY5_COIL_N",
+        "RLY5_COIL_P",
+        "RLY5_IN1",
+        "RLY5_IN2",
+        "SR_CHAIN_DATA",
+        "SR_LATCH",
+        "SR_OE_N",
+        "USB_CC1",
+        "USB_CC2"
+      ],
+      "rationale": "Low-speed relay H-bridge coils (21.1mA), 74HC595 control lines, buzzer PWM, BOOTSEL, SWD, USB CC1/CC2, and local bias/fault nets."
+    }
+  ],
+  "differential_pairs": [
+    {
+      "name": "USB_OTG_RAW",
+      "positive": "USB_OTG_DP_RAW",
+      "negative": "USB_OTG_DM_RAW",
+      "target_z_ohm": 90,
+      "trace_width_mm": 0.22,
+      "gap_mm": 0.18,
+      "max_length_mismatch_mm": 0.5
+    },
+    {
+      "name": "USB_OTG",
+      "positive": "USB_OTG_DP",
+      "negative": "USB_OTG_DM",
+      "target_z_ohm": 90,
+      "trace_width_mm": 0.22,
+      "gap_mm": 0.18,
+      "max_length_mismatch_mm": 0.5
+    },
+    {
+      "name": "USB_ISO_U",
+      "positive": "USB_ISO_UDP",
+      "negative": "USB_ISO_UDM",
+      "target_z_ohm": 90,
+      "trace_width_mm": 0.22,
+      "gap_mm": 0.18,
+      "max_length_mismatch_mm": 0.5
+    },
+    {
+      "name": "USB_ISO_D",
+      "positive": "USB_ISO_DDP",
+      "negative": "USB_ISO_DDM",
+      "target_z_ohm": 90,
+      "trace_width_mm": 0.22,
+      "gap_mm": 0.18,
+      "max_length_mismatch_mm": 0.5
+    },
+    {
+      "name": "USB_ISO",
+      "positive": "USB_ISO_DP",
+      "negative": "USB_ISO_DM",
+      "target_z_ohm": 90,
+      "trace_width_mm": 0.22,
+      "gap_mm": 0.18,
+      "max_length_mismatch_mm": 0.5
+    },
+    {
+      "name": "MCU_USB",
+      "positive": "MCU_USB_DP",
+      "negative": "MCU_USB_DM",
+      "target_z_ohm": 90,
+      "trace_width_mm": 0.22,
+      "gap_mm": 0.18,
+      "max_length_mismatch_mm": 0.5
+    }
+  ],
+  "per_net_clearance_overrides": [],
+  "topological_contracts": [
+    {
+      "id": "TOPO-01",
+      "rule": "GALVANIC ISOLATION SLIT >= 5.0 mm",
+      "detail": "Maintain >= 5.0 mm physical copper void (all 4 layers) + routed air slit between HOST_OTG domain (S01..S05 left) and ISO_MEAS domain (S04..S44 right). ONLY PS0501 (6.12mm clearance) and U0401 (wide-body SOIC-16 7.5mm) may straddle the barrier."
+    },
+    {
+      "id": "TOPO-02",
+      "rule": "4-LAYER STACKUP (L1 Sig / L2 Solid GND / L3 Power+Sig / L4 Sig)",
+      "detail": "JLCPCB JLC04161H-7628 1.6mm 1oz. L2 is unbroken GND_OTG (left of slit) and unbroken GND_ISO (right of slit)."
+    },
+    {
+      "id": "TOPO-03",
+      "rule": "1M OHM ATTENUATOR GND VOID",
+      "detail": "Cut L2 GND_ISO pour directly beneath S22/S23 1M Ohm attenuator nodes (R2201/R2301/C2201/C2301/K2201/K2301) to keep parasitic capacitance within 7.58pF budget."
+    },
+    {
+      "id": "TOPO-04",
+      "rule": "4-WIRE KELVIN SHUNT TAP & 4A GND_ISO RETURN",
+      "detail": "K_NT3301..K_NT3304 tap inner edges of R3301 (50mR 2512) and R3302 (10R 1206) symmetrically; I_SENSE_HI/LO pairs NEVER share high-current 4A copper paths. Route 4A return (K3501.2/7 & D3301/D3302 -> J2102 [COM]) via direct Top copper pour + >=4 stitched 0.60/0.30mm vias to L2 GND_ISO, separated from quiet analog ground."
+    },
+    {
+      "id": "TOPO-05",
+      "rule": "RP2354B SMPS & XTAL SANCTUARY",
+      "detail": "Place N_C1105/N_C1106 (4.7uF 1206) and L1101 (3.3uH, check white-dot polarity!) < 2mm from U1101 Pins 62-65. Keep Y1201 + 33pF caps < 8mm from Pins 30-31 over solid L2 GND_ISO."
+    },
+    {
+      "id": "TOPO-06",
+      "rule": "ANALOG / DIGITAL PARTITIONING",
+      "detail": "Place S21..S38 (AFE, Relays, DMM, ADCs, DAC, AWG, +-4V0, 2V5_REF) in quiet top/left analog half; S11..S20 & S39..S44 (MCU, SR, LA, 20P Header) in digital bottom/right half."
+    },
+    {
+      "id": "TOPO-07",
+      "rule": "BANANA & EXPANSION EDGE PLACEMENT",
+      "detail": "Top edge: J2101 [CH1], J2102 [COM], J2401 [CH2/GEN], J3301 [mA/A] (4x safety banana wire pads). Bottom edge: J0101 USB-C OTG. Right edge: CN3901 20P RA Box Header."
+    },
+    {
+      "id": "TOPO-08",
+      "rule": "THERMAL COPPER FOR LDOs & SHUNT",
+      "detail": "Provide generous GND_ISO thermal copper & vias on U0701/U0801 (TPS7A2033 Pin 2), U0601 (LM27762 EP), U1101 (RP2354B EP), and R3301 (50mR 2512)."
+    },
+    {
+      "id": "TOPO-09",
+      "rule": "TPS2553D ILIM SHORT TRACE",
+      "detail": "Keep R0302 (68k) and R4402 (232k) < 2mm from TPS2553D Pin 5 (ILIM) per TI SLVSDL7 p.15."
+    },
+    {
+      "id": "TOPO-10",
+      "rule": "CONSTRAINT REGION = 0 & VIA DRILL >= 0.30mm",
+      "detail": "Zero Constraint Regions permitted; all vias >= 0.30mm drill / 0.60mm OD; all 10 NT*/K_NT* pads verified with addIntoBom=false."
+    },
+    {
+      "id": "TOPO-11",
+      "rule": "DFM / NO-WASH PIEZO, SW1301 NC KEEPOUT & SILK POLARITY",
+      "detail": "BZ2001 (PKLCS1212E4001-R1) is unsealed -> no-clean flux only. Keep unrelated copper/traces clear of SW1301 NC pins 2/4 (internally bridged to 1/3). Verify LED1501 (KT-0603G) cathode mark and L1101 dot in JLCPCB 3D/CPL preview."
+    },
+    {
+      "id": "TOPO-12",
+      "rule": "HIGH-VOLTAGE ISOLATION SILK & WARNING",
+      "detail": "Mark 5.0mm galvanic isolation boundary clearly on Top & Bottom silkscreen in G8 (HOST 5V OTG | 2.5kV ISO BARRIER | +-60V / 3A MEAS)."
+    }
+  ]
+}

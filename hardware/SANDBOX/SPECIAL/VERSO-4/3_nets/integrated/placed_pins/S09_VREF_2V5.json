@@ -1,0 +1,200 @@
+[
+  {
+    "ref": "U0901",
+    "lcsc_id": "C2156492",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "8c7b5ff231750b4f",
+    "x": 520,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "8c7b5ff231750b4f-e5",
+        "number": "1",
+        "name": "DNC",
+        "x": 465,
+        "y": 495
+      },
+      "2": {
+        "primitiveId": "8c7b5ff231750b4f-e9",
+        "number": "2",
+        "name": "VIN",
+        "x": 465,
+        "y": 485
+      },
+      "3": {
+        "primitiveId": "8c7b5ff231750b4f-e13",
+        "number": "3",
+        "name": "TEMP",
+        "x": 465,
+        "y": 475
+      },
+      "4": {
+        "primitiveId": "8c7b5ff231750b4f-e17",
+        "number": "4",
+        "name": "GND",
+        "x": 465,
+        "y": 465
+      },
+      "5": {
+        "primitiveId": "8c7b5ff231750b4f-e21",
+        "number": "5",
+        "name": "TRIM/NR",
+        "x": 575,
+        "y": 465
+      },
+      "6": {
+        "primitiveId": "8c7b5ff231750b4f-e25",
+        "number": "6",
+        "name": "VOUT",
+        "x": 575,
+        "y": 475
+      },
+      "7": {
+        "primitiveId": "8c7b5ff231750b4f-e29",
+        "number": "7",
+        "name": "NC",
+        "x": 575,
+        "y": 485
+      },
+      "8": {
+        "primitiveId": "8c7b5ff231750b4f-e33",
+        "number": "8",
+        "name": "DNC",
+        "x": 575,
+        "y": 495
+      }
+    }
+  },
+  {
+    "ref": "N_C0901",
+    "lcsc_id": "C28323",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "efcfa2329d77c7e4",
+    "x": 320,
+    "y": 520,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "efcfa2329d77c7e4-e5",
+        "number": "1",
+        "name": "1",
+        "x": 320,
+        "y": 535
+      },
+      "2": {
+        "primitiveId": "efcfa2329d77c7e4-e9",
+        "number": "2",
+        "name": "2",
+        "x": 320,
+        "y": 505
+      }
+    }
+  },
+  {
+    "ref": "N_C0902",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "323daa9b62001401",
+    "x": 380,
+    "y": 520,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "323daa9b62001401-e1",
+        "number": "1",
+        "name": "1",
+        "x": 380,
+        "y": 540
+      },
+      "2": {
+        "primitiveId": "323daa9b62001401-e7",
+        "number": "2",
+        "name": "2",
+        "x": 380,
+        "y": 500
+      }
+    }
+  },
+  {
+    "ref": "N_C0903",
+    "lcsc_id": "C28323",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "6b0d5fb1455ba88a",
+    "x": 700,
+    "y": 500,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "6b0d5fb1455ba88a-e5",
+        "number": "1",
+        "name": "1",
+        "x": 700,
+        "y": 515
+      },
+      "2": {
+        "primitiveId": "6b0d5fb1455ba88a-e9",
+        "number": "2",
+        "name": "2",
+        "x": 700,
+        "y": 485
+      }
+    }
+  },
+  {
+    "ref": "C0904",
+    "lcsc_id": "C15850",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "32c89661cd615471",
+    "x": 760,
+    "y": 500,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "32c89661cd615471-e10",
+        "number": "1",
+        "name": "1",
+        "x": 760,
+        "y": 520
+      },
+      "2": {
+        "primitiveId": "32c89661cd615471-e4",
+        "number": "2",
+        "name": "2",
+        "x": 760,
+        "y": 480
+      }
+    }
+  },
+  {
+    "ref": "N_C0905",
+    "lcsc_id": "C28323",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "b90a92467c2d42e3",
+    "x": 640,
+    "y": 415,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "b90a92467c2d42e3-e5",
+        "number": "1",
+        "name": "1",
+        "x": 640,
+        "y": 430
+      },
+      "2": {
+        "primitiveId": "b90a92467c2d42e3-e9",
+        "number": "2",
+        "name": "2",
+        "x": 640,
+        "y": 400
+      }
+    }
+  }
+]

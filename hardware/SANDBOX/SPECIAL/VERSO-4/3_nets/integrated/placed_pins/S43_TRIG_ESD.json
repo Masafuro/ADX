@@ -1,0 +1,108 @@
+[
+  {
+    "ref": "U4301",
+    "lcsc_id": "C2827654",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "78e88d92b7bc50be",
+    "x": 520,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "78e88d92b7bc50be-e5",
+        "number": "1",
+        "name": "IO1",
+        "x": 480,
+        "y": 490
+      },
+      "2": {
+        "primitiveId": "78e88d92b7bc50be-e9",
+        "number": "2",
+        "name": "GND",
+        "x": 480,
+        "y": 480
+      },
+      "3": {
+        "primitiveId": "78e88d92b7bc50be-e13",
+        "number": "3",
+        "name": "IO2",
+        "x": 480,
+        "y": 470
+      },
+      "4": {
+        "primitiveId": "78e88d92b7bc50be-e17",
+        "number": "4",
+        "name": "IO2",
+        "x": 560,
+        "y": 470
+      },
+      "5": {
+        "primitiveId": "78e88d92b7bc50be-e21",
+        "number": "5",
+        "name": "VBUS",
+        "x": 560,
+        "y": 480
+      },
+      "6": {
+        "primitiveId": "78e88d92b7bc50be-e25",
+        "number": "6",
+        "name": "IO1",
+        "x": 560,
+        "y": 490
+      }
+    }
+  },
+  {
+    "ref": "R4301",
+    "lcsc_id": "C22962",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "0b416f648ab0186b",
+    "x": 330,
+    "y": 520,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "0b416f648ab0186b-e7",
+        "number": "1",
+        "name": "1",
+        "x": 310,
+        "y": 520
+      },
+      "2": {
+        "primitiveId": "0b416f648ab0186b-e3",
+        "number": "2",
+        "name": "2",
+        "x": 350,
+        "y": 520
+      }
+    }
+  },
+  {
+    "ref": "N_C4301",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "f98811efa850bcbf",
+    "x": 700,
+    "y": 545,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "f98811efa850bcbf-e1",
+        "number": "1",
+        "name": "1",
+        "x": 700,
+        "y": 565
+      },
+      "2": {
+        "primitiveId": "f98811efa850bcbf-e7",
+        "number": "2",
+        "name": "2",
+        "x": 700,
+        "y": 525
+      }
+    }
+  }
+]

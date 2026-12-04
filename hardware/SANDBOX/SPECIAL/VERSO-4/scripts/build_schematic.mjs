@@ -349,12 +349,12 @@ try {
       }
       if (!uuidToRename) {
         uuidToRename = await eda.dmt_Schematic.createSchematicPage(schUuid);
-        await sleep(2000);
+        await sleep(1200);
         if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
       }
       try {
         await eda.dmt_EditorControl.openDocument(uuidToRename);
-        await sleep(1200);
+        await sleep(700);
         if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
       } catch {}
 
@@ -362,7 +362,7 @@ try {
         try {
           await eda.dmt_Schematic.modifySchematicPageName(uuidToRename, ps.name);
         } catch {}
-        await sleep(1500);
+        await sleep(900);
         if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
         pages = (await eda.dmt_Schematic.getAllSchematicPagesInfo()) || [];
         const found = pages.find((p) => p.uuid === uuidToRename);
@@ -407,11 +407,55 @@ try {
       existingState: state,
       projBaseName: projectBaseName,
       projBaseSlug: projectBaseSlug,
-      pageSpecs: masses.map((m) => ({ index: m.data.page.index, name: m.data.page.name })),
+      pageSpecs: masses.slice(0, 10).map((m) => ({ index: m.data.page.index, name: m.data.page.name })),
       reducerDeviceNames: allReducerDevices,
     },
-    120000
+    180000
   );
+
+  // If more than 10 pages, create remaining pages in clean batches of 10 (avoids bridge 120s per-invoke cap!)
+  for (let offset = 10; offset < masses.length; offset += 10) {
+    const chunk = masses.slice(offset, offset + 10).map((m) => ({ index: m.data.page.index, name: m.data.page.name }));
+    const chunkRes = mcpInvoke(
+      session,
+      `
+      const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+      const { schUuid, pageSpecs, existingPageMap } = INPUT;
+      let pages = (await eda.dmt_Schematic.getAllSchematicPagesInfo()) || [];
+      const pageMap = { ...existingPageMap };
+      for (const p of pages) {
+        if (pageSpecs.some((s) => s.name === p.name) && !pageMap[p.name]) pageMap[p.name] = p.uuid;
+      }
+      for (const ps of pageSpecs) {
+        if (pageMap[ps.name]) continue;
+        const uuidToRename = await eda.dmt_Schematic.createSchematicPage(schUuid);
+        await sleep(1000);
+        if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
+        try {
+          await eda.dmt_EditorControl.openDocument(uuidToRename);
+          await sleep(600);
+          if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
+        } catch {}
+        for (let attempt = 0; attempt < 4; attempt++) {
+          try { await eda.dmt_Schematic.modifySchematicPageName(uuidToRename, ps.name); } catch {}
+          await sleep(800);
+          if (eda.dmt_Project.waitForReady) await eda.dmt_Project.waitForReady();
+          pages = (await eda.dmt_Schematic.getAllSchematicPagesInfo()) || [];
+          const found = pages.find((p) => p.uuid === uuidToRename);
+          if (found?.name && found.name.toLowerCase() === ps.name.toLowerCase()) break;
+        }
+        pageMap[ps.name] = uuidToRename;
+      }
+      pages = (await eda.dmt_Schematic.getAllSchematicPagesInfo()) || [];
+      return { pageMap, pages: pages.map((p) => ({ uuid: p.uuid, name: p.name })) };
+      `,
+      { schUuid: ensureRes.schUuid, pageSpecs: chunk, existingPageMap: ensureRes.pageMap },
+      180000
+    );
+    ensureRes.pageMap = chunkRes.pageMap;
+    ensureRes.pages = chunkRes.pages;
+    console.log(`[PAGES] Created batch ${offset + 1}..${Math.min(offset + 10, masses.length)} / ${masses.length}`);
+  }
 
   const reducerLookup = ensureRes.reducerLookup || {};
   console.log("[PROJECT]", JSON.stringify({
@@ -983,7 +1027,7 @@ with zipfile.ZipFile(zpath) as z:
       return { strictPass, verbose, netlistText, bomCsv, bomNote };
       `,
       {},
-      120000
+      300000
     );
 
     const auditOutDir = customOutDir || (masses.length === 1 ? pageDirByName[masses[0].data.page.name] : OUT_DIR);

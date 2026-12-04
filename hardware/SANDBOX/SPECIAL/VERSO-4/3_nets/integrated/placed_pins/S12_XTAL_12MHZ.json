@@ -1,0 +1,120 @@
+[
+  {
+    "ref": "Y1201",
+    "lcsc_id": "C9002",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "c64981c4e8c78673",
+    "x": 520,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "c64981c4e8c78673-e7",
+        "number": "1",
+        "name": "OSC1",
+        "x": 490,
+        "y": 470
+      },
+      "2": {
+        "primitiveId": "c64981c4e8c78673-e12",
+        "number": "2",
+        "name": "GND",
+        "x": 550,
+        "y": 470
+      },
+      "3": {
+        "primitiveId": "c64981c4e8c78673-e3",
+        "number": "3",
+        "name": "OSC2",
+        "x": 550,
+        "y": 490
+      },
+      "4": {
+        "primitiveId": "c64981c4e8c78673-e16",
+        "number": "4",
+        "name": "GND",
+        "x": 490,
+        "y": 490
+      }
+    }
+  },
+  {
+    "ref": "N_C1201",
+    "lcsc_id": "C1663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "5cb7620e85a43d34",
+    "x": 390,
+    "y": 425,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "5cb7620e85a43d34-e5",
+        "number": "1",
+        "name": "1",
+        "x": 390,
+        "y": 440
+      },
+      "2": {
+        "primitiveId": "5cb7620e85a43d34-e9",
+        "number": "2",
+        "name": "2",
+        "x": 390,
+        "y": 410
+      }
+    }
+  },
+  {
+    "ref": "N_C1202",
+    "lcsc_id": "C1663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "ea887f24ba2b7ed8",
+    "x": 640,
+    "y": 445,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "ea887f24ba2b7ed8-e5",
+        "number": "1",
+        "name": "1",
+        "x": 640,
+        "y": 460
+      },
+      "2": {
+        "primitiveId": "ea887f24ba2b7ed8-e9",
+        "number": "2",
+        "name": "2",
+        "x": 640,
+        "y": 430
+      }
+    }
+  },
+  {
+    "ref": "R1201",
+    "lcsc_id": "C21190",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "55962501a51500fb",
+    "x": 720,
+    "y": 490,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "55962501a51500fb-e7",
+        "number": "1",
+        "name": "1",
+        "x": 700,
+        "y": 490
+      },
+      "2": {
+        "primitiveId": "55962501a51500fb-e3",
+        "number": "2",
+        "name": "2",
+        "x": 740,
+        "y": 490
+      }
+    }
+  }
+]

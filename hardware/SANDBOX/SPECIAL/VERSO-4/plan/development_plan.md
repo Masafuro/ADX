@@ -112,9 +112,9 @@ hardware/SANDBOX/SPECIAL/VERSO-4/
   - [x] G0-2: EasyEDA Pro MCP 疎通プリフライト（`doctor` OK / `RED` 7 デバイス＆主要 22 部品解決確認済）
   - [x] G0-3: `0_concept/README.md` 整備 ＆ **`G0 Frozen`**（人間承認）
 - [x] **G1 (`1_architecture/`)**: **`Frozen` (`v1.1`)**（`1_architecture/approval.md` `2026/12/04 18:29` / `masafuro`：`C96626`×2 / `C44880`・全 44 頁 `S01..S44`）
-- [ ] **G2 (`2_pages/`)**: `Schematic Ranking`（`#01..#44`・Tier S→A→B→C）優先 PBP 連続生成・毎頁独立 PDF 監査（`FAIL: 0`）・バッチ人間検収 ＆ **`G2 Frozen`**
-- [ ] **G3 (`3_nets/`)**: 統合 SCH DRC 0・`One Net, One Rule`・`pad_width_audit.json`・Priority Tier・3-Way BOM・独立横断監査 ＆ **`G3 Frozen`**
-- [ ] **G4 (`4_preplace/`)**: `82×83mm` 機構＆絶縁スリットロック・AI 仮置き ⇄ 人間 GUI `Lock` ＆ **`G4 Frozen`**
+- [x] **G2 (`2_pages/`)**: **`Frozen`**（`2_pages/approval.md` `2026/12/04 21:46` / `masafuro`：全 44 頁 独立 PDF 監査 `PASS (FAIL: 0)`）
+- [x] **G3 (`3_nets/`)**: **`Frozen`**（`3_nets/approval.md` `2026/12/04 22:47` / `masafuro`：統合 SCH DRC 0・`One Net, One Rule`・969/969 パッド幅監査・3-Way BOM・独立横断監査 `FAIL: 0`）
+- [x] **G4 (`4_preplace/`)**: **`Frozen`**（`4_preplace/approval.md` `2026/12/04 23:40` / `masafuro`：案 A `92×100mm`・4 層有効化・5.0mm 絶縁帯ロック・288/288 無衝突・Live 非 Conn DRC `0`）
 - [ ] **G5 (`5_route/`)**: 厳密 Net Ranking・小バッチ協働配線・`NT*` 同期・非 Conn DRC 0 ＆ **`G5 Frozen`**
 - [ ] **G6 (`6_finish/`)**: 電気的フィニッシュ（4 層 L2/L3 基準プレーン・専用ビア・Total DRC 0）＆ **`G6 Frozen`**
 - [ ] **G7 (`7_total_finish/`)**: トータル銅箔フィニッシュ（L1/L4 ベタ・`1MΩ` 抜き・スティッチ・`copper_lock_sha256`）＆ **`G7 Frozen`**

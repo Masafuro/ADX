@@ -1,0 +1,759 @@
+{
+  "checkedAt": "2026-12-04T14:53:58.127Z",
+  "project": "Sandbox_VERSO4_INTEGRATED_87021",
+  "routedNetCount": 40,
+  "savedTrackCount": 398,
+  "savedViaCount": 25,
+  "l2SignalTrackCount": 0,
+  "nonConnDrcCount": 13,
+  "nonConnDrcErrors": [
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_XTAL_12M",
+      "obj1": "Track (XTAL_XIN): e808",
+      "obj2": "Track (XTAL_XOUT): e817",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 45.5,
+        "y": 44.79
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "7.8mil",
+          "shouldBe": ">= 11.8mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err13",
+          "position": {
+            "x": 179.13585,
+            "y": 176.35039999999998
+          },
+          "name": "CLR_XTAL_12M",
+          "obj1": "d98302137feee139",
+          "obj1Type": "Track",
+          "obj2": "c906dc32ee9284f5",
+          "obj2Type": "Track",
+          "minDistance": 0.7835000000000231,
+          "clearance": 1.1811,
+          "errorType": "Safe Spacing",
+          "isInSameComponent": false,
+          "layerIds": [
+            1
+          ],
+          "obj1Suffix": "(XTAL_XIN): e808",
+          "obj2Suffix": "(XTAL_XOUT): e817"
+        }
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_XTAL_12M",
+      "obj1": "Track (XTAL_XIN): e808",
+      "obj2": "Track (XTAL_XOUT): e816",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 45.5,
+        "y": 45.09
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "7.8mil",
+          "shouldBe": ">= 11.8mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err14",
+          "position": {
+            "x": 179.13585,
+            "y": 177.5315
+          },
+          "name": "CLR_XTAL_12M",
+          "obj1": "d98302137feee139",
+          "obj1Type": "Track",
+          "obj2": "3652174f56b1a92b",
+          "obj2Type": "Track",
+          "minDistance": 0.7835000000000231,
+          "clearance": 1.1811,
+          "errorType": "Safe Spacing",
+          "isInSameComponent": false,
+          "layerIds": [
+            1
+          ],
+          "obj1Suffix": "(XTAL_XIN): e808",
+          "obj2Suffix": "(XTAL_XOUT): e816"
+        }
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_XTAL_12M",
+      "obj1": "Track (XTAL_XIN): e809",
+      "obj2": "Track (XTAL_XOUT): e816",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 45.5,
+        "y": 44.79
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "7.8mil",
+          "shouldBe": ">= 11.8mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err15",
+          "position": {
+            "x": 179.13585,
+            "y": 176.35039999999998
+          },
+          "name": "CLR_XTAL_12M",
+          "obj1": "45ff24b5305204c1",
+          "obj1Type": "Track",
+          "obj2": "3652174f56b1a92b",
+          "obj2Type": "Track",
+          "minDistance": 0.7835000000000231,
+          "clearance": 1.1811,
+          "errorType": "Safe Spacing",
+          "isInSameComponent": false,
+          "layerIds": [
+            1
+          ],
+          "obj1Suffix": "(XTAL_XIN): e809",
+          "obj2Suffix": "(XTAL_XOUT): e816"
+        }
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_XTAL_12M",
+      "obj1": "Track (XTAL_XOUT): e817",
+      "obj2": "Track (XTAL_XIN): e809",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 45.5,
+        "y": 44.79
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "7.8mil",
+          "shouldBe": ">= 11.8mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err16",
+          "position": {
+            "x": 179.13585,
+            "y": 176.35039999999998
+          },
+          "name": "CLR_XTAL_12M",
+          "obj1": "c906dc32ee9284f5",
+          "obj1Type": "Track",
+          "obj2": "45ff24b5305204c1",
+          "obj2Type": "Track",
+          "minDistance": 0.7835000000000231,
+          "clearance": 1.1811,
+          "errorType": "Safe Spacing",
+          "isInSameComponent": false,
+          "layerIds": [
+            1
+          ],
+          "obj1Suffix": "(XTAL_XOUT): e817",
+          "obj2Suffix": "(XTAL_XIN): e809"
+        }
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "CLR_XTAL_12M",
+      "obj1": "Track (XTAL_XIN): e809",
+      "obj2": "SMD Pad (MCU_IOVDD): U1101_29",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 45.09,
+        "y": 44.7
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "4.4mil",
+          "shouldBe": ">= 5.9mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err21",
+          "position": {
+            "x": 177.53455406684975,
+            "y": 175.96792266256253
+          },
+          "name": "CLR_XTAL_12M",
+          "obj1": "45ff24b5305204c1",
+          "obj1Type": "Track",
+          "obj2": "570203a8378d447bie113",
+          "obj2Type": "SMD Pad",
+          "minDistance": 0.4366213873426403,
+          "clearance": 0.59055,
+          "errorType": "Safe Spacing",
+          "isInSameComponent": false,
+          "layerIds": [
+            1
+          ],
+          "obj1Suffix": "(XTAL_XIN): e809",
+          "obj2Suffix": "(MCU_IOVDD): U1101_29"
+        }
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "CLR_XTAL_12M",
+      "obj1": "Track (XTAL_XOUT): e817",
+      "obj2": "SMD Pad (1V1_DVDD): U1101_32",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 45.91,
+        "y": 44.7
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "4.3mil",
+          "shouldBe": ">= 5.9mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err22",
+          "position": {
+            "x": 180.7335717751576,
+            "y": 175.96900216095045
+          },
+          "name": "CLR_XTAL_12M",
+          "obj1": "c906dc32ee9284f5",
+          "obj1Type": "Track",
+          "obj2": "570203a8378d447bie116",
+          "obj2Type": "SMD Pad",
+          "minDistance": 0.43479233080383645,
+          "clearance": 0.59055,
+          "errorType": "Safe Spacing",
+          "isInSameComponent": false,
+          "layerIds": [
+            1
+          ],
+          "obj1Suffix": "(XTAL_XOUT): e817",
+          "obj2Suffix": "(1V1_DVDD): U1101_32"
+        }
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "SMD Pad to Track",
+      "rule": "CLR_USB_DIFF_90R",
+      "obj1": "Track (MCU_USB_DM): e965",
+      "obj2": "SMD Pad (1V1_DVDD): U1101_65",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 47.54,
+        "y": 55.34
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "5.2mil",
+          "shouldBe": ">= 5.9mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err23",
+          "position": {
+            "x": 187.16229976348865,
+            "y": 217.89104333184127
+          },
+          "name": "CLR_USB_DIFF_90R",
+          "obj1": "b4424effdb0ab5e3",
+          "obj1Type": "Track",
+          "obj2": "570203a8378d447bie149",
+          "obj2Type": "SMD Pad",
+          "minDistance": 0.5193327070686371,
+          "clearance": 0.59055,
+          "errorType": "Safe Spacing",
+          "isInSameComponent": false,
+          "layerIds": [
+            1
+          ],
+          "obj1Suffix": "(MCU_USB_DM): e965",
+          "obj2Suffix": "(1V1_DVDD): U1101_65"
+        }
+      }
+    },
+    {
+      "cat": "Differential Pair Error",
+      "sub": "Track to Track",
+      "rule": "differentialPair",
+      "obj1": "Track (USB_OTG_DP_RAW): e847",
+      "obj2": "Track (USB_OTG_DM_RAW): e866",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 46.13,
+        "y": 8
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "1.2mil",
+          "shouldBe": ">= 7.1mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err17",
+          "position": {
+            "x": 181.5965,
+            "y": 31.496100000000002
+          },
+          "name": "differentialPair",
+          "obj1": "e0f3e46d0357f6a3",
+          "obj1Type": "Track",
+          "obj2": "6e867cb671b7ef11",
+          "obj2Type": "Track",
+          "minDistance": 0.1221000000000062,
+          "clearance": 0.70866,
+          "layerIds": [
+            1
+          ],
+          "errorType": "Differential Pair Error",
+          "obj1Suffix": "(USB_OTG_DP_RAW): e847",
+          "obj2Suffix": "(USB_OTG_DM_RAW): e866"
+        }
+      }
+    },
+    {
+      "cat": "Differential Pair Error",
+      "sub": "Track to Track",
+      "rule": "differentialPair",
+      "obj1": "Track (USB_OTG_DP_RAW): e848",
+      "obj2": "Track (USB_OTG_DM_RAW): e866",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 46.25,
+        "y": 8
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "0mil",
+          "shouldBe": ">= 7.1mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err18",
+          "position": {
+            "x": 182.0906,
+            "y": 31.496100000000002
+          },
+          "name": "differentialPair",
+          "obj1": "c3e371f5b80a20f0",
+          "obj1Type": "Track",
+          "obj2": "6e867cb671b7ef11",
+          "obj2Type": "Track",
+          "minDistance": 0,
+          "clearance": 0.70866,
+          "layerIds": [
+            1
+          ],
+          "errorType": "Differential Pair Error",
+          "obj1Suffix": "(USB_OTG_DP_RAW): e848",
+          "obj2Suffix": "(USB_OTG_DM_RAW): e866"
+        }
+      }
+    },
+    {
+      "cat": "Differential Pair Error",
+      "sub": "Track to Track",
+      "rule": "differentialPair",
+      "obj1": "Track (USB_OTG_DP_RAW): e849",
+      "obj2": "Track (USB_OTG_DM_RAW): e866",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 46.43,
+        "y": 8
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "5.1mil",
+          "shouldBe": ">= 7.1mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err19",
+          "position": {
+            "x": 182.7776,
+            "y": 31.496100000000002
+          },
+          "name": "differentialPair",
+          "obj1": "ab20dcc1227ba7c4",
+          "obj1Type": "Track",
+          "obj2": "6e867cb671b7ef11",
+          "obj2Type": "Track",
+          "minDistance": 0.5078999999999952,
+          "clearance": 0.70866,
+          "layerIds": [
+            1
+          ],
+          "errorType": "Differential Pair Error",
+          "obj1Suffix": "(USB_OTG_DP_RAW): e849",
+          "obj2Suffix": "(USB_OTG_DM_RAW): e866"
+        }
+      }
+    },
+    {
+      "cat": "Differential Pair Error",
+      "sub": "Track to Track",
+      "rule": "differentialPair",
+      "obj1": "Track (USB_OTG_DM_RAW): e866",
+      "obj2": "Track (USB_OTG_DP_RAW): e865",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 46.43,
+        "y": 8
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}",
+        "param": {
+          "minDistance": "5.1mil",
+          "shouldBe": ">= 7.1mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "ClearanceError"
+        },
+        "errData": {
+          "globalIndex": "err20",
+          "position": {
+            "x": 182.7776,
+            "y": 31.496100000000002
+          },
+          "name": "differentialPair",
+          "obj1": "6e867cb671b7ef11",
+          "obj1Type": "Track",
+          "obj2": "5db347da0b909386",
+          "obj2Type": "Track",
+          "minDistance": 0.5078999999999952,
+          "clearance": 0.70866,
+          "layerIds": [
+            1
+          ],
+          "errorType": "Differential Pair Error",
+          "obj1Suffix": "(USB_OTG_DM_RAW): e866",
+          "obj2Suffix": "(USB_OTG_DP_RAW): e865"
+        }
+      }
+    },
+    {
+      "cat": "Differential Pair Error",
+      "sub": "Track to Track",
+      "rule": "differentialPair",
+      "obj1": "Track (USB_OTG_DP_RAW)",
+      "obj2": "Track (USB_OTG_DM_RAW)",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 50.75,
+        "y": 7.05
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} length tolerance is {width}, should be {shouldBe}",
+        "param": {
+          "width": "142.1mil",
+          "shouldBe": "<=19.7mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "DifferentPairLengthError"
+        },
+        "errData": {
+          "globalIndex": "err11",
+          "position": {
+            "x": 199.8149,
+            "y": 27.7559
+          },
+          "name": "differentialPair",
+          "net_P": "USB_OTG_DP_RAW",
+          "net_N": "USB_OTG_DM_RAW",
+          "toleranceScope": 1.9685,
+          "toleranceUnit": "mm",
+          "value_P": 63.75953562456797,
+          "value_N": 77.97110140075668,
+          "unableComputeDelay": false,
+          "errorType": "Differential Pair Error"
+        }
+      }
+    },
+    {
+      "cat": "Differential Pair Error",
+      "sub": "Track to Track",
+      "rule": "differentialPair",
+      "obj1": "Track (USB_ISO_UDP)",
+      "obj2": "Track (USB_ISO_UDM)",
+      "net1": "",
+      "net2": "",
+      "pos_mm": {
+        "x": 52.38,
+        "y": 12.26
+      },
+      "explanation": {
+        "str": "{obj1} to {obj2} length tolerance is {width}, should be {shouldBe}",
+        "param": {
+          "width": "83.7mil",
+          "shouldBe": "<=19.7mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "type": "DifferentPairLengthError"
+        },
+        "errData": {
+          "globalIndex": "err12",
+          "position": {
+            "x": 206.235975,
+            "y": 48.26364999999999
+          },
+          "name": "differentialPair",
+          "net_P": "USB_ISO_UDP",
+          "net_N": "USB_ISO_UDM",
+          "toleranceScope": 1.9685,
+          "toleranceUnit": "mm",
+          "value_P": 24.657921573816306,
+          "value_N": 16.283107155886842,
+          "unableComputeDelay": false,
+          "errorType": "Differential Pair Error"
+        }
+      }
+    }
+  ],
+  "unroutedByNet": {
+    "USB_ISO_UDP": 4,
+    "USB_ISO_DM": 4,
+    "MCU_USB_DP": 4,
+    "MCU_USB_DM": 4,
+    "I_SENSE_LO_P": 3,
+    "I_SENSE_LO_N": 3,
+    "CH1_DMM_IN": 4,
+    "CH2_DMM_IN": 5,
+    "CH2_ATT_OUT": 4,
+    "CH2_ATT20_IN": 3,
+    "CH1_OHM_INJ": 3,
+    "CH2_INPUT_RAW": 4,
+    "BUZ_DRAIN": 3,
+    "3V3_DIG": 52,
+    "GND_OTG": 28,
+    "OTG_EFUSE_IN": 5,
+    "OTG_EFUSE_OUT": 5,
+    "GND_ISO": 216,
+    "5V_ISO": 29,
+    "3V3_ANA": 32,
+    "2V5_REF": 5,
+    "REF_1V0_DIV": 4,
+    "CH1_STG2_VBIAS": 4,
+    "CH2_STG2_VBIAS": 4,
+    "AWG_DIFF_P": 3,
+    "AWG_DIFF_N": 3,
+    "POS_4V0_ANA": 11,
+    "NEG_4V0_ANA": 13,
+    "3V3_POD": 6,
+    "TRIG_AUX_EXT": 2,
+    "LA_PIN_D7": 2,
+    "LA_PIN_D6": 2,
+    "LA_PIN_D5": 2,
+    "LA_PIN_D4": 2,
+    "LA_PIN_D3": 2,
+    "LA_PIN_D2": 2,
+    "LA_PIN_D1": 2,
+    "LA_PIN_D0": 2,
+    "5V_ISO_RAW": 5,
+    "CH1_CLAMP_OUT": 3,
+    "CH2_CLAMP_OUT": 3,
+    "AWG_OUT_NODE": 5,
+    "5V_OTG_RAW": 8,
+    "USB_CC2": 2,
+    "USB_CC1": 2,
+    "RLY4_COIL_N": 2,
+    "RLY4_COIL_P": 2,
+    "RLY1_COIL_N": 2,
+    "RLY1_COIL_P": 2,
+    "RLY2_COIL_N": 2,
+    "RLY2_COIL_P": 2,
+    "RLY3_COIL_N": 2,
+    "RLY3_COIL_P": 2,
+    "RLY5_COIL_N": 2,
+    "RLY5_COIL_P": 2,
+    "1V1_DVDD": 9,
+    "MCU_VREG_LX": 2,
+    "DAC_IOUTA": 3,
+    "DAC_IOUTB": 3,
+    "PWR_LED_A": 2,
+    "5V_OTG_LIM": 7,
+    "USB_ISO_VDD1": 5,
+    "LM27762_VIN": 5,
+    "LM27762_C1N": 2,
+    "LM27762_C1P": 2,
+    "LM27762_CP": 2,
+    "LM27762_VOUTP": 4,
+    "VREF_NR": 2,
+    "MCU_IOVDD": 18,
+    "MCU_VREG_VIN": 4,
+    "ADC1_VREF": 4,
+    "ADC1_REFTF": 4,
+    "ADC1_REFBF": 4,
+    "ADC2_VREF": 4,
+    "ADC2_REFTF": 4,
+    "ADC2_REFBF": 4,
+    "DAC_COMP2": 2,
+    "DAC_COMP1": 2,
+    "DAC_REFIO": 2,
+    "BUZ_GATE": 3,
+    "OTG_EFUSE_EN": 2,
+    "OTG_EFUSE_ILIM": 2,
+    "OTG_EFUSE_FAULT": 2,
+    "LM27762_FBP": 3,
+    "LM27762_FBN": 3,
+    "BOOTSEL_N": 3,
+    "MCU_RUN": 3,
+    "BOOTSEL_SW": 2,
+    "SR_OE_N": 4,
+    "OHM_SRC_EN": 3,
+    "ADC_PWDN": 4,
+    "DAC_SLEEP": 3,
+    "RLY1_IN1": 3,
+    "RLY1_IN2": 3,
+    "RLY2_IN1": 3,
+    "RLY2_IN2": 3,
+    "RLY3_IN1": 3,
+    "RLY3_IN2": 3,
+    "RLY4_IN1": 3,
+    "RLY4_IN2": 3,
+    "BUZZER_PWM": 2,
+    "OHM_LED_A": 2,
+    "OHM_REF_SRC": 3,
+    "OHM_MOS_IN": 2,
+    "CH1_BUF_OUT": 4,
+    "CH2_BUF_OUT": 4,
+    "CH1_STG2_SUM": 3,
+    "CH1_STG2_OUT": 3,
+    "1V0_MID": 4,
+    "CH1_ADC_IN": 2,
+    "CH2_STG2_SUM": 3,
+    "CH2_STG2_OUT": 3,
+    "CH2_ADC_IN": 2,
+    "ADC_CLK": 3,
+    "ADC1_CLK_DAMP": 2,
+    "ADC2_CLK_DAMP": 2,
+    "DMM_SYNC_N": 2,
+    "RLY5_IN1": 3,
+    "RLY5_IN2": 3,
+    "DAC_CLK": 2,
+    "DAC_CLK_DAMP": 2,
+    "DAC_FSADJ": 2,
+    "AWG_INA_N": 3,
+    "AWG_STG1_OUT": 3,
+    "AWG_INA_P": 3,
+    "AWG_BUF_OUT": 4,
+    "AWG_INB_N": 3,
+    "LA_EXT_D0": 3,
+    "LA_EXT_D1": 3,
+    "LA_EXT_D2": 3,
+    "LA_EXT_D3": 3,
+    "LA_EXT_D4": 3,
+    "LA_EXT_D5": 3,
+    "LA_EXT_D6": 3,
+    "LA_EXT_D7": 3,
+    "LA_DIR": 3,
+    "LA_OE_N": 3,
+    "TRIG_ESD_NODE": 2,
+    "POD_3V3_EN": 3,
+    "POD_ILIM": 2,
+    "POD_FAULT_N": 2,
+    "MCU_SWCLK": 2,
+    "MCU_SWDIO": 2,
+    "ADC1_D4": 2,
+    "ADC1_D5": 2,
+    "ADC1_D6": 2,
+    "ADC1_D7": 2,
+    "ADC1_D8": 2,
+    "ADC1_D9": 2,
+    "ADC2_D0": 2,
+    "ADC2_D1": 2,
+    "ADC2_D2": 2,
+    "ADC2_D3": 2,
+    "ADC2_D4": 2,
+    "ADC2_D5": 2,
+    "ADC2_D6": 2,
+    "ADC2_D7": 2,
+    "ADC2_D8": 2,
+    "ADC2_D9": 2,
+    "LA_D0": 2,
+    "LA_D1": 2,
+    "LA_D2": 2,
+    "LA_D3": 2,
+    "LA_D4": 2,
+    "LA_D5": 2,
+    "LA_D6": 2,
+    "LA_D7": 2,
+    "DAC_D0": 2,
+    "DAC_D1": 2,
+    "DAC_D2": 2,
+    "DAC_D3": 2,
+    "DAC_D4": 2,
+    "DAC_D5": 2,
+    "DAC_D6": 2,
+    "DAC_D7": 2,
+    "DMM_CLKIN": 2,
+    "DMM_DRDY_N": 2,
+    "SPI1_MISO": 2,
+    "DMM_CS_N": 2,
+    "SPI1_SCK": 4,
+    "SPI1_MOSI": 3,
+    "SR_LATCH": 3,
+    "TRIG_AUX": 2,
+    "ADC1_D0": 2,
+    "ADC1_D1": 2,
+    "ADC1_D2": 2,
+    "ADC1_D3": 2,
+    "SR_CHAIN_DATA": 2
+  }
+}
