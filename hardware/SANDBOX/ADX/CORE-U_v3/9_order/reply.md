@@ -11,4 +11,4 @@ Yes, it is completely okay to proceed with production as shown in the picture.
 
 Thank you again for your support!
 
-Best regards,
+Best regards,」
