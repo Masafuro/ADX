@@ -1,0 +1,444 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S18",
+    "parent_ref": "U1801",
+    "parent_lcsc_id": "C10426",
+    "parent_mpn": "SN74LVC1G3157DBVR",
+    "rank": "#12 / Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 18,
+    "name": "S18_SW_OHM_RANGE",
+    "title": "SPDT Resistance Range Switch (1.00k / 300k)",
+    "subtitle": "TI SN74LVC1G3157DBVR (C10426): S=L -> B1 (1.00kOhm 0.1%), S=H -> B2 (300kOhm 0.1%) + failsafe PD on S"
+  },
+  "components": [
+    {
+      "ref": "U1801",
+      "value": "SN74LVC1G3157DBVR",
+      "role": "[PARENT] SPDT Analog Switch (S=L: B1 1k, S=H: B2 300k)",
+      "x": 480,
+      "y": 480,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C10426",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1801",
+      "value": "100nF 50V",
+      "role": "VCC bypass cap (near Pin 5)",
+      "x": 380,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1801",
+      "value": "1.00k 0.1%",
+      "role": "R_REF_LO precision ratiometric reference (S=L, B1)",
+      "x": 640,
+      "y": 510,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C110776",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1802",
+      "value": "300k 0.1%",
+      "role": "R_REF_HI precision ratiometric reference (S=H, B2)",
+      "x": 640,
+      "y": 450,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C705762",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1803",
+      "value": "10k 1%",
+      "role": "OHM_RANGE_HI failsafe pull-down (power-on B1=1k)",
+      "x": 340,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_ANA",
+      "dir": "IN",
+      "net": "3V3_ANA",
+      "x": 220,
+      "y": 580,
+      "rot": 0
+    },
+    {
+      "id": "P_VEX",
+      "dir": "IN",
+      "net": "V_EX",
+      "x": 220,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_RANGE",
+      "dir": "IN",
+      "net": "OHM_RANGE_HI",
+      "x": 220,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "P_VCLAMP",
+      "dir": "OUT",
+      "net": "V_CLAMP",
+      "x": 820,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_BYP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 350.0,
+      "y": 520.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_SEL",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 340.0,
+      "y": 375.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_SW",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 560.0,
+      "y": 480.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "U1801.5",
+      "N_C1801.1"
+    ],
+    "V_EX": [
+      "PORT:P_VEX",
+      "U1801.4"
+    ],
+    "OHM_RANGE_HI": [
+      "PORT:P_RANGE",
+      "U1801.6",
+      "R1803.1"
+    ],
+    "V_CLAMP": [
+      "PORT:P_VCLAMP",
+      "R1801.2",
+      "R1802.2"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_BYP",
+      "N_C1801.2",
+      "FLAG:F_GND_SEL",
+      "R1803.2",
+      "FLAG:F_GND_SW",
+      "U1801.2"
+    ],
+    "OHM_SW_LO": [
+      "U1801.3",
+      "R1801.1"
+    ],
+    "OHM_SW_HI": [
+      "U1801.1",
+      "R1802.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "PORT:P_3V3_ANA",
+        [
+          380.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          380.0,
+          580.0
+        ],
+        [
+          410.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          410.0,
+          480.0
+        ],
+        [
+          410.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          410.0,
+          480.0
+        ],
+        "U1801.5"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C1801.1",
+        [
+          380.0,
+          580.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_BYP",
+        "N_C1801.2"
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        "PORT:P_VEX",
+        "U1801.4"
+      ]
+    },
+    {
+      "net": "OHM_RANGE_HI",
+      "path": [
+        "PORT:P_RANGE",
+        [
+          340.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_RANGE_HI",
+      "path": [
+        [
+          340.0,
+          470.0
+        ],
+        "U1801.6"
+      ]
+    },
+    {
+      "net": "OHM_RANGE_HI",
+      "path": [
+        "R1803.1",
+        [
+          340.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_SEL",
+        "R1803.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U1801.2",
+        "FLAG:F_GND_SW"
+      ]
+    },
+    {
+      "net": "OHM_SW_LO",
+      "path": [
+        "U1801.3",
+        [
+          570.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_SW_LO",
+      "path": [
+        [
+          570.0,
+          490.0
+        ],
+        [
+          570.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_SW_LO",
+      "path": [
+        [
+          570.0,
+          510.0
+        ],
+        "R1801.1"
+      ]
+    },
+    {
+      "net": "OHM_SW_HI",
+      "path": [
+        "U1801.1",
+        [
+          570.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_SW_HI",
+      "path": [
+        [
+          570.0,
+          450.0
+        ],
+        [
+          570.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_SW_HI",
+      "path": [
+        [
+          570.0,
+          450.0
+        ],
+        "R1802.1"
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        "R1801.2",
+        [
+          720.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          720.0,
+          480.0
+        ],
+        [
+          720.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          720.0,
+          480.0
+        ],
+        "PORT:P_VCLAMP"
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        "R1802.2",
+        [
+          720.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          720.0,
+          450.0
+        ],
+        [
+          720.0,
+          480.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S18_SW_OHM_RANGE [#12 / Tier A] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "TI SN74LVC1G3157DBVR (C10426): S=L -> B1 (1.00kOhm 0.1%), S=H -> B2 (300kOhm 0.1%) + failsafe PD on S",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 310,
+      "text": "SN74LVC1G3157 (TI): S=L selects B1 (1.00k 0.1%), S=H selects B2 (300k 0.1%). Ioff=50nA typ; Iok=+-50mA.",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    }
+  ]
+}

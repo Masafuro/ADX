@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Raspberry Pi Pico / RP2040 / RP2350 / RP2354 (VID 0x2E8A = 11914) -->
+    <usb-device vendor-id="11914" />
+    <!-- Generic USB CDC-ACM Communications Class (Class 2) -->
+    <usb-device class="2" />
+</resources>

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "XTAL_XIN": [
+      "Y0901.1",
+      "N_C0901.1"
+    ],
+    "GND_ISO": [
+      "Y0901.2",
+      "Y0901.4",
+      "N_C0901.2",
+      "N_C0902.2"
+    ],
+    "XTAL_XOUT_RAW": [
+      "Y0901.3",
+      "N_C0902.1",
+      "R0901.1"
+    ],
+    "XTAL_XOUT": [
+      "R0901.2"
+    ]
+  },
+  "errors": []
+}

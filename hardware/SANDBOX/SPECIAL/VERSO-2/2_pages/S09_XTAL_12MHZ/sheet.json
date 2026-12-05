@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S09",
+    "parent_ref": "Y0901",
+    "parent_lcsc_id": "C9002",
+    "parent_mpn": "X322512MSB4SI",
+    "rank": "#15 / Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 9,
+    "name": "S09_XTAL_12MHZ",
+    "title": "12.000 MHz System Crystal Oscillator",
+    "subtitle": "X322512MSB4SI (C9002, Basic) + 18pF C0G x2 + 1kOhm XOUT series damping (RP235x hardware design guide)"
+  },
+  "components": [
+    {
+      "ref": "Y0901",
+      "value": "12.000MHz",
+      "role": "[PARENT] 12MHz +-10ppm 20pF SMD3225 Crystal",
+      "x": 500,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C9002",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0901",
+      "value": "18pF 50V C0G",
+      "role": "Crystal load capacitor (XIN)",
+      "x": 380,
+      "y": 430,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1647",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0902",
+      "value": "18pF 50V C0G",
+      "role": "Crystal load capacitor (XOUT)",
+      "x": 620,
+      "y": 430,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1647",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0901",
+      "value": "1k 1%",
+      "role": "RP235x XOUT series damping resistor",
+      "x": 700,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21190",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_XIN",
+      "dir": "OUT",
+      "net": "XTAL_XIN",
+      "x": 240,
+      "y": 470,
+      "rot": 180
+    },
+    {
+      "id": "P_XOUT",
+      "dir": "IN",
+      "net": "XTAL_XOUT",
+      "x": 820,
+      "y": 490,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_Y4",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 440.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_Y2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 560.0,
+      "y": 450.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CAPS",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 380.0,
+      "y": 370.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "XTAL_XIN": [
+      "PORT:P_XIN",
+      "Y0901.1",
+      "N_C0901.1"
+    ],
+    "XTAL_XOUT": [
+      "PORT:P_XOUT",
+      "R0901.2"
+    ],
+    "XTAL_XOUT_RAW": [
+      "Y0901.3",
+      "R0901.1",
+      "N_C0902.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_Y4",
+      "Y0901.4",
+      "FLAG:F_GND_Y2",
+      "Y0901.2",
+      "N_C0901.2",
+      "N_C0902.2",
+      "FLAG:F_GND_CAPS"
+    ]
+  },
+  "wires": [
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        "PORT:P_XIN",
+        [
+          380.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        [
+          380.0,
+          470.0
+        ],
+        "Y0901.1"
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        "N_C0901.1",
+        [
+          380.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XOUT_RAW",
+      "path": [
+        "Y0901.3",
+        [
+          620.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XOUT_RAW",
+      "path": [
+        [
+          620.0,
+          490.0
+        ],
+        "R0901.1"
+      ]
+    },
+    {
+      "net": "XTAL_XOUT_RAW",
+      "path": [
+        "N_C0902.1",
+        [
+          620.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XOUT",
+      "path": [
+        "R0901.2",
+        "PORT:P_XOUT"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          440.0,
+          490.0
+        ],
+        "Y0901.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          440.0,
+          490.0
+        ],
+        "FLAG:F_GND_Y4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "Y0901.2",
+        [
+          560.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_Y2",
+        [
+          560.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          380.0,
+          380.0
+        ],
+        "N_C0901.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          380.0,
+          380.0
+        ],
+        [
+          620.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          620.0,
+          380.0
+        ],
+        "N_C0902.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CAPS",
+        [
+          380.0,
+          380.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S09_XTAL_12MHZ [#15 / Tier B] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "X322512MSB4SI (C9002, Basic) + 18pF C0G x2 + 1kOhm XOUT series damping (RP235x hardware design guide)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    }
+  ]
+}

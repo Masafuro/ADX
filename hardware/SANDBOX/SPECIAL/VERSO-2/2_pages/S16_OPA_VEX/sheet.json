@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S16",
+    "parent_ref": "U1601",
+    "parent_lcsc_id": "C96626",
+    "parent_mpn": "OPA365AIDBVR",
+    "rank": "#10 / Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 16,
+    "name": "S16_OPA_VEX",
+    "title": "Excitation Voltage Buffer V_EX (~+2.54V)",
+    "subtitle": "OPA365AIDBVR (C96626, +3V3_ANA single supply): 3.00k/10.0k divider from 3V3_ANA -> Unity Buffer -> V_EX"
+  },
+  "components": [
+    {
+      "ref": "U1601",
+      "value": "OPA365AIDBVR",
+      "role": "[PARENT] +3V3_ANA Single-Supply 50MHz CMOS Buffer (V_EX)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C96626",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1601",
+      "value": "100nF 50V",
+      "role": "OPA365 VS+ bypass cap (near Pin 5)",
+      "x": 620,
+      "y": 560,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1601",
+      "value": "3.00k 0.1%",
+      "role": "V_EX divider top (3.3V * 10/13 = 2.538V)",
+      "x": 340,
+      "y": 530,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C136963",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1602",
+      "value": "10.0k 0.1%",
+      "role": "V_EX divider bottom",
+      "x": 340,
+      "y": 430,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C95204",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1602",
+      "value": "100nF 50V",
+      "role": "V_EX divider noise filter cap",
+      "x": 410,
+      "y": 430,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP1601",
+      "value": "TP_VEX",
+      "role": "V_EX (+2.54V) debug test pad",
+      "x": 700,
+      "y": 540,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_ANA",
+      "dir": "IN",
+      "net": "3V3_ANA",
+      "x": 220,
+      "y": 600,
+      "rot": 0
+    },
+    {
+      "id": "P_VEX",
+      "dir": "OUT",
+      "net": "V_EX",
+      "x": 820,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_BYP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 645.0,
+      "y": 540.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_R1602_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 340.0,
+      "y": 355.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "R1601.1",
+      "U1601.5",
+      "N_C1601.1"
+    ],
+    "V_EX": [
+      "PORT:P_VEX",
+      "U1601.1",
+      "U1601.4",
+      "TP1601.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_BYP",
+      "N_C1601.2",
+      "R1602.2",
+      "U1601.2",
+      "C1602.2",
+      "FLAG:F_GND_ISO_R1602_2"
+    ],
+    "V_EX_DIV": [
+      "R1601.2",
+      "U1601.3",
+      "R1602.1",
+      "C1602.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "PORT:P_3V3_ANA",
+        [
+          340.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          340.0,
+          600.0
+        ],
+        [
+          540.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          540.0,
+          600.0
+        ],
+        [
+          620.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "R1601.1",
+        [
+          340.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "U1601.5",
+        [
+          540.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C1601.1",
+        [
+          620.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C1601.2",
+        "FLAG:F_GND_BYP"
+      ]
+    },
+    {
+      "net": "V_EX_DIV",
+      "path": [
+        [
+          340.0,
+          470.0
+        ],
+        "R1601.2"
+      ]
+    },
+    {
+      "net": "V_EX_DIV",
+      "path": [
+        [
+          340.0,
+          470.0
+        ],
+        [
+          410.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX_DIV",
+      "path": [
+        [
+          410.0,
+          470.0
+        ],
+        "U1601.3"
+      ]
+    },
+    {
+      "net": "V_EX_DIV",
+      "path": [
+        "R1602.1",
+        [
+          340.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX_DIV",
+      "path": [
+        "C1602.1",
+        [
+          410.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        "U1601.1",
+        [
+          610.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        [
+          610.0,
+          480.0
+        ],
+        [
+          700.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        [
+          700.0,
+          480.0
+        ],
+        "PORT:P_VEX"
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        [
+          610.0,
+          480.0
+        ],
+        [
+          610.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        [
+          475.0,
+          505.0
+        ],
+        [
+          610.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        [
+          475.0,
+          490.0
+        ],
+        [
+          475.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        [
+          475.0,
+          490.0
+        ],
+        "U1601.4"
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        [
+          700.0,
+          480.0
+        ],
+        [
+          700.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        "TP1601.1",
+        [
+          700.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          340.0,
+          380.0
+        ],
+        "R1602.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          340.0,
+          380.0
+        ],
+        [
+          410.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          380.0
+        ],
+        [
+          540.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          540.0,
+          380.0
+        ],
+        "U1601.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          380.0
+        ],
+        "C1602.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_R1602_2",
+        [
+          340.0,
+          380.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S16_OPA_VEX [#10 / Tier A] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "OPA365AIDBVR (C96626, +3V3_ANA single supply): 3.00k/10.0k divider from 3V3_ANA -> Unity Buffer -> V_EX",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 290,
+      "text": "OPA365 (+3V3_ANA ONLY, 5.5V max): V_EX ~ +2.538V (0.76V headroom below 3.3V). Measured ratiometrically by ADS131M04 CH2.",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "mode": "sync",
+  "project": "Sandbox_VERSO2_INTEGRATED",
+  "detectedCount": 3,
+  "readyCount": 3,
+  "removedStaleCount": 3,
+  "manualBridgeFillsPreserved": 0,
+  "createdCount": 3,
+  "patchedCount": 3,
+  "persistedManagedCount": 3,
+  "persistedManaged": [
+    {
+      "id": "93e43bf901a0cddf",
+      "layer": 1,
+      "networkList": [
+        "5V_OTG_RAW",
+        "USB_VBUS_PIN"
+      ]
+    },
+    {
+      "id": "d86218668af4eeb7",
+      "layer": 1,
+      "networkList": [
+        "3V3_DIG",
+        "MCU_IOVDD"
+      ]
+    },
+    {
+      "id": "1ce918fda955c096",
+      "layer": 1,
+      "networkList": [
+        "3V3_DIG",
+        "MCU_VREG_VIN"
+      ]
+    }
+  ],
+  "detected": [
+    {
+      "ref": "N_NT0101",
+      "deviceName": "1.50->0.30mm",
+      "footprintName": "ADX_FP_RED_150_030",
+      "category": "reducer",
+      "w1Mm": 1.5,
+      "w2Mm": 0.3,
+      "source": "catalog",
+      "compId": "e56c3e952a16523b",
+      "layer": 1,
+      "x": 1082.677,
+      "y": 480.315,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "5V_OTG_RAW",
+        "layer": 1,
+        "x": 1055.1,
+        "y": 480.3,
+        "pad": [
+          "RECT",
+          19.7,
+          59.1,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "USB_VBUS_PIN",
+        "layer": 1,
+        "x": 1110.2,
+        "y": 480.3,
+        "pad": [
+          "RECT",
+          15.7,
+          11.8,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "N_NT0801",
+      "deviceName": "0.40->0.20mm",
+      "footprintName": "ADX_FP_RED_040_020",
+      "category": "reducer",
+      "w1Mm": 0.4,
+      "w2Mm": 0.2,
+      "source": "catalog",
+      "compId": "e0ce17edcd4ceda5",
+      "layer": 1,
+      "x": 1082.677,
+      "y": 1909.449,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "3V3_DIG",
+        "layer": 1,
+        "x": 1063,
+        "y": 1909.4,
+        "pad": [
+          "RECT",
+          15.7,
+          15.7,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "MCU_IOVDD",
+        "layer": 1,
+        "x": 1102.4,
+        "y": 1909.4,
+        "pad": [
+          "RECT",
+          13.8,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    },
+    {
+      "ref": "N_NT0802",
+      "deviceName": "0.40->0.20mm",
+      "footprintName": "ADX_FP_RED_040_020",
+      "category": "reducer",
+      "w1Mm": 0.4,
+      "w2Mm": 0.2,
+      "source": "catalog",
+      "compId": "22082b2d56ae2c17",
+      "layer": 1,
+      "x": 1003.937,
+      "y": 1622.047,
+      "rotation": 0,
+      "p1": {
+        "num": "1",
+        "net": "3V3_DIG",
+        "layer": 1,
+        "x": 984.3,
+        "y": 1622,
+        "pad": [
+          "RECT",
+          15.7,
+          15.7,
+          0
+        ]
+      },
+      "p2": {
+        "num": "2",
+        "net": "MCU_VREG_VIN",
+        "layer": 1,
+        "x": 1023.6,
+        "y": 1622,
+        "pad": [
+          "RECT",
+          13.8,
+          7.9,
+          0
+        ]
+      },
+      "status": "READY"
+    }
+  ],
+  "warnings": [],
+  "drcSummary": null
+}

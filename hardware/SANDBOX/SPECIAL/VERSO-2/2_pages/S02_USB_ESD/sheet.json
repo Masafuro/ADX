@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S02",
+    "parent_ref": "U0201",
+    "parent_lcsc_id": "C2827654",
+    "parent_mpn": "USBLC6-2SC6",
+    "rank": "#17 / Tier C",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 2,
+    "name": "S02_USB_ESD",
+    "title": "Host USB-C ESD Protection",
+    "subtitle": "USBLC6-2SC6 (C2827654): Low-capacitance ESD protection on USB_OTG_DP/DM & 5V_OTG_RAW (GND_OTG)"
+  },
+  "components": [
+    {
+      "ref": "U0201",
+      "value": "USBLC6-2SC6",
+      "role": "[PARENT] Ultra-Low-Cap USB 2.0 ESD Suppressor (SOT-23-6)",
+      "x": 500,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C2827654",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0201",
+      "value": "100nF 50V",
+      "role": "VBUS ESD clamp HF bypass",
+      "x": 620,
+      "y": 440,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_OTG_DP",
+      "dir": "BI",
+      "net": "USB_OTG_DP",
+      "x": 300,
+      "y": 510,
+      "rot": 180
+    },
+    {
+      "id": "P_OTG_DM",
+      "dir": "BI",
+      "net": "USB_OTG_DM",
+      "x": 300,
+      "y": 450,
+      "rot": 180
+    },
+    {
+      "id": "P_5V_RAW",
+      "dir": "IN",
+      "net": "5V_OTG_RAW",
+      "x": 740,
+      "y": 480,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_U02",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 430.0,
+      "y": 400.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_C02",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 620.0,
+      "y": 385.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "USB_OTG_DP": [
+      "PORT:P_OTG_DP",
+      "U0201.1",
+      "U0201.6"
+    ],
+    "USB_OTG_DM": [
+      "PORT:P_OTG_DM",
+      "U0201.3",
+      "U0201.4"
+    ],
+    "5V_OTG_RAW": [
+      "PORT:P_5V_RAW",
+      "U0201.5",
+      "N_C0201.1"
+    ],
+    "GND_OTG": [
+      "FLAG:F_GND_U02",
+      "U0201.2",
+      "FLAG:F_GND_C02",
+      "N_C0201.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "USB_OTG_DP",
+      "path": [
+        "PORT:P_OTG_DP",
+        [
+          420.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP",
+      "path": [
+        [
+          420.0,
+          490.0
+        ],
+        [
+          420.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP",
+      "path": [
+        [
+          420.0,
+          490.0
+        ],
+        "U0201.1"
+      ]
+    },
+    {
+      "net": "USB_OTG_DP",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        [
+          580.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP",
+      "path": [
+        [
+          580.0,
+          490.0
+        ],
+        [
+          580.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DP",
+      "path": [
+        "U0201.6",
+        [
+          580.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "path": [
+        "PORT:P_OTG_DM",
+        [
+          420.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "path": [
+        [
+          420.0,
+          450.0
+        ],
+        [
+          420.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "path": [
+        [
+          420.0,
+          470.0
+        ],
+        "U0201.3"
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "path": [
+        [
+          420.0,
+          450.0
+        ],
+        [
+          580.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "path": [
+        [
+          580.0,
+          450.0
+        ],
+        [
+          580.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "path": [
+        "U0201.4",
+        [
+          580.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        "U0201.5",
+        [
+          620.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        [
+          620.0,
+          480.0
+        ],
+        "PORT:P_5V_RAW"
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "path": [
+        "N_C0201.1",
+        [
+          620.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          430.0,
+          480.0
+        ],
+        "U0201.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_U02",
+        [
+          430.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_C02",
+        "N_C0201.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S02_USB_ESD [#17 / Tier C] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "USBLC6-2SC6 (C2827654): Low-capacitance ESD protection on USB_OTG_DP/DM & 5V_OTG_RAW (GND_OTG)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    }
+  ]
+}

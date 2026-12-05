@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S17",
+    "parent_ref": "U1701",
+    "parent_lcsc_id": "C96626",
+    "parent_mpn": "OPA365AIDBVR",
+    "rank": "#11 / Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 17,
+    "name": "S17_OPA_VCLAMP",
+    "title": "High-Z V_CLAMP Precision Buffer (0.2pA)",
+    "subtitle": "OPA365AIDBVR (C96626, +3V3_ANA single supply): Zero-loading buffer on 300kOhm range -> V_CLAMP_BUF (to ADS131M04 CH1)"
+  },
+  "components": [
+    {
+      "ref": "U1701",
+      "value": "OPA365AIDBVR",
+      "role": "[PARENT] +3V3_ANA Single-Supply 0.2pA CMOS Buffer (V_CLAMP)",
+      "x": 540,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C96626",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1701",
+      "value": "100nF 50V",
+      "role": "OPA365 VS+ bypass cap (near Pin 5)",
+      "x": 620,
+      "y": 560,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_ANA",
+      "dir": "IN",
+      "net": "3V3_ANA",
+      "x": 340,
+      "y": 600,
+      "rot": 0
+    },
+    {
+      "id": "P_VCLAMP_PROT",
+      "dir": "IN",
+      "net": "V_CLAMP_PROT",
+      "x": 260,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "P_VCLAMP_BUF",
+      "dir": "OUT",
+      "net": "V_CLAMP_BUF",
+      "x": 800,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_BYP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 645.0,
+      "y": 540.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_U1701_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 540.0,
+      "y": 395.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "U1701.5",
+      "N_C1701.1"
+    ],
+    "V_CLAMP_PROT": [
+      "PORT:P_VCLAMP_PROT",
+      "U1701.3"
+    ],
+    "V_CLAMP_BUF": [
+      "PORT:P_VCLAMP_BUF",
+      "U1701.1",
+      "U1701.4"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_BYP",
+      "N_C1701.2",
+      "FLAG:F_GND_ISO_U1701_2",
+      "U1701.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "PORT:P_3V3_ANA",
+        [
+          540.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          540.0,
+          600.0
+        ],
+        [
+          620.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "U1701.5",
+        [
+          540.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C1701.1",
+        [
+          620.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C1701.2",
+        "FLAG:F_GND_BYP"
+      ]
+    },
+    {
+      "net": "V_CLAMP_PROT",
+      "path": [
+        "PORT:P_VCLAMP_PROT",
+        "U1701.3"
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "path": [
+        "U1701.1",
+        [
+          610.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "path": [
+        [
+          610.0,
+          480.0
+        ],
+        "PORT:P_VCLAMP_BUF"
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "path": [
+        [
+          610.0,
+          480.0
+        ],
+        [
+          610.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "path": [
+        [
+          475.0,
+          505.0
+        ],
+        [
+          610.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "path": [
+        [
+          475.0,
+          490.0
+        ],
+        [
+          475.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "path": [
+        [
+          475.0,
+          490.0
+        ],
+        "U1701.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_U1701_2",
+        "U1701.2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S17_OPA_VCLAMP [#11 / Tier A] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "OPA365AIDBVR (C96626, +3V3_ANA single supply): Zero-loading buffer on 300kOhm range -> V_CLAMP_BUF (to ADS131M04 CH1)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 290,
+      "text": "OPA365 (+3V3_ANA ONLY): 0.2pA bias prevents CH1 30kOhm divider from loading R_REF_HI (300kOhm). Protected by S15 R1501 (10k).",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    }
+  ]
+}

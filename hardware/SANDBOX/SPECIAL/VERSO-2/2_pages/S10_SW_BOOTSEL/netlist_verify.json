@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "expectedNetCount": 3,
+  "actualNetCount": 3,
+  "actualNetToPins": {
+    "BOOTSEL_SW": [
+      "SW1001.1",
+      "R1001.2"
+    ],
+    "GND_ISO": [
+      "SW1001.3",
+      "SW1001.4"
+    ],
+    "QSPI_SS_N": [
+      "R1001.1"
+    ]
+  },
+  "errors": []
+}

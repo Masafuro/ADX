@@ -1,0 +1,5703 @@
+{
+  "schema_version": "1.1",
+  "project": "Sandbox_VERSO2_INTEGRATED",
+  "projectUuid": "7a1884297d56bfa50375fa962ca806d1ec3ea8e40f6619400dc00339d4762cc6",
+  "source_sheets_sha256": {
+    "S01_USB_OTG_16P": "e4b8e1b5c89ed0ebf4ccfdd8bbc198085f26005b6435bfc7207ec61d207e998f",
+    "S02_USB_ESD": "6e87dd6ffe9bd7ab0e064f8f39b271d6d2419010e23ed98ad580778fecff9c51",
+    "S03_OTG_EFUSE": "cde2e3b4575fa2a2f04ed7b23b36dc4387a116091d2c68131114733ed5f6e153",
+    "S04_USB_ISOLATOR": "a0ca2e91142932a1071fb65c83e43e3b72f8de81fc3039e5c839f0838b1abdd9",
+    "S05_ISO_DCDC_1W": "0f2a6f036275959ff93d2d9f785dea91635f9ed18d811a8e1bac28373e335e0f",
+    "S06_LDO_3V3_DIG": "defc7445da9aebf3f3aa06448f4d71b8519fe652488a0bc673dd1813a3196241",
+    "S07_LDO_3V3_ANA": "cd6422372dd47658b4d2e5fe4acc4e80a62569574de81b6ab4890ccb0a0ed569",
+    "S08_MCU_RP2354A": "65bde7579d939cbb6be9a09ed303e49f27cfea65e865b4a4ca1df01a075925f6",
+    "S09_XTAL_12MHZ": "6a948806ee0530986fc1cd1f53dda830b581448fc670b25d8a5af3608f990c36",
+    "S10_SW_BOOTSEL": "f8d144baba561d6db7bc651a1b1a2e7e268a541eb2c6a3ee107a7287ccf2cc21",
+    "S11_DMM_ADS131M04": "25ffa8f5ee054428371d7b3aabc1466d955a9aafb996c270c6790db82c09f736",
+    "S12_CLAMP_VDIV_POS": "fda275cc0ac4967a2e49d874d8be06d963164817b3ce57a6ddd9de80a1ba03c8",
+    "S13_CLAMP_VDIV_NEG": "22f4a846dc282d2694a69f1fdcade04a01ffb0ec80586818123c2e189015dab6",
+    "S14_PHOTOMOS_OHM": "de0426058b418e223e1e9d0a0c74dff886a0b28d90ba3b476b3d09384e167bee",
+    "S15_CLAMP_VCLAMP": "f2c3f4d0fee01e397fb945ff707540708988fb9be73088590b90d7c3443929a7",
+    "S16_OPA_VEX": "3fbe918b0d56f39667393e5af3b9effb4702fe9ad4dabad4acc4b567379dec45",
+    "S17_OPA_VCLAMP": "939eb0cfe153b4edbf8081c3ed9b3ff7e43fcbc621bd968ced574a90ec2b142a",
+    "S18_SW_OHM_RANGE": "e3b5d7971d5d5b2427acccfeda6344472283eddc12be80ff3ab69378c3276f83"
+  },
+  "isolation_proof": {
+    "method": "Full-Netlist Component-Graph BFS (excluding verified 2.5kVrms/1kV galvanic barrier devices U0401 & PS0501)",
+    "barrier_devices": [
+      "PS0501",
+      "U0401"
+    ],
+    "barrier_device_nets": {
+      "PS0501": [
+        "5V_ISO",
+        "5V_OTG_LIM",
+        "GND_ISO",
+        "GND_OTG"
+      ],
+      "U0401": [
+        "3V3_DIG",
+        "5V_OTG_LIM",
+        "GND_ISO",
+        "GND_OTG",
+        "USB_DDM_ISO",
+        "USB_DDP_ISO",
+        "USB_ISO_VDD1",
+        "USB_UDM_ISO",
+        "USB_UDP_ISO"
+      ]
+    },
+    "host_domain_net_count": 14,
+    "host_domain_nets": [
+      "5V_OTG_LIM",
+      "5V_OTG_RAW",
+      "GND_OTG",
+      "OTG_EFUSE_EN",
+      "OTG_EFUSE_FAULT",
+      "OTG_EFUSE_ILIM",
+      "USB_CC1",
+      "USB_CC2",
+      "USB_ISO_VDD1",
+      "USB_OTG_DM",
+      "USB_OTG_DP",
+      "USB_UDM_ISO",
+      "USB_UDP_ISO",
+      "USB_VBUS_PIN"
+    ],
+    "iso_domain_net_count": 59,
+    "gnd_otg_reaches_gnd_iso": false,
+    "unexpected_iso_nets_reached_from_host": [],
+    "unreached_host_nets": [],
+    "illegal_domain_crossing_components": [],
+    "verdict": "PASS"
+  },
+  "summary": {
+    "total_pages": 18,
+    "total_real_components": 124,
+    "total_reducer_pads": 3,
+    "total_pcb_footprints": 127,
+    "total_bom_components": 124,
+    "total_intentional_nc_pins": 27,
+    "total_nets": 73,
+    "total_connected_pins": 359,
+    "global_flag_nets": 7,
+    "cross_page_port_nets": 27,
+    "intra_page_nets": 39,
+    "host_domain_nets": 14,
+    "iso_domain_nets": 59,
+    "galvanic_isolation_verdict": "PASS"
+  },
+  "nets": [
+    {
+      "net": "3V3_ANA",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "cross_page_port",
+      "page_count": 5,
+      "pages": [
+        "S07_LDO_3V3_ANA",
+        "S11_DMM_ADS131M04",
+        "S16_OPA_VEX",
+        "S17_OPA_VCLAMP",
+        "S18_SW_OHM_RANGE"
+      ],
+      "pin_count": 14,
+      "pins": [
+        "N_C0702.1",
+        "N_C0703.1",
+        "N_C1101.1",
+        "N_C1102.1",
+        "N_C1601.1",
+        "N_C1701.1",
+        "N_C1801.1",
+        "R1601.1",
+        "TP0701.1",
+        "U0701.5",
+        "U1101.1",
+        "U1601.5",
+        "U1701.5",
+        "U1801.5"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "0805",
+        "SOT-23-5",
+        "SOT-23-6",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S07_LDO_3V3_ANA",
+          "id": "P_3V3_ANA",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_3V3_ANA",
+          "dir": "IN"
+        },
+        {
+          "page": "S16_OPA_VEX",
+          "id": "P_3V3_ANA",
+          "dir": "IN"
+        },
+        {
+          "page": "S17_OPA_VCLAMP",
+          "id": "P_3V3_ANA",
+          "dir": "IN"
+        },
+        {
+          "page": "S18_SW_OHM_RANGE",
+          "id": "P_3V3_ANA",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0702.1",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0703.1",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1101.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1102.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1601.1",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1701.1",
+          "page": "S17_OPA_VCLAMP",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1801.1",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1601.1",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C136963",
+          "is_reducer": false,
+          "mpn": "RT0603BRD073KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "TP0701.1",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0701.5",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "OUT"
+        },
+        {
+          "pin": "U1101.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AVDD"
+        },
+        {
+          "pin": "U1601.5",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "VS+"
+        },
+        {
+          "pin": "U1701.5",
+          "page": "S17_OPA_VCLAMP",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "VS+"
+        },
+        {
+          "pin": "U1801.5",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C10426",
+          "is_reducer": false,
+          "mpn": "SN74LVC1G3157DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "VCC"
+        }
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "global_flag",
+      "page_count": 4,
+      "pages": [
+        "S04_USB_ISOLATOR",
+        "S06_LDO_3V3_DIG",
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 17,
+      "pins": [
+        "N_C0405.1",
+        "N_C0406.1",
+        "N_C0602.1",
+        "N_C0603.1",
+        "N_C1103.1",
+        "N_C1104.1",
+        "N_NT0801.1",
+        "N_NT0802.1",
+        "R1107.1",
+        "R1108.1",
+        "TP0601.1",
+        "U0401.12",
+        "U0401.13",
+        "U0401.14",
+        "U0401.16",
+        "U0601.5",
+        "U1101.20"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "0805",
+        "ADX_FP_RED_040_020",
+        "SOIC-16-300mil",
+        "SOT-23-5",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S04_USB_ISOLATOR",
+          "id": "P_3V3_DIG",
+          "dir": "IN"
+        },
+        {
+          "page": "S06_LDO_3V3_DIG",
+          "id": "P_3V3_DIG",
+          "dir": "OUT"
+        },
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_3V3_DIG",
+          "dir": "IN"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_3V3_DIG",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 3,
+      "pin_details": [
+        {
+          "pin": "N_C0405.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0406.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0602.1",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0603.1",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1103.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C1104.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_NT0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "N_NT0802.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "W"
+        },
+        {
+          "pin": "R1107.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1108.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "TP0601.1",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0401.12",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "PIN"
+        },
+        {
+          "pin": "U0401.13",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "SPD"
+        },
+        {
+          "pin": "U0401.14",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "VDD2"
+        },
+        {
+          "pin": "U0401.16",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "VBUS2"
+        },
+        {
+          "pin": "U0601.5",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "OUT"
+        },
+        {
+          "pin": "U1101.20",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "DVDD"
+        }
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S05_ISO_DCDC_1W",
+        "S15_CLAMP_VCLAMP"
+      ],
+      "pin_count": 6,
+      "pins": [
+        "D0501.1",
+        "D1501.2",
+        "FB0501.1",
+        "N_C0503.1",
+        "PS0501.4",
+        "TP0501.1"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "0805",
+        "SIP,11.6x6mm",
+        "SMA(DO-214AC)",
+        "SOT-23"
+      ],
+      "ports": [
+        {
+          "page": "S05_ISO_DCDC_1W",
+          "id": "P_5V_ISO",
+          "dir": "OUT"
+        },
+        {
+          "page": "S15_CLAMP_VCLAMP",
+          "id": "P_5V_ISO",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "D0501.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C110526",
+          "is_reducer": false,
+          "mpn": "SMAZ5V6-13-F",
+          "package": "SMA(DO-214AC)",
+          "pin_name": "C"
+        },
+        {
+          "pin": "D1501.2",
+          "page": "S15_CLAMP_VCLAMP",
+          "lcsc_id": "C40919",
+          "is_reducer": false,
+          "mpn": "BAV199,215",
+          "package": "SOT-23",
+          "pin_name": "2"
+        },
+        {
+          "pin": "FB0501.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C74333",
+          "is_reducer": false,
+          "mpn": "PZ1608U221-1R4TF",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0503.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "PS0501.4",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C512048",
+          "is_reducer": false,
+          "mpn": "B0505S-1WR3",
+          "package": "SIP,11.6x6mm",
+          "pin_name": "+Vo"
+        },
+        {
+          "pin": "TP0501.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "5V_ISO_FILT",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S05_ISO_DCDC_1W",
+        "S06_LDO_3V3_DIG",
+        "S07_LDO_3V3_ANA"
+      ],
+      "pin_count": 8,
+      "pins": [
+        "C0504.1",
+        "FB0501.2",
+        "N_C0601.1",
+        "N_C0701.1",
+        "U0601.1",
+        "U0601.3",
+        "U0701.1",
+        "U0701.3"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "SOT-23-5"
+      ],
+      "ports": [
+        {
+          "page": "S05_ISO_DCDC_1W",
+          "id": "P_5V_FILT",
+          "dir": "OUT"
+        },
+        {
+          "page": "S06_LDO_3V3_DIG",
+          "id": "P_5V_FILT",
+          "dir": "IN"
+        },
+        {
+          "page": "S07_LDO_3V3_ANA",
+          "id": "P_5V_FILT",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C0504.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "FB0501.2",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C74333",
+          "is_reducer": false,
+          "mpn": "PZ1608U221-1R4TF",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0601.1",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0701.1",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0601.1",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN"
+        },
+        {
+          "pin": "U0601.3",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "EN"
+        },
+        {
+          "pin": "U0701.1",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN"
+        },
+        {
+          "pin": "U0701.3",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "EN"
+        }
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S03_OTG_EFUSE",
+        "S04_USB_ISOLATOR",
+        "S05_ISO_DCDC_1W"
+      ],
+      "pin_count": 9,
+      "pins": [
+        "N_C0302.1",
+        "N_C0401.1",
+        "N_C0402.1",
+        "N_C0501.1",
+        "N_C0502.1",
+        "PS0501.2",
+        "R0303.1",
+        "U0301.6",
+        "U0401.1"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "SIP,11.6x6mm",
+        "SOIC-16-300mil",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S03_OTG_EFUSE",
+          "id": "P_5V_LIM",
+          "dir": "OUT"
+        },
+        {
+          "page": "S04_USB_ISOLATOR",
+          "id": "P_5V_LIM",
+          "dir": "IN"
+        },
+        {
+          "page": "S05_ISO_DCDC_1W",
+          "id": "P_5V_IN",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0302.1",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0401.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0402.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0501.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0502.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "PS0501.2",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C512048",
+          "is_reducer": false,
+          "mpn": "B0505S-1WR3",
+          "package": "SIP,11.6x6mm",
+          "pin_name": "+Vin"
+        },
+        {
+          "pin": "R0303.1",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C25803",
+          "is_reducer": false,
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.6",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C521201",
+          "is_reducer": false,
+          "mpn": "TPS2553DDBVR",
+          "package": "SOT-23-6",
+          "pin_name": "OUT"
+        },
+        {
+          "pin": "U0401.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "VBUS1"
+        }
+      ]
+    },
+    {
+      "net": "5V_OTG_RAW",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S01_USB_OTG_16P",
+        "S02_USB_ESD",
+        "S03_OTG_EFUSE"
+      ],
+      "pin_count": 6,
+      "pins": [
+        "N_C0201.1",
+        "N_C0301.1",
+        "N_NT0101.1",
+        "R0302.1",
+        "U0201.5",
+        "U0301.1"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ADX_FP_RED_150_030",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S01_USB_OTG_16P",
+          "id": "P_5V_RAW",
+          "dir": "OUT"
+        },
+        {
+          "page": "S02_USB_ESD",
+          "id": "P_5V_RAW",
+          "dir": "IN"
+        },
+        {
+          "page": "S03_OTG_EFUSE",
+          "id": "P_5V_RAW",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0201.1",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0301.1",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_NT0101.1",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_030",
+          "package": "ADX_FP_RED_150_030",
+          "pin_name": "W"
+        },
+        {
+          "pin": "R0302.1",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0201.5",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C2827654",
+          "is_reducer": false,
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "U0301.1",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C521201",
+          "is_reducer": false,
+          "mpn": "TPS2553DDBVR",
+          "package": "SOT-23-6",
+          "pin_name": "IN"
+        }
+      ]
+    },
+    {
+      "net": "ADC_AIN0N",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "C1106.2",
+        "R1102.2",
+        "U1101.4"
+      ],
+      "packages": [
+        "0603",
+        "TSSOP-20"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C1106.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1102.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C110776",
+          "is_reducer": false,
+          "mpn": "RT0603BRD071KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U1101.4",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN0N"
+        }
+      ]
+    },
+    {
+      "net": "ADC_AIN0P",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "C1106.1",
+        "R1101.2",
+        "U1101.3"
+      ],
+      "packages": [
+        "0603",
+        "TSSOP-20"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C1106.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1101.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C110776",
+          "is_reducer": false,
+          "mpn": "RT0603BRD071KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U1101.3",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN0P"
+        }
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "C1107.1",
+        "R1103.2",
+        "R1104.1",
+        "U1101.6"
+      ],
+      "packages": [
+        "0603",
+        "TSSOP-20"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C1107.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1103.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C723637",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0720KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1104.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1101.6",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN1P"
+        }
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "C1108.1",
+        "R1105.2",
+        "R1106.1",
+        "U1101.7"
+      ],
+      "packages": [
+        "0603",
+        "TSSOP-20"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C1108.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1105.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C723637",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0720KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1106.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1101.7",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN2P"
+        }
+      ]
+    },
+    {
+      "net": "ADC_CAP_1V8",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "N_C1105.1",
+        "U1101.18"
+      ],
+      "packages": [
+        "0603",
+        "TSSOP-20"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C1105.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C21120",
+          "is_reducer": false,
+          "mpn": "CL10B224KA8NNNC",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1101.18",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "CAP"
+        }
+      ]
+    },
+    {
+      "net": "ADC_CLKIN",
+      "domain": "ISO_MEAS",
+      "group": "G6_SPI_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "U0801.12",
+        "U1101.17"
+      ],
+      "packages": [
+        "QFN-60(7x7)",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_ADC_CLKIN",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_ADC_CLKIN",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "U0801.12",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO8"
+        },
+        {
+          "pin": "U1101.17",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "CLKIN"
+        }
+      ]
+    },
+    {
+      "net": "ADC_CS_N",
+      "domain": "ISO_MEAS",
+      "group": "G6_SPI_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R1107.2",
+        "U0801.8",
+        "U1101.12"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_ADC_CS_N",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_ADC_CS_N",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1107.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.8",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO5"
+        },
+        {
+          "pin": "U1101.12",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "CS#"
+        }
+      ]
+    },
+    {
+      "net": "ADC_DRDY_N",
+      "domain": "ISO_MEAS",
+      "group": "G6_SPI_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "U0801.13",
+        "U1101.13"
+      ],
+      "packages": [
+        "QFN-60(7x7)",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_ADC_DRDY_N",
+          "dir": "IN"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_ADC_DRDY_N",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "U0801.13",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO9"
+        },
+        {
+          "pin": "U1101.13",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "DRDY#"
+        }
+      ]
+    },
+    {
+      "net": "ADC_MISO",
+      "domain": "ISO_MEAS",
+      "group": "G6_SPI_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "U0801.7",
+        "U1101.15"
+      ],
+      "packages": [
+        "QFN-60(7x7)",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_ADC_MISO",
+          "dir": "IN"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_ADC_MISO",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "U0801.7",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO4"
+        },
+        {
+          "pin": "U1101.15",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "DOUT"
+        }
+      ]
+    },
+    {
+      "net": "ADC_MOSI",
+      "domain": "ISO_MEAS",
+      "group": "G6_SPI_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "U0801.10",
+        "U1101.16"
+      ],
+      "packages": [
+        "QFN-60(7x7)",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_ADC_MOSI",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_ADC_MOSI",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "U0801.10",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO7"
+        },
+        {
+          "pin": "U1101.16",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "DIN"
+        }
+      ]
+    },
+    {
+      "net": "ADC_RST_N",
+      "domain": "ISO_MEAS",
+      "group": "G6_SPI_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R1108.2",
+        "U0801.14",
+        "U1101.11"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_ADC_RST_N",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_ADC_RST_N",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1108.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.14",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO10"
+        },
+        {
+          "pin": "U1101.11",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "SYNC#/RESET#"
+        }
+      ]
+    },
+    {
+      "net": "ADC_SCK",
+      "domain": "ISO_MEAS",
+      "group": "G6_SPI_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S11_DMM_ADS131M04"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "U0801.9",
+        "U1101.14"
+      ],
+      "packages": [
+        "QFN-60(7x7)",
+        "TSSOP-20"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_ADC_SCK",
+          "dir": "OUT"
+        },
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_ADC_SCK",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "U0801.9",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO6"
+        },
+        {
+          "pin": "U1101.14",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "SCLK"
+        }
+      ]
+    },
+    {
+      "net": "BOOTSEL_SW",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S10_SW_BOOTSEL"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1001.2",
+        "SW1001.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD-4P,5.1x5.1mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1001.2",
+          "page": "S10_SW_BOOTSEL",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "SW1001.1",
+          "page": "S10_SW_BOOTSEL",
+          "lcsc_id": "C318884",
+          "is_reducer": false,
+          "mpn": "TS-1187A-B-A-B",
+          "package": "SMD-4P,5.1x5.1mm",
+          "pin_name": "A"
+        }
+      ]
+    },
+    {
+      "net": "BUZZ_DRV_N",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "BZ0801.2",
+        "R0805.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD,12x12mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "BZ0801.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C113159",
+          "is_reducer": false,
+          "mpn": "PKLCS1212E4001-R1",
+          "package": "SMD,12x12mm",
+          "pin_name": "-"
+        },
+        {
+          "pin": "R0805.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "BUZZ_DRV_P",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "BZ0801.1",
+        "R0804.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD,12x12mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "BZ0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C113159",
+          "is_reducer": false,
+          "mpn": "PKLCS1212E4001-R1",
+          "package": "SMD,12x12mm",
+          "pin_name": "+"
+        },
+        {
+          "pin": "R0804.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "BUZZ_N",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0805.2",
+        "U0801.19"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0805.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.19",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO15"
+        }
+      ]
+    },
+    {
+      "net": "BUZZ_P",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0804.2",
+        "U0801.18"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0804.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C22775",
+          "is_reducer": false,
+          "mpn": "0603WAF1000T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.18",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO14"
+        }
+      ]
+    },
+    {
+      "net": "DBG_RX",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "TP0802.1",
+        "U0801.3"
+      ],
+      "packages": [
+        "-",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "TP0802.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.3",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO1"
+        }
+      ]
+    },
+    {
+      "net": "DBG_TX",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "TP0801.1",
+        "U0801.2"
+      ],
+      "packages": [
+        "-",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "TP0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO0"
+        }
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "domain": "ISO_MEAS",
+      "group": "G0_GND_PLANES",
+      "scope": "global_flag",
+      "page_count": 15,
+      "pages": [
+        "S04_USB_ISOLATOR",
+        "S05_ISO_DCDC_1W",
+        "S06_LDO_3V3_DIG",
+        "S07_LDO_3V3_ANA",
+        "S08_MCU_RP2354A",
+        "S09_XTAL_12MHZ",
+        "S10_SW_BOOTSEL",
+        "S11_DMM_ADS131M04",
+        "S12_CLAMP_VDIV_POS",
+        "S13_CLAMP_VDIV_NEG",
+        "S14_PHOTOMOS_OHM",
+        "S15_CLAMP_VCLAMP",
+        "S16_OPA_VEX",
+        "S17_OPA_VCLAMP",
+        "S18_SW_OHM_RANGE"
+      ],
+      "pin_count": 74,
+      "pins": [
+        "C0504.2",
+        "C1107.2",
+        "C1108.2",
+        "C1201.2",
+        "C1602.2",
+        "D0501.2",
+        "D1201.2",
+        "D1202.2",
+        "D1301.1",
+        "D1501.1",
+        "J1201.2",
+        "LED0801.1",
+        "LED0802.1",
+        "N_C0405.2",
+        "N_C0406.2",
+        "N_C0503.2",
+        "N_C0601.2",
+        "N_C0602.2",
+        "N_C0603.2",
+        "N_C0701.2",
+        "N_C0702.2",
+        "N_C0703.2",
+        "N_C0801.2",
+        "N_C0802.2",
+        "N_C0803.2",
+        "N_C0804.2",
+        "N_C0805.2",
+        "N_C0806.2",
+        "N_C0807.2",
+        "N_C0808.2",
+        "N_C0809.2",
+        "N_C0810.2",
+        "N_C0811.2",
+        "N_C0812.2",
+        "N_C0813.2",
+        "N_C0901.2",
+        "N_C0902.2",
+        "N_C1101.2",
+        "N_C1102.2",
+        "N_C1103.2",
+        "N_C1104.2",
+        "N_C1105.2",
+        "N_C1601.2",
+        "N_C1701.2",
+        "N_C1801.2",
+        "PS0501.3",
+        "R1102.1",
+        "R1104.2",
+        "R1106.2",
+        "R1203.2",
+        "R1404.2",
+        "R1602.2",
+        "R1803.2",
+        "SW1001.3",
+        "SW1001.4",
+        "TP0806.1",
+        "U0401.15",
+        "U0401.9",
+        "U0601.2",
+        "U0701.2",
+        "U0801.47",
+        "U0801.61",
+        "U1101.10",
+        "U1101.19",
+        "U1101.2",
+        "U1101.5",
+        "U1101.8",
+        "U1101.9",
+        "U1401.2",
+        "U1601.2",
+        "U1701.2",
+        "U1801.2",
+        "Y0901.2",
+        "Y0901.4"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "0805",
+        "DO-214AA",
+        "Plugin,P=5mm",
+        "QFN-60(7x7)",
+        "SIP,11.6x6mm",
+        "SMA(DO-214AC)",
+        "SMD-4P,5.1x5.1mm",
+        "SMD3225-4P",
+        "SOIC-16-300mil",
+        "SOP-4-2.54mm",
+        "SOT-23",
+        "SOT-23-5",
+        "SOT-23-6",
+        "TSSOP-20"
+      ],
+      "ports": [],
+      "flag_count": 46,
+      "pin_details": [
+        {
+          "pin": "C0504.2",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C1107.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C1108.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C1201.2",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "C1602.2",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "D0501.2",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C110526",
+          "is_reducer": false,
+          "mpn": "SMAZ5V6-13-F",
+          "package": "SMA(DO-214AC)",
+          "pin_name": "A"
+        },
+        {
+          "pin": "D1201.2",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C40919",
+          "is_reducer": false,
+          "mpn": "BAV199,215",
+          "package": "SOT-23",
+          "pin_name": "2"
+        },
+        {
+          "pin": "D1202.2",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C224026",
+          "is_reducer": false,
+          "mpn": "SMBJ70CA",
+          "package": "DO-214AA",
+          "pin_name": "2"
+        },
+        {
+          "pin": "D1301.1",
+          "page": "S13_CLAMP_VDIV_NEG",
+          "lcsc_id": "C40919",
+          "is_reducer": false,
+          "mpn": "BAV199,215",
+          "package": "SOT-23",
+          "pin_name": "1"
+        },
+        {
+          "pin": "D1501.1",
+          "page": "S15_CLAMP_VCLAMP",
+          "lcsc_id": "C40919",
+          "is_reducer": false,
+          "mpn": "BAV199,215",
+          "package": "SOT-23",
+          "pin_name": "1"
+        },
+        {
+          "pin": "J1201.2",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C474881",
+          "is_reducer": false,
+          "mpn": "KF301-5.0-2P",
+          "package": "Plugin,P=5mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "LED0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C12624",
+          "is_reducer": false,
+          "mpn": "KT-0603G",
+          "package": "0603",
+          "pin_name": "K"
+        },
+        {
+          "pin": "LED0802.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C12624",
+          "is_reducer": false,
+          "mpn": "KT-0603G",
+          "package": "0603",
+          "pin_name": "K"
+        },
+        {
+          "pin": "N_C0405.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0406.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0503.2",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0601.2",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0602.2",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0603.2",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0701.2",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0702.2",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0703.2",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0801.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0802.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0803.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0804.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0805.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0806.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0807.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0808.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0809.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0810.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0811.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0812.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0813.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0901.2",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0902.2",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1101.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1102.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1103.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1104.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1105.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C21120",
+          "is_reducer": false,
+          "mpn": "CL10B224KA8NNNC",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1601.2",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1701.2",
+          "page": "S17_OPA_VCLAMP",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C1801.2",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "PS0501.3",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C512048",
+          "is_reducer": false,
+          "mpn": "B0505S-1WR3",
+          "package": "SIP,11.6x6mm",
+          "pin_name": "0V"
+        },
+        {
+          "pin": "R1102.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C110776",
+          "is_reducer": false,
+          "mpn": "RT0603BRD071KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1104.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1106.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1203.2",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1404.2",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1602.2",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1803.2",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "SW1001.3",
+          "page": "S10_SW_BOOTSEL",
+          "lcsc_id": "C318884",
+          "is_reducer": false,
+          "mpn": "TS-1187A-B-A-B",
+          "package": "SMD-4P,5.1x5.1mm",
+          "pin_name": "C"
+        },
+        {
+          "pin": "SW1001.4",
+          "page": "S10_SW_BOOTSEL",
+          "lcsc_id": "C318884",
+          "is_reducer": false,
+          "mpn": "TS-1187A-B-A-B",
+          "package": "SMD-4P,5.1x5.1mm",
+          "pin_name": "D"
+        },
+        {
+          "pin": "TP0806.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0401.15",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "GND2"
+        },
+        {
+          "pin": "U0401.9",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "GND2"
+        },
+        {
+          "pin": "U0601.2",
+          "page": "S06_LDO_3V3_DIG",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U0701.2",
+          "page": "S07_LDO_3V3_ANA",
+          "lcsc_id": "C2862740",
+          "is_reducer": false,
+          "mpn": "TPS7A2033PDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U0801.47",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "VREG_PGND"
+        },
+        {
+          "pin": "U0801.61",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "EP"
+        },
+        {
+          "pin": "U1101.10",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN3P"
+        },
+        {
+          "pin": "U1101.19",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "DGND"
+        },
+        {
+          "pin": "U1101.2",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AGND"
+        },
+        {
+          "pin": "U1101.5",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN1N"
+        },
+        {
+          "pin": "U1101.8",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN2N"
+        },
+        {
+          "pin": "U1101.9",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C2862562",
+          "is_reducer": false,
+          "mpn": "ADS131M04IPWR",
+          "package": "TSSOP-20",
+          "pin_name": "AIN3N"
+        },
+        {
+          "pin": "U1401.2",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C126989",
+          "is_reducer": false,
+          "mpn": "AQY210SX",
+          "package": "SOP-4-2.54mm",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U1601.2",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "VS-"
+        },
+        {
+          "pin": "U1701.2",
+          "page": "S17_OPA_VCLAMP",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "VS-"
+        },
+        {
+          "pin": "U1801.2",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C10426",
+          "is_reducer": false,
+          "mpn": "SN74LVC1G3157DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "Y0901.2",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C9002",
+          "is_reducer": false,
+          "mpn": "X322512MSB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "Y0901.4",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C9002",
+          "is_reducer": false,
+          "mpn": "X322512MSB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "GND"
+        }
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "domain": "HOST_OTG",
+      "group": "G0_GND_PLANES",
+      "scope": "global_flag",
+      "page_count": 5,
+      "pages": [
+        "S01_USB_OTG_16P",
+        "S02_USB_ESD",
+        "S03_OTG_EFUSE",
+        "S04_USB_ISOLATOR",
+        "S05_ISO_DCDC_1W"
+      ],
+      "pin_count": 25,
+      "pins": [
+        "J0101.17",
+        "J0101.18",
+        "J0101.19",
+        "J0101.20",
+        "J0101.A1",
+        "J0101.A12",
+        "J0101.B1",
+        "J0101.B12",
+        "N_C0201.2",
+        "N_C0301.2",
+        "N_C0302.2",
+        "N_C0401.2",
+        "N_C0402.2",
+        "N_C0403.2",
+        "N_C0404.2",
+        "N_C0501.2",
+        "N_C0502.2",
+        "PS0501.1",
+        "R0101.2",
+        "R0102.2",
+        "R0301.2",
+        "U0201.2",
+        "U0301.2",
+        "U0401.2",
+        "U0401.8"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "SIP,11.6x6mm",
+        "SMD",
+        "SOIC-16-300mil",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 10,
+      "pin_details": [
+        {
+          "pin": "J0101.17",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J0101.18",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J0101.19",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J0101.20",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "EH"
+        },
+        {
+          "pin": "J0101.A1",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J0101.A12",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J0101.B1",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "J0101.B12",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "N_C0201.2",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0301.2",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0302.2",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0401.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0402.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0403.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0404.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0501.2",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0502.2",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "PS0501.1",
+          "page": "S05_ISO_DCDC_1W",
+          "lcsc_id": "C512048",
+          "is_reducer": false,
+          "mpn": "B0505S-1WR3",
+          "package": "SIP,11.6x6mm",
+          "pin_name": "-Vin"
+        },
+        {
+          "pin": "R0101.2",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C23186",
+          "is_reducer": false,
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0102.2",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C23186",
+          "is_reducer": false,
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R0301.2",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C25803",
+          "is_reducer": false,
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0201.2",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C2827654",
+          "is_reducer": false,
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U0301.2",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C521201",
+          "is_reducer": false,
+          "mpn": "TPS2553DDBVR",
+          "package": "SOT-23-6",
+          "pin_name": "GND"
+        },
+        {
+          "pin": "U0401.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "GND1"
+        },
+        {
+          "pin": "U0401.8",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "GND1"
+        }
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "domain": "ISO_MEAS",
+      "group": "G2_HV_60V_INPUT",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S12_CLAMP_VDIV_POS",
+        "S14_PHOTOMOS_OHM"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "D1202.1",
+        "J1201.1",
+        "R1201.1",
+        "R1402.2"
+      ],
+      "packages": [
+        "0805",
+        "2512",
+        "DO-214AA",
+        "Plugin,P=5mm"
+      ],
+      "ports": [
+        {
+          "page": "S12_CLAMP_VDIV_POS",
+          "id": "P_J1_OUT",
+          "dir": "BI"
+        },
+        {
+          "page": "S14_PHOTOMOS_OHM",
+          "id": "P_J1_VOHM",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "D1202.1",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C224026",
+          "is_reducer": false,
+          "mpn": "SMBJ70CA",
+          "package": "DO-214AA",
+          "pin_name": "1"
+        },
+        {
+          "pin": "J1201.1",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C474881",
+          "is_reducer": false,
+          "mpn": "KF301-5.0-2P",
+          "package": "Plugin,P=5mm",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1201.1",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C706243",
+          "is_reducer": false,
+          "mpn": "RT0805BRD07499KL",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1402.2",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C150966",
+          "is_reducer": false,
+          "mpn": "25121WF2001T4E",
+          "package": "2512",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_ALERT",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0807.1",
+        "U0801.28"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0807.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C23179",
+          "is_reducer": false,
+          "mpn": "0603WAF4700T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.28",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO17"
+        }
+      ]
+    },
+    {
+      "net": "LED_ALERT_A",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED0802.2",
+        "R0807.2"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED0802.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C12624",
+          "is_reducer": false,
+          "mpn": "KT-0603G",
+          "package": "0603",
+          "pin_name": "A"
+        },
+        {
+          "pin": "R0807.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C23179",
+          "is_reducer": false,
+          "mpn": "0603WAF4700T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "LED_STAT",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0806.1",
+        "U0801.27"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0806.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C23179",
+          "is_reducer": false,
+          "mpn": "0603WAF4700T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.27",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO16"
+        }
+      ]
+    },
+    {
+      "net": "LED_STAT_A",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "LED0801.2",
+        "R0806.2"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "LED0801.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C12624",
+          "is_reducer": false,
+          "mpn": "KT-0603G",
+          "package": "0603",
+          "pin_name": "A"
+        },
+        {
+          "pin": "R0806.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C23179",
+          "is_reducer": false,
+          "mpn": "0603WAF4700T5E",
+          "package": "0603",
+          "pin_name": "2"
+        }
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "global_flag",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 9,
+      "pins": [
+        "L0801.2",
+        "N_C0806.1",
+        "N_C0807.1",
+        "N_C0808.1",
+        "N_C0811.1",
+        "U0801.23",
+        "U0801.39",
+        "U0801.50",
+        "U0801.6"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "0806",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 5,
+      "pin_details": [
+        {
+          "pin": "L0801.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C42411119",
+          "is_reducer": false,
+          "mpn": "AOTA-B201610S3R3-101-T",
+          "package": "0806",
+          "pin_name": "2"
+        },
+        {
+          "pin": "N_C0806.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0807.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0808.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0811.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.23",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "DVDD"
+        },
+        {
+          "pin": "U0801.39",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "DVDD"
+        },
+        {
+          "pin": "U0801.50",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "VREG_FB"
+        },
+        {
+          "pin": "U0801.6",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "DVDD"
+        }
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "global_flag",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 19,
+      "pins": [
+        "N_C0801.1",
+        "N_C0802.1",
+        "N_C0803.1",
+        "N_C0804.1",
+        "N_C0809.1",
+        "N_C0810.1",
+        "N_C0813.1",
+        "N_NT0801.2",
+        "R0802.1",
+        "R0803.1",
+        "U0801.1",
+        "U0801.11",
+        "U0801.20",
+        "U0801.30",
+        "U0801.38",
+        "U0801.44",
+        "U0801.45",
+        "U0801.53",
+        "U0801.54"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ADX_FP_RED_040_020",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 11,
+      "pin_details": [
+        {
+          "pin": "N_C0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0802.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0803.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0804.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0809.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0810.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0813.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_NT0801.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R0802.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0803.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "IOVDD"
+        },
+        {
+          "pin": "U0801.11",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "IOVDD"
+        },
+        {
+          "pin": "U0801.20",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "IOVDD"
+        },
+        {
+          "pin": "U0801.30",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "IOVDD"
+        },
+        {
+          "pin": "U0801.38",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "IOVDD"
+        },
+        {
+          "pin": "U0801.44",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "ADC_AVDD"
+        },
+        {
+          "pin": "U0801.45",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "IOVDD"
+        },
+        {
+          "pin": "U0801.53",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "USB_OTP_VDD"
+        },
+        {
+          "pin": "U0801.54",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "QSPI_IOVDD"
+        }
+      ]
+    },
+    {
+      "net": "MCU_RUN",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R0803.2",
+        "TP0805.1",
+        "U0801.26"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0803.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "TP0805.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.26",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "RUN"
+        }
+      ]
+    },
+    {
+      "net": "MCU_VREG_AVDD",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "global_flag",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "N_C0812.1",
+        "R0801.2",
+        "U0801.46"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 2,
+      "pin_details": [
+        {
+          "pin": "N_C0812.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C1779",
+          "is_reducer": false,
+          "mpn": "CL21A475KAQNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0801.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C23140",
+          "is_reducer": false,
+          "mpn": "0603WAF330JT5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.46",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "VREG_AVDD"
+        }
+      ]
+    },
+    {
+      "net": "MCU_VREG_LX",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "L0801.1",
+        "U0801.48"
+      ],
+      "packages": [
+        "0806",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "L0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C42411119",
+          "is_reducer": false,
+          "mpn": "AOTA-B201610S3R3-101-T",
+          "package": "0806",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.48",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "VREG_LX"
+        }
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "domain": "ISO_MEAS",
+      "group": "G3_ISO_POWER",
+      "scope": "global_flag",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "N_C0805.1",
+        "N_NT0802.2",
+        "R0801.1",
+        "U0801.49"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "ADX_FP_RED_040_020",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 2,
+      "pin_details": [
+        {
+          "pin": "N_C0805.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C15850",
+          "is_reducer": false,
+          "mpn": "CL21A106KAYNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_NT0802.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_040_020",
+          "package": "ADX_FP_RED_040_020",
+          "pin_name": "T"
+        },
+        {
+          "pin": "R0801.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C23140",
+          "is_reducer": false,
+          "mpn": "0603WAF330JT5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.49",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "VREG_VIN"
+        }
+      ]
+    },
+    {
+      "net": "OHM_EN",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S14_PHOTOMOS_OHM"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R1403.1",
+        "R1404.1",
+        "U0801.15"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_OHM_EN",
+          "dir": "OUT"
+        },
+        {
+          "page": "S14_PHOTOMOS_OHM",
+          "id": "P_OHM_EN",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1403.1",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C22962",
+          "is_reducer": false,
+          "mpn": "0603WAF2200T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1404.1",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.15",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO11"
+        }
+      ]
+    },
+    {
+      "net": "OHM_LED_A",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S14_PHOTOMOS_OHM"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1403.2",
+        "U1401.1"
+      ],
+      "packages": [
+        "0603",
+        "SOP-4-2.54mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1403.2",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C22962",
+          "is_reducer": false,
+          "mpn": "0603WAF2200T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U1401.1",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C126989",
+          "is_reducer": false,
+          "mpn": "AQY210SX",
+          "package": "SOP-4-2.54mm",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "OHM_PROT_MID",
+      "domain": "ISO_MEAS",
+      "group": "G2_HV_60V_INPUT",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S14_PHOTOMOS_OHM"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1401.2",
+        "R1402.1"
+      ],
+      "packages": [
+        "2512"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1401.2",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C150966",
+          "is_reducer": false,
+          "mpn": "25121WF2001T4E",
+          "package": "2512",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1402.1",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C150966",
+          "is_reducer": false,
+          "mpn": "25121WF2001T4E",
+          "package": "2512",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "OHM_RANGE_HI",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S18_SW_OHM_RANGE"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R1803.1",
+        "U0801.16",
+        "U1801.6"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_OHM_RANGE_HI",
+          "dir": "OUT"
+        },
+        {
+          "page": "S18_SW_OHM_RANGE",
+          "id": "P_RANGE",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1803.1",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.16",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "GPIO12"
+        },
+        {
+          "pin": "U1801.6",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C10426",
+          "is_reducer": false,
+          "mpn": "SN74LVC1G3157DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "S"
+        }
+      ]
+    },
+    {
+      "net": "OHM_SW_HI",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S18_SW_OHM_RANGE"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1802.1",
+        "U1801.1"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1802.1",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C705762",
+          "is_reducer": false,
+          "mpn": "RT0603BRD07300KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1801.1",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C10426",
+          "is_reducer": false,
+          "mpn": "SN74LVC1G3157DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "B2"
+        }
+      ]
+    },
+    {
+      "net": "OHM_SW_HV",
+      "domain": "ISO_MEAS",
+      "group": "G2_HV_60V_INPUT",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S14_PHOTOMOS_OHM"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1401.1",
+        "U1401.4"
+      ],
+      "packages": [
+        "2512",
+        "SOP-4-2.54mm"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1401.1",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C150966",
+          "is_reducer": false,
+          "mpn": "25121WF2001T4E",
+          "package": "2512",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1401.4",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C126989",
+          "is_reducer": false,
+          "mpn": "AQY210SX",
+          "package": "SOP-4-2.54mm",
+          "pin_name": "4"
+        }
+      ]
+    },
+    {
+      "net": "OHM_SW_LO",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S18_SW_OHM_RANGE"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1801.1",
+        "U1801.3"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1801.1",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C110776",
+          "is_reducer": false,
+          "mpn": "RT0603BRD071KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1801.3",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C10426",
+          "is_reducer": false,
+          "mpn": "SN74LVC1G3157DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "B1"
+        }
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_EN",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_OTG_EFUSE"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0302.2",
+        "U0301.3"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0302.2",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.3",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C521201",
+          "is_reducer": false,
+          "mpn": "TPS2553DDBVR",
+          "package": "SOT-23-6",
+          "pin_name": "EN"
+        }
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_FAULT",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_OTG_EFUSE"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0303.2",
+        "U0301.4"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0303.2",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C25803",
+          "is_reducer": false,
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0301.4",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C521201",
+          "is_reducer": false,
+          "mpn": "TPS2553DDBVR",
+          "package": "SOT-23-6",
+          "pin_name": "#FAULT"
+        }
+      ]
+    },
+    {
+      "net": "OTG_EFUSE_ILIM",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S03_OTG_EFUSE"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0301.1",
+        "U0301.5"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-6"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0301.1",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C25803",
+          "is_reducer": false,
+          "mpn": "0603WAF1003T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0301.5",
+          "page": "S03_OTG_EFUSE",
+          "lcsc_id": "C521201",
+          "is_reducer": false,
+          "mpn": "TPS2553DDBVR",
+          "package": "SOT-23-6",
+          "pin_name": "ILIM"
+        }
+      ]
+    },
+    {
+      "net": "QSPI_SS_N",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S10_SW_BOOTSEL"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R0802.2",
+        "R1001.1",
+        "U0801.60"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_QSPI_SS",
+          "dir": "BI"
+        },
+        {
+          "page": "S10_SW_BOOTSEL",
+          "id": "P_QSPI_SS",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0802.2",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1001.1",
+          "page": "S10_SW_BOOTSEL",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.60",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "QSPI_SS"
+        }
+      ]
+    },
+    {
+      "net": "SWD_CLK",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "TP0803.1",
+        "U0801.24"
+      ],
+      "packages": [
+        "-",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "TP0803.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.24",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "SWCLK"
+        }
+      ]
+    },
+    {
+      "net": "SWD_DIO",
+      "domain": "ISO_MEAS",
+      "group": "G7_MCU_CTRL_UX",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "TP0804.1",
+        "U0801.25"
+      ],
+      "packages": [
+        "-",
+        "QFN-60(7x7)"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "TP0804.1",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.25",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "SWDIO"
+        }
+      ]
+    },
+    {
+      "net": "USB_CC1",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_USB_OTG_16P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J0101.A5",
+        "R0101.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0101.A5",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "CC1"
+        },
+        {
+          "pin": "R0101.1",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C23186",
+          "is_reducer": false,
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "USB_CC2",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_USB_OTG_16P"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "J0101.B5",
+        "R0102.1"
+      ],
+      "packages": [
+        "0603",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0101.B5",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "CC2"
+        },
+        {
+          "pin": "R0102.1",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C23186",
+          "is_reducer": false,
+          "mpn": "0603WAF5101T5E",
+          "package": "0603",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "USB_DDM_ISO",
+      "domain": "ISO_MEAS",
+      "group": "G4_USB_ISO_AND_XTAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S04_USB_ISOLATOR"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0403.1",
+        "U0401.11"
+      ],
+      "packages": [
+        "0603",
+        "SOIC-16-300mil"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0403.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0401.11",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "DD-"
+        }
+      ]
+    },
+    {
+      "net": "USB_DDP_ISO",
+      "domain": "ISO_MEAS",
+      "group": "G4_USB_ISO_AND_XTAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S04_USB_ISOLATOR"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0404.1",
+        "U0401.10"
+      ],
+      "packages": [
+        "0603",
+        "SOIC-16-300mil"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0404.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0401.10",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "DD+"
+        }
+      ]
+    },
+    {
+      "net": "USB_ISO_DM",
+      "domain": "ISO_MEAS",
+      "group": "G4_USB_ISO_AND_XTAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S04_USB_ISOLATOR",
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0403.2",
+        "U0801.51"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [
+        {
+          "page": "S04_USB_ISOLATOR",
+          "id": "P_ISO_DM",
+          "dir": "BI"
+        },
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_USB_DM",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0403.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.51",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "USB_DM"
+        }
+      ]
+    },
+    {
+      "net": "USB_ISO_DP",
+      "domain": "ISO_MEAS",
+      "group": "G4_USB_ISO_AND_XTAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S04_USB_ISOLATOR",
+        "S08_MCU_RP2354A"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0404.2",
+        "U0801.52"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [
+        {
+          "page": "S04_USB_ISOLATOR",
+          "id": "P_ISO_DP",
+          "dir": "BI"
+        },
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_USB_DP",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0404.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.52",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "USB_DP"
+        }
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S04_USB_ISOLATOR"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "N_C0403.1",
+        "N_C0404.1",
+        "U0401.3",
+        "U0401.4",
+        "U0401.5"
+      ],
+      "packages": [
+        "0603",
+        "0805",
+        "SOIC-16-300mil"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0403.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "N_C0404.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C28323",
+          "is_reducer": false,
+          "mpn": "CL21B105KBFNNNE",
+          "package": "0805",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0401.3",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "VDD1"
+        },
+        {
+          "pin": "U0401.4",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "PDEN"
+        },
+        {
+          "pin": "U0401.5",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "SPU"
+        }
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S01_USB_OTG_16P",
+        "S02_USB_ESD",
+        "S04_USB_ISOLATOR"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "J0101.A7",
+        "J0101.B7",
+        "R0401.1",
+        "U0201.3",
+        "U0201.4"
+      ],
+      "packages": [
+        "0603",
+        "SMD",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S01_USB_OTG_16P",
+          "id": "P_OTG_DM",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_USB_ESD",
+          "id": "P_OTG_DM",
+          "dir": "BI"
+        },
+        {
+          "page": "S04_USB_ISOLATOR",
+          "id": "P_OTG_DM",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0101.A7",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dn1"
+        },
+        {
+          "pin": "J0101.B7",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dn2"
+        },
+        {
+          "pin": "R0401.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0201.3",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C2827654",
+          "is_reducer": false,
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO2"
+        },
+        {
+          "pin": "U0201.4",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C2827654",
+          "is_reducer": false,
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO2"
+        }
+      ]
+    },
+    {
+      "net": "USB_OTG_DP",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S01_USB_OTG_16P",
+        "S02_USB_ESD",
+        "S04_USB_ISOLATOR"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "J0101.A6",
+        "J0101.B6",
+        "R0402.1",
+        "U0201.1",
+        "U0201.6"
+      ],
+      "packages": [
+        "0603",
+        "SMD",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S01_USB_OTG_16P",
+          "id": "P_OTG_DP",
+          "dir": "BI"
+        },
+        {
+          "page": "S02_USB_ESD",
+          "id": "P_OTG_DP",
+          "dir": "BI"
+        },
+        {
+          "page": "S04_USB_ISOLATOR",
+          "id": "P_OTG_DP",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0101.A6",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dp1"
+        },
+        {
+          "pin": "J0101.B6",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "Dp2"
+        },
+        {
+          "pin": "R0402.1",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0201.1",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C2827654",
+          "is_reducer": false,
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO1"
+        },
+        {
+          "pin": "U0201.6",
+          "page": "S02_USB_ESD",
+          "lcsc_id": "C2827654",
+          "is_reducer": false,
+          "mpn": "USBLC6-2SC6",
+          "package": "SOT-23-6",
+          "pin_name": "IO1"
+        }
+      ]
+    },
+    {
+      "net": "USB_UDM_ISO",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S04_USB_ISOLATOR"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0401.2",
+        "U0401.6"
+      ],
+      "packages": [
+        "0603",
+        "SOIC-16-300mil"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0401.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0401.6",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "UD–"
+        }
+      ]
+    },
+    {
+      "net": "USB_UDP_ISO",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S04_USB_ISOLATOR"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0402.2",
+        "U0401.7"
+      ],
+      "packages": [
+        "0603",
+        "SOIC-16-300mil"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0402.2",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C4198",
+          "is_reducer": false,
+          "mpn": "0603WAF240JT5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0401.7",
+          "page": "S04_USB_ISOLATOR",
+          "lcsc_id": "C284149",
+          "is_reducer": false,
+          "mpn": "ADUM3160BRWZ-RL",
+          "package": "SOIC-16-300mil",
+          "pin_name": "UD+"
+        }
+      ]
+    },
+    {
+      "net": "USB_VBUS_PIN",
+      "domain": "HOST_OTG",
+      "group": "G1_HOST_OTG_USB",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S01_USB_OTG_16P"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "J0101.A4",
+        "J0101.A9",
+        "J0101.B4",
+        "J0101.B9",
+        "N_NT0101.2"
+      ],
+      "packages": [
+        "ADX_FP_RED_150_030",
+        "SMD"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "J0101.A4",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "J0101.A9",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "J0101.B4",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "J0101.B9",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "C36936538",
+          "is_reducer": false,
+          "mpn": "UC09-0B16F00P11",
+          "package": "SMD",
+          "pin_name": "VBUS"
+        },
+        {
+          "pin": "N_NT0101.2",
+          "page": "S01_USB_OTG_16P",
+          "lcsc_id": "",
+          "is_reducer": true,
+          "mpn": "ADX_RED_150_030",
+          "package": "ADX_FP_RED_150_030",
+          "pin_name": "T"
+        }
+      ]
+    },
+    {
+      "net": "VDIV_HV_MID",
+      "domain": "ISO_MEAS",
+      "group": "G2_HV_60V_INPUT",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S12_CLAMP_VDIV_POS"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1201.2",
+        "R1202.1"
+      ],
+      "packages": [
+        "0805"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1201.2",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C706243",
+          "is_reducer": false,
+          "mpn": "RT0805BRD07499KL",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1202.1",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C706243",
+          "is_reducer": false,
+          "mpn": "RT0805BRD07499KL",
+          "package": "0805",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S14_PHOTOMOS_OHM",
+        "S15_CLAMP_VCLAMP",
+        "S18_SW_OHM_RANGE"
+      ],
+      "pin_count": 6,
+      "pins": [
+        "D1501.3",
+        "R1501.1",
+        "R1801.2",
+        "R1802.2",
+        "TP1501.1",
+        "U1401.3"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "SOP-4-2.54mm",
+        "SOT-23"
+      ],
+      "ports": [
+        {
+          "page": "S14_PHOTOMOS_OHM",
+          "id": "P_VCLAMP",
+          "dir": "BI"
+        },
+        {
+          "page": "S15_CLAMP_VCLAMP",
+          "id": "P_VCLAMP",
+          "dir": "BI"
+        },
+        {
+          "page": "S18_SW_OHM_RANGE",
+          "id": "P_VCLAMP",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "D1501.3",
+          "page": "S15_CLAMP_VCLAMP",
+          "lcsc_id": "C40919",
+          "is_reducer": false,
+          "mpn": "BAV199,215",
+          "package": "SOT-23",
+          "pin_name": "3"
+        },
+        {
+          "pin": "R1501.1",
+          "page": "S15_CLAMP_VCLAMP",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1801.2",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C110776",
+          "is_reducer": false,
+          "mpn": "RT0603BRD071KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1802.2",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C705762",
+          "is_reducer": false,
+          "mpn": "RT0603BRD07300KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "TP1501.1",
+          "page": "S15_CLAMP_VCLAMP",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1401.3",
+          "page": "S14_PHOTOMOS_OHM",
+          "lcsc_id": "C126989",
+          "is_reducer": false,
+          "mpn": "AQY210SX",
+          "package": "SOP-4-2.54mm",
+          "pin_name": "3"
+        }
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S11_DMM_ADS131M04",
+        "S17_OPA_VCLAMP"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "R1103.1",
+        "U1701.1",
+        "U1701.4"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-5"
+      ],
+      "ports": [
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_VCLAMP_BUF",
+          "dir": "IN"
+        },
+        {
+          "page": "S17_OPA_VCLAMP",
+          "id": "P_VCLAMP_BUF",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1103.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C723637",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0720KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1701.1",
+          "page": "S17_OPA_VCLAMP",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "OUT"
+        },
+        {
+          "pin": "U1701.4",
+          "page": "S17_OPA_VCLAMP",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN-"
+        }
+      ]
+    },
+    {
+      "net": "V_CLAMP_PROT",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S15_CLAMP_VCLAMP",
+        "S17_OPA_VCLAMP"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R1501.2",
+        "U1701.3"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-5"
+      ],
+      "ports": [
+        {
+          "page": "S15_CLAMP_VCLAMP",
+          "id": "P_VCLAMP_PROT",
+          "dir": "OUT"
+        },
+        {
+          "page": "S17_OPA_VCLAMP",
+          "id": "P_VCLAMP_PROT",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1501.2",
+          "page": "S15_CLAMP_VCLAMP",
+          "lcsc_id": "C25804",
+          "is_reducer": false,
+          "mpn": "0603WAF1002T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U1701.3",
+          "page": "S17_OPA_VCLAMP",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN+"
+        }
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S11_DMM_ADS131M04",
+        "S12_CLAMP_VDIV_POS",
+        "S13_CLAMP_VDIV_NEG"
+      ],
+      "pin_count": 7,
+      "pins": [
+        "C1201.1",
+        "D1201.1",
+        "D1301.2",
+        "R1101.1",
+        "R1202.2",
+        "R1203.1",
+        "TP1301.1"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "0805",
+        "SOT-23"
+      ],
+      "ports": [
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_VDIV",
+          "dir": "IN"
+        },
+        {
+          "page": "S12_CLAMP_VDIV_POS",
+          "id": "P_VDIV",
+          "dir": "OUT"
+        },
+        {
+          "page": "S13_CLAMP_VDIV_NEG",
+          "id": "P_VDIV",
+          "dir": "BI"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C1201.1",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C107039",
+          "is_reducer": false,
+          "mpn": "CC0603JRNPO9BN152",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "D1201.1",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C40919",
+          "is_reducer": false,
+          "mpn": "BAV199,215",
+          "package": "SOT-23",
+          "pin_name": "1"
+        },
+        {
+          "pin": "D1301.2",
+          "page": "S13_CLAMP_VDIV_NEG",
+          "lcsc_id": "C40919",
+          "is_reducer": false,
+          "mpn": "BAV199,215",
+          "package": "SOT-23",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1101.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C110776",
+          "is_reducer": false,
+          "mpn": "RT0603BRD071KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1202.2",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C706243",
+          "is_reducer": false,
+          "mpn": "RT0805BRD07499KL",
+          "package": "0805",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1203.1",
+          "page": "S12_CLAMP_VDIV_POS",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "TP1301.1",
+          "page": "S13_CLAMP_VDIV_NEG",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        }
+      ]
+    },
+    {
+      "net": "V_EX",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "cross_page_port",
+      "page_count": 3,
+      "pages": [
+        "S11_DMM_ADS131M04",
+        "S16_OPA_VEX",
+        "S18_SW_OHM_RANGE"
+      ],
+      "pin_count": 5,
+      "pins": [
+        "R1105.1",
+        "TP1601.1",
+        "U1601.1",
+        "U1601.4",
+        "U1801.4"
+      ],
+      "packages": [
+        "-",
+        "0603",
+        "SOT-23-5",
+        "SOT-23-6"
+      ],
+      "ports": [
+        {
+          "page": "S11_DMM_ADS131M04",
+          "id": "P_VEX",
+          "dir": "IN"
+        },
+        {
+          "page": "S16_OPA_VEX",
+          "id": "P_VEX",
+          "dir": "OUT"
+        },
+        {
+          "page": "S18_SW_OHM_RANGE",
+          "id": "P_VEX",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R1105.1",
+          "page": "S11_DMM_ADS131M04",
+          "lcsc_id": "C723637",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0720KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "TP1601.1",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C5199798",
+          "is_reducer": false,
+          "mpn": "RH-5015",
+          "package": "-",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1601.1",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "OUT"
+        },
+        {
+          "pin": "U1601.4",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN-"
+        },
+        {
+          "pin": "U1801.4",
+          "page": "S18_SW_OHM_RANGE",
+          "lcsc_id": "C10426",
+          "is_reducer": false,
+          "mpn": "SN74LVC1G3157DBVR",
+          "package": "SOT-23-6",
+          "pin_name": "A"
+        }
+      ]
+    },
+    {
+      "net": "V_EX_DIV",
+      "domain": "ISO_MEAS",
+      "group": "G5_PRECISION_AFE_ADC",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S16_OPA_VEX"
+      ],
+      "pin_count": 4,
+      "pins": [
+        "C1602.1",
+        "R1601.2",
+        "R1602.1",
+        "U1601.3"
+      ],
+      "packages": [
+        "0603",
+        "SOT-23-5"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "C1602.1",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C14663",
+          "is_reducer": false,
+          "mpn": "CC0603KRX7R9BB104",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R1601.2",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C136963",
+          "is_reducer": false,
+          "mpn": "RT0603BRD073KL",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "R1602.1",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C95204",
+          "is_reducer": false,
+          "mpn": "RT0603BRD0710KL",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U1601.3",
+          "page": "S16_OPA_VEX",
+          "lcsc_id": "C96626",
+          "is_reducer": false,
+          "mpn": "OPA365AIDBVR",
+          "package": "SOT-23-5",
+          "pin_name": "IN+"
+        }
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "domain": "ISO_MEAS",
+      "group": "G4_USB_ISO_AND_XTAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S09_XTAL_12MHZ"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "N_C0901.1",
+        "U0801.21",
+        "Y0901.1"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)",
+        "SMD3225-4P"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_XIN",
+          "dir": "IN"
+        },
+        {
+          "page": "S09_XTAL_12MHZ",
+          "id": "P_XIN",
+          "dir": "OUT"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0901.1",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "U0801.21",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "XIN"
+        },
+        {
+          "pin": "Y0901.1",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C9002",
+          "is_reducer": false,
+          "mpn": "X322512MSB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "OSC1"
+        }
+      ]
+    },
+    {
+      "net": "XTAL_XOUT",
+      "domain": "ISO_MEAS",
+      "group": "G4_USB_ISO_AND_XTAL",
+      "scope": "cross_page_port",
+      "page_count": 2,
+      "pages": [
+        "S08_MCU_RP2354A",
+        "S09_XTAL_12MHZ"
+      ],
+      "pin_count": 2,
+      "pins": [
+        "R0901.2",
+        "U0801.22"
+      ],
+      "packages": [
+        "0603",
+        "QFN-60(7x7)"
+      ],
+      "ports": [
+        {
+          "page": "S08_MCU_RP2354A",
+          "id": "P_XOUT",
+          "dir": "OUT"
+        },
+        {
+          "page": "S09_XTAL_12MHZ",
+          "id": "P_XOUT",
+          "dir": "IN"
+        }
+      ],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "R0901.2",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "2"
+        },
+        {
+          "pin": "U0801.22",
+          "page": "S08_MCU_RP2354A",
+          "lcsc_id": "C41378174",
+          "is_reducer": false,
+          "mpn": "RP2354A",
+          "package": "QFN-60(7x7)",
+          "pin_name": "XOUT"
+        }
+      ]
+    },
+    {
+      "net": "XTAL_XOUT_RAW",
+      "domain": "ISO_MEAS",
+      "group": "G4_USB_ISO_AND_XTAL",
+      "scope": "intra_page",
+      "page_count": 1,
+      "pages": [
+        "S09_XTAL_12MHZ"
+      ],
+      "pin_count": 3,
+      "pins": [
+        "N_C0902.1",
+        "R0901.1",
+        "Y0901.3"
+      ],
+      "packages": [
+        "0603",
+        "SMD3225-4P"
+      ],
+      "ports": [],
+      "flag_count": 0,
+      "pin_details": [
+        {
+          "pin": "N_C0902.1",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C1647",
+          "is_reducer": false,
+          "mpn": "CL10C180JB8NNNC",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "R0901.1",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C21190",
+          "is_reducer": false,
+          "mpn": "0603WAF1001T5E",
+          "package": "0603",
+          "pin_name": "1"
+        },
+        {
+          "pin": "Y0901.3",
+          "page": "S09_XTAL_12MHZ",
+          "lcsc_id": "C9002",
+          "is_reducer": false,
+          "mpn": "X322512MSB4SI",
+          "package": "SMD3225-4P",
+          "pin_name": "OSC2"
+        }
+      ]
+    }
+  ]
+}

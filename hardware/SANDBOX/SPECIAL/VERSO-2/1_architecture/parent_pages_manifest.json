@@ -1,0 +1,253 @@
+{
+  "project": "VERSO-2",
+  "version": "1.0",
+  "profile": "Full PCBA (Streamlined) — 4-Layer Isolated 2-Terminal Smart Multimeter (ANDON v0.5)",
+  "standard_3m_parent": true,
+  "zero_exception_3m_parent": true,
+  "total_pages": 18,
+  "total_nt_reducers": 3,
+  "isolation_barrier_crossing_pages": ["S04", "S05"],
+  "pages": [
+    {
+      "id": "S01",
+      "folder": "S01_USB_OTG_16P",
+      "parent_ref": "J0101",
+      "parent_lcsc": "C36936538",
+      "parent_mpn": "UC09-0B16F00P11",
+      "zone": "A_HOST_ISO",
+      "domain": "HOST_OTG",
+      "nt_count": 1,
+      "netports": ["5V_OTG_RAW", "USB_OTG_DP", "USB_OTG_DM", "GND_OTG"]
+    },
+    {
+      "id": "S02",
+      "folder": "S02_USB_ESD",
+      "parent_ref": "U0201",
+      "parent_lcsc": "C2827654",
+      "parent_mpn": "USBLC6-2SC6",
+      "zone": "A_HOST_ISO",
+      "domain": "HOST_OTG",
+      "nt_count": 0,
+      "netports": ["5V_OTG_RAW", "USB_OTG_DP", "USB_OTG_DM", "GND_OTG"]
+    },
+    {
+      "id": "S03",
+      "folder": "S03_OTG_EFUSE",
+      "parent_ref": "U0301",
+      "parent_lcsc": "C521201",
+      "parent_mpn": "TPS2553DDBVR",
+      "zone": "A_HOST_ISO",
+      "domain": "HOST_OTG",
+      "nt_count": 0,
+      "netports": ["5V_OTG_RAW", "5V_OTG_LIM", "GND_OTG"]
+    },
+    {
+      "id": "S04",
+      "folder": "S04_USB_ISOLATOR",
+      "parent_ref": "U0401",
+      "parent_lcsc": "C284149",
+      "parent_mpn": "ADUM3160BRWZ-RL",
+      "zone": "A_HOST_ISO",
+      "domain": "BARRIER_CROSSING",
+      "nt_count": 0,
+      "netports": ["5V_OTG_LIM", "USB_OTG_DP", "USB_OTG_DM", "GND_OTG", "3V3_DIG", "USB_ISO_DP", "USB_ISO_DM", "GND_ISO"]
+    },
+    {
+      "id": "S05",
+      "folder": "S05_ISO_DCDC_1W",
+      "parent_ref": "PS0501",
+      "parent_lcsc": "C512048",
+      "parent_mpn": "B0505S-1WR3",
+      "zone": "A_HOST_ISO",
+      "domain": "BARRIER_CROSSING",
+      "nt_count": 0,
+      "netports": ["5V_OTG_LIM", "GND_OTG", "5V_ISO", "5V_ISO_FILT", "GND_ISO"]
+    },
+    {
+      "id": "S06",
+      "folder": "S06_LDO_3V3_DIG",
+      "parent_ref": "U0601",
+      "parent_lcsc": "C2862740",
+      "parent_mpn": "TPS7A2033PDBVR",
+      "zone": "B_POWER",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["5V_ISO_FILT", "3V3_DIG", "GND_ISO"]
+    },
+    {
+      "id": "S07",
+      "folder": "S07_LDO_3V3_ANA",
+      "parent_ref": "U0701",
+      "parent_lcsc": "C2862740",
+      "parent_mpn": "TPS7A2033PDBVR",
+      "zone": "B_POWER",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["5V_ISO_FILT", "3V3_ANA", "GND_ISO"]
+    },
+    {
+      "id": "S08",
+      "folder": "S08_MCU_RP2354A",
+      "parent_ref": "U0801",
+      "parent_lcsc": "C41378174",
+      "parent_mpn": "RP2354A",
+      "zone": "C_MCU_CORE",
+      "domain": "ISO_MEAS",
+      "nt_count": 2,
+      "netports": [
+        "3V3_DIG", "GND_ISO", "USB_ISO_DP", "USB_ISO_DM",
+        "XTAL_XIN", "XTAL_XOUT", "QSPI_SS_N",
+        "ADC_MISO", "ADC_CS_N", "ADC_SCK", "ADC_MOSI",
+        "ADC_CLKIN", "ADC_DRDY_N", "ADC_RST_N",
+        "OHM_EN", "OHM_RANGE_HI"
+      ]
+    },
+    {
+      "id": "S09",
+      "folder": "S09_XTAL_12MHZ",
+      "parent_ref": "Y0901",
+      "parent_lcsc": "C9002",
+      "parent_mpn": "X322512MSB4SI",
+      "zone": "C_MCU_CORE",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["XTAL_XIN", "XTAL_XOUT", "GND_ISO"]
+    },
+    {
+      "id": "S10",
+      "folder": "S10_SW_BOOTSEL",
+      "parent_ref": "SW1001",
+      "parent_lcsc": "C318884",
+      "parent_mpn": "TS-1187A-B-A-B",
+      "zone": "C_MCU_CORE",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["QSPI_SS_N", "GND_ISO"]
+    },
+    {
+      "id": "S11",
+      "folder": "S11_DMM_ADS131M04",
+      "parent_ref": "U1101",
+      "parent_lcsc": "C2862562",
+      "parent_mpn": "ADS131M04IPWR",
+      "zone": "D_ADC_PATH_A",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": [
+        "3V3_ANA", "3V3_DIG", "GND_ISO",
+        "ADC_MISO", "ADC_CS_N", "ADC_SCK", "ADC_MOSI",
+        "ADC_CLKIN", "ADC_DRDY_N", "ADC_RST_N",
+        "V_DIV", "V_CLAMP_BUF", "V_EX"
+      ]
+    },
+    {
+      "id": "S12",
+      "folder": "S12_CLAMP_VDIV_POS",
+      "parent_ref": "D1201",
+      "parent_lcsc": "C40919",
+      "parent_mpn": "BAV199,215",
+      "zone": "D_ADC_PATH_A",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["J1_V_OHM", "V_DIV", "GND_ISO"]
+    },
+    {
+      "id": "S13",
+      "folder": "S13_CLAMP_VDIV_NEG",
+      "parent_ref": "D1301",
+      "parent_lcsc": "C40919",
+      "parent_mpn": "BAV199,215",
+      "zone": "D_ADC_PATH_A",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["V_DIV", "GND_ISO"]
+    },
+    {
+      "id": "S14",
+      "folder": "S14_PHOTOMOS_OHM",
+      "parent_ref": "U1401",
+      "parent_lcsc": "C126989",
+      "parent_mpn": "AQY210SX",
+      "zone": "E_OHM_PATH_B",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["J1_V_OHM", "V_CLAMP", "OHM_EN", "GND_ISO"]
+    },
+    {
+      "id": "S15",
+      "folder": "S15_CLAMP_VCLAMP",
+      "parent_ref": "D1501",
+      "parent_lcsc": "C40919",
+      "parent_mpn": "BAV199,215",
+      "zone": "E_OHM_PATH_B",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["V_CLAMP", "V_CLAMP_PROT", "5V_ISO", "GND_ISO"]
+    },
+    {
+      "id": "S16",
+      "folder": "S16_OPA_VEX",
+      "parent_ref": "U1601",
+      "parent_lcsc": "C96626",
+      "parent_mpn": "OPA365AIDBVR",
+      "zone": "E_OHM_PATH_B",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["3V3_ANA", "V_EX", "GND_ISO"]
+    },
+    {
+      "id": "S17",
+      "folder": "S17_OPA_VCLAMP",
+      "parent_ref": "U1701",
+      "parent_lcsc": "C96626",
+      "parent_mpn": "OPA365AIDBVR",
+      "zone": "E_OHM_PATH_B",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["3V3_ANA", "V_CLAMP_PROT", "V_CLAMP_BUF", "GND_ISO"]
+    },
+    {
+      "id": "S18",
+      "folder": "S18_SW_OHM_RANGE",
+      "parent_ref": "U1801",
+      "parent_lcsc": "C10426",
+      "parent_mpn": "SN74LVC1G3157DBVR",
+      "zone": "E_OHM_PATH_B",
+      "domain": "ISO_MEAS",
+      "nt_count": 0,
+      "netports": ["3V3_ANA", "V_EX", "V_CLAMP", "OHM_RANGE_HI", "GND_ISO"]
+    }
+  ],
+  "nt_reducers": [
+    {
+      "ref": "N_NT0101",
+      "page": "S01",
+      "device": "ADX_RED_150_030",
+      "pin1_net": "5V_OTG_RAW",
+      "pin1_width_mm": 0.50,
+      "pin2_net": "USB_VBUS_PIN",
+      "pin2_width_mm": 0.30,
+      "reason": "UC09-0B16F00P11 VBUS pad width is 0.300mm; steps down from 0.50mm 5V_OTG_RAW trunk without Constraint Region"
+    },
+    {
+      "ref": "N_NT0801",
+      "page": "S08",
+      "device": "ADX_RED_040_020",
+      "pin1_net": "3V3_DIG",
+      "pin1_width_mm": 0.40,
+      "pin2_net": "MCU_IOVDD",
+      "pin2_width_mm": 0.20,
+      "reason": "RP2354A QFN-60 pad width is 0.201mm; steps down 3V3_DIG trunk to MCU IOVDD/ADC_AVDD/USB_OTP_VDD/QSPI_IOVDD"
+    },
+    {
+      "ref": "N_NT0802",
+      "page": "S08",
+      "device": "ADX_RED_040_020",
+      "pin1_net": "3V3_DIG",
+      "pin1_width_mm": 0.40,
+      "pin2_net": "MCU_VREG_VIN",
+      "pin2_width_mm": 0.20,
+      "reason": "RP2354A QFN-60 VREG_VIN/VREG_AVDD pad width is 0.201mm"
+    }
+  ]
+}

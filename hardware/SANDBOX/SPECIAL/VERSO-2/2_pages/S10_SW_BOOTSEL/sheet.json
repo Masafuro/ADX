@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S10",
+    "parent_ref": "SW1001",
+    "parent_lcsc_id": "C318884",
+    "parent_mpn": "TS-1187A-B-A-B",
+    "rank": "#18 / Tier C",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 10,
+    "name": "S10_SW_BOOTSEL",
+    "title": "Internal BOOTSEL Tact Switch",
+    "subtitle": "TS-1187A-B-A-B (C318884, internal PCB only) + 1kOhm series protection resistor to QSPI_SS_N"
+  },
+  "components": [
+    {
+      "ref": "SW1001",
+      "value": "BOOTSEL",
+      "role": "[PARENT] Internal PCB BOOTSEL Tact Switch (no enclosure hole)",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C318884",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1001",
+      "value": "1k 1%",
+      "role": "RP235x BOOTSEL 1kOhm series protection resistor",
+      "x": 380,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21190",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_QSPI_SS",
+      "dir": "BI",
+      "net": "QSPI_SS_N",
+      "x": 240,
+      "y": 490,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_ISO_SW1001_3",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 500.0,
+      "y": 405.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "SW1001",
+      "pin": "2",
+      "reason": "Paired terminal of SW1001 Pin 1 (internally shorted to Pin 1)"
+    }
+  ],
+  "connections": {
+    "QSPI_SS_N": [
+      "PORT:P_QSPI_SS",
+      "R1001.1"
+    ],
+    "BOOTSEL_SW": [
+      "R1001.2",
+      "SW1001.1"
+    ],
+    "GND_ISO": [
+      "SW1001.3",
+      "SW1001.4",
+      "FLAG:F_GND_ISO_SW1001_3"
+    ]
+  },
+  "wires": [
+    {
+      "net": "QSPI_SS_N",
+      "path": [
+        "PORT:P_QSPI_SS",
+        "R1001.1"
+      ]
+    },
+    {
+      "net": "BOOTSEL_SW",
+      "path": [
+        "R1001.2",
+        "SW1001.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          500.0,
+          430.0
+        ],
+        "SW1001.3"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          500.0,
+          430.0
+        ],
+        [
+          540.0,
+          430.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          540.0,
+          430.0
+        ],
+        "SW1001.4"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_SW1001_3",
+        [
+          500.0,
+          430.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S10_SW_BOOTSEL [#18 / Tier C] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "TS-1187A-B-A-B (C318884, internal PCB only) + 1kOhm series protection resistor to QSPI_SS_N",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "compPos": {
+    "BZ0801": {
+      "x": 3815.8438,
+      "y": -3625.2986,
+      "rot": 0,
+      "id": "51652f8d81c8e08d"
+    },
+    "D0501": {
+      "x": 1112.086,
+      "y": -2485.0626,
+      "rot": 0,
+      "id": "41c6d5beb1454952"
+    },
+    "D1202": {
+      "x": 5050.0751,
+      "y": -1646.5062,
+      "rot": 0,
+      "id": "7752bcb4ee519ab4"
+    },
+    "J0101": {
+      "x": 1241.7039,
+      "y": -1486.3902000000003,
+      "rot": 0,
+      "id": "0001cfcef8a819cd"
+    },
+    "J1201": {
+      "x": 4660.3611,
+      "y": -1546.5062,
+      "rot": 0,
+      "id": "593f735d98e99f39"
+    },
+    "L0801": {
+      "x": 6335.531300000001,
+      "y": -2591.5846,
+      "rot": 0,
+      "id": "465e97519df34dd9"
+    },
+    "LED0801": {
+      "x": 7338.4233,
+      "y": -3172.4716,
+      "rot": 0,
+      "id": "5d29462ca4a30357"
+    },
+    "PS0501": {
+      "x": 552.776,
+      "y": -2377.4836,
+      "rot": 0,
+      "id": "3f95188dd913fc43"
+    },
+    "SW1001": {
+      "x": 1724.4307,
+      "y": -325.8584000000001,
+      "rot": 0,
+      "id": "f778cca7972643ef"
+    },
+    "U0401": {
+      "x": 3731.0087,
+      "y": -1611.6172000000001,
+      "rot": 0,
+      "id": "8136a820a7018d2f"
+    }
+  },
+  "samples": {
+    "BZ0801": [
+      "{\"type\":\"COMPONENT\",\"ticket\":364,\"id\":\"51652f8d81c8e08d\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":3815.8438,\"y\":-3625.2986,\"angle\":0,\"attrs\":{\"Unique ID\":\"gge70\",\"Reuse Block\":\"\",\"Group ID\":\"\",\"Channel ID\":\"$8I30\",\"DeviceName\":\"{\\\"name\\\":\\\"PKLCS1212E4001-R1\\\",\\\"source\\\":\\\"\\\",\\\"uuid\\\":\\\"63140c",
+      "{\"type\":\"ATTR\",\"ticket\":365,\"id\":\"51652f8d81c8e08de19\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"51652f8d81c8e08d\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"d648d3df933e2f91\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":366,\"id\":\"51652f8d81c8e08de20\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"51652f8d81c8e08d\",\"layerId\":3,\"x\":3569.7813,\"y\":-3375.2986,\"key\":\"Designator\",\"value\":\"BZ0801\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"ital",
+      "{\"type\":\"ATTR\",\"ticket\":367,\"id\":\"51652f8d81c8e08de0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"51652f8d81c8e08d\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"63140c37a023e1bc\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":368,\"id\":\"[\\\"PAD_NET\\\",\\\"51652f8d81c8e08d\\\",\\\"2\\\",\\\"e15\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"BUZZ_DRV_N\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":369,\"id\":\"[\\\"PAD_NET\\\",\\\"51652f8d81c8e08d\\\",\\\"1\\\",\\\"e16\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"BUZZ_DRV_P\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "D0501": [
+      "{\"type\":\"COMPONENT\",\"ticket\":406,\"id\":\"41c6d5beb1454952\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":1112.086,\"y\":-2485.0626,\"angle\":0,\"attrs\":{\"Description\":\"Diode Configuration:1 Independent Zener Voltage(Nom):5.6V Reverse Leakage Current (Ir):5uA@2V Zener Voltage(Range):5.32V~5.88V Zener Volt",
+      "{\"type\":\"ATTR\",\"ticket\":407,\"id\":\"41c6d5beb1454952e17\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"41c6d5beb1454952\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"8df7f07a097b1b0f\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":408,\"id\":\"41c6d5beb1454952e18\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"41c6d5beb1454952\",\"layerId\":3,\"x\":986.106,\"y\":-2420.8126,\"key\":\"Designator\",\"value\":\"D0501\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\"",
+      "{\"type\":\"ATTR\",\"ticket\":409,\"id\":\"41c6d5beb1454952e0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"41c6d5beb1454952\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"b93e6adf21b9fb83\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":410,\"id\":\"[\\\"PAD_NET\\\",\\\"41c6d5beb1454952\\\",\\\"2\\\",\\\"e12\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":411,\"id\":\"[\\\"PAD_NET\\\",\\\"41c6d5beb1454952\\\",\\\"1\\\",\\\"e13\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"5V_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "D1202": [
+      "{\"type\":\"COMPONENT\",\"ticket\":419,\"id\":\"7752bcb4ee519ab4\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":5050.0751,\"y\":-1646.5062,\"angle\":0,\"attrs\":{\"Unique ID\":\"gge99\",\"Reuse Block\":\"\",\"Group ID\":\"\",\"Channel ID\":\"$12I3\",\"DeviceName\":\"{\\\"name\\\":\\\"SMBJ70CA_C224026\\\",\\\"source\\\":\\\"\\\",\\\"uuid\\\":\\\"96f6a97",
+      "{\"type\":\"ATTR\",\"ticket\":420,\"id\":\"7752bcb4ee519ab4e26\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"7752bcb4ee519ab4\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"6998b09b5e8ac18a\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":421,\"id\":\"7752bcb4ee519ab4e27\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"7752bcb4ee519ab4\",\"layerId\":3,\"x\":4909.7701,\"y\":-1563.5062,\"key\":\"Designator\",\"value\":\"D1202\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":422,\"id\":\"7752bcb4ee519ab4e0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"7752bcb4ee519ab4\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"96f6a972c2327887\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":423,\"id\":\"[\\\"PAD_NET\\\",\\\"7752bcb4ee519ab4\\\",\\\"1\\\",\\\"e5\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"J1_V_OHM\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":424,\"id\":\"[\\\"PAD_NET\\\",\\\"7752bcb4ee519ab4\\\",\\\"2\\\",\\\"e6\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "J0101": [
+      "{\"type\":\"COMPONENT\",\"ticket\":445,\"id\":\"0001cfcef8a819cd\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":1241.7039,\"y\":-1486.3902,\"angle\":0,\"attrs\":{\"Description\":\"Connector Type:Type-C Gender:Female Mounting Type:Surface Mount, Right Angle Number of Contacts:16P Number of Ports:1 Current Rating-Pow",
+      "{\"type\":\"ATTR\",\"ticket\":446,\"id\":\"0001cfcef8a819cde40\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"0001cfcef8a819cd\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"cb72fc2f012fba19\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":447,\"id\":\"0001cfcef8a819cde41\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"0001cfcef8a819cd\",\"layerId\":3,\"x\":1049.9684,\"y\":-1363.8682,\"key\":\"Designator\",\"value\":\"J0101\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":448,\"id\":\"0001cfcef8a819cde0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"0001cfcef8a819cd\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"7bc103978f97c999\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":449,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A12\\\",\\\"e13\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":450,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B1\\\",\\\"e14\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":451,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A9\\\",\\\"e15\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_VBUS_PIN\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":452,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B4\\\",\\\"e16\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_VBUS_PIN\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":453,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B5\\\",\\\"e17\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_CC2\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":454,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A8\\\",\\\"e18\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":455,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B6\\\",\\\"e19\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_OTG_DP\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":456,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A7\\\",\\\"e20\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_OTG_DM\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":457,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A6\\\",\\\"e21\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_OTG_DP\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":458,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B7\\\",\\\"e22\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_OTG_DM\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":459,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A5\\\",\\\"e23\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_CC1\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":460,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B8\\\",\\\"e24\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":461,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B9\\\",\\\"e25\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_VBUS_PIN\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":462,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A4\\\",\\\"e26\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_VBUS_PIN\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":463,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"B12\\\",\\\"e27\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":464,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"A1\\\",\\\"e28\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":465,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"20\\\",\\\"e34\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":466,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"17\\\",\\\"e35\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":467,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"18\\\",\\\"e36\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":468,\"id\":\"[\\\"PAD_NET\\\",\\\"0001cfcef8a819cd\\\",\\\"19\\\",\\\"e37\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "J1201": [
+      "{\"type\":\"COMPONENT\",\"ticket\":469,\"id\":\"593f735d98e99f39\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":4660.3611,\"y\":-1546.5062,\"angle\":0,\"attrs\":{\"Description\":\"Number of Positions or Pins:1x2P Pitch:5mm Color:Blue Mounting Type:Through Hole Number of Pins:2P Number of Rows:1 Number of PINs Per R",
+      "{\"type\":\"ATTR\",\"ticket\":470,\"id\":\"593f735d98e99f39e23\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"593f735d98e99f39\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"225f4d825b3028f3\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":471,\"id\":\"593f735d98e99f39e24\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"593f735d98e99f39\",\"layerId\":3,\"x\":4456.0451,\"y\":-1379.0262,\"key\":\"Designator\",\"value\":\"J1201\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":472,\"id\":\"593f735d98e99f39e0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"593f735d98e99f39\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"e486b408d0236bbd\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":473,\"id\":\"[\\\"PAD_NET\\\",\\\"593f735d98e99f39\\\",\\\"1\\\",\\\"e21\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"J1_V_OHM\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":474,\"id\":\"[\\\"PAD_NET\\\",\\\"593f735d98e99f39\\\",\\\"2\\\",\\\"e22\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "L0801": [
+      "{\"type\":\"COMPONENT\",\"ticket\":475,\"id\":\"465e97519df34dd9\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":6335.5313,\"y\":-2591.5846,\"angle\":0,\"attrs\":{\"Unique ID\":\"gge55\",\"Reuse Block\":\"\",\"Group ID\":\"\",\"Channel ID\":\"$8I15\",\"DeviceName\":\"{\\\"name\\\":\\\"AOTA-B201610S3R3-101-T\\\",\\\"source\\\":\\\"\\\",\\\"uuid\\\":\\\"2",
+      "{\"type\":\"ATTR\",\"ticket\":476,\"id\":\"465e97519df34dd9e11\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"465e97519df34dd9\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"a0920dfcc0bd17b5\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":477,\"id\":\"465e97519df34dd9e12\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"465e97519df34dd9\",\"layerId\":3,\"x\":6276.4763,\"y\":-2533.2776,\"key\":\"Designator\",\"value\":\"L0801\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":478,\"id\":\"465e97519df34dd9e0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"465e97519df34dd9\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"2a62ff690ee5e71b\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":479,\"id\":\"[\\\"PAD_NET\\\",\\\"465e97519df34dd9\\\",\\\"2\\\",\\\"e7\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"MCU_DVDD_1V1\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":480,\"id\":\"[\\\"PAD_NET\\\",\\\"465e97519df34dd9\\\",\\\"1\\\",\\\"e8\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"MCU_VREG_LX\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "LED0801": [
+      "{\"type\":\"COMPONENT\",\"ticket\":481,\"id\":\"5d29462ca4a30357\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":7338.4233,\"y\":-3172.4716,\"angle\":0,\"attrs\":{\"Unique ID\":\"gge72\",\"Reuse Block\":\"\",\"Group ID\":\"\",\"Channel ID\":\"$8I32\",\"DeviceName\":\"{\\\"name\\\":\\\"KT-0603G\\\",\\\"source\\\":\\\"\\\",\\\"uuid\\\":\\\"2bf9b4dc97b2cde",
+      "{\"type\":\"ATTR\",\"ticket\":482,\"id\":\"5d29462ca4a30357e26\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"5d29462ca4a30357\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"1ca1a5e58b68c415\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":483,\"id\":\"5d29462ca4a30357e27\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"5d29462ca4a30357\",\"layerId\":3,\"x\":7276.8243,\"y\":-3134.7316,\"key\":\"Designator\",\"value\":\"LED0801\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"ita",
+      "{\"type\":\"ATTR\",\"ticket\":484,\"id\":\"5d29462ca4a30357e0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"5d29462ca4a30357\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"2bf9b4dc97b2cde0\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":485,\"id\":\"[\\\"PAD_NET\\\",\\\"5d29462ca4a30357\\\",\\\"2\\\",\\\"e21\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"LED_STAT_A\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":486,\"id\":\"[\\\"PAD_NET\\\",\\\"5d29462ca4a30357\\\",\\\"1\\\",\\\"e22\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "PS0501": [
+      "{\"type\":\"COMPONENT\",\"ticket\":757,\"id\":\"3f95188dd913fc43\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":552.776,\"y\":-2377.4836,\"angle\":0,\"attrs\":{\"Unique ID\":\"gge24\",\"Reuse Block\":\"\",\"Group ID\":\"\",\"Channel ID\":\"$5I2\",\"DeviceName\":\"{\\\"name\\\":\\\"B0505S-1WR3_C512048\\\",\\\"source\\\":\\\"\\\",\\\"uuid\\\":\\\"4cfde36",
+      "{\"type\":\"ATTR\",\"ticket\":758,\"id\":\"3f95188dd913fc43e22\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"3f95188dd913fc43\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"a4ff40617ba3c18c\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"itali",
+      "{\"type\":\"ATTR\",\"ticket\":759,\"id\":\"3f95188dd913fc43e23\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"3f95188dd913fc43\",\"layerId\":3,\"x\":319.43,\"y\":-2166.6966,\"key\":\"Designator\",\"value\":\"PS0501\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\"",
+      "{\"type\":\"ATTR\",\"ticket\":760,\"id\":\"3f95188dd913fc43e0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"3f95188dd913fc43\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"4cfde368fd694c4a\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":0",
+      "{\"type\":\"PAD_NET\",\"ticket\":761,\"id\":\"[\\\"PAD_NET\\\",\\\"3f95188dd913fc43\\\",\\\"1\\\",\\\"e18\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":762,\"id\":\"[\\\"PAD_NET\\\",\\\"3f95188dd913fc43\\\",\\\"2\\\",\\\"e19\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"5V_OTG_LIM\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":763,\"id\":\"[\\\"PAD_NET\\\",\\\"3f95188dd913fc43\\\",\\\"3\\\",\\\"e20\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":764,\"id\":\"[\\\"PAD_NET\\\",\\\"3f95188dd913fc43\\\",\\\"4\\\",\\\"e21\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"5V_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "SW1001": [
+      "{\"type\":\"COMPONENT\",\"ticket\":999,\"id\":\"f778cca7972643ef\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":1724.4307,\"y\":-325.8584,\"angle\":0,\"attrs\":{\"Unique ID\":\"gge79\",\"Reuse Block\":\"\",\"Group ID\":\"\",\"Channel ID\":\"$10I2\",\"DeviceName\":\"{\\\"name\\\":\\\"TS-1187A-B-A-B\\\",\\\"source\\\":\\\"\\\",\\\"uuid\\\":\\\"6c5f031a95",
+      "{\"type\":\"ATTR\",\"ticket\":1000,\"id\":\"f778cca7972643efe32\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"f778cca7972643ef\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"85e8df08910b8512\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"ital",
+      "{\"type\":\"ATTR\",\"ticket\":1001,\"id\":\"f778cca7972643efe33\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"f778cca7972643ef\",\"layerId\":3,\"x\":1586.6357,\"y\":-215.4584,\"key\":\"Designator\",\"value\":\"SW1001\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"ital",
+      "{\"type\":\"ATTR\",\"ticket\":1002,\"id\":\"f778cca7972643efe0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"f778cca7972643ef\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"6c5f031a95ee6a72\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":",
+      "{\"type\":\"PAD_NET\",\"ticket\":1003,\"id\":\"[\\\"PAD_NET\\\",\\\"f778cca7972643ef\\\",\\\"1\\\",\\\"e20\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"BOOTSEL_SW\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1004,\"id\":\"[\\\"PAD_NET\\\",\\\"f778cca7972643ef\\\",\\\"2\\\",\\\"e21\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1005,\"id\":\"[\\\"PAD_NET\\\",\\\"f778cca7972643ef\\\",\\\"3\\\",\\\"e22\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1006,\"id\":\"[\\\"PAD_NET\\\",\\\"f778cca7972643ef\\\",\\\"4\\\",\\\"e23\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ],
+    "U0401": [
+      "{\"type\":\"COMPONENT\",\"ticket\":1087,\"id\":\"8136a820a7018d2f\"}||{\"partitionId\":\"\",\"groupId\":0,\"layerId\":1,\"x\":3731.0087,\"y\":-1611.6172,\"angle\":0,\"attrs\":{\"Unique ID\":\"gge13\",\"Reuse Block\":\"\",\"Group ID\":\"\",\"Channel ID\":\"$4I2\",\"DeviceName\":\"{\\\"name\\\":\\\"ADUM3160BRWZ-RL\\\",\\\"source\\\":\\\"\\\",\\\"uuid\\\":\\\"e2812f0d",
+      "{\"type\":\"ATTR\",\"ticket\":1088,\"id\":\"8136a820a7018d2fe58\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"8136a820a7018d2f\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Footprint\",\"value\":\"181ec6cd1fd9e976\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"ital",
+      "{\"type\":\"ATTR\",\"ticket\":1089,\"id\":\"8136a820a7018d2fe59\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"8136a820a7018d2f\",\"layerId\":3,\"x\":3515.0832,\"y\":-1372.3432,\"key\":\"Designator\",\"value\":\"U0401\",\"keyVisible\":false,\"valueVisible\":true,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"ital",
+      "{\"type\":\"ATTR\",\"ticket\":1090,\"id\":\"8136a820a7018d2fe0\"}||{\"partitionId\":\"\",\"groupID\":0,\"parentId\":\"8136a820a7018d2f\",\"layerId\":3,\"x\":null,\"y\":null,\"key\":\"Device\",\"value\":\"e2812f0d62a45108\",\"keyVisible\":false,\"valueVisible\":false,\"fontFamily\":\"default\",\"fontSize\":45,\"strokeWidth\":6,\"bold\":0,\"italic\":",
+      "{\"type\":\"PAD_NET\",\"ticket\":1091,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"1\\\",\\\"e36\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"5V_OTG_LIM\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1092,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"2\\\",\\\"e37\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1093,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"3\\\",\\\"e38\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_ISO_VDD1\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1094,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"4\\\",\\\"e39\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_ISO_VDD1\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1095,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"5\\\",\\\"e40\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_ISO_VDD1\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1096,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"6\\\",\\\"e41\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_UDM_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1097,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"7\\\",\\\"e42\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_UDP_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1098,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"8\\\",\\\"e43\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_OTG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1099,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"16\\\",\\\"e44\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"3V3_DIG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1100,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"15\\\",\\\"e45\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1101,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"14\\\",\\\"e46\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"3V3_DIG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1102,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"13\\\",\\\"e47\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"3V3_DIG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1103,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"12\\\",\\\"e48\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"3V3_DIG\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1104,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"11\\\",\\\"e49\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_DDM_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1105,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"10\\\",\\\"e50\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"USB_DDP_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|",
+      "{\"type\":\"PAD_NET\",\"ticket\":1106,\"id\":\"[\\\"PAD_NET\\\",\\\"8136a820a7018d2f\\\",\\\"9\\\",\\\"e51\\\"]\"}||{\"partitionId\":\"\",\"padNet\":\"GND_ISO\",\"padLen\":null,\"propagationDelay\":null,\"attrsMap\":{}}|"
+    ]
+  }
+}

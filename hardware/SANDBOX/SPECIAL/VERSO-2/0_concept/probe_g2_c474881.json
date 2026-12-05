@@ -1,0 +1,79 @@
+{
+  "probed_at": "2026-12-05T01:39:12.339Z",
+  "bridge_version": "4.1.105.0339a6cd",
+  "count": 1,
+  "results": [
+    {
+      "lcsc_id": "C474881",
+      "found": true,
+      "name": "KF301-5.0-2P",
+      "device_uuid": "e935a49a2f9943ac9b36062bb1b3a210",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "CONN-TH_P5.00_KF301-5.0-2P",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 5
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": -20,
+          "dy": -5
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -2.499,
+          "dy_mm": 0,
+          "w_mm": 2.2,
+          "h_mm": 2.2,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            86.6,
+            86.6
+          ],
+          "raw_hole": [
+            "ROUND",
+            5.5118,
+            5.5118
+          ]
+        },
+        {
+          "number": "2",
+          "dx_mm": 2.499,
+          "dy_mm": 0,
+          "w_mm": 2.2,
+          "h_mm": 2.2,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            86.6,
+            86.6
+          ],
+          "raw_hole": [
+            "ROUND",
+            5.5118,
+            5.5118
+          ]
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -3.599,
+        "max_x": 3.599,
+        "min_y": -1.1,
+        "max_y": 1.1,
+        "width": 7.198,
+        "depth": 2.2
+      }
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S12",
+    "parent_ref": "D1201",
+    "parent_lcsc_id": "C40919",
+    "parent_mpn": "BAV199,215",
+    "rank": "#06 / Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 12,
+    "name": "S12_CLAMP_VDIV_POS",
+    "title": "2-Terminal Input (PTH), 70V TVS, 1:100.8 Divider & +1.3V Clamp",
+    "subtitle": "KF301-5.0-2P PTH terminal (C474881) + SMBJ70CA + 499kOhm x2 / 10.0kOhm (1:100.8) + 1.5nF C0G (~5kHz w/ S11 C1106) + BAV199 +1.3V"
+  },
+  "components": [
+    {
+      "ref": "J1201",
+      "value": "KF301-5.0-2P",
+      "role": "2P 5.0mm PTH Screw Terminal for Panel 4mm Banana Leads (Pin1=J1 V/OHM Red, Pin2=J2 COM Black)",
+      "x": 150,
+      "y": 455,
+      "rot": 0,
+      "mirror": true,
+      "assertions": [],
+      "lcsc_id": "C474881",
+      "add_into_bom": true
+    },
+    {
+      "ref": "D1202",
+      "value": "SMBJ70CA",
+      "role": "Bidirectional 70V 600W ESD/surge TVS (Littelfuse)",
+      "x": 275,
+      "y": 445,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C224026",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1201",
+      "value": "499k 0.1% 0805",
+      "role": "1:100.8 precision HV divider top #1 (150V/ea)",
+      "x": 395,
+      "y": 535,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C706243",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1202",
+      "value": "499k 0.1% 0805",
+      "role": "1:100.8 precision HV divider top #2 (300V comb)",
+      "x": 535,
+      "y": 535,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C706243",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1203",
+      "value": "10.0k 0.1% 0603",
+      "role": "1:100.8 precision divider bottom (V_DIV = +-595mV @ +-60V)",
+      "x": 625,
+      "y": 445,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C95204",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1201",
+      "value": "1.5nF 50V C0G",
+      "role": "CH0 stage-1 AAF capacitor (~5kHz combined with S11 C1106)",
+      "x": 715,
+      "y": 445,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C107039",
+      "add_into_bom": true
+    },
+    {
+      "ref": "D1201",
+      "value": "BAV199,215",
+      "role": "[PARENT] +1.3V series clamp (Pin1=A1->V_DIV, Pin2=K2->GND_ISO, Pin3=NC)",
+      "x": 835,
+      "y": 445,
+      "rot": 270,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C40919",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_J1_OUT",
+      "dir": "BI",
+      "net": "J1_V_OHM",
+      "x": 335,
+      "y": 610,
+      "rot": 0
+    },
+    {
+      "id": "P_VDIV",
+      "dir": "OUT",
+      "net": "V_DIV",
+      "x": 950,
+      "y": 535,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_ISO_R1203_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 625.0,
+      "y": 310.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "D1201",
+      "pin": "3",
+      "reason": "BAV199 internal series midpoint (2 diodes in series = +1.3V clamp)"
+    }
+  ],
+  "connections": {
+    "J1_V_OHM": [
+      "PORT:P_J1_OUT",
+      "J1201.1",
+      "R1201.1",
+      "D1202.1"
+    ],
+    "V_DIV": [
+      "PORT:P_VDIV",
+      "R1202.2",
+      "R1203.1",
+      "C1201.1",
+      "D1201.1"
+    ],
+    "VDIV_HV_MID": [
+      "R1201.2",
+      "R1202.1"
+    ],
+    "GND_ISO": [
+      "J1201.2",
+      "D1202.2",
+      "R1203.2",
+      "C1201.2",
+      "D1201.2",
+      "FLAG:F_GND_ISO_R1203_2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        "J1201.1",
+        [
+          220.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        [
+          220.0,
+          460.0
+        ],
+        [
+          220.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        [
+          220.0,
+          535.0
+        ],
+        [
+          275.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        [
+          275.0,
+          535.0
+        ],
+        [
+          335.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        [
+          335.0,
+          535.0
+        ],
+        "R1201.1"
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        "D1202.1",
+        [
+          275.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        [
+          335.0,
+          535.0
+        ],
+        "PORT:P_J1_OUT"
+      ]
+    },
+    {
+      "net": "VDIV_HV_MID",
+      "path": [
+        "R1201.2",
+        "R1202.1"
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        "R1202.2",
+        [
+          625.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        [
+          625.0,
+          535.0
+        ],
+        [
+          715.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        [
+          715.0,
+          535.0
+        ],
+        [
+          825.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        [
+          825.0,
+          535.0
+        ],
+        "PORT:P_VDIV"
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        "R1203.1",
+        [
+          625.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        "C1201.1",
+        [
+          715.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        "D1201.1",
+        [
+          825.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "J1201.2",
+        [
+          220.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          220.0,
+          355.0
+        ],
+        [
+          220.0,
+          450.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          220.0,
+          355.0
+        ],
+        [
+          275.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          275.0,
+          355.0
+        ],
+        [
+          625.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          625.0,
+          355.0
+        ],
+        [
+          715.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          715.0,
+          355.0
+        ],
+        [
+          825.0,
+          355.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          275.0,
+          355.0
+        ],
+        "D1202.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          625.0,
+          355.0
+        ],
+        "R1203.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          715.0,
+          355.0
+        ],
+        "C1201.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          825.0,
+          355.0
+        ],
+        "D1201.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_R1203_2",
+        [
+          625.0,
+          355.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S12_CLAMP_VDIV_POS [#06 / Tier A] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "KF301-5.0-2P PTH terminal (C474881) + SMBJ70CA + 499kOhm x2 / 10.0kOhm (1:100.8) + 1.5nF C0G (~5kHz w/ S11 C1106) + BAV199 +1.3V",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 255,
+      "text": "HV DIVIDER: 998k / 10.0k (1:100.8). +-60V -> +-595.2mV. J1201 KF301-5.0-2P PTH screw terminal (AWG14-22). D1201 (+1.3V) + S13 D1301 (-1.3V).",
+      "size": 8,
+      "color": "#AA2222",
+      "bold": true
+    }
+  ]
+}

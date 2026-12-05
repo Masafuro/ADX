@@ -1,0 +1,120 @@
+[
+  {
+    "ref": "Y0901",
+    "lcsc_id": "C9002",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "8f72546add2f6b71",
+    "x": 500,
+    "y": 480,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "8f72546add2f6b71-e7",
+        "number": "1",
+        "name": "OSC1",
+        "x": 470,
+        "y": 470
+      },
+      "2": {
+        "primitiveId": "8f72546add2f6b71-e12",
+        "number": "2",
+        "name": "GND",
+        "x": 530,
+        "y": 470
+      },
+      "3": {
+        "primitiveId": "8f72546add2f6b71-e3",
+        "number": "3",
+        "name": "OSC2",
+        "x": 530,
+        "y": 490
+      },
+      "4": {
+        "primitiveId": "8f72546add2f6b71-e16",
+        "number": "4",
+        "name": "GND",
+        "x": 470,
+        "y": 490
+      }
+    }
+  },
+  {
+    "ref": "N_C0901",
+    "lcsc_id": "C1647",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "e9ae3980132cb2bb",
+    "x": 380,
+    "y": 430,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "e9ae3980132cb2bb-e5",
+        "number": "1",
+        "name": "1",
+        "x": 380,
+        "y": 445
+      },
+      "2": {
+        "primitiveId": "e9ae3980132cb2bb-e9",
+        "number": "2",
+        "name": "2",
+        "x": 380,
+        "y": 415
+      }
+    }
+  },
+  {
+    "ref": "N_C0902",
+    "lcsc_id": "C1647",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "4c27562a84fc05c0",
+    "x": 620,
+    "y": 430,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "4c27562a84fc05c0-e5",
+        "number": "1",
+        "name": "1",
+        "x": 620,
+        "y": 445
+      },
+      "2": {
+        "primitiveId": "4c27562a84fc05c0-e9",
+        "number": "2",
+        "name": "2",
+        "x": 620,
+        "y": 415
+      }
+    }
+  },
+  {
+    "ref": "R0901",
+    "lcsc_id": "C21190",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "e361c24e11994b98",
+    "x": 700,
+    "y": 490,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "e361c24e11994b98-e7",
+        "number": "1",
+        "name": "1",
+        "x": 680,
+        "y": 490
+      },
+      "2": {
+        "primitiveId": "e361c24e11994b98-e3",
+        "number": "2",
+        "name": "2",
+        "x": 720,
+        "y": 490
+      }
+    }
+  }
+]

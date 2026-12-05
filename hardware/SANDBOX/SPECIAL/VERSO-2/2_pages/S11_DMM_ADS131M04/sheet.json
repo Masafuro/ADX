@@ -1,0 +1,1577 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S11",
+    "parent_ref": "U1101",
+    "parent_lcsc_id": "C2862562",
+    "parent_mpn": "ADS131M04IPWR",
+    "rank": "#04 / Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 11,
+    "name": "S11_DMM_ADS131M04",
+    "title": "24-bit 4ch Simultaneous Delta-Sigma ADC",
+    "subtitle": "TI ADS131M04IPWR (C2862562): Internal 1.200V ref, CAP=220nF, CH0/CH1/CH2 local 1.5nF C0G AAF, CH3=GND"
+  },
+  "components": [
+    {
+      "ref": "U1101",
+      "value": "ADS131M04IPWR",
+      "role": "[PARENT] 24-bit 4ch Simultaneous Delta-Sigma ADC (TSSOP-20)",
+      "x": 560,
+      "y": 470,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C2862562",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1101",
+      "value": "1uF 50V",
+      "role": "AVDD 1uF bypass per TI PDF Sec 10.3",
+      "x": 410,
+      "y": 620,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1102",
+      "value": "100nF 50V",
+      "role": "AVDD 100nF HF bypass",
+      "x": 340,
+      "y": 620,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1103",
+      "value": "1uF 50V",
+      "role": "DVDD 1uF bypass per TI PDF Sec 10.3",
+      "x": 710,
+      "y": 620,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1104",
+      "value": "100nF 50V",
+      "role": "DVDD 100nF HF bypass",
+      "x": 780,
+      "y": 620,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C1105",
+      "value": "220nF 25V",
+      "role": "Internal 1.8V LDO CAP bypass (Pin 18, TI PDF Sec 10.1)",
+      "x": 710,
+      "y": 540,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C21120",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1101",
+      "value": "1.00k 0.1%",
+      "role": "CH0P AAF series matched R",
+      "x": 290,
+      "y": 550,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C110776",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1102",
+      "value": "1.00k 0.1%",
+      "role": "CH0N Kelvin GND matched R",
+      "x": 290,
+      "y": 485,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C110776",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1106",
+      "value": "1.5nF C0G",
+      "role": "CH0 diff AAF / delta-sigma charge reservoir (TI Fig.9-1)",
+      "x": 385,
+      "y": 515,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C107039",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1103",
+      "value": "20.0k 0.1%",
+      "role": "CH1 1:3 precision divider top",
+      "x": 250,
+      "y": 415,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C723637",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1104",
+      "value": "10.0k 0.1%",
+      "role": "CH1 1:3 precision divider bottom",
+      "x": 320,
+      "y": 380,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C95204",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1107",
+      "value": "1.5nF C0G",
+      "role": "CH1 local AAF / charge reservoir",
+      "x": 385,
+      "y": 380,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C107039",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1105",
+      "value": "20.0k 0.1%",
+      "role": "CH2 1:3 precision divider top (V_EX)",
+      "x": 250,
+      "y": 290,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C723637",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1106",
+      "value": "10.0k 0.1%",
+      "role": "CH2 1:3 precision divider bottom",
+      "x": 320,
+      "y": 255,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C95204",
+      "add_into_bom": true
+    },
+    {
+      "ref": "C1108",
+      "value": "1.5nF C0G",
+      "role": "CH2 local AAF / charge reservoir",
+      "x": 385,
+      "y": 255,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C107039",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1107",
+      "value": "10k 1%",
+      "role": "ADC_CS_N pull-up to 3V3_DIG",
+      "x": 740,
+      "y": 395,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1108",
+      "value": "10k 1%",
+      "role": "ADC_RST_N pull-up to 3V3_DIG",
+      "x": 820,
+      "y": 295,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_ANA",
+      "dir": "IN",
+      "net": "3V3_ANA",
+      "x": 180,
+      "y": 660,
+      "rot": 0
+    },
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 930,
+      "y": 660,
+      "rot": 180
+    },
+    {
+      "id": "P_VDIV",
+      "dir": "IN",
+      "net": "V_DIV",
+      "x": 150,
+      "y": 550,
+      "rot": 0
+    },
+    {
+      "id": "P_VCLAMP_BUF",
+      "dir": "IN",
+      "net": "V_CLAMP_BUF",
+      "x": 150,
+      "y": 415,
+      "rot": 0
+    },
+    {
+      "id": "P_VEX",
+      "dir": "IN",
+      "net": "V_EX",
+      "x": 150,
+      "y": 290,
+      "rot": 0
+    },
+    {
+      "id": "P_ADC_CLKIN",
+      "dir": "IN",
+      "net": "ADC_CLKIN",
+      "x": 930,
+      "y": 485,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_MOSI",
+      "dir": "IN",
+      "net": "ADC_MOSI",
+      "x": 930,
+      "y": 475,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_MISO",
+      "dir": "OUT",
+      "net": "ADC_MISO",
+      "x": 930,
+      "y": 465,
+      "rot": 0
+    },
+    {
+      "id": "P_ADC_SCK",
+      "dir": "IN",
+      "net": "ADC_SCK",
+      "x": 930,
+      "y": 455,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_DRDY_N",
+      "dir": "OUT",
+      "net": "ADC_DRDY_N",
+      "x": 930,
+      "y": 445,
+      "rot": 0
+    },
+    {
+      "id": "P_ADC_CS_N",
+      "dir": "IN",
+      "net": "ADC_CS_N",
+      "x": 930,
+      "y": 360,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_RST_N",
+      "dir": "IN",
+      "net": "ADC_RST_N",
+      "x": 930,
+      "y": 260,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_AVDD",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 305.0,
+      "y": 590.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3D_BUS",
+      "type": "Power",
+      "net": "3V3_DIG",
+      "x": 850,
+      "y": 660,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_DVDD",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 815.0,
+      "y": 590.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CAP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 745.0,
+      "y": 525.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CH0N",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 240.0,
+      "y": 475.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CH1DIV",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 320.0,
+      "y": 325.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CH2DIV",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 320.0,
+      "y": 200.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_AIN_N",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 465.0,
+      "y": 360.0,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3D_PU1",
+      "type": "Power",
+      "net": "3V3_DIG",
+      "x": 740,
+      "y": 425,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3D_PU2",
+      "type": "Power",
+      "net": "3V3_DIG",
+      "x": 820,
+      "y": 325,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "U1101.1",
+      "N_C1101.1",
+      "N_C1102.1"
+    ],
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "FLAG:F_3V3D_BUS",
+      "U1101.20",
+      "N_C1103.1",
+      "N_C1104.1",
+      "FLAG:F_3V3D_PU1",
+      "FLAG:F_3V3D_PU2",
+      "R1107.1",
+      "R1108.1"
+    ],
+    "GND_ISO": [
+      "N_C1101.2",
+      "N_C1102.2",
+      "FLAG:F_GND_AVDD",
+      "U1101.2",
+      "N_C1103.2",
+      "N_C1104.2",
+      "FLAG:F_GND_DVDD",
+      "U1101.19",
+      "FLAG:F_GND_CAP",
+      "N_C1105.2",
+      "FLAG:F_GND_CH0N",
+      "R1102.1",
+      "R1104.2",
+      "C1107.2",
+      "FLAG:F_GND_CH1DIV",
+      "R1106.2",
+      "C1108.2",
+      "FLAG:F_GND_CH2DIV",
+      "U1101.5",
+      "U1101.8",
+      "U1101.9",
+      "U1101.10",
+      "FLAG:F_GND_AIN_N"
+    ],
+    "ADC_CAP_1V8": [
+      "U1101.18",
+      "N_C1105.1"
+    ],
+    "V_DIV": [
+      "PORT:P_VDIV",
+      "R1101.1"
+    ],
+    "ADC_AIN0P": [
+      "R1101.2",
+      "U1101.3",
+      "C1106.1"
+    ],
+    "ADC_AIN0N": [
+      "R1102.2",
+      "U1101.4",
+      "C1106.2"
+    ],
+    "V_CLAMP_BUF": [
+      "PORT:P_VCLAMP_BUF",
+      "R1103.1"
+    ],
+    "ADC_AIN1P": [
+      "R1103.2",
+      "U1101.6",
+      "R1104.1",
+      "C1107.1"
+    ],
+    "V_EX": [
+      "PORT:P_VEX",
+      "R1105.1"
+    ],
+    "ADC_AIN2P": [
+      "R1105.2",
+      "U1101.7",
+      "R1106.1",
+      "C1108.1"
+    ],
+    "ADC_CLKIN": [
+      "PORT:P_ADC_CLKIN",
+      "U1101.17"
+    ],
+    "ADC_MOSI": [
+      "PORT:P_ADC_MOSI",
+      "U1101.16"
+    ],
+    "ADC_MISO": [
+      "PORT:P_ADC_MISO",
+      "U1101.15"
+    ],
+    "ADC_SCK": [
+      "PORT:P_ADC_SCK",
+      "U1101.14"
+    ],
+    "ADC_DRDY_N": [
+      "PORT:P_ADC_DRDY_N",
+      "U1101.13"
+    ],
+    "ADC_CS_N": [
+      "PORT:P_ADC_CS_N",
+      "U1101.12",
+      "R1107.2"
+    ],
+    "ADC_RST_N": [
+      "PORT:P_ADC_RST_N",
+      "U1101.11",
+      "R1108.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "PORT:P_3V3_ANA",
+        [
+          340.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          340.0,
+          660.0
+        ],
+        [
+          410.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          410.0,
+          660.0
+        ],
+        [
+          460.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          460.0,
+          515.0
+        ],
+        [
+          460.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          460.0,
+          515.0
+        ],
+        "U1101.1"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C1101.1",
+        [
+          410.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C1102.1",
+        [
+          340.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          585.0
+        ],
+        "N_C1101.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          340.0,
+          585.0
+        ],
+        [
+          410.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          340.0,
+          585.0
+        ],
+        "N_C1102.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          305.0,
+          600.0
+        ],
+        "N_C1102.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_AVDD",
+        [
+          305.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          445.0,
+          505.0
+        ],
+        "U1101.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          445.0,
+          505.0
+        ],
+        [
+          445.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          410.0,
+          585.0
+        ],
+        [
+          445.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "FLAG:F_3V3D_BUS",
+        "PORT:P_3V3_DIG"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          780.0,
+          660.0
+        ],
+        "FLAG:F_3V3D_BUS"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          710.0,
+          660.0
+        ],
+        [
+          780.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          655.0,
+          660.0
+        ],
+        [
+          710.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          655.0,
+          515.0
+        ],
+        [
+          655.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U1101.20",
+        [
+          655.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C1103.1",
+        [
+          710.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C1104.1",
+        [
+          780.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          710.0,
+          585.0
+        ],
+        "N_C1103.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          710.0,
+          585.0
+        ],
+        [
+          780.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          780.0,
+          585.0
+        ],
+        "N_C1104.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C1104.2",
+        [
+          815.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_DVDD",
+        [
+          815.0,
+          600.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U1101.19",
+        [
+          670.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          670.0,
+          505.0
+        ],
+        [
+          670.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          670.0,
+          585.0
+        ],
+        [
+          710.0,
+          585.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CAP_1V8",
+      "path": [
+        "U1101.18",
+        [
+          685.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CAP_1V8",
+      "path": [
+        [
+          685.0,
+          495.0
+        ],
+        [
+          685.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CAP_1V8",
+      "path": [
+        [
+          685.0,
+          560.0
+        ],
+        [
+          710.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CAP_1V8",
+      "path": [
+        "N_C1105.1",
+        [
+          710.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C1105.2",
+        "FLAG:F_GND_CAP"
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        "PORT:P_VDIV",
+        "R1101.1"
+      ]
+    },
+    {
+      "net": "ADC_AIN0P",
+      "path": [
+        "R1101.2",
+        [
+          385.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN0P",
+      "path": [
+        [
+          385.0,
+          550.0
+        ],
+        [
+          425.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN0P",
+      "path": [
+        [
+          425.0,
+          495.0
+        ],
+        [
+          425.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN0P",
+      "path": [
+        [
+          425.0,
+          495.0
+        ],
+        "U1101.3"
+      ]
+    },
+    {
+      "net": "ADC_AIN0P",
+      "path": [
+        "C1106.1",
+        [
+          385.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          240.0,
+          485.0
+        ],
+        "R1102.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CH0N",
+        [
+          240.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN0N",
+      "path": [
+        "R1102.2",
+        [
+          385.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN0N",
+      "path": [
+        [
+          385.0,
+          485.0
+        ],
+        "U1101.4"
+      ]
+    },
+    {
+      "net": "ADC_AIN0N",
+      "path": [
+        [
+          385.0,
+          485.0
+        ],
+        "C1106.2"
+      ]
+    },
+    {
+      "net": "V_CLAMP_BUF",
+      "path": [
+        "PORT:P_VCLAMP_BUF",
+        "R1103.1"
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "path": [
+        "R1103.2",
+        [
+          320.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "path": [
+        [
+          320.0,
+          415.0
+        ],
+        [
+          385.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "path": [
+        [
+          385.0,
+          415.0
+        ],
+        [
+          435.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "path": [
+        [
+          435.0,
+          415.0
+        ],
+        [
+          435.0,
+          465.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "path": [
+        [
+          435.0,
+          465.0
+        ],
+        "U1101.6"
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "path": [
+        "R1104.1",
+        [
+          320.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN1P",
+      "path": [
+        "C1107.1",
+        [
+          385.0,
+          415.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          320.0,
+          345.0
+        ],
+        "R1104.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          320.0,
+          345.0
+        ],
+        [
+          385.0,
+          345.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          385.0,
+          345.0
+        ],
+        "C1107.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CH1DIV",
+        [
+          320.0,
+          345.0
+        ]
+      ]
+    },
+    {
+      "net": "V_EX",
+      "path": [
+        "PORT:P_VEX",
+        "R1105.1"
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "path": [
+        "R1105.2",
+        [
+          320.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "path": [
+        [
+          320.0,
+          290.0
+        ],
+        [
+          385.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "path": [
+        [
+          385.0,
+          290.0
+        ],
+        [
+          450.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "path": [
+        [
+          450.0,
+          290.0
+        ],
+        [
+          450.0,
+          455.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "path": [
+        [
+          450.0,
+          455.0
+        ],
+        "U1101.7"
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "path": [
+        "R1106.1",
+        [
+          320.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_AIN2P",
+      "path": [
+        "C1108.1",
+        [
+          385.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          320.0,
+          220.0
+        ],
+        "R1106.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          320.0,
+          220.0
+        ],
+        [
+          385.0,
+          220.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          385.0,
+          220.0
+        ],
+        "C1108.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CH2DIV",
+        [
+          320.0,
+          220.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          475.0
+        ],
+        "U1101.5"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          445.0
+        ],
+        [
+          465.0,
+          475.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          445.0
+        ],
+        "U1101.8"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          435.0
+        ],
+        [
+          465.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          435.0
+        ],
+        "U1101.9"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          425.0
+        ],
+        [
+          465.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          425.0
+        ],
+        "U1101.10"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          465.0,
+          370.0
+        ],
+        [
+          465.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_AIN_N",
+        [
+          465.0,
+          370.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CLKIN",
+      "path": [
+        "U1101.17",
+        "PORT:P_ADC_CLKIN"
+      ]
+    },
+    {
+      "net": "ADC_MOSI",
+      "path": [
+        "U1101.16",
+        "PORT:P_ADC_MOSI"
+      ]
+    },
+    {
+      "net": "ADC_MISO",
+      "path": [
+        "U1101.15",
+        "PORT:P_ADC_MISO"
+      ]
+    },
+    {
+      "net": "ADC_SCK",
+      "path": [
+        "U1101.14",
+        "PORT:P_ADC_SCK"
+      ]
+    },
+    {
+      "net": "ADC_DRDY_N",
+      "path": [
+        "U1101.13",
+        "PORT:P_ADC_DRDY_N"
+      ]
+    },
+    {
+      "net": "ADC_CS_N",
+      "path": [
+        "U1101.12",
+        [
+          685.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CS_N",
+      "path": [
+        [
+          685.0,
+          360.0
+        ],
+        [
+          685.0,
+          435.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CS_N",
+      "path": [
+        [
+          685.0,
+          360.0
+        ],
+        [
+          740.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_CS_N",
+      "path": [
+        [
+          740.0,
+          360.0
+        ],
+        "PORT:P_ADC_CS_N"
+      ]
+    },
+    {
+      "net": "ADC_RST_N",
+      "path": [
+        "U1101.11",
+        [
+          665.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_RST_N",
+      "path": [
+        [
+          665.0,
+          260.0
+        ],
+        [
+          665.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_RST_N",
+      "path": [
+        [
+          665.0,
+          260.0
+        ],
+        [
+          820.0,
+          260.0
+        ]
+      ]
+    },
+    {
+      "net": "ADC_RST_N",
+      "path": [
+        [
+          820.0,
+          260.0
+        ],
+        "PORT:P_ADC_RST_N"
+      ]
+    },
+    {
+      "net": "ADC_CS_N",
+      "path": [
+        [
+          740.0,
+          360.0
+        ],
+        "R1107.2"
+      ]
+    },
+    {
+      "net": "ADC_RST_N",
+      "path": [
+        [
+          820.0,
+          260.0
+        ],
+        "R1108.2"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "R1107.1",
+        "FLAG:F_3V3D_PU1"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "R1108.1",
+        "FLAG:F_3V3D_PU2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S11_DMM_ADS131M04 [#04 / Tier S] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "TI ADS131M04IPWR (C2862562): Internal 1.200V ref, CAP=220nF, CH0/CH1/CH2 local 1.5nF C0G AAF, CH3=GND",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 155,
+      "text": "ADS131M04: Internal 1.200V ref (7.5ppm/C), CAP=220nF (1.8V LDO), internal neg charge pump (-1.3V..+3.3V), local 1.5nF C0G AAF on CH0/1/2.",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    }
+  ]
+}

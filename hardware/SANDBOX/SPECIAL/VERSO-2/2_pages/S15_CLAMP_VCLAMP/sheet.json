@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S15",
+    "parent_ref": "D1501",
+    "parent_lcsc_id": "C40919",
+    "parent_mpn": "BAV199,215",
+    "rank": "#09 / Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 15,
+    "name": "S15_CLAMP_VCLAMP",
+    "title": "Ultra-Low-Leakage V_CLAMP Rail Clamp (< 5pA)",
+    "subtitle": "BAV199 (C40919): Pin1(A1)=GND_ISO, Pin3(K1/A2)=V_CLAMP, Pin2(K2)=5V_ISO + 10kOhm R1501 -> V_CLAMP_PROT"
+  },
+  "components": [
+    {
+      "ref": "D1501",
+      "value": "BAV199,215",
+      "role": "[PARENT] <5pA rail clamp (Pin1=GND_ISO, Pin3=V_CLAMP, Pin2=5V_ISO)",
+      "x": 500,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C40919",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1501",
+      "value": "10k 1%",
+      "role": "OPA365 input ESD current limiter (<=0.22mA at +5.8V fault)",
+      "x": 640,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP1501",
+      "value": "TP_VCLAMP",
+      "role": "V_CLAMP debug test pad",
+      "x": 380,
+      "y": 550,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_VCLAMP",
+      "dir": "BI",
+      "net": "V_CLAMP",
+      "x": 220,
+      "y": 480,
+      "rot": 180
+    },
+    {
+      "id": "P_5V_ISO",
+      "dir": "IN",
+      "net": "5V_ISO",
+      "x": 510,
+      "y": 590,
+      "rot": 180
+    },
+    {
+      "id": "P_VCLAMP_PROT",
+      "dir": "OUT",
+      "net": "V_CLAMP_PROT",
+      "x": 820,
+      "y": 480,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_ISO_D1501_1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 510.0,
+      "y": 390.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "V_CLAMP": [
+      "PORT:P_VCLAMP",
+      "D1501.3",
+      "TP1501.1",
+      "R1501.1"
+    ],
+    "5V_ISO": [
+      "PORT:P_5V_ISO",
+      "D1501.2"
+    ],
+    "V_CLAMP_PROT": [
+      "PORT:P_VCLAMP_PROT",
+      "R1501.2"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_ISO_D1501_1",
+      "D1501.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "V_CLAMP",
+      "path": [
+        "PORT:P_VCLAMP",
+        [
+          380.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          380.0,
+          480.0
+        ],
+        "D1501.3"
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          380.0,
+          480.0
+        ],
+        [
+          380.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        "TP1501.1",
+        [
+          380.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          380.0,
+          420.0
+        ],
+        [
+          380.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          380.0,
+          420.0
+        ],
+        [
+          580.0,
+          420.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          580.0,
+          420.0
+        ],
+        [
+          580.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          580.0,
+          480.0
+        ],
+        "R1501.1"
+      ]
+    },
+    {
+      "net": "V_CLAMP_PROT",
+      "path": [
+        "R1501.2",
+        "PORT:P_VCLAMP_PROT"
+      ]
+    },
+    {
+      "net": "5V_ISO",
+      "path": [
+        "D1501.2",
+        "PORT:P_5V_ISO"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_D1501_1",
+        "D1501.1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S15_CLAMP_VCLAMP [#09 / Tier A] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "BAV199 (C40919): Pin1(A1)=GND_ISO, Pin3(K1/A2)=V_CLAMP, Pin2(K2)=5V_ISO + 10kOhm R1501 -> V_CLAMP_PROT",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 310,
+      "text": "NORMAL (0..2.54V): Both BAV199 diodes reverse-biased (<5pA leak). FAULT (+-60V): Clamps -0.8V..+5.8V; 13.5mA absorbed by 5V_ISO load.",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    }
+  ]
+}

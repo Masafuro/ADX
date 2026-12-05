@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S07",
+    "parent_ref": "U0701",
+    "parent_lcsc_id": "C2862740",
+    "parent_mpn": "TPS7A2033PDBVR",
+    "rank": "#07 / Tier A",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 7,
+    "name": "S07_LDO_3V3_ANA",
+    "title": "Ultra-Low-Noise 3.3V LDO (3V3_ANA)",
+    "subtitle": "TPS7A2033PDBVR (C2862740): 5V_ISO_FILT -> 3V3_ANA (ADS131M04 AVDD / OPA365 x2 / SN74LVC1G3157)"
+  },
+  "components": [
+    {
+      "ref": "U0701",
+      "value": "TPS7A2033PDBVR",
+      "role": "[PARENT] 3.3V 300mA 7uVrms LDO (COUT max 200uF) -> 3V3_ANA",
+      "x": 520,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C2862740",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0701",
+      "value": "1uF 50V",
+      "role": "LDO input bypass cap (near Pin 1)",
+      "x": 380,
+      "y": 440,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0702",
+      "value": "10uF 25V",
+      "role": "3V3_ANA output bulk cap (COUT max 200uF)",
+      "x": 660,
+      "y": 440,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0703",
+      "value": "100nF 50V",
+      "role": "3V3_ANA output HF bypass cap",
+      "x": 720,
+      "y": 440,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP0701",
+      "value": "TP_3V3_ANA",
+      "role": "3V3_ANA debug test pad",
+      "x": 720,
+      "y": 540,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_FILT",
+      "dir": "IN",
+      "net": "5V_ISO_FILT",
+      "x": 220,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_3V3_ANA",
+      "dir": "OUT",
+      "net": "3V3_ANA",
+      "x": 840,
+      "y": 485,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_ISO_N_C0702_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 660.0,
+      "y": 360.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0701",
+      "pin": "4",
+      "reason": "TPS7A2033 Pin 4 is internal NC per TI datasheet"
+    }
+  ],
+  "connections": {
+    "5V_ISO_FILT": [
+      "PORT:P_5V_FILT",
+      "U0701.1",
+      "U0701.3",
+      "N_C0701.1"
+    ],
+    "3V3_ANA": [
+      "PORT:P_3V3_ANA",
+      "U0701.5",
+      "N_C0702.1",
+      "N_C0703.1",
+      "TP0701.1"
+    ],
+    "GND_ISO": [
+      "U0701.2",
+      "N_C0701.2",
+      "N_C0702.2",
+      "N_C0703.2",
+      "FLAG:F_GND_ISO_N_C0702_2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_ISO_FILT",
+      "path": [
+        "PORT:P_5V_FILT",
+        [
+          380.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_FILT",
+      "path": [
+        [
+          380.0,
+          490.0
+        ],
+        [
+          450.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_FILT",
+      "path": [
+        [
+          450.0,
+          490.0
+        ],
+        "U0701.1"
+      ]
+    },
+    {
+      "net": "5V_ISO_FILT",
+      "path": [
+        [
+          450.0,
+          470.0
+        ],
+        [
+          450.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_ISO_FILT",
+      "path": [
+        [
+          450.0,
+          470.0
+        ],
+        "U0701.3"
+      ]
+    },
+    {
+      "net": "5V_ISO_FILT",
+      "path": [
+        "N_C0701.1",
+        [
+          380.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "U0701.5",
+        [
+          660.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          660.0,
+          485.0
+        ],
+        [
+          720.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          720.0,
+          485.0
+        ],
+        "PORT:P_3V3_ANA"
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C0702.1",
+        [
+          660.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "N_C0703.1",
+        [
+          720.0,
+          485.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        [
+          720.0,
+          485.0
+        ],
+        [
+          720.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_ANA",
+      "path": [
+        "TP0701.1",
+        [
+          720.0,
+          540.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          430.0,
+          480.0
+        ],
+        "U0701.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          430.0,
+          380.0
+        ],
+        [
+          430.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          380.0,
+          380.0
+        ],
+        [
+          430.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          380.0,
+          380.0
+        ],
+        "N_C0701.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          430.0,
+          380.0
+        ],
+        [
+          660.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          660.0,
+          380.0
+        ],
+        [
+          720.0,
+          380.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          660.0,
+          380.0
+        ],
+        "N_C0702.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          720.0,
+          380.0
+        ],
+        "N_C0703.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0702_2",
+        [
+          660.0,
+          380.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S07_LDO_3V3_ANA [#07 / Tier A] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "TPS7A2033PDBVR (C2862740): 5V_ISO_FILT -> 3V3_ANA (ADS131M04 AVDD / OPA365 x2 / SN74LVC1G3157)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    }
+  ]
+}

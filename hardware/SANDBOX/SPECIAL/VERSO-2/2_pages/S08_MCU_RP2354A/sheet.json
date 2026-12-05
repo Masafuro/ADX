@@ -1,0 +1,2576 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S08",
+    "parent_ref": "U0801",
+    "parent_lcsc_id": "C41378174",
+    "parent_mpn": "RP2354A",
+    "rank": "#03 / Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 8,
+    "name": "S08_MCU_RP2354A",
+    "title": "Main MCU RP2354A (QFN-60) + SMPS + Local UX",
+    "subtitle": "RP2354A (2MB Flash) + N_NT0801/02 + 3.3uH SMPS (COUT=4.7uFx2, VREG_AVDD 33R+4.7uF) + Buzzer + 470R LEDs + SWD/UART"
+  },
+  "components": [
+    {
+      "ref": "U0801",
+      "value": "RP2354A",
+      "role": "[PARENT] Dual-Core Cortex-M33 MCU 2MB Flash 30 GPIO (QFN-60)",
+      "x": 500,
+      "y": 470,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C41378174",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_NT0801",
+      "value": "ADX_RED_040_020",
+      "role": "3V3_DIG (0.40mm) -> MCU_IOVDD (0.20mm) Reducer Pad",
+      "x": 150,
+      "y": 710,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_040_020",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_NT0802",
+      "value": "ADX_RED_040_020",
+      "role": "3V3_DIG (0.40mm) -> MCU_VREG_VIN (0.20mm) Reducer Pad",
+      "x": 150,
+      "y": 625,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "reducer_device": "ADX_RED_040_020",
+      "add_into_bom": false
+    },
+    {
+      "ref": "N_C0813",
+      "value": "4.7uF 25V",
+      "role": "MCU_IOVDD local bulk decoupling cap",
+      "x": 225,
+      "y": 695,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1779",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0801",
+      "value": "100nF 50V",
+      "role": "MCU_IOVDD HF bypass #1",
+      "x": 280,
+      "y": 695,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0802",
+      "value": "100nF 50V",
+      "role": "MCU_IOVDD HF bypass #2",
+      "x": 335,
+      "y": 695,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0803",
+      "value": "100nF 50V",
+      "role": "MCU_IOVDD HF bypass #3",
+      "x": 390,
+      "y": 695,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0804",
+      "value": "100nF 50V",
+      "role": "MCU_IOVDD HF bypass #4",
+      "x": 265,
+      "y": 600,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0809",
+      "value": "100nF 50V",
+      "role": "MCU_IOVDD HF bypass #5 (QSPI_IOVDD Pin 54)",
+      "x": 320,
+      "y": 600,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0810",
+      "value": "100nF 50V",
+      "role": "MCU_IOVDD HF bypass #6 (USB_OTP_VDD Pin 53)",
+      "x": 375,
+      "y": 600,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0805",
+      "value": "10uF 25V",
+      "role": "VREG_VIN SMPS input bulk cap (CIN >= 4.7uF)",
+      "x": 790,
+      "y": 645,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0801",
+      "value": "33R 1%",
+      "role": "VREG_AVDD RC filter series R (RP2354A Fig.19)",
+      "x": 880,
+      "y": 675,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23140",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0812",
+      "value": "4.7uF 25V",
+      "role": "VREG_AVDD CFILT cap (dedicated GND to EP, RP2354A p.453)",
+      "x": 965,
+      "y": 645,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1779",
+      "add_into_bom": true
+    },
+    {
+      "ref": "L0801",
+      "value": "3.3uH SMPS",
+      "role": "RP235x official 3.3uH SMPS inductor (dot->VREG_LX)",
+      "x": 720,
+      "y": 545,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C42411119",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0806",
+      "value": "4.7uF 25V",
+      "role": "MCU_DVDD_1V1 SMPS mandatory COUT (4.7uF +-20% per p.453)",
+      "x": 815,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1779",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0811",
+      "value": "4.7uF 25V",
+      "role": "MCU_DVDD_1V1 recommended 2nd 4.7uF cap (place at DVDD Pin 23)",
+      "x": 885,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C1779",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0807",
+      "value": "100nF 50V",
+      "role": "MCU_DVDD_1V1 core HF bypass #1",
+      "x": 955,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0808",
+      "value": "100nF 50V",
+      "role": "MCU_DVDD_1V1 core HF bypass #2",
+      "x": 1020,
+      "y": 500,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0802",
+      "value": "10k 1%",
+      "role": "QSPI_SS_N pull-up to MCU_IOVDD",
+      "x": 475,
+      "y": 690,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP0801",
+      "value": "TP_DBG_TX",
+      "role": "Internal UART0_TX debug test pad",
+      "x": 165,
+      "y": 545,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP0802",
+      "value": "TP_DBG_RX",
+      "role": "Internal UART0_RX debug test pad",
+      "x": 165,
+      "y": 505,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP0803",
+      "value": "TP_SWCLK",
+      "role": "Internal SWCLK test pad",
+      "x": 495,
+      "y": 235,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP0804",
+      "value": "TP_SWDIO",
+      "role": "Internal SWDIO test pad",
+      "x": 555,
+      "y": 235,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP0805",
+      "value": "TP_RUN",
+      "role": "Internal RUN reset test pad",
+      "x": 615,
+      "y": 235,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0803",
+      "value": "10k 1%",
+      "role": "RUN reset pull-up to MCU_IOVDD",
+      "x": 675,
+      "y": 250,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP0806",
+      "value": "TP_SWD_GND",
+      "role": "Internal SWD GND_ISO pad",
+      "x": 735,
+      "y": 235,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0804",
+      "value": "100R 1%",
+      "role": "Piezo buzzer diff series R (+)",
+      "x": 250,
+      "y": 295,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22775",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0805",
+      "value": "100R 1%",
+      "role": "Piezo buzzer diff series R (-)",
+      "x": 250,
+      "y": 225,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22775",
+      "add_into_bom": true
+    },
+    {
+      "ref": "BZ0801",
+      "value": "PKLCS1212E4001-R1",
+      "role": "Onboard SMD piezo continuity buzzer (6.6Vpp diff PWM, zero DC idle)",
+      "x": 120,
+      "y": 260,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C113159",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0806",
+      "value": "470R 1%",
+      "role": "Status LED current limit (~1.2mA @ Vf=2.7V)",
+      "x": 845,
+      "y": 390,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23179",
+      "add_into_bom": true
+    },
+    {
+      "ref": "LED0801",
+      "value": "KT-0603G",
+      "role": "USB / Status Green LED (Pin1=K->GND, Pin2=A->R0806)",
+      "x": 945,
+      "y": 390,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C12624",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0807",
+      "value": "470R 1%",
+      "role": "Alert / Continuity LED current limit (~1.2mA)",
+      "x": 845,
+      "y": 310,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C23179",
+      "add_into_bom": true
+    },
+    {
+      "ref": "LED0802",
+      "value": "KT-0603G",
+      "role": "Continuity / Alert Green LED (Pin1=K->GND, Pin2=A->R0807)",
+      "x": 945,
+      "y": 310,
+      "rot": 180,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C12624",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 85,
+      "y": 670,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_DP",
+      "dir": "BI",
+      "net": "USB_ISO_DP",
+      "x": 630,
+      "y": 725,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_DM",
+      "dir": "BI",
+      "net": "USB_ISO_DM",
+      "x": 630,
+      "y": 695,
+      "rot": 0
+    },
+    {
+      "id": "P_QSPI_SS",
+      "dir": "BI",
+      "net": "QSPI_SS_N",
+      "x": 445,
+      "y": 730,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_MISO",
+      "dir": "IN",
+      "net": "ADC_MISO",
+      "x": 165,
+      "y": 485.0,
+      "rot": 0
+    },
+    {
+      "id": "P_ADC_CS_N",
+      "dir": "OUT",
+      "net": "ADC_CS_N",
+      "x": 165,
+      "y": 475.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_SCK",
+      "dir": "OUT",
+      "net": "ADC_SCK",
+      "x": 165,
+      "y": 465.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_MOSI",
+      "dir": "OUT",
+      "net": "ADC_MOSI",
+      "x": 165,
+      "y": 455.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_CLKIN",
+      "dir": "OUT",
+      "net": "ADC_CLKIN",
+      "x": 165,
+      "y": 435.0,
+      "rot": 180
+    },
+    {
+      "id": "P_ADC_DRDY_N",
+      "dir": "IN",
+      "net": "ADC_DRDY_N",
+      "x": 165,
+      "y": 425.0,
+      "rot": 0
+    },
+    {
+      "id": "P_ADC_RST_N",
+      "dir": "OUT",
+      "net": "ADC_RST_N",
+      "x": 165,
+      "y": 415.0,
+      "rot": 180
+    },
+    {
+      "id": "P_OHM_EN",
+      "dir": "OUT",
+      "net": "OHM_EN",
+      "x": 165,
+      "y": 405.0,
+      "rot": 180
+    },
+    {
+      "id": "P_OHM_RANGE_HI",
+      "dir": "OUT",
+      "net": "OHM_RANGE_HI",
+      "x": 165,
+      "y": 395.0,
+      "rot": 180
+    },
+    {
+      "id": "P_XIN",
+      "dir": "IN",
+      "net": "XTAL_XIN",
+      "x": 375,
+      "y": 205,
+      "rot": 0
+    },
+    {
+      "id": "P_XOUT",
+      "dir": "OUT",
+      "net": "XTAL_XOUT",
+      "x": 375,
+      "y": 175,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_ISO_N_C0813_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 225.0,
+      "y": 665.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0801_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 280.0,
+      "y": 660.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0802_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 335.0,
+      "y": 660.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0803_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 390.0,
+      "y": 660.0,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_SRC",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 390,
+      "y": 725,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_ROW2",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 375,
+      "y": 630,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0804_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 265.0,
+      "y": 565.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0809_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 320.0,
+      "y": 565.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0810_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 375.0,
+      "y": 565.0,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_P1",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 355,
+      "y": 555,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_P11",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 340,
+      "y": 445,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_P20",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 455,
+      "y": 290,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_P30",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 580,
+      "y": 310,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_P38",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 630,
+      "y": 415,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_R1",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 640,
+      "y": 485,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_TOP",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 515,
+      "y": 650,
+      "rot": 0
+    },
+    {
+      "id": "F_VREG_SRC",
+      "type": "Power",
+      "net": "MCU_VREG_VIN",
+      "x": 215,
+      "y": 625,
+      "rot": 0
+    },
+    {
+      "id": "F_VREG_IN",
+      "type": "Power",
+      "net": "MCU_VREG_VIN",
+      "x": 790,
+      "y": 700,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CIN",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 790.0,
+      "y": 605.0,
+      "rot": 0
+    },
+    {
+      "id": "F_VREG_AVDD_SRC",
+      "type": "Power",
+      "net": "MCU_VREG_AVDD",
+      "x": 965,
+      "y": 700,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_CFILT",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 965.0,
+      "y": 610.0,
+      "rot": 0
+    },
+    {
+      "id": "F_VREG_AVDD_P46",
+      "type": "Power",
+      "net": "MCU_VREG_AVDD",
+      "x": 675,
+      "y": 525,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0806_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 815.0,
+      "y": 465.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0811_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 885.0,
+      "y": 465.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0807_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 955.0,
+      "y": 460.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_N_C0808_2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 1020.0,
+      "y": 460.0,
+      "rot": 0
+    },
+    {
+      "id": "F_DVDD_SRC",
+      "type": "Power",
+      "net": "MCU_DVDD_1V1",
+      "x": 1020,
+      "y": 570,
+      "rot": 0
+    },
+    {
+      "id": "F_DVDD_P50",
+      "type": "Power",
+      "net": "MCU_DVDD_1V1",
+      "x": 590,
+      "y": 640,
+      "rot": 0
+    },
+    {
+      "id": "F_DVDD_P6",
+      "type": "Power",
+      "net": "MCU_DVDD_1V1",
+      "x": 340,
+      "y": 495,
+      "rot": 0
+    },
+    {
+      "id": "F_DVDD_P23",
+      "type": "Power",
+      "net": "MCU_DVDD_1V1",
+      "x": 485,
+      "y": 275,
+      "rot": 0
+    },
+    {
+      "id": "F_DVDD_P39",
+      "type": "Power",
+      "net": "MCU_DVDD_1V1",
+      "x": 675,
+      "y": 455,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_PGND",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 645.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_EP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 415.0,
+      "y": 650.0,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_R0802",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 475,
+      "y": 725,
+      "rot": 0
+    },
+    {
+      "id": "F_IOVDD_RUN",
+      "type": "Power",
+      "net": "MCU_IOVDD",
+      "x": 675,
+      "y": 280,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_SWD",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 765.0,
+      "y": 255.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_LED1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 1000.0,
+      "y": 390.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_LED2",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 1000.0,
+      "y": 310.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0801",
+      "pin": "55",
+      "reason": "RP2354A internal 2MB stacked QSPI Flash (QSPI_SD3)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "56",
+      "reason": "RP2354A internal 2MB stacked QSPI Flash (QSPI_SCLK)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "57",
+      "reason": "RP2354A internal 2MB stacked QSPI Flash (QSPI_SD0)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "58",
+      "reason": "RP2354A internal 2MB stacked QSPI Flash (QSPI_SD2)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "59",
+      "reason": "RP2354A internal 2MB stacked QSPI Flash (QSPI_SD1)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "4",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "5",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "17",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "29",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "31",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "32",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "33",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "34",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "35",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "36",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "37",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "40",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "41",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "42",
+      "reason": "Unused spare GPIO (RP2354A)"
+    },
+    {
+      "ref": "U0801",
+      "pin": "43",
+      "reason": "Unused spare GPIO (RP2354A)"
+    }
+  ],
+  "connections": {
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "N_NT0801.1",
+      "N_NT0802.1"
+    ],
+    "MCU_IOVDD": [
+      "N_NT0801.2",
+      "N_C0813.1",
+      "N_C0801.1",
+      "N_C0802.1",
+      "N_C0803.1",
+      "FLAG:F_IOVDD_SRC",
+      "FLAG:F_IOVDD_ROW2",
+      "N_C0804.1",
+      "N_C0809.1",
+      "N_C0810.1",
+      "FLAG:F_IOVDD_P1",
+      "U0801.1",
+      "FLAG:F_IOVDD_P11",
+      "U0801.11",
+      "FLAG:F_IOVDD_P20",
+      "U0801.20",
+      "FLAG:F_IOVDD_P30",
+      "U0801.30",
+      "FLAG:F_IOVDD_P38",
+      "U0801.38",
+      "FLAG:F_IOVDD_R1",
+      "U0801.45",
+      "U0801.44",
+      "FLAG:F_IOVDD_TOP",
+      "U0801.54",
+      "U0801.53",
+      "FLAG:F_IOVDD_R0802",
+      "R0802.1",
+      "FLAG:F_IOVDD_RUN",
+      "R0803.1"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_ISO_N_C0813_2",
+      "N_C0813.2",
+      "FLAG:F_GND_ISO_N_C0801_2",
+      "N_C0801.2",
+      "FLAG:F_GND_ISO_N_C0802_2",
+      "N_C0802.2",
+      "FLAG:F_GND_ISO_N_C0803_2",
+      "N_C0803.2",
+      "FLAG:F_GND_ISO_N_C0804_2",
+      "N_C0804.2",
+      "FLAG:F_GND_ISO_N_C0809_2",
+      "N_C0809.2",
+      "FLAG:F_GND_ISO_N_C0810_2",
+      "N_C0810.2",
+      "FLAG:F_GND_CIN",
+      "N_C0805.2",
+      "FLAG:F_GND_CFILT",
+      "N_C0812.2",
+      "FLAG:F_GND_ISO_N_C0806_2",
+      "N_C0806.2",
+      "FLAG:F_GND_ISO_N_C0811_2",
+      "N_C0811.2",
+      "FLAG:F_GND_ISO_N_C0807_2",
+      "N_C0807.2",
+      "FLAG:F_GND_ISO_N_C0808_2",
+      "N_C0808.2",
+      "FLAG:F_GND_PGND",
+      "U0801.47",
+      "FLAG:F_GND_EP",
+      "U0801.61",
+      "FLAG:F_GND_SWD",
+      "TP0806.1",
+      "FLAG:F_GND_LED1",
+      "LED0801.1",
+      "FLAG:F_GND_LED2",
+      "LED0802.1"
+    ],
+    "MCU_VREG_VIN": [
+      "FLAG:F_VREG_SRC",
+      "N_NT0802.2",
+      "FLAG:F_VREG_IN",
+      "U0801.49",
+      "R0801.1",
+      "N_C0805.1"
+    ],
+    "MCU_VREG_AVDD": [
+      "R0801.2",
+      "N_C0812.1",
+      "FLAG:F_VREG_AVDD_SRC",
+      "FLAG:F_VREG_AVDD_P46",
+      "U0801.46"
+    ],
+    "MCU_VREG_LX": [
+      "U0801.48",
+      "L0801.1"
+    ],
+    "MCU_DVDD_1V1": [
+      "L0801.2",
+      "N_C0806.1",
+      "N_C0811.1",
+      "N_C0807.1",
+      "N_C0808.1",
+      "FLAG:F_DVDD_SRC",
+      "FLAG:F_DVDD_P50",
+      "U0801.50",
+      "FLAG:F_DVDD_P6",
+      "U0801.6",
+      "FLAG:F_DVDD_P23",
+      "U0801.23",
+      "FLAG:F_DVDD_P39",
+      "U0801.39"
+    ],
+    "USB_ISO_DP": [
+      "PORT:P_USB_DP",
+      "U0801.52"
+    ],
+    "USB_ISO_DM": [
+      "PORT:P_USB_DM",
+      "U0801.51"
+    ],
+    "QSPI_SS_N": [
+      "PORT:P_QSPI_SS",
+      "U0801.60",
+      "R0802.2"
+    ],
+    "ADC_MISO": [
+      "PORT:P_ADC_MISO",
+      "U0801.7"
+    ],
+    "ADC_CS_N": [
+      "PORT:P_ADC_CS_N",
+      "U0801.8"
+    ],
+    "ADC_SCK": [
+      "PORT:P_ADC_SCK",
+      "U0801.9"
+    ],
+    "ADC_MOSI": [
+      "PORT:P_ADC_MOSI",
+      "U0801.10"
+    ],
+    "ADC_CLKIN": [
+      "PORT:P_ADC_CLKIN",
+      "U0801.12"
+    ],
+    "ADC_DRDY_N": [
+      "PORT:P_ADC_DRDY_N",
+      "U0801.13"
+    ],
+    "ADC_RST_N": [
+      "PORT:P_ADC_RST_N",
+      "U0801.14"
+    ],
+    "OHM_EN": [
+      "PORT:P_OHM_EN",
+      "U0801.15"
+    ],
+    "OHM_RANGE_HI": [
+      "PORT:P_OHM_RANGE_HI",
+      "U0801.16"
+    ],
+    "DBG_TX": [
+      "U0801.2",
+      "TP0801.1"
+    ],
+    "DBG_RX": [
+      "U0801.3",
+      "TP0802.1"
+    ],
+    "XTAL_XIN": [
+      "PORT:P_XIN",
+      "U0801.21"
+    ],
+    "XTAL_XOUT": [
+      "PORT:P_XOUT",
+      "U0801.22"
+    ],
+    "SWD_CLK": [
+      "U0801.24",
+      "TP0803.1"
+    ],
+    "SWD_DIO": [
+      "U0801.25",
+      "TP0804.1"
+    ],
+    "MCU_RUN": [
+      "U0801.26",
+      "TP0805.1",
+      "R0803.2"
+    ],
+    "BUZZ_P": [
+      "U0801.18",
+      "R0804.2"
+    ],
+    "BUZZ_N": [
+      "U0801.19",
+      "R0805.2"
+    ],
+    "BUZZ_DRV_P": [
+      "R0804.1",
+      "BZ0801.1"
+    ],
+    "BUZZ_DRV_N": [
+      "R0805.1",
+      "BZ0801.2"
+    ],
+    "LED_STAT": [
+      "U0801.27",
+      "R0806.1"
+    ],
+    "LED_STAT_A": [
+      "R0806.2",
+      "LED0801.2"
+    ],
+    "LED_ALERT": [
+      "U0801.28",
+      "R0807.1"
+    ],
+    "LED_ALERT_A": [
+      "R0807.2",
+      "LED0802.2"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "PORT:P_3V3_DIG",
+        [
+          115.0,
+          670.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          115.0,
+          670.0
+        ],
+        [
+          115.0,
+          710.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          115.0,
+          710.0
+        ],
+        "N_NT0801.1"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          115.0,
+          625.0
+        ],
+        [
+          115.0,
+          670.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          115.0,
+          625.0
+        ],
+        "N_NT0802.1"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "N_NT0801.2",
+        "N_C0813.1"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "N_C0813.1",
+        [
+          280.0,
+          710.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          280.0,
+          710.0
+        ],
+        [
+          335.0,
+          710.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          335.0,
+          710.0
+        ],
+        [
+          390.0,
+          710.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0813_2",
+        "N_C0813.2"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          280.0,
+          710.0
+        ],
+        "N_C0801.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0801_2",
+        "N_C0801.2"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          335.0,
+          710.0
+        ],
+        "N_C0802.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0802_2",
+        "N_C0802.2"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          390.0,
+          710.0
+        ],
+        "N_C0803.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0803_2",
+        "N_C0803.2"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "N_C0803.1",
+        "FLAG:F_IOVDD_SRC"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "N_C0804.1",
+        "N_C0809.1"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "N_C0809.1",
+        "N_C0810.1"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "N_C0810.1",
+        "FLAG:F_IOVDD_ROW2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0804_2",
+        "N_C0804.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0809_2",
+        "N_C0809.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0810_2",
+        "N_C0810.2"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          355.0,
+          545.0
+        ],
+        "U0801.1"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          355.0,
+          545.0
+        ],
+        "FLAG:F_IOVDD_P1"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "FLAG:F_IOVDD_P11",
+        "U0801.11"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "FLAG:F_IOVDD_P20",
+        "U0801.20"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          555.0,
+          310.0
+        ],
+        "U0801.30"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          555.0,
+          310.0
+        ],
+        "FLAG:F_IOVDD_P30"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "U0801.38",
+        [
+          630.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "FLAG:F_IOVDD_P38",
+        [
+          630.0,
+          445.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "U0801.45",
+        [
+          625.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          625.0,
+          505.0
+        ],
+        [
+          625.0,
+          515.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "U0801.44",
+        [
+          625.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          625.0,
+          505.0
+        ],
+        [
+          640.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "FLAG:F_IOVDD_R1",
+        [
+          640.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "U0801.54",
+        [
+          510.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          510.0,
+          635.0
+        ],
+        [
+          515.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          515.0,
+          635.0
+        ],
+        [
+          520.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "U0801.53",
+        [
+          520.0,
+          635.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        [
+          515.0,
+          635.0
+        ],
+        "FLAG:F_IOVDD_TOP"
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        "N_NT0802.2",
+        "FLAG:F_VREG_SRC"
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        "U0801.49",
+        [
+          560.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        [
+          560.0,
+          660.0
+        ],
+        [
+          720.0,
+          660.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        [
+          720.0,
+          660.0
+        ],
+        [
+          720.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        [
+          720.0,
+          675.0
+        ],
+        [
+          790.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        [
+          790.0,
+          675.0
+        ],
+        "R0801.1"
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        [
+          790.0,
+          675.0
+        ],
+        "FLAG:F_VREG_IN"
+      ]
+    },
+    {
+      "net": "MCU_VREG_VIN",
+      "path": [
+        "N_C0805.1",
+        [
+          790.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CIN",
+        "N_C0805.2"
+      ]
+    },
+    {
+      "net": "MCU_VREG_AVDD",
+      "path": [
+        "R0801.2",
+        [
+          965.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_VREG_AVDD",
+      "path": [
+        "N_C0812.1",
+        [
+          965.0,
+          675.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_VREG_AVDD",
+      "path": [
+        [
+          965.0,
+          675.0
+        ],
+        "FLAG:F_VREG_AVDD_SRC"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_CFILT",
+        "N_C0812.2"
+      ]
+    },
+    {
+      "net": "MCU_VREG_AVDD",
+      "path": [
+        "U0801.46",
+        "FLAG:F_VREG_AVDD_P46"
+      ]
+    },
+    {
+      "net": "MCU_VREG_LX",
+      "path": [
+        "U0801.48",
+        "L0801.1"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "L0801.2",
+        [
+          815.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        [
+          815.0,
+          545.0
+        ],
+        [
+          885.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        [
+          885.0,
+          545.0
+        ],
+        [
+          955.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        [
+          955.0,
+          545.0
+        ],
+        [
+          1020.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "N_C0806.1",
+        [
+          815.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0806_2",
+        "N_C0806.2"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "N_C0811.1",
+        [
+          885.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0811_2",
+        "N_C0811.2"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "N_C0807.1",
+        [
+          955.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0807_2",
+        "N_C0807.2"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "N_C0808.1",
+        [
+          1020.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_N_C0808_2",
+        "N_C0808.2"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        [
+          1020.0,
+          545.0
+        ],
+        "FLAG:F_DVDD_SRC"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "U0801.50",
+        [
+          550.0,
+          640.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        [
+          550.0,
+          640.0
+        ],
+        "FLAG:F_DVDD_P50"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "FLAG:F_DVDD_P6",
+        "U0801.6"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "FLAG:F_DVDD_P23",
+        "U0801.23"
+      ]
+    },
+    {
+      "net": "MCU_DVDD_1V1",
+      "path": [
+        "U0801.39",
+        "FLAG:F_DVDD_P39"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U0801.47",
+        [
+          645.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_PGND",
+        [
+          645.0,
+          535.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          415.0,
+          620.0
+        ],
+        "U0801.61"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          415.0,
+          620.0
+        ],
+        "FLAG:F_GND_EP"
+      ]
+    },
+    {
+      "net": "USB_ISO_DP",
+      "path": [
+        "U0801.52",
+        [
+          530.0,
+          725.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_DP",
+      "path": [
+        [
+          530.0,
+          725.0
+        ],
+        "PORT:P_USB_DP"
+      ]
+    },
+    {
+      "net": "USB_ISO_DM",
+      "path": [
+        "U0801.51",
+        [
+          540.0,
+          695.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_DM",
+      "path": [
+        [
+          540.0,
+          695.0
+        ],
+        "PORT:P_USB_DM"
+      ]
+    },
+    {
+      "net": "QSPI_SS_N",
+      "path": [
+        "U0801.60",
+        [
+          450.0,
+          665.0
+        ]
+      ]
+    },
+    {
+      "net": "QSPI_SS_N",
+      "path": [
+        [
+          450.0,
+          665.0
+        ],
+        [
+          475.0,
+          665.0
+        ]
+      ]
+    },
+    {
+      "net": "QSPI_SS_N",
+      "path": [
+        [
+          475.0,
+          665.0
+        ],
+        "R0802.2"
+      ]
+    },
+    {
+      "net": "QSPI_SS_N",
+      "path": [
+        [
+          450.0,
+          665.0
+        ],
+        [
+          450.0,
+          730.0
+        ]
+      ]
+    },
+    {
+      "net": "QSPI_SS_N",
+      "path": [
+        "PORT:P_QSPI_SS",
+        [
+          450.0,
+          730.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "R0802.1",
+        "FLAG:F_IOVDD_R0802"
+      ]
+    },
+    {
+      "net": "ADC_MISO",
+      "path": [
+        "PORT:P_ADC_MISO",
+        "U0801.7"
+      ]
+    },
+    {
+      "net": "ADC_CS_N",
+      "path": [
+        "PORT:P_ADC_CS_N",
+        "U0801.8"
+      ]
+    },
+    {
+      "net": "ADC_SCK",
+      "path": [
+        "PORT:P_ADC_SCK",
+        "U0801.9"
+      ]
+    },
+    {
+      "net": "ADC_MOSI",
+      "path": [
+        "PORT:P_ADC_MOSI",
+        "U0801.10"
+      ]
+    },
+    {
+      "net": "ADC_CLKIN",
+      "path": [
+        "PORT:P_ADC_CLKIN",
+        "U0801.12"
+      ]
+    },
+    {
+      "net": "ADC_DRDY_N",
+      "path": [
+        "PORT:P_ADC_DRDY_N",
+        "U0801.13"
+      ]
+    },
+    {
+      "net": "ADC_RST_N",
+      "path": [
+        "PORT:P_ADC_RST_N",
+        "U0801.14"
+      ]
+    },
+    {
+      "net": "OHM_EN",
+      "path": [
+        "PORT:P_OHM_EN",
+        "U0801.15"
+      ]
+    },
+    {
+      "net": "OHM_RANGE_HI",
+      "path": [
+        "PORT:P_OHM_RANGE_HI",
+        "U0801.16"
+      ]
+    },
+    {
+      "net": "DBG_TX",
+      "path": [
+        [
+          240.0,
+          535.0
+        ],
+        "U0801.2"
+      ]
+    },
+    {
+      "net": "DBG_TX",
+      "path": [
+        [
+          240.0,
+          535.0
+        ],
+        [
+          240.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "DBG_TX",
+      "path": [
+        "TP0801.1",
+        [
+          240.0,
+          545.0
+        ]
+      ]
+    },
+    {
+      "net": "DBG_RX",
+      "path": [
+        [
+          230.0,
+          525.0
+        ],
+        "U0801.3"
+      ]
+    },
+    {
+      "net": "DBG_RX",
+      "path": [
+        [
+          230.0,
+          505.0
+        ],
+        [
+          230.0,
+          525.0
+        ]
+      ]
+    },
+    {
+      "net": "DBG_RX",
+      "path": [
+        "TP0802.1",
+        [
+          230.0,
+          505.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        [
+          465.0,
+          205.0
+        ],
+        "U0801.21"
+      ]
+    },
+    {
+      "net": "XTAL_XIN",
+      "path": [
+        "PORT:P_XIN",
+        [
+          465.0,
+          205.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XOUT",
+      "path": [
+        [
+          475.0,
+          200.0
+        ],
+        "U0801.22"
+      ]
+    },
+    {
+      "net": "XTAL_XOUT",
+      "path": [
+        [
+          420.0,
+          200.0
+        ],
+        [
+          475.0,
+          200.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XOUT",
+      "path": [
+        [
+          420.0,
+          175.0
+        ],
+        [
+          420.0,
+          200.0
+        ]
+      ]
+    },
+    {
+      "net": "XTAL_XOUT",
+      "path": [
+        "PORT:P_XOUT",
+        [
+          420.0,
+          175.0
+        ]
+      ]
+    },
+    {
+      "net": "SWD_CLK",
+      "path": [
+        "TP0803.1",
+        "U0801.24"
+      ]
+    },
+    {
+      "net": "SWD_DIO",
+      "path": [
+        [
+          505.0,
+          275.0
+        ],
+        "U0801.25"
+      ]
+    },
+    {
+      "net": "SWD_DIO",
+      "path": [
+        [
+          505.0,
+          275.0
+        ],
+        [
+          555.0,
+          275.0
+        ]
+      ]
+    },
+    {
+      "net": "SWD_DIO",
+      "path": [
+        "TP0804.1",
+        [
+          555.0,
+          275.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_RUN",
+      "path": [
+        [
+          515.0,
+          265.0
+        ],
+        "U0801.26"
+      ]
+    },
+    {
+      "net": "MCU_RUN",
+      "path": [
+        [
+          515.0,
+          265.0
+        ],
+        [
+          615.0,
+          265.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_RUN",
+      "path": [
+        "TP0805.1",
+        [
+          615.0,
+          265.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_RUN",
+      "path": [
+        [
+          615.0,
+          225.0
+        ],
+        "TP0805.1"
+      ]
+    },
+    {
+      "net": "MCU_RUN",
+      "path": [
+        [
+          615.0,
+          225.0
+        ],
+        [
+          675.0,
+          225.0
+        ]
+      ]
+    },
+    {
+      "net": "MCU_RUN",
+      "path": [
+        [
+          675.0,
+          225.0
+        ],
+        "R0803.2"
+      ]
+    },
+    {
+      "net": "MCU_IOVDD",
+      "path": [
+        "R0803.1",
+        "FLAG:F_IOVDD_RUN"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "TP0806.1",
+        "FLAG:F_GND_SWD"
+      ]
+    },
+    {
+      "net": "BUZZ_P",
+      "path": [
+        [
+          435.0,
+          295.0
+        ],
+        "U0801.18"
+      ]
+    },
+    {
+      "net": "BUZZ_P",
+      "path": [
+        "R0804.2",
+        [
+          435.0,
+          295.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZZ_N",
+      "path": [
+        [
+          445.0,
+          225.0
+        ],
+        "U0801.19"
+      ]
+    },
+    {
+      "net": "BUZZ_N",
+      "path": [
+        "R0805.2",
+        [
+          445.0,
+          225.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZZ_DRV_P",
+      "path": [
+        [
+          120.0,
+          295.0
+        ],
+        "R0804.1"
+      ]
+    },
+    {
+      "net": "BUZZ_DRV_P",
+      "path": [
+        "BZ0801.1",
+        [
+          120.0,
+          295.0
+        ]
+      ]
+    },
+    {
+      "net": "BUZZ_DRV_N",
+      "path": [
+        [
+          120.0,
+          225.0
+        ],
+        "R0805.1"
+      ]
+    },
+    {
+      "net": "BUZZ_DRV_N",
+      "path": [
+        [
+          120.0,
+          225.0
+        ],
+        "BZ0801.2"
+      ]
+    },
+    {
+      "net": "LED_STAT",
+      "path": [
+        [
+          525.0,
+          300.0
+        ],
+        "U0801.27"
+      ]
+    },
+    {
+      "net": "LED_STAT",
+      "path": [
+        [
+          525.0,
+          300.0
+        ],
+        [
+          785.0,
+          300.0
+        ]
+      ]
+    },
+    {
+      "net": "LED_STAT",
+      "path": [
+        [
+          785.0,
+          300.0
+        ],
+        [
+          785.0,
+          390.0
+        ]
+      ]
+    },
+    {
+      "net": "LED_STAT",
+      "path": [
+        [
+          785.0,
+          390.0
+        ],
+        "R0806.1"
+      ]
+    },
+    {
+      "net": "LED_STAT_A",
+      "path": [
+        "R0806.2",
+        "LED0801.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "LED0801.1",
+        "FLAG:F_GND_LED1"
+      ]
+    },
+    {
+      "net": "LED_ALERT",
+      "path": [
+        [
+          535.0,
+          290.0
+        ],
+        "U0801.28"
+      ]
+    },
+    {
+      "net": "LED_ALERT",
+      "path": [
+        [
+          535.0,
+          290.0
+        ],
+        [
+          800.0,
+          290.0
+        ]
+      ]
+    },
+    {
+      "net": "LED_ALERT",
+      "path": [
+        [
+          800.0,
+          290.0
+        ],
+        [
+          800.0,
+          310.0
+        ]
+      ]
+    },
+    {
+      "net": "LED_ALERT",
+      "path": [
+        [
+          800.0,
+          310.0
+        ],
+        "R0807.1"
+      ]
+    },
+    {
+      "net": "LED_ALERT_A",
+      "path": [
+        "R0807.2",
+        "LED0802.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "LED0802.1",
+        "FLAG:F_GND_LED2"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S08_MCU_RP2354A [#03 / Tier S] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "RP2354A (2MB Flash) + N_NT0801/02 + 3.3uH SMPS (COUT=4.7uFx2, VREG_AVDD 33R+4.7uF) + Buzzer + 470R LEDs + SWD/UART",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 85,
+      "y": 130,
+      "text": "PCB SMPS: L2 cutout under VREG_LX; L0801 dot->VREG_LX;",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    },
+    {
+      "x": 85,
+      "y": 112,
+      "text": "Kelvin VREG_FB from COUT; dedicated CFILT GND via to EP.",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    },
+    {
+      "x": 85,
+      "y": 94,
+      "text": "FW RULES: BUZZ_P=BUZZ_N idle (0 DC); GPIO11=12mA drive.",
+      "size": 8,
+      "color": "#225522",
+      "bold": true
+    }
+  ]
+}

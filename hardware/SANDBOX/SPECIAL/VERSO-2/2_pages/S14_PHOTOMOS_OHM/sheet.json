@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S14",
+    "parent_ref": "U1401",
+    "parent_lcsc_id": "C126989",
+    "parent_mpn": "AQY210SX",
+    "rank": "#05 / Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 14,
+    "name": "S14_PHOTOMOS_OHM",
+    "title": "350V PhotoMOS & Continuous +-60V Protection",
+    "subtitle": "AQY210SX (C126989) + 2x 2.0kOhm 1W 2512 (C150966, 4.0k/2W -> <=15.2mA at +-60V) + OHM_EN failsafe PD"
+  },
+  "components": [
+    {
+      "ref": "U1401",
+      "value": "AQY210SX",
+      "role": "[PARENT] 350V 120mA Panasonic PhotoMOS Relay (SOP-4)",
+      "x": 500,
+      "y": 480,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C126989",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1401",
+      "value": "2.0k 1W 2512",
+      "role": "Path B continuous +-60V fault limiter #1 (0.46W @60V)",
+      "x": 660,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C150966",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1402",
+      "value": "2.0k 1W 2512",
+      "role": "Path B continuous +-60V fault limiter #2 (0.46W @60V)",
+      "x": 810,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C150966",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1403",
+      "value": "220R 1%",
+      "role": "PhotoMOS LED drive current limit (~9.3mA @ 3.3V, set GPIO11=12mA)",
+      "x": 340,
+      "y": 490,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C22962",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R1404",
+      "value": "10k 1%",
+      "role": "OHM_EN failsafe pull-down (power-on OFF -> 1MOhm V-mode)",
+      "x": 260,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C25804",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_OHM_EN",
+      "dir": "IN",
+      "net": "OHM_EN",
+      "x": 160,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_J1_VOHM",
+      "dir": "BI",
+      "net": "J1_V_OHM",
+      "x": 940,
+      "y": 490,
+      "rot": 0
+    },
+    {
+      "id": "P_VCLAMP",
+      "dir": "BI",
+      "net": "V_CLAMP",
+      "x": 940,
+      "y": 390,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_PD",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 260.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_LED",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 415.0,
+      "y": 440.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "OHM_EN": [
+      "PORT:P_OHM_EN",
+      "R1403.1",
+      "R1404.1"
+    ],
+    "J1_V_OHM": [
+      "PORT:P_J1_VOHM",
+      "R1402.2"
+    ],
+    "V_CLAMP": [
+      "PORT:P_VCLAMP",
+      "U1401.3"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_PD",
+      "R1404.2",
+      "FLAG:F_GND_LED",
+      "U1401.2"
+    ],
+    "OHM_LED_A": [
+      "R1403.2",
+      "U1401.1"
+    ],
+    "OHM_SW_HV": [
+      "U1401.4",
+      "R1401.1"
+    ],
+    "OHM_PROT_MID": [
+      "R1401.2",
+      "R1402.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "OHM_EN",
+      "path": [
+        "PORT:P_OHM_EN",
+        [
+          260.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_EN",
+      "path": [
+        [
+          260.0,
+          490.0
+        ],
+        "R1403.1"
+      ]
+    },
+    {
+      "net": "OHM_EN",
+      "path": [
+        "R1404.1",
+        [
+          260.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_PD",
+        "R1404.2"
+      ]
+    },
+    {
+      "net": "OHM_LED_A",
+      "path": [
+        "R1403.2",
+        "U1401.1"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          415.0,
+          470.0
+        ],
+        "U1401.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_LED",
+        [
+          415.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "OHM_SW_HV",
+      "path": [
+        "U1401.4",
+        "R1401.1"
+      ]
+    },
+    {
+      "net": "OHM_PROT_MID",
+      "path": [
+        "R1401.2",
+        "R1402.1"
+      ]
+    },
+    {
+      "net": "J1_V_OHM",
+      "path": [
+        "R1402.2",
+        "PORT:P_J1_VOHM"
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        "U1401.3",
+        [
+          590.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          590.0,
+          390.0
+        ],
+        [
+          590.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "V_CLAMP",
+      "path": [
+        [
+          590.0,
+          390.0
+        ],
+        "PORT:P_VCLAMP"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S14_PHOTOMOS_OHM [#05 / Tier S] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "AQY210SX (C126989) + 2x 2.0kOhm 1W 2512 (C150966, 4.0k/2W -> <=15.2mA at +-60V) + OHM_EN failsafe PD",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 290,
+      "text": "SAFETY: 2x 2.0kOhm 1W 2512 limits +-60V continuous fault to <= 15.2mA (0.46W/ea). R1404 guarantees OFF on boot. FW: GPIO11 12mA drive.",
+      "size": 8,
+      "color": "#AA2222",
+      "bold": true
+    }
+  ]
+}

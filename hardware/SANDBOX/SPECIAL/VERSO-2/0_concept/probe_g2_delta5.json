@@ -1,0 +1,337 @@
+{
+  "probed_at": "2026-12-05T00:55:27.619Z",
+  "bridge_version": "4.1.105.0339a6cd",
+  "count": 5,
+  "results": [
+    {
+      "lcsc_id": "C110526",
+      "found": true,
+      "name": "SMAZ5V6-13-F",
+      "device_uuid": "1539beefdea7417d9d4c14dfcdc66938",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "SMA_L4.3-W2.6-LS5.2-RD",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "A",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "C",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 2.2,
+          "dy_mm": 0,
+          "w_mm": 1.999,
+          "h_mm": 1.999,
+          "rot_deg": 180,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            78.7,
+            78.7,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -2.2,
+          "dy_mm": 0,
+          "w_mm": 1.999,
+          "h_mm": 1.999,
+          "rot_deg": 180,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            78.7,
+            78.7,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -3.199,
+        "max_x": 3.199,
+        "min_y": -0.999,
+        "max_y": 0.999,
+        "width": 6.398,
+        "depth": 1.999
+      }
+    },
+    {
+      "lcsc_id": "C4198",
+      "found": true,
+      "name": "0603WAF240JT5E",
+      "device_uuid": "5ae4d42d247a42b394435df0e4bd4f3f",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C1779",
+      "found": true,
+      "name": "CL21A475KAQNNNE",
+      "device_uuid": "cffcb18c2c544b879332d01f596fbfaf",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "C0805",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -15,
+          "dy": 0
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 15,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 1.001,
+          "dy_mm": 0,
+          "w_mm": 1.41,
+          "h_mm": 1.349,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.5,
+            53.1,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -1.001,
+          "dy_mm": 0,
+          "w_mm": 1.41,
+          "h_mm": 1.349,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            55.5,
+            53.1,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.706,
+        "max_x": 1.706,
+        "min_y": -0.674,
+        "max_y": 0.674,
+        "width": 3.411,
+        "depth": 1.349
+      }
+    },
+    {
+      "lcsc_id": "C23140",
+      "found": true,
+      "name": "0603WAF330JT5E",
+      "device_uuid": "5eeb39a954384729b7c4437a26b4fefa",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    },
+    {
+      "lcsc_id": "C23179",
+      "found": true,
+      "name": "0603WAF4700T5E",
+      "device_uuid": "487bc79e6f384e22accab104e6107a75",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "R0603",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Basic Part",
+      "sch_pins": [
+        {
+          "number": "2",
+          "name": "2",
+          "dx": 20,
+          "dy": 0
+        },
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 0
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "2",
+          "dx_mm": 0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        },
+        {
+          "number": "1",
+          "dx_mm": -0.754,
+          "dy_mm": 0,
+          "w_mm": 0.808,
+          "h_mm": 0.864,
+          "rot_deg": 0,
+          "pad_type": "SMD",
+          "raw_shape": [
+            "RECT",
+            31.8,
+            34,
+            0
+          ],
+          "raw_hole": null
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -1.158,
+        "max_x": 1.158,
+        "min_y": -0.432,
+        "max_y": 0.432,
+        "width": 2.316,
+        "depth": 0.864
+      }
+    }
+  ]
+}

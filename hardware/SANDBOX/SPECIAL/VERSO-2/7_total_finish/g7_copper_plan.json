@@ -1,0 +1,863 @@
+{
+  "schema_version": "1.0",
+  "gate": "G7_TOTAL_COPPER_FINISH",
+  "outer_pours": [
+    {
+      "name": "VERSO2_L1_GND_OTG",
+      "net": "GND_OTG",
+      "layer": 1,
+      "polygon_mm": [
+        [
+          0.8,
+          0.8
+        ],
+        [
+          63.2,
+          0.8
+        ],
+        [
+          63.2,
+          21.5
+        ],
+        [
+          0.8,
+          21.5
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "desc": "Top L1 selective GND_OTG pour strictly south of 6.00mm isolation barrier (0.50mm setback)"
+    },
+    {
+      "name": "VERSO2_L4_GND_OTG",
+      "net": "GND_OTG",
+      "layer": 2,
+      "polygon_mm": [
+        [
+          0.8,
+          0.8
+        ],
+        [
+          63.2,
+          0.8
+        ],
+        [
+          63.2,
+          21.5
+        ],
+        [
+          0.8,
+          21.5
+        ],
+        [
+          0.8,
+          0.8
+        ]
+      ],
+      "desc": "Bottom L4 selective GND_OTG pour strictly south of 6.00mm isolation barrier (copper balance & EMI shield)"
+    },
+    {
+      "name": "VERSO2_L1_GND_ISO",
+      "net": "GND_ISO",
+      "layer": 1,
+      "polygon_mm": [
+        [
+          0.8,
+          28.5
+        ],
+        [
+          63.2,
+          28.5
+        ],
+        [
+          63.2,
+          80.5
+        ],
+        [
+          0.8,
+          80.5
+        ],
+        [
+          0.8,
+          28.5
+        ]
+      ],
+      "desc": "Top L1 selective GND_ISO pour north of barrier (0.50mm setback) & strictly south of +/-60V/1MOhm HV AFE (Y<=80.5mm)"
+    },
+    {
+      "name": "VERSO2_L4_GND_ISO",
+      "net": "GND_ISO",
+      "layer": 2,
+      "polygon_mm": [
+        [
+          0.8,
+          28.5
+        ],
+        [
+          63.2,
+          28.5
+        ],
+        [
+          63.2,
+          80.5
+        ],
+        [
+          0.8,
+          80.5
+        ],
+        [
+          0.8,
+          28.5
+        ]
+      ],
+      "desc": "Bottom L4 selective GND_ISO pour north of barrier & strictly south of +/-60V/1MOhm HV AFE (copper balance & thermal spread)"
+    }
+  ],
+  "outer_cutouts": [
+    {
+      "name": "VERSO2_L1_CUTOUT_VREG_LX",
+      "contract": "TOPO-02",
+      "layer": 1,
+      "x1_mm": 33.1,
+      "y1_mm": 40.3,
+      "x2_mm": 34.6,
+      "y2_mm": 44.1,
+      "desc": "L1 pour cutout over MCU_VREG_LX switch node"
+    },
+    {
+      "name": "VERSO2_L4_CUTOUT_VREG_LX",
+      "contract": "TOPO-02",
+      "layer": 2,
+      "x1_mm": 33.1,
+      "y1_mm": 40.3,
+      "x2_mm": 34.6,
+      "y2_mm": 44.1,
+      "desc": "L4 pour cutout under MCU_VREG_LX switch node"
+    }
+  ],
+  "stitch_vias": [
+    {
+      "net": "GND_OTG",
+      "x": 10.0,
+      "y": 2.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_SOUTH"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 15.5,
+      "y": 2.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_SOUTH"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 21.0,
+      "y": 2.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_SOUTH"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 43.0,
+      "y": 2.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_SOUTH"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 48.5,
+      "y": 2.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_SOUTH"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 54.0,
+      "y": 2.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_SOUTH"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 2.2,
+      "y": 10.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_WEST"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 61.8,
+      "y": 10.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_EAST"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 2.2,
+      "y": 15.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_WEST"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 61.8,
+      "y": 15.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_EAST"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 2.2,
+      "y": 20.2,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_WEST"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 61.8,
+      "y": 20.2,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_PERIM_EAST"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 7.0,
+      "y": 20.4,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 19.8,
+      "y": 20.2,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 43.0,
+      "y": 20.4,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 48.0,
+      "y": 20.4,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 53.0,
+      "y": 20.4,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 57.5,
+      "y": 20.4,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 7.5,
+      "y": 13.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_INTERIOR"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 13.0,
+      "y": 11.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_INTERIOR"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 19.5,
+      "y": 8.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_INTERIOR"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 45.0,
+      "y": 8.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_INTERIOR"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 48.0,
+      "y": 14.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_INTERIOR"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 55.0,
+      "y": 13.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_INTERIOR"
+    },
+    {
+      "net": "GND_OTG",
+      "x": 42.5,
+      "y": 14.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "OTG_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 7.0,
+      "y": 29.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 20.0,
+      "y": 29.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 25.5,
+      "y": 29.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 43.0,
+      "y": 29.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 48.0,
+      "y": 29.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 53.0,
+      "y": 29.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 57.5,
+      "y": 29.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_BARRIER_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 30.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 30.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 36.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 36.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 43.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 43.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 49.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 49.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 56.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 56.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 62.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 62.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 69.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 69.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 75.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 75.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 82.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 82.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 88.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 88.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 95.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 95.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 2.2,
+      "y": 100.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_WEST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 61.8,
+      "y": 100.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_PERIM_EAST"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 5.5,
+      "y": 79.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_HV_BOUNDARY_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 29.0,
+      "y": 79.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_HV_BOUNDARY_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 34.5,
+      "y": 79.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_HV_BOUNDARY_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 40.5,
+      "y": 79.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_HV_BOUNDARY_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 46.7,
+      "y": 79.3,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_HV_BOUNDARY_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 52.5,
+      "y": 79.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_HV_BOUNDARY_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 57.5,
+      "y": 79.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_HV_BOUNDARY_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 8.0,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 14.0,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 20.0,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 26.0,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 31.5,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 47.5,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 53.5,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 58.0,
+      "y": 64.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_ANA_DIG_FENCE"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 23.6,
+      "y": 34.4,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 48.0,
+      "y": 35.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 8.0,
+      "y": 42.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 15.6,
+      "y": 42.1,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 48.4,
+      "y": 42.1,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 55.5,
+      "y": 42.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 15.6,
+      "y": 49.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 24.0,
+      "y": 50.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 48.0,
+      "y": 50.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 55.5,
+      "y": 50.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 8.0,
+      "y": 57.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 15.6,
+      "y": 57.1,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 48.0,
+      "y": 57.5,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 55.3,
+      "y": 57.3,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 8.0,
+      "y": 72.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 23.6,
+      "y": 71.6,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 48.2,
+      "y": 71.4,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    },
+    {
+      "net": "GND_ISO",
+      "x": 55.5,
+      "y": 72.0,
+      "od": 0.6,
+      "drill": 0.3,
+      "role": "ISO_INTERIOR"
+    }
+  ],
+  "summary": {
+    "outer_pour_count": 4,
+    "total_pour_count_with_l2": 6,
+    "outer_cutout_count": 2,
+    "stitch_via_count": 89,
+    "stitch_gnd_otg": 25,
+    "stitch_gnd_iso": 64,
+    "total_vias_all_gates": 288
+  }
+}

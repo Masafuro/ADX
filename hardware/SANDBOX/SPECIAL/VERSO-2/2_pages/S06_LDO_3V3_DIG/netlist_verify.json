@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "expectedNetCount": 3,
+  "actualNetCount": 3,
+  "actualNetToPins": {
+    "5V_ISO_FILT": [
+      "U0601.1",
+      "U0601.3",
+      "N_C0601.1"
+    ],
+    "GND_ISO": [
+      "U0601.2",
+      "N_C0601.2",
+      "N_C0602.2",
+      "N_C0603.2"
+    ],
+    "3V3_DIG": [
+      "U0601.5",
+      "N_C0602.1",
+      "N_C0603.1",
+      "TP0601.1"
+    ]
+  },
+  "errors": []
+}

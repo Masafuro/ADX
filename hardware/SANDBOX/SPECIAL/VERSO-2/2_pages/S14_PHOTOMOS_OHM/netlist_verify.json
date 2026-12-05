@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "expectedNetCount": 7,
+  "actualNetCount": 7,
+  "actualNetToPins": {
+    "OHM_LED_A": [
+      "U1401.1",
+      "R1403.2"
+    ],
+    "GND_ISO": [
+      "U1401.2",
+      "R1404.2"
+    ],
+    "V_CLAMP": [
+      "U1401.3"
+    ],
+    "OHM_SW_HV": [
+      "U1401.4",
+      "R1401.1"
+    ],
+    "OHM_PROT_MID": [
+      "R1401.2",
+      "R1402.1"
+    ],
+    "J1_V_OHM": [
+      "R1402.2"
+    ],
+    "OHM_EN": [
+      "R1403.1",
+      "R1404.1"
+    ]
+  },
+  "errors": []
+}

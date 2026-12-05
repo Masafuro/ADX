@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "expectedNetCount": 7,
+  "actualNetCount": 7,
+  "actualNetToPins": {
+    "OHM_SW_HI": [
+      "U1801.1",
+      "R1802.1"
+    ],
+    "GND_ISO": [
+      "U1801.2",
+      "N_C1801.2",
+      "R1803.2"
+    ],
+    "OHM_SW_LO": [
+      "U1801.3",
+      "R1801.1"
+    ],
+    "V_EX": [
+      "U1801.4"
+    ],
+    "3V3_ANA": [
+      "U1801.5",
+      "N_C1801.1"
+    ],
+    "OHM_RANGE_HI": [
+      "U1801.6",
+      "R1803.1"
+    ],
+    "V_CLAMP": [
+      "R1801.2",
+      "R1802.2"
+    ]
+  },
+  "errors": []
+}

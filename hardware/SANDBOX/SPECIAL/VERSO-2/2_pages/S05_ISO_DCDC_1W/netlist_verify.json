@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "expectedNetCount": 5,
+  "actualNetCount": 5,
+  "actualNetToPins": {
+    "GND_OTG": [
+      "PS0501.1",
+      "N_C0501.2",
+      "N_C0502.2"
+    ],
+    "5V_OTG_LIM": [
+      "PS0501.2",
+      "N_C0501.1",
+      "N_C0502.1"
+    ],
+    "GND_ISO": [
+      "PS0501.3",
+      "N_C0503.2",
+      "D0501.2",
+      "C0504.2"
+    ],
+    "5V_ISO": [
+      "PS0501.4",
+      "N_C0503.1",
+      "D0501.1",
+      "FB0501.1",
+      "TP0501.1"
+    ],
+    "5V_ISO_FILT": [
+      "FB0501.2",
+      "C0504.1"
+    ]
+  },
+  "errors": []
+}

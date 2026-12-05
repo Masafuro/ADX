@@ -1,0 +1,1120 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S04",
+    "parent_ref": "U0401",
+    "parent_lcsc_id": "C284149",
+    "parent_mpn": "ADUM3160BRWZ-RL",
+    "rank": "#02 / Tier S",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 4,
+    "name": "S04_USB_ISOLATOR",
+    "title": "2.5kVrms USB Full-Speed Isolator",
+    "subtitle": "ADUM3160BRWZ-RL (C284149): Side1=5V_OTG_LIM (int 3.3V VDD1), Side2=3V3_DIG (3.3V mode), FS strapping, 24R+-1% single-stage"
+  },
+  "components": [
+    {
+      "ref": "U0401",
+      "value": "ADUM3160BRWZ-RL",
+      "role": "[PARENT] 2.5kVrms Full-Speed USB Isolator (SOIC-16W)",
+      "x": 540,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C284149",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0401",
+      "value": "100nF 50V",
+      "role": "VBUS1 HF bypass to GND_OTG",
+      "x": 380,
+      "y": 610,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0402",
+      "value": "10uF 25V",
+      "role": "VBUS1 bulk cap to GND_OTG",
+      "x": 300,
+      "y": 610,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0403",
+      "value": "100nF 50V",
+      "role": "VDD1 int 3.3V reg HF bypass to GND_OTG",
+      "x": 380,
+      "y": 320,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0404",
+      "value": "1uF 50V",
+      "role": "VDD1 int 3.3V reg cap to GND_OTG (ADI Fig.5)",
+      "x": 300,
+      "y": 320,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C28323",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0401",
+      "value": "24R 1%",
+      "role": "Upstream UD- 24R+-1% series termination (ADI PDF p.10)",
+      "x": 300,
+      "y": 495,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C4198",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0402",
+      "value": "24R 1%",
+      "role": "Upstream UD+ 24R+-1% series termination (ADI PDF p.10)",
+      "x": 300,
+      "y": 425,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C4198",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0405",
+      "value": "100nF 50V",
+      "role": "Side2 3V3_DIG HF bypass to GND_ISO",
+      "x": 700,
+      "y": 610,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C14663",
+      "add_into_bom": true
+    },
+    {
+      "ref": "N_C0406",
+      "value": "10uF 25V",
+      "role": "Side2 3V3_DIG bulk cap to GND_ISO",
+      "x": 780,
+      "y": 610,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C15850",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0403",
+      "value": "24R 1%",
+      "role": "Downstream DD- 24R+-1% single-stage termination",
+      "x": 780,
+      "y": 495,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C4198",
+      "add_into_bom": true
+    },
+    {
+      "ref": "R0404",
+      "value": "24R 1%",
+      "role": "Downstream DD+ 24R+-1% single-stage termination",
+      "x": 780,
+      "y": 425,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C4198",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_5V_LIM",
+      "dir": "IN",
+      "net": "5V_OTG_LIM",
+      "x": 170,
+      "y": 650,
+      "rot": 0
+    },
+    {
+      "id": "P_OTG_DM",
+      "dir": "BI",
+      "net": "USB_OTG_DM",
+      "x": 170,
+      "y": 495,
+      "rot": 180
+    },
+    {
+      "id": "P_OTG_DP",
+      "dir": "BI",
+      "net": "USB_OTG_DP",
+      "x": 170,
+      "y": 425,
+      "rot": 180
+    },
+    {
+      "id": "P_3V3_DIG",
+      "dir": "IN",
+      "net": "3V3_DIG",
+      "x": 920,
+      "y": 650,
+      "rot": 180
+    },
+    {
+      "id": "P_ISO_DM",
+      "dir": "BI",
+      "net": "USB_ISO_DM",
+      "x": 920,
+      "y": 495,
+      "rot": 0
+    },
+    {
+      "id": "P_ISO_DP",
+      "dir": "BI",
+      "net": "USB_ISO_DP",
+      "x": 920,
+      "y": 425,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_OTG_TOP",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 250.0,
+      "y": 580.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_OTG_BOT",
+      "type": "Ground",
+      "net": "GND_OTG",
+      "x": 380.0,
+      "y": 260.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_TOP",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 835.0,
+      "y": 580.0,
+      "rot": 0
+    },
+    {
+      "id": "F_GND_ISO_BOT",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 635.0,
+      "y": 400.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "5V_OTG_LIM": [
+      "PORT:P_5V_LIM",
+      "U0401.1",
+      "N_C0401.1",
+      "N_C0402.1"
+    ],
+    "USB_OTG_DM": [
+      "PORT:P_OTG_DM",
+      "R0401.1"
+    ],
+    "USB_OTG_DP": [
+      "PORT:P_OTG_DP",
+      "R0402.1"
+    ],
+    "3V3_DIG": [
+      "PORT:P_3V3_DIG",
+      "U0401.16",
+      "U0401.14",
+      "U0401.13",
+      "U0401.12",
+      "N_C0405.1",
+      "N_C0406.1"
+    ],
+    "USB_ISO_DM": [
+      "PORT:P_ISO_DM",
+      "R0403.2"
+    ],
+    "USB_ISO_DP": [
+      "PORT:P_ISO_DP",
+      "R0404.2"
+    ],
+    "USB_ISO_VDD1": [
+      "U0401.3",
+      "U0401.4",
+      "U0401.5",
+      "N_C0403.1",
+      "N_C0404.1"
+    ],
+    "USB_UDM_ISO": [
+      "R0401.2",
+      "U0401.6"
+    ],
+    "USB_UDP_ISO": [
+      "R0402.2",
+      "U0401.7"
+    ],
+    "GND_OTG": [
+      "U0401.2",
+      "N_C0401.2",
+      "N_C0402.2",
+      "FLAG:F_GND_OTG_TOP",
+      "U0401.8",
+      "N_C0403.2",
+      "N_C0404.2",
+      "FLAG:F_GND_OTG_BOT"
+    ],
+    "USB_DDM_ISO": [
+      "U0401.11",
+      "R0403.1"
+    ],
+    "USB_DDP_ISO": [
+      "U0401.10",
+      "R0404.1"
+    ],
+    "GND_ISO": [
+      "U0401.15",
+      "N_C0405.2",
+      "N_C0406.2",
+      "FLAG:F_GND_ISO_TOP",
+      "FLAG:F_GND_ISO_BOT",
+      "U0401.9"
+    ]
+  },
+  "wires": [
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        "PORT:P_5V_LIM",
+        [
+          300.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          300.0,
+          650.0
+        ],
+        [
+          380.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          380.0,
+          650.0
+        ],
+        [
+          440.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          440.0,
+          530.0
+        ],
+        [
+          440.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        [
+          440.0,
+          530.0
+        ],
+        "U0401.1"
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        "N_C0401.1",
+        [
+          380.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "5V_OTG_LIM",
+      "path": [
+        "N_C0402.1",
+        [
+          300.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          420.0,
+          510.0
+        ],
+        "U0401.3"
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          420.0,
+          500.0
+        ],
+        [
+          420.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          420.0,
+          500.0
+        ],
+        "U0401.4"
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          420.0,
+          490.0
+        ],
+        [
+          420.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          420.0,
+          490.0
+        ],
+        "U0401.5"
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          420.0,
+          360.0
+        ],
+        [
+          420.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          380.0,
+          360.0
+        ],
+        [
+          420.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        [
+          300.0,
+          360.0
+        ],
+        [
+          380.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        "N_C0403.1",
+        [
+          380.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_ISO_VDD1",
+      "path": [
+        "N_C0404.1",
+        [
+          300.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_OTG_DM",
+      "path": [
+        "PORT:P_OTG_DM",
+        "R0401.1"
+      ]
+    },
+    {
+      "net": "USB_UDM_ISO",
+      "path": [
+        "R0401.2",
+        [
+          400.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_UDM_ISO",
+      "path": [
+        [
+          400.0,
+          480.0
+        ],
+        [
+          400.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_UDM_ISO",
+      "path": [
+        [
+          400.0,
+          480.0
+        ],
+        "U0401.6"
+      ]
+    },
+    {
+      "net": "USB_OTG_DP",
+      "path": [
+        "PORT:P_OTG_DP",
+        "R0402.1"
+      ]
+    },
+    {
+      "net": "USB_UDP_ISO",
+      "path": [
+        "R0402.2",
+        [
+          400.0,
+          425.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_UDP_ISO",
+      "path": [
+        [
+          400.0,
+          425.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_UDP_ISO",
+      "path": [
+        [
+          400.0,
+          470.0
+        ],
+        "U0401.7"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          460.0,
+          520.0
+        ],
+        "U0401.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          460.0,
+          520.0
+        ],
+        [
+          460.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          380.0,
+          570.0
+        ],
+        [
+          460.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          300.0,
+          570.0
+        ],
+        [
+          380.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          380.0,
+          570.0
+        ],
+        "N_C0401.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          300.0,
+          570.0
+        ],
+        "N_C0402.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          250.0,
+          590.0
+        ],
+        "N_C0402.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_OTG_TOP",
+        [
+          250.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          460.0,
+          460.0
+        ],
+        "U0401.8"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          460.0,
+          280.0
+        ],
+        [
+          460.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          380.0,
+          280.0
+        ],
+        [
+          460.0,
+          280.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          300.0,
+          280.0
+        ],
+        [
+          380.0,
+          280.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          380.0,
+          280.0
+        ],
+        "N_C0403.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        [
+          300.0,
+          280.0
+        ],
+        "N_C0404.2"
+      ]
+    },
+    {
+      "net": "GND_OTG",
+      "path": [
+        "FLAG:F_GND_OTG_BOT",
+        [
+          380.0,
+          280.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          780.0,
+          650.0
+        ],
+        "PORT:P_3V3_DIG"
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          700.0,
+          650.0
+        ],
+        [
+          780.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          650.0
+        ],
+        [
+          700.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          530.0
+        ],
+        [
+          640.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U0401.16",
+        [
+          640.0,
+          530.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          510.0
+        ],
+        [
+          640.0,
+          530.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U0401.14",
+        [
+          640.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          500.0
+        ],
+        [
+          640.0,
+          510.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U0401.13",
+        [
+          640.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        [
+          640.0,
+          490.0
+        ],
+        [
+          640.0,
+          500.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "U0401.12",
+        [
+          640.0,
+          490.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C0405.1",
+        [
+          700.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "3V3_DIG",
+      "path": [
+        "N_C0406.1",
+        [
+          780.0,
+          650.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_DDM_ISO",
+      "path": [
+        "U0401.11",
+        [
+          680.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_DDM_ISO",
+      "path": [
+        [
+          680.0,
+          480.0
+        ],
+        [
+          680.0,
+          495.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_DDM_ISO",
+      "path": [
+        [
+          680.0,
+          495.0
+        ],
+        "R0403.1"
+      ]
+    },
+    {
+      "net": "USB_ISO_DM",
+      "path": [
+        "R0403.2",
+        "PORT:P_ISO_DM"
+      ]
+    },
+    {
+      "net": "USB_DDP_ISO",
+      "path": [
+        "U0401.10",
+        [
+          680.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_DDP_ISO",
+      "path": [
+        [
+          680.0,
+          425.0
+        ],
+        [
+          680.0,
+          470.0
+        ]
+      ]
+    },
+    {
+      "net": "USB_DDP_ISO",
+      "path": [
+        [
+          680.0,
+          425.0
+        ],
+        "R0404.1"
+      ]
+    },
+    {
+      "net": "USB_ISO_DP",
+      "path": [
+        "R0404.2",
+        "PORT:P_ISO_DP"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U0401.15",
+        [
+          620.0,
+          520.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          620.0,
+          520.0
+        ],
+        [
+          620.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          620.0,
+          570.0
+        ],
+        [
+          700.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          700.0,
+          570.0
+        ],
+        [
+          780.0,
+          570.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          700.0,
+          570.0
+        ],
+        "N_C0405.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        [
+          780.0,
+          570.0
+        ],
+        "N_C0406.2"
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "N_C0406.2",
+        [
+          835.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_TOP",
+        [
+          835.0,
+          590.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "U0401.9",
+        [
+          635.0,
+          460.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_BOT",
+        [
+          635.0,
+          460.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S04_USB_ISOLATOR [#02 / Tier S] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "ADUM3160BRWZ-RL (C284149): Side1=5V_OTG_LIM (int 3.3V VDD1), Side2=3V3_DIG (3.3V mode), FS strapping, 24R+-1% single-stage",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 210,
+      "text": "2.5kVrms GALVANIC ISOLATION: Side 1 (GND_OTG) and Side 2 (GND_ISO) strictly separated (>= 6.0mm PCB slot). 24R single-stage termination.",
+      "size": 8,
+      "color": "#AA2222",
+      "bold": true
+    }
+  ]
+}

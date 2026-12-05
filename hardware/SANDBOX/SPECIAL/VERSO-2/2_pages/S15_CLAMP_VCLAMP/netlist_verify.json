@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "GND_ISO": [
+      "D1501.1"
+    ],
+    "5V_ISO": [
+      "D1501.2"
+    ],
+    "V_CLAMP": [
+      "D1501.3",
+      "R1501.1",
+      "TP1501.1"
+    ],
+    "V_CLAMP_PROT": [
+      "R1501.2"
+    ]
+  },
+  "errors": []
+}

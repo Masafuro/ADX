@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "expectedNetCount": 4,
+  "actualNetCount": 4,
+  "actualNetToPins": {
+    "V_CLAMP_BUF": [
+      "U1701.1",
+      "U1701.4"
+    ],
+    "GND_ISO": [
+      "U1701.2",
+      "N_C1701.2"
+    ],
+    "V_CLAMP_PROT": [
+      "U1701.3"
+    ],
+    "3V3_ANA": [
+      "U1701.5",
+      "N_C1701.1"
+    ]
+  },
+  "errors": []
+}

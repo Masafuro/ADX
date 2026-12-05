@@ -1,0 +1,226 @@
+{
+    "version": "2.0.0",
+    "projectId": "4c6e285c7b8d043677639d7d2a60f5d03244c951f6925d299e337fd58448c1b8",
+    "components": {
+        "gge1": {
+            "props": {
+                "Unique ID": "gge1",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "012c51440ad7aa4f",
+                "Footprint": "40c1f3b7b60b45b1",
+                "PCB Layer": "Default",
+                "Symbol": "76efd3c1d09a778d",
+                "Designator": "U1701",
+                "LCSC Part Name": "50 MHz零交越、低失真、高共模抑制比、轨到轨输入/输出、单电源运算放大器",
+                "Supplier Part": "C96626",
+                "Manufacturer": "TI(德州仪器)",
+                "Manufacturer Part": "OPA365AIDBVR",
+                "Supplier Footprint": "SOT-23-5",
+                "JLCPCB Part Class": "Extended Part",
+                "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/opa365.pdf",
+                "Supplier": "LCSC",
+                "3D Model": "3168b22659ce4998ae232d44bb704e0a|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+                "3D Model Transform": "114.173,109.636,0,180,0,0,0,0,0",
+                "Number of Channels": "1",
+                "Rail to Rail": "Rail-to-Rail Input, Rail-to-Rail Output",
+                "Gain Bandwidth Product": "50MHz",
+                "Vos - Input Offset Voltage": "100uV",
+                "Input Offset Voltage Drift(Vos TC)": "1uV/℃",
+                "Slew Rate": "25V/us",
+                "Ib - Input Bias Current": "0.2pA",
+                "Input Offset Current(Ios)": "10pA",
+                "Input Voltage Noise Density": "4.5nV/√Hz@100kHz",
+                "Common Mode Rejection Ratio(CMRR)": "120dB",
+                "Quiescent Current": "5mA",
+                "Output Current": "65mA",
+                "Operating Temperature": "-40℃~+125℃",
+                "Single supply": "2.2V~5.5V",
+                "Dual Supply": "-",
+                "Features": "ESD protection",
+                "Name": "={Manufacturer Part}",
+                "Description": "Number of Channels:1 Rail to Rail:Rail-to-Rail Input, Rail-to-Rail Output Gain Bandwidth Product:50MHz Vos - Input Offset Voltage:100uV Input Offset Voltage Drift(Vos TC):1uV/℃ Slew Rate:25V/us Ib - Input Bias Current:0.2pA Input Offset Current(Ios):10pA",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I2",
+                "DeviceName": "OPA365AIDBVR",
+                "FootprintName": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "OUT",
+                    "number": "1",
+                    "net": "V_CLAMP_BUF",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "VS-",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "IN+",
+                    "number": "3",
+                    "net": "V_CLAMP_PROT",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                },
+                "4": {
+                    "name": "IN-",
+                    "number": "4",
+                    "net": "V_CLAMP_BUF",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "4"
+                    }
+                },
+                "5": {
+                    "name": "VS+",
+                    "number": "5",
+                    "net": "3V3_ANA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "5"
+                    }
+                }
+            }
+        },
+        "gge2": {
+            "props": {
+                "Unique ID": "gge2",
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "fabd0d9ee552a40f",
+                "Footprint": "80e5aaa337166c1d",
+                "PCB Layer": "Default",
+                "Name": "={Value}",
+                "Designator": "N_C1701",
+                "Symbol": "7b4cb59d0fecdd44",
+                "LCSC Part Name": "100nF ±10% 50V",
+                "Supplier Part": "C14663",
+                "Manufacturer": "YAGEO(国巨)",
+                "Manufacturer Part": "CC0603KRX7R9BB104",
+                "Supplier Footprint": "0603",
+                "JLCPCB Part Class": "Basic Part",
+                "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+                "Supplier": "LCSC",
+                "3D Model": "624118aa3cc7497086c383c2d72e0852|0819f05c4eef4c71ace90d822a990e87",
+                "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+                "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+                "Value": "100nF",
+                "Tolerance": "±10%",
+                "Voltage Rating": "50V",
+                "Temperature Coefficient": "X7R",
+                "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R",
+                "Reuse Block": "",
+                "Group ID": "",
+                "Channel ID": "$1I3",
+                "DeviceName": "CC0603KRX7R9BB104",
+                "FootprintName": "C0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "3V3_ANA",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND_ISO",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        }
+    },
+    "designRule": {
+        "trackPhysics": {
+            "copperThickness1oz": {
+                "name": "copperThickness1oz",
+                "isDefault": true,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.127,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            },
+            "copperThickness2oz": {
+                "name": "copperThickness2oz",
+                "isDefault": false,
+                "unit": "mm",
+                "strokeValue": {
+                    "common": {
+                        "min": 0.203,
+                        "max": 2.54,
+                        "default": 0.254
+                    }
+                }
+            }
+        },
+        "netRule": {
+            "3V3_ANA": {
+                "net": "3V3_ANA",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "GND_ISO": {
+                "net": "GND_ISO",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "V_CLAMP_PROT": {
+                "net": "V_CLAMP_PROT",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "V_CLAMP_BUF": {
+                "net": "V_CLAMP_BUF",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            }
+        }
+    },
+    "differentialPair": {},
+    "netClass": {},
+    "equalLengthNetGroup": {},
+    "differentialPairGroups": {}
+}

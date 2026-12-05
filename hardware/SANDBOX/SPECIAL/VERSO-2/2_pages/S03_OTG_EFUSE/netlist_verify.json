@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "expectedNetCount": 6,
+  "actualNetCount": 6,
+  "actualNetToPins": {
+    "5V_OTG_RAW": [
+      "U0301.1",
+      "N_C0301.1",
+      "R0302.1"
+    ],
+    "GND_OTG": [
+      "U0301.2",
+      "N_C0301.2",
+      "N_C0302.2",
+      "R0301.2"
+    ],
+    "OTG_EFUSE_EN": [
+      "U0301.3",
+      "R0302.2"
+    ],
+    "OTG_EFUSE_FAULT": [
+      "U0301.4",
+      "R0303.2"
+    ],
+    "OTG_EFUSE_ILIM": [
+      "U0301.5",
+      "R0301.1"
+    ],
+    "5V_OTG_LIM": [
+      "U0301.6",
+      "N_C0302.1",
+      "R0303.1"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "gate": "G7_TOTAL_COPPER_FINISH",
+  "checkedAt": "2026-12-05T06:22:26.195Z",
+  "project": "Sandbox_VERSO2_INTEGRATED",
+  "source_sheets_sha256": {
+    "S01_USB_OTG_16P": "e4b8e1b5c89ed0ebf4ccfdd8bbc198085f26005b6435bfc7207ec61d207e998f",
+    "S02_USB_ESD": "6e87dd6ffe9bd7ab0e064f8f39b271d6d2419010e23ed98ad580778fecff9c51",
+    "S03_OTG_EFUSE": "cde2e3b4575fa2a2f04ed7b23b36dc4387a116091d2c68131114733ed5f6e153",
+    "S04_USB_ISOLATOR": "a0ca2e91142932a1071fb65c83e43e3b72f8de81fc3039e5c839f0838b1abdd9",
+    "S05_ISO_DCDC_1W": "0f2a6f036275959ff93d2d9f785dea91635f9ed18d811a8e1bac28373e335e0f",
+    "S06_LDO_3V3_DIG": "defc7445da9aebf3f3aa06448f4d71b8519fe652488a0bc673dd1813a3196241",
+    "S07_LDO_3V3_ANA": "cd6422372dd47658b4d2e5fe4acc4e80a62569574de81b6ab4890ccb0a0ed569",
+    "S08_MCU_RP2354A": "65bde7579d939cbb6be9a09ed303e49f27cfea65e865b4a4ca1df01a075925f6",
+    "S09_XTAL_12MHZ": "6a948806ee0530986fc1cd1f53dda830b581448fc670b25d8a5af3608f990c36",
+    "S10_SW_BOOTSEL": "f8d144baba561d6db7bc651a1b1a2e7e268a541eb2c6a3ee107a7287ccf2cc21",
+    "S11_DMM_ADS131M04": "25ffa8f5ee054428371d7b3aabc1466d955a9aafb996c270c6790db82c09f736",
+    "S12_CLAMP_VDIV_POS": "fda275cc0ac4967a2e49d874d8be06d963164817b3ce57a6ddd9de80a1ba03c8",
+    "S13_CLAMP_VDIV_NEG": "22f4a846dc282d2694a69f1fdcade04a01ffb0ec80586818123c2e189015dab6",
+    "S14_PHOTOMOS_OHM": "de0426058b418e223e1e9d0a0c74dff886a0b28d90ba3b476b3d09384e167bee",
+    "S15_CLAMP_VCLAMP": "f2c3f4d0fee01e397fb945ff707540708988fb9be73088590b90d7c3443929a7",
+    "S16_OPA_VEX": "3fbe918b0d56f39667393e5af3b9effb4702fe9ad4dabad4acc4b567379dec45",
+    "S17_OPA_VCLAMP": "939eb0cfe153b4edbf8081c3ed9b3ff7e43fcbc621bd968ced574a90ec2b142a",
+    "S18_SW_OHM_RANGE": "e3b5d7971d5d5b2427acccfeda6344472283eddc12be80ff3ab69378c3276f83"
+  },
+  "lockedAnchors": [
+    "J0101",
+    "J1201",
+    "PS0501",
+    "U0401"
+  ],
+  "copper_lock_sha256": "286f93525e6fa41958027910dfdebefb12268234435854957bdb730d4657e063",
+  "savedTrackCount": 1120,
+  "savedViaCount": 288,
+  "savedPourCount": 6,
+  "savedPours": [
+    {
+      "net": "GND_OTG",
+      "layer": 15,
+      "name": "",
+      "preserveSilos": false
+    },
+    {
+      "net": "GND_OTG",
+      "layer": 2,
+      "name": "",
+      "preserveSilos": false
+    },
+    {
+      "net": "GND_OTG",
+      "layer": 1,
+      "name": "",
+      "preserveSilos": false
+    },
+    {
+      "net": "GND_ISO",
+      "layer": 15,
+      "name": "",
+      "preserveSilos": false
+    },
+    {
+      "net": "GND_ISO",
+      "layer": 1,
+      "name": "",
+      "preserveSilos": false
+    },
+    {
+      "net": "GND_ISO",
+      "layer": 2,
+      "name": "",
+      "preserveSilos": false
+    }
+  ],
+  "savedFillCount": 3,
+  "savedRegionCount": 11,
+  "constraintRegionCount": 0,
+  "l2SignalTrackCount": 0,
+  "preservedNetClassCount": 16,
+  "preservedDiffPairCount": 4,
+  "nonConnDrcCount": 0,
+  "connDrcCount": 0,
+  "totalDrcCount": 0,
+  "nonConnDrcErrors": [],
+  "connDrcErrors": [],
+  "unroutedByNet": {},
+  "reducerPadSync": {
+    "detectedCount": 3,
+    "patchedCount": 3,
+    "persistedManagedCount": 3
+  }
+}

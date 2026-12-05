@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "project": "VERSO-2 (ANDON v0.5 / Ranked PBP Schematic)",
+  "pbp_meta": {
+    "page_id": "S13",
+    "parent_ref": "D1301",
+    "parent_lcsc_id": "C40919",
+    "parent_mpn": "BAV199,215",
+    "rank": "#16 / Tier B",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.3",
+    "revision": "v1.0"
+  },
+  "page": {
+    "index": 13,
+    "name": "S13_CLAMP_VDIV_NEG",
+    "title": "V_DIV Negative -1.3V Series Clamp",
+    "subtitle": "BAV199 (C40919) anti-parallel to S12 D1201: Pin1(A1)=GND_ISO, Pin2(K2)=V_DIV, Pin3=NC -> clamps at -1.3V (no -0.6V clip)"
+  },
+  "components": [
+    {
+      "ref": "D1301",
+      "value": "BAV199,215",
+      "role": "[PARENT] -1.3V series clamp (Pin1=A1->GND_ISO, Pin2=K2->V_DIV, Pin3=NC)",
+      "x": 500,
+      "y": 480,
+      "rot": 90,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C40919",
+      "add_into_bom": true
+    },
+    {
+      "ref": "TP1301",
+      "value": "TP_VDIV",
+      "role": "V_DIV debug test pad",
+      "x": 640,
+      "y": 560,
+      "rot": 0,
+      "mirror": false,
+      "assertions": [],
+      "lcsc_id": "C5199798",
+      "add_into_bom": true
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_VDIV",
+      "dir": "BI",
+      "net": "V_DIV",
+      "x": 340,
+      "y": 560,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_GND_ISO_D1301_1",
+      "type": "Ground",
+      "net": "GND_ISO",
+      "x": 510.0,
+      "y": 390.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "D1301",
+      "pin": "3",
+      "reason": "BAV199 internal series midpoint (2 diodes in series = -1.3V clamp)"
+    }
+  ],
+  "connections": {
+    "V_DIV": [
+      "PORT:P_VDIV",
+      "TP1301.1",
+      "D1301.2"
+    ],
+    "GND_ISO": [
+      "FLAG:F_GND_ISO_D1301_1",
+      "D1301.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "V_DIV",
+      "path": [
+        "PORT:P_VDIV",
+        [
+          510.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        [
+          510.0,
+          560.0
+        ],
+        "TP1301.1"
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        "TP1301.1",
+        [
+          640.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "V_DIV",
+      "path": [
+        "D1301.2",
+        [
+          510.0,
+          560.0
+        ]
+      ]
+    },
+    {
+      "net": "GND_ISO",
+      "path": [
+        "FLAG:F_GND_ISO_D1301_1",
+        "D1301.1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 768,
+      "text": "S13_CLAMP_VDIV_NEG [#16 / Tier B] — VERSO-2 (ANDON G2 / 3M Parent)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 745,
+      "text": "BAV199 (C40919) anti-parallel to S12 D1201: Pin1(A1)=GND_ISO, Pin2(K2)=V_DIV, Pin3=NC -> clamps at -1.3V (no -0.6V clip)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": true
+    }
+  ]
+}

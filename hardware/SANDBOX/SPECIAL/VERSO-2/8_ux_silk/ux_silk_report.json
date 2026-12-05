@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.0",
+  "gate": "G8_UX_SILK",
+  "checkedAt": "2026-12-05T06:39:57.594Z",
+  "project": "Sandbox_VERSO2_INTEGRATED",
+  "source_sheets_sha256": {
+    "S01_USB_OTG_16P": "e4b8e1b5c89ed0ebf4ccfdd8bbc198085f26005b6435bfc7207ec61d207e998f",
+    "S02_USB_ESD": "6e87dd6ffe9bd7ab0e064f8f39b271d6d2419010e23ed98ad580778fecff9c51",
+    "S03_OTG_EFUSE": "cde2e3b4575fa2a2f04ed7b23b36dc4387a116091d2c68131114733ed5f6e153",
+    "S04_USB_ISOLATOR": "a0ca2e91142932a1071fb65c83e43e3b72f8de81fc3039e5c839f0838b1abdd9",
+    "S05_ISO_DCDC_1W": "0f2a6f036275959ff93d2d9f785dea91635f9ed18d811a8e1bac28373e335e0f",
+    "S06_LDO_3V3_DIG": "defc7445da9aebf3f3aa06448f4d71b8519fe652488a0bc673dd1813a3196241",
+    "S07_LDO_3V3_ANA": "cd6422372dd47658b4d2e5fe4acc4e80a62569574de81b6ab4890ccb0a0ed569",
+    "S08_MCU_RP2354A": "65bde7579d939cbb6be9a09ed303e49f27cfea65e865b4a4ca1df01a075925f6",
+    "S09_XTAL_12MHZ": "6a948806ee0530986fc1cd1f53dda830b581448fc670b25d8a5af3608f990c36",
+    "S10_SW_BOOTSEL": "f8d144baba561d6db7bc651a1b1a2e7e268a541eb2c6a3ee107a7287ccf2cc21",
+    "S11_DMM_ADS131M04": "25ffa8f5ee054428371d7b3aabc1466d955a9aafb996c270c6790db82c09f736",
+    "S12_CLAMP_VDIV_POS": "fda275cc0ac4967a2e49d874d8be06d963164817b3ce57a6ddd9de80a1ba03c8",
+    "S13_CLAMP_VDIV_NEG": "22f4a846dc282d2694a69f1fdcade04a01ffb0ec80586818123c2e189015dab6",
+    "S14_PHOTOMOS_OHM": "de0426058b418e223e1e9d0a0c74dff886a0b28d90ba3b476b3d09384e167bee",
+    "S15_CLAMP_VCLAMP": "f2c3f4d0fee01e397fb945ff707540708988fb9be73088590b90d7c3443929a7",
+    "S16_OPA_VEX": "3fbe918b0d56f39667393e5af3b9effb4702fe9ad4dabad4acc4b567379dec45",
+    "S17_OPA_VCLAMP": "939eb0cfe153b4edbf8081c3ed9b3ff7e43fcbc621bd968ced574a90ec2b142a",
+    "S18_SW_OHM_RANGE": "e3b5d7971d5d5b2427acccfeda6344472283eddc12be80ff3ab69378c3276f83"
+  },
+  "expected_copper_lock_sha256": "286f93525e6fa41958027910dfdebefb12268234435854957bdb730d4657e063",
+  "actual_copper_lock_sha256": "286f93525e6fa41958027910dfdebefb12268234435854957bdb730d4657e063",
+  "copper_lock_unchanged": true,
+  "totalDrcCount": 0,
+  "nonConnDrcCount": 0,
+  "connDrcCount": 0,
+  "nonConnDrcErrors": [],
+  "connDrcErrors": [],
+  "silkCounts": {
+    "heroDesignatorsTopLayer3": 12,
+    "nonHeroDesignatorsAsmLayer9": 115,
+    "standaloneStrings": 55,
+    "standalonePolylines": 115,
+    "logoImages": 2
+  },
+  "placedStrings": [
+    {
+      "layer": 3,
+      "x": 18,
+      "y": 105,
+      "text": "BLK COM(-)",
+      "h": 1.05,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 46.2,
+      "y": 105,
+      "text": "RED V/OHM(+)",
+      "h": 1.05,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 17.5,
+      "y": 100.8,
+      "text": "MAX +/-60V DC",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 46.5,
+      "y": 100.8,
+      "text": "SELV / CAT 0",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 51.4,
+      "y": 26.2,
+      "text": "2.5kV ISOLATION",
+      "h": 0.98,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 51.4,
+      "y": 24,
+      "text": "6mm BARRIER",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 23.2,
+      "y": 25,
+      "text": "ISO",
+      "h": 0.95,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 5.5,
+      "y": 25,
+      "text": "2.5kV",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 51.4,
+      "y": 30.2,
+      "text": "^ ISO MEAS (3.3V)",
+      "h": 0.8,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 51.4,
+      "y": 19.6,
+      "text": "v HOST OTG (5V)",
+      "h": 0.8,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 17.2,
+      "y": 5.2,
+      "text": "USB-C OTG 5V",
+      "h": 0.95,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 47.2,
+      "y": 5.2,
+      "text": "VERSO-2 Rev1.0",
+      "h": 0.98,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 53,
+      "y": 40.6,
+      "text": "BOOTSEL",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 55,
+      "y": 62,
+      "text": "BUZZ",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 58,
+      "y": 48,
+      "text": "+",
+      "h": 0.95,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 21.5,
+      "y": 63.1,
+      "text": "STAT",
+      "h": 0.82,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 26,
+      "y": 63.1,
+      "text": "ALERT",
+      "h": 0.82,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 6,
+      "y": 36.4,
+      "text": "5V_ISO",
+      "h": 0.76,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 24.5,
+      "y": 38.9,
+      "text": "3V3D",
+      "h": 0.76,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 6,
+      "y": 53.1,
+      "text": "3V3A",
+      "h": 0.76,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 49,
+      "y": 43,
+      "text": "TX",
+      "h": 0.78,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 49,
+      "y": 45.5,
+      "text": "RX",
+      "h": 0.78,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 20.5,
+      "y": 58.65,
+      "text": "CLK",
+      "h": 0.65,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 23.04,
+      "y": 58.65,
+      "text": "DIO",
+      "h": 0.65,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 25.58,
+      "y": 58.65,
+      "text": "RUN",
+      "h": 0.65,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 28.12,
+      "y": 58.65,
+      "text": "GND",
+      "h": 0.65,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 24.3,
+      "y": 54.25,
+      "text": "SWD",
+      "h": 0.78,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 6.5,
+      "y": 77,
+      "text": "VEX",
+      "h": 0.76,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 29.2,
+      "y": 83.5,
+      "text": "VCLMP",
+      "h": 0.76,
+      "rot": 0
+    },
+    {
+      "layer": 3,
+      "x": 55,
+      "y": 87.8,
+      "text": "VDIV",
+      "h": 0.76,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 38,
+      "x_pcb": 26,
+      "y": 96.5,
+      "text": "VERSO-2  Rev1.0",
+      "h": 1.75,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 38,
+      "x_pcb": 26,
+      "y": 93.2,
+      "text": "ISOLATED ANDROID OTG SMART DMM",
+      "h": 0.92,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 21,
+      "x_pcb": 43,
+      "y": 104.5,
+      "text": "RED V/OHM(+)",
+      "h": 1,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 43,
+      "x_pcb": 21,
+      "y": 104.5,
+      "text": "BLK COM(-)",
+      "h": 1,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 86.9,
+      "text": "WARNING: MAX +/-60V DC (SELV ONLY)",
+      "h": 1.05,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 84.1,
+      "text": "NO AC MAINS  |  CAT 0  |  2.5kVrms ISOLATED",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 75.5,
+      "text": "SPECIFICATIONS",
+      "h": 1.15,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 70.6,
+      "text": "MODES : DCV / ACV / OHM / CONT / DIODE",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 67.3,
+      "text": "CORE  : RP2354A (2MB) + ADS131M04 24-BIT",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 64,
+      "text": "INPUT : 1M OHM DIVIDER + 4.0k OHM OHM PROT",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 60.7,
+      "text": "POWER : USB-C OTG 5V (~80mA TYP, 3.3V ISO)",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 57.4,
+      "text": "STACK : 4L JLC04161H-7628 (L2 SOLID GND)",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 51,
+      "text": "SERVICE & FIRMWARE",
+      "h": 1.1,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 46.2,
+      "text": "BOOTSEL : HOLD SW1001 + CONNECT USB-C",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 43,
+      "text": "SWD ISO : CLK / DIO / RUN / GND (3.3V)",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 39.8,
+      "text": "UART    : TX / RX (115200 8N1, ISO SIDE)",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 32,
+      "x_pcb": 32,
+      "y": 36.6,
+      "text": "DO NOT BRIDGE GND_OTG TO GND_ISO!",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 24.5,
+      "x_pcb": 39.5,
+      "y": 25,
+      "text": "2.5kV ISOLATION BARRIER (6mm)",
+      "h": 1.08,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 24.5,
+      "x_pcb": 39.5,
+      "y": 30.2,
+      "text": "^ ISO MEAS DOMAIN",
+      "h": 0.82,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 24.5,
+      "x_pcb": 39.5,
+      "y": 19.6,
+      "text": "v HOST USB-C OTG DOMAIN",
+      "h": 0.82,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 15.25,
+      "x_pcb": 48.75,
+      "y": 15.6,
+      "text": "JLC ORDER NO.",
+      "h": 0.72,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 15.25,
+      "x_pcb": 48.75,
+      "y": 13.1,
+      "text": "JLCJLCJLCJLC",
+      "h": 0.88,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 16.5,
+      "x_pcb": 47.5,
+      "y": 6.2,
+      "text": "USB-C OTG 5V",
+      "h": 0.9,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 47.5,
+      "x_pcb": 16.5,
+      "y": 7.6,
+      "text": "ADX / masafuro",
+      "h": 0.84,
+      "rot": 0
+    },
+    {
+      "layer": 4,
+      "x_bot": 47.5,
+      "x_pcb": 16.5,
+      "y": 5.2,
+      "text": "2026-12 | CC-BY-4.0",
+      "h": 0.78,
+      "rot": 0
+    }
+  ]
+}
