@@ -1,0 +1,132 @@
+<!--
+Copyright (c) 2026 ADX Project Contributors
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
+# ADX CORE-U v3 実機実験記録（Experiment Log）
+
+- **対象基板**: `ADX CORE-U v3`（Rev 1.3 / 8858 / 個体 `#1 / 5`）
+- **テスト環境**: Windows PowerShell (`COM25` = `CH0` UPDI / `COM26` = `CH1` UART `115200 8N1`)、`pymcuprog` + `pyserial`
+- **関連ドキュメント**: [readme.md](readme.md) / [bringup_checklist.md](bringup_checklist.md) / [review1.md](review1.md)
+
+---
+
+## Exp 01：基本 Bring-Up ＆ オンボード計測確認（`2026/12/15`）
+
+- **使用 FW**: [bringup_test.c](bringup_fw/bringup_test.c) / [bringup_test.hex](bringup_fw/bringup_test.hex)（`2,258 B`、`10 MHz` 動作）
+- **目的**: 電源・LED・UART 双方向・`PB5` 接続検知・`VDD(3V3)` 自己計測・`VSENSE(PA5)`・`ISENSE(PA7)` の全オンボード機能一括確認
+
+### 結果
+- **判定**: **`PASS`**（全項目一発動作）
+- **実測ログ抜粋**:
+  ```text
+  [t=34s] VDD(3V3)=3290mV(raw=342) | VBUS(PA5)=5414mV(raw=842) | IBUS(PA7)=13mA(raw=4) | USB_COM(PB5)=1 | LED=BREATH(164)
+  [t=35s] VDD(3V3)=3290mV(raw=342) | VBUS(PA5)=5442mV(raw=846) | IBUS(PA7)=6mA(raw=2)  | USB_COM(PB5)=1 | LED=BREATH(7)
+  [ECHO] '.' (0x03)
+  ```
+- **主な知見**:
+  - `VDD (3V3)` は `3290 mV` 固定で極めて安定（公称 `3.30 V` 比 `-0.3%`）。
+  - `VBUS (PA5)` は `5409〜5442 mV` を示し、テスター実測 **`5.4 V`** と無校正で一致（USB-POW 側インラインメーター表示は `5.275 V`）。
+  - `ISENSE (PA7)` は無負荷 `6〜7 mA`（LED 暗）↔ `10〜13 mA`（LED 明）と、数 mA の LED PWM 変動まで解像できた。
+  - `USB-POW` 接続のまま `USB-COM` を抜くと、`SYS LED` がシアン→緑、`MCU LED` が呼吸→2 回点滅へ正常遷移（`PB5` 立ち上がり・立ち下がり両方向 OK）。
+
+---
+
+## Exp 02：M5StickC SPK HAT（`PAM8303`）音出し検証（`2026/12/15`）
+
+- **使用 FW**: [spk_demo.c](bringup_fw/spk_demo.c) / [spk_demo.hex](bringup_fw/spk_demo.hex)（`2,471 B`、`PA6 DAC0` 16 kHz 正弦波 + `PA3` `/SD` 制御）
+- **配線（最終確認版）**: `SPK HAT` `GND`→`Pin 1`、`5Vout`→`Pin 17`、`G26(IN-)`→`Pin 2(PA6)`、`G0(/SD)`→`Pin 4(PA3)`（公式回路図 `StickHat_SPK.pdf` 突合済）
+
+### 結果
+- **判定**: **`NG（SPK HAT 側異常挙動により中止）`**／CORE-U v3 側は **`PASS（異常検知・無傷復帰）`**
+- **実測ログ抜粋（`5V` + `GND` + `G0` のみ接続、`G26` 未接続）**:
+  ```text
+  [BEFORE]  VDD=3290mV | VBUS=5429mV | IBUS=7mA
+  [PLAYING] VDD=3290mV | VBUS=4464mV | IBUS=163mA
+  [MUTED]   VDD=3290mV | VBUS=4529mV | IBUS=153mA
+  [NOW]     VDD=3290mV | VBUS=4541mV | IBUS=151mA
+  ```
+- **主な知見**:
+  - `G0(/SD) = LOW` の間は `7 mA` で正常待機するが、`HIGH` にした瞬間に無音のまま `163 mA` へ跳ね、以後 `LOW` に戻しても電源断まで `151 mA` に張り付く挙動（`PAM8303` の CMOS ラッチアップまたは個体故障と推定）。
+  - SPK HAT 取り外し後、`VDD=3290 mV` / `VBUS=5435 mV` / `IBUS=8 mA` へ即時復帰（CORE-U v3 無傷）。
+  - **副次的な価値確認**: CORE-U v3 のリアルタイム `IBUS` / `VBUS` 監視が異常負荷を即座に可視化し、焼損防止に役立った。また `150 mA` 負荷時に `VBUS` が `5.43 V → 4.53 V`（`-0.90 V`）落ちたことから、使用中の USB 電源/ケーブル側インピーダンスが高いことも可視化された。
+
+---
+
+## Exp 03：`MG90S` 5V メタルギアサーボ制御 ＆ リアルタイム負荷モニタ（`2026/12/15`）
+
+- **使用 FW**: [mg90s_demo.c](bringup_fw/mg90s_demo.c) / [mg90s_demo.hex](bringup_fw/mg90s_demo.hex)（`2,409 B`、`TCB0` 50 Hz サーボ PWM + 電流バーグラフ + アンバー LED 電流連動）
+- **配線（3 本）**: `茶(GND)`→`CN1001 Pin 1`、`赤(5V)`→`Pin 17`、`橙(PWM)`→`Pin 6 (DE / PA4)`
+
+### 結果
+- **判定**: **`PASS`**
+- **実測ログ抜粋**:
+  ```text
+  [SERVO] 114deg (1740us) [SWP] | VBUS=5122mV | IBUS= 104mA [####                ]
+  [SERVO] 146deg (2060us) [SWP] | VBUS=5041mV | IBUS= 143mA [#####               ]
+  [SERVO] 110deg (1700us) [SWP] | VBUS=5172mV | IBUS=  51mA [##                  ]
+  [CMD] Sweep OFF
+  [SERVO]  58deg (1180us)       | VBUS=5351mV | IBUS=  16mA [                    ]
+  ```
+- **主な知見**:
+  - `ATtiny1616` の `3.3 V` GPIO（`PA4`）直結で 5V サーボ `MG90S` を滑らかに往復駆動できた。
+  - 停止保持 `16〜19 mA` ↔ 動作・負荷時 `55〜143 mA` の変化が `IBUS` バーグラフおよびアンバー LED 輝度でリアルタイムに可視化できた。
+  - サーボの負荷変動で `VBUS` が `5.37 V ↔ 4.80 V` まで揺れても、MCU (`3V3`) および `CH342K` USB シリアルは一切リセット・途切れなく安定稼働した。
+
+---
+
+## Exp 04：`WAVESHARE FAN-4020-PWM-5V` PWM 風速制御 ＋ `RPM` ＋ `IBUS` 計測（`2026/12/15`）
+
+- **使用 FW**: [fan_demo.c](bringup_fw/fan_demo.c) / [fan_demo.hex](bringup_fw/fan_demo.hex)（`TCD0` 25 kHz PWM on `PA4` + `PA3` `FG` 回転数パルス計数）
+- **配線（4 本）**: `黒(GND)`→`CN1001 Pin 1`、`赤(5V)`→`Pin 17`、`黄(PWM)`→`Pin 6 (DE / PA4)`、`青(FG)`→`Pin 4 (CLK / PA3)` *(ロットにより黄/青が逆の場合は差し替え)*
+
+### 結果
+- **判定**: **`PASS`**（黄=PWM・青=FG そのまま一発動作）
+- **PWM 対 回転数・電圧・電流 実測まとめ**:
+
+| PWM | 回転数 (`RPM`) | `FG` 周波数 | `VBUS (PA5)` | `IBUS (PA7)` | 備考 |
+| :-: | :-: | :-: | :-: | :-: | :--- |
+| `0%` | `0 RPM` | `0 Hz` | `5419 mV` | `11 mA` | 完全停止 |
+| `10%` | `750 RPM` | `25 Hz` | `5360 mV` | `19 mA` | 起動キック直後に安定（瞬間 VBUS `2.45〜3.00 V` 低下あり） |
+| `20%` | `1500 RPM` | `50 Hz` | `5296 mV` | `29 mA` | |
+| `30%` | `1740 RPM` | `58 Hz` | `5214 mV` | `56 mA` | |
+| `40%` | `2580 RPM` | `86 Hz` | `5086 mV` | `85 mA` | |
+| `50%` | `3480〜3960 RPM` | `116〜132 Hz` | `4896 mV` | `83 mA` | |
+| `60%` | `4350 RPM` | `145 Hz` | `4874 mV` | `118 mA` | |
+| `70%` | `4920 RPM` | `164 Hz` | `4656 mV` | `123 mA` | |
+| `90%` | `6150 RPM` | `205 Hz` | `4483 mV` | `249 mA` | 高速回転 |
+| `90% → 0%` | `3840 → 0 RPM` | `128 → 0 Hz` | `5417 mV` | `11 mA` | 惰性回転中は即座に `11 mA` へ復帰 |
+
+- **主な知見**:
+  - `TCD0` による `25.000 kHz` PWM（`PA4`）と、`PORTA` 割り込みによる `FG` 回転数計測（`PA3`・内部 `3.3 V` プルアップ）が 100% 綺麗に動作した。
+  - `0% → 90%` まで `0 → 6150 RPM`・`11 → 249 mA` の特性カーブを単体でリアルタイム取得でき、CORE-U v3 がそのまま **PWM ファン特性評価ベンチ** として機能することを実証。
+  - `0%`（`5419 mV`, `11 mA`）→ `90%`（`4483 mV`, `249 mA`）の傾きから、`USB-POW` 側（インラインメーター＋ケーブル＋電源）の直列インピーダンスが約 `3.9 Ω` あることが定量的に見えた（`0% → 10%` 起動キック時の瞬間ドロップ `2.45 V` でも MCU・CH342K ともにリセットせず耐え切った）。
+- **追加観測：`0 RPM` 完全停止 → `PWM 10%` 起動時の `80 Hz` UVLO 発振現象**:
+  - 完全停止（`0 RPM`）から `10%` にした際、約 25 秒間 **`RPM = 2400 (80 Hz)` 固定・`VBUS = 2.45〜3.95 V`・`IBUS = 2〜288 mA`** で振動する現象を観測（MCU 自体はハングしておらず、`PWM -> 30%` 送信で即座に `5.25 V` へ正常復帰）。
+  - **原因解析**: 低デューティ（`10%`）での完全停止からの起動突入電流 × `USB-POW` 側の高い直列抵抗（約 `3.9 Ω`）により、入力電圧が `U0101 (TPS259470)` の **UVLO（立下り約 `3.7 V` / 立上り `4.02 V`）** を下回って遮断 → 復帰（`DVDT 2.2 nF` ソフトスタート `5.5 ms`）→ 再突入の **約 `80 Hz`（周期 `12.5 ms`）弛張発振（Hiccup）** に陥ったもの（`VBUS` 上限が `3.95 V < 4.02 V` に頭打ちしていたこと、および `FG` パルスが `80 Hz` 電源断続をそのまま拾って `2400 RPM` と表示されたことと完全一致）。
+  - 2 回目の `0% → 10%` で再現しなかったのは、ファンが完全停止する前（`840 RPM` の惰性回転中）に `10%` へ戻したため起動突入が小さかったためと整合。低抵抗な電源ケーブル（インラインメーター無し等）に替えれば回避可能。
+
+---
+
+## Exp 05：Windows Antigravity × MCP 自律ハードウェア実験（`2026/12/15`）
+
+- **使用構成**:
+  - FW: [core_u_mcp_fw.c](mcp_experiment/fw/core_u_mcp_fw.c) / [core_u_mcp_fw.hex](mcp_experiment/fw/core_u_mcp_fw.hex)（`v0.1.0`）
+  - MCP サーバー: [core_u_mcp_server.py](mcp_experiment/core_u_mcp_server.py)（STDIO JSON-RPC 2.0、`--port auto` で `COM26` 自動検出）
+  - 実行主体: Windows 側 Antigravity IDE（自律ツール実行＆レポート生成）
+- **一次成果物**:
+  - デモ動画（YouTube / `ARLE.cc`）: https://www.youtube.com/watch?v=Kft6qNpibCk
+  - 計測 JSON: [fan_sweep_mcp.json](mcp_experiment/results/fan_sweep_mcp.json)
+  - 詳細レポート: [windows_mcp_report.md](mcp_experiment/results/windows_mcp_report.md)
+
+### 結果
+- **判定**: **`PASS`**（AI が自律的に計測・ノイズ切り分け再計測・6 点スイープ・回帰分析・MCP 仕様課題抽出まで完遂）
+- **主な成果と発見**:
+  1. **自律ノイズ切り分け計測（LED 単体消費電流の分離）**: 初期 `idle` 状態ではファンが `6900 RPM` で全速回転し電流リップルに埋もれていたため、AI が自ら `core_u_set_fan(0)` で停止させて再計測し、待機 `13 mA`・LED 100% `17 mA`（**`ΔIBUS = +4 mA`**）を綺麗に分離。
+  2. **6 点 PWM スイープ（`0〜100%`）＆ 電源インピーダンス定量推定**:
+     - `0%`（`0 RPM`, `5435 mV`, `13 mA`）→ `100%`（`6840 RPM`, `4329 mV`, `275 mA`, `1.19 W`）
+     - OLS 回帰 $V_{\text{BUS}} = 5.385\text{ V} - 4.22\ \Omega \times I_{\text{BUS}}$（$R^2 = 0.936$、端点計算と `4.22 Ω` 完全一致）。
+     - `20〜40%` は `84.0 RPM/%` の完全線形、`60%` 以上は `VBUS < 5.0 V` のドロップに伴い `80.5 → 74.6 → 68.4 RPM/%` へ頭打ち。
+  3. **3.3V LDO (`VDD`) 安定性と過渡捕捉**: 定常 `0〜275 mA` で `VDD = 3290 → 3288 mV`（変動 `-2 mV`）。`10% → idle`（実質 `10% → 100%` ステップ加速）の瞬間突入で `VBUS = 3069 mV` / `VDD = 3144 mV` を捕捉したが MCU リセットなし。
+  4. **実機 MCP 仕様バグの発見＆即修正**: Intel 4線 PWM ファンは `PA4 = Hi-Z` (`MODE IDLE`) でフェイルセーフ全速回転（`6990 RPM`）になるため、`core_u_run_sweep(target="fan")` の終了動作を `MODE IDLE` ではなくアクティブ Low 保持（`FAN 0`）へ [core_u_mcp_server.py](mcp_experiment/core_u_mcp_server.py) で修正反映済。
+
