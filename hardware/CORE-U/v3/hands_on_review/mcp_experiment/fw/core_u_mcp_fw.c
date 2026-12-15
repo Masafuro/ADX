@@ -2,7 +2,7 @@
  * Copyright (c) 2026 ADX Project Contributors
  * SPDX-License-Identifier: MIT
  *
- * ADX CORE-U v3 Unified MCP Agent Firmware (v0.1.0)
+ * ADX CORE-U v3 Unified MCP Agent Firmware (v0.2.0)
  * Target: ATtiny1616-MNR @ 10 MHz internal (20 MHz / 2, 3.3V SOA)
  * UART:   CH1 (PB2 TX / PB3 RX) @ 115200 8N1 — Strict 1-Line ASCII Cmd -> 1-Line JSON Reply
  *
@@ -12,6 +12,10 @@
  *   TCD0 : FAN-4020 25.000 kHz PWM on PA4 (CN1001 Pin 6, active in MODE FAN)
  *   TCB1 : 1.000 ms system tick + 1.000 s FG tachometer gate on PA3 (CN1001 Pin 4)
  *
+ * Additional I/O (v0.2.0):
+ *   PC3  : External Button input (CN1001 Pin 12, internal 3.3V pull-up, active-LOW)
+ *          e.g. M5 Button Unit (Black->Pin 11 GND, White->Pin 12 PC3, Red 5V UNCONNECTED)
+ *
  * Commands (terminated by \n or \r):
  *   PING
  *   SENSE
@@ -19,6 +23,9 @@
  *   MODE IDLE | MODE SERVO | MODE FAN
  *   SERVO <0..180> | SERVO OFF
  *   FAN <0..100>
+ *   BTN_RESET
+ *   WAITBTN <timeout_ms>
+ *   CAP <dt_ms> <n> <NONE | IDLE | FAN <0..100> | SERVO <0..180> | LED <0..255>>
  */
 
 #define F_CPU 10000000UL
@@ -29,6 +36,10 @@
 #include <stdint.h>
 #include <stdbool.h>
 #include <string.h>
+
+#define CAP_MAX_SAMPLES 150U
+#define CAP_PRE_SAMPLES 5U
+#define BTN_DEBOUNCE_MS 35UL
 
 typedef enum {
     MODE_IDLE  = 0,
@@ -52,10 +63,30 @@ static volatile uint16_t g_fg_hz = 0;
 static volatile uint16_t g_ms_in_sec = 0;
 static volatile uint32_t g_uptime_ms = 0;
 
+/* External Button state (PORTC PC3, CN1001 Pin 12, active-LOW) */
+static volatile uint16_t g_btn_count = 0;
+static volatile uint32_t g_btn_last_ms = 0;
+
+/* Mini Power Oscilloscope capture buffers (~750 B SRAM total) */
+static uint16_t g_cap_vbus[CAP_MAX_SAMPLES];
+static uint16_t g_cap_ibus[CAP_MAX_SAMPLES];
+static uint8_t  g_cap_flags[CAP_MAX_SAMPLES]; /* bit0: btn_pressed, bit1: pa3(FG), bit2: pa4(PWM) */
+
 ISR(PORTA_PORT_vect) {
     if (PORTA.INTFLAGS & PIN3_bm) {
         PORTA.INTFLAGS = PIN3_bm;
         g_fg_pulses++;
+    }
+}
+
+ISR(PORTC_PORT_vect) {
+    if (PORTC.INTFLAGS & PIN3_bm) {
+        PORTC.INTFLAGS = PIN3_bm;
+        uint32_t now = g_uptime_ms;
+        if ((now - g_btn_last_ms) >= BTN_DEBOUNCE_MS) {
+            g_btn_last_ms = now;
+            g_btn_count++;
+        }
     }
 }
 
@@ -92,6 +123,17 @@ ISR(TCB0_INT_vect) {
         TCB0.CCMP = 49999U;
         g_pwm_phase = 0;
     }
+}
+
+static uint32_t get_uptime_ms(void) {
+    cli();
+    uint32_t t = g_uptime_ms;
+    sei();
+    return t;
+}
+
+static bool btn_is_pressed(void) {
+    return (PORTC.IN & PIN3_bm) == 0;
 }
 
 /* ---- Core Init ---- */
@@ -153,6 +195,13 @@ static void adc_init(void) {
     ADC0.SAMPCTRL = 16;
     ADC0.CTRLA = ADC_ENABLE_bm;
     _delay_ms(1);
+}
+
+static void button_init(void) {
+    /* PC3 (CN1001 Pin 12): input + internal 3.3V pull-up + falling-edge ISR */
+    PORTC.DIRCLR = PIN3_bm;
+    PORTC.INTFLAGS = PIN3_bm;
+    PORTC.PIN3CTRL = PORT_PULLUPEN_bm | PORT_ISC_FALLING_gc;
 }
 
 static void systick_and_tach_init(void) {
@@ -279,6 +328,16 @@ static uint32_t adc_read_sum16(uint8_t muxpos) {
     return sum;
 }
 
+/* Fast 2x oversampled ADC read (~160 us/ch) for 1 kHz mini-oscilloscope capture */
+static uint16_t adc_read_sum2_fast(uint8_t muxpos) {
+    ADC0.MUXPOS = muxpos;
+    _delay_us(25);
+    (void)adc_read_once(muxpos);
+    uint16_t s = adc_read_once(muxpos);
+    s += adc_read_once(muxpos);
+    return s;
+}
+
 static const char *mode_str(ctrl_mode_t m) {
     if (m == MODE_SERVO) return "servo";
     if (m == MODE_FAN)   return "fan";
@@ -299,12 +358,14 @@ static void reply_sense(void) {
     uint16_t fg_hz = g_fg_hz;
     uint32_t up_ms = g_uptime_ms;
     bool s_en = g_servo_en;
+    uint16_t b_cnt = g_btn_count;
     sei();
 
     uint32_t rpm = (uint32_t)fg_hz * 30UL;
     uint8_t usb_com = (PORTB.IN & PIN5_bm) ? 1 : 0;
     uint8_t pa3 = (PORTA.IN & PIN3_bm) ? 1 : 0;
     uint8_t pa4 = (PORTA.IN & PIN4_bm) ? 1 : 0;
+    bool b_now = btn_is_pressed();
 
     uart_puts("{\"ok\":true,\"uptime_ms\":");
     uart_put_u32(up_ms);
@@ -334,10 +395,15 @@ static void reply_sense(void) {
     uart_put_u32(pa3);
     uart_puts(",\"pa4\":");
     uart_put_u32(pa4);
+    uart_puts(",\"btn_pressed\":");
+    uart_puts(b_now ? "true" : "false");
+    uart_puts(",\"btn_count\":");
+    uart_put_u32(b_cnt);
     uart_puts("}\n");
 }
 
-static bool parse_u16(const char *s, uint16_t *out) {
+static bool parse_u16_next(const char **ps, uint16_t *out) {
+    const char *s = *ps;
     while (*s == ' ') s++;
     if (*s < '0' || *s > '9') return false;
     uint32_t v = 0;
@@ -347,7 +413,230 @@ static bool parse_u16(const char *s, uint16_t *out) {
         s++;
     }
     *out = (uint16_t)v;
+    *ps = s;
     return true;
+}
+
+static bool parse_u16(const char *s, uint16_t *out) {
+    return parse_u16_next(&s, out);
+}
+
+/* ---- Mini Power Oscilloscope Capture ---- */
+typedef enum {
+    TRIG_NONE  = 0,
+    TRIG_IDLE  = 1,
+    TRIG_FAN   = 2,
+    TRIG_SERVO = 3,
+    TRIG_LED   = 4
+} cap_trig_t;
+
+static void execute_trigger(cap_trig_t trig, uint16_t val) {
+    if (trig == TRIG_IDLE) {
+        set_mode_idle();
+    } else if (trig == TRIG_FAN) {
+        set_mode_fan();
+        fan_apply_duty((uint8_t)val);
+    } else if (trig == TRIG_SERVO) {
+        set_mode_servo();
+        g_servo_angle = (uint8_t)val;
+        uint16_t us = (uint16_t)(600U + val * 10U);
+        cli();
+        g_pulse_us = us;
+        g_servo_en = true;
+        sei();
+    } else if (trig == TRIG_LED) {
+        g_led_duty = (uint8_t)val;
+        TCA0.SINGLE.CMP1 = g_led_duty;
+    }
+}
+
+static void handle_cap(const char *args) {
+    uint16_t dt_ms = 0;
+    uint16_t n = 0;
+    if (!parse_u16_next(&args, &dt_ms) || dt_ms < 1U || dt_ms > 50U) {
+        uart_puts("{\"ok\":false,\"err\":\"cap_dt_range_1_50\"}\n");
+        return;
+    }
+    if (!parse_u16_next(&args, &n) || n < 10U || n > CAP_MAX_SAMPLES) {
+        uart_puts("{\"ok\":false,\"err\":\"cap_n_range_10_150\"}\n");
+        return;
+    }
+    while (*args == ' ') args++;
+
+    cap_trig_t trig = TRIG_NONE;
+    uint16_t trig_val = 0;
+    const char *trig_label = "none";
+
+    if (*args == '\0' || strcmp(args, "NONE") == 0) {
+        trig = TRIG_NONE;
+        trig_label = "none";
+    } else if (strcmp(args, "IDLE") == 0) {
+        trig = TRIG_IDLE;
+        trig_label = "idle";
+    } else if (strncmp(args, "FAN ", 4) == 0) {
+        if (!parse_u16(args + 4, &trig_val) || trig_val > 100U) {
+            uart_puts("{\"ok\":false,\"err\":\"fan_range_0_100\"}\n");
+            return;
+        }
+        trig = TRIG_FAN;
+        trig_label = "fan";
+    } else if (strncmp(args, "SERVO ", 6) == 0) {
+        if (!parse_u16(args + 6, &trig_val) || trig_val > 180U) {
+            uart_puts("{\"ok\":false,\"err\":\"servo_range_0_180\"}\n");
+            return;
+        }
+        trig = TRIG_SERVO;
+        trig_label = "servo";
+    } else if (strncmp(args, "LED ", 4) == 0) {
+        if (!parse_u16(args + 4, &trig_val) || trig_val > 255U) {
+            uart_puts("{\"ok\":false,\"err\":\"led_range_0_255\"}\n");
+            return;
+        }
+        trig = TRIG_LED;
+        trig_label = "led";
+    } else {
+        uart_puts("{\"ok\":false,\"err\":\"cap_bad_trigger\"}\n");
+        return;
+    }
+
+    uint16_t pre = (trig == TRIG_NONE) ? 0U : CAP_PRE_SAMPLES;
+    if (pre >= n) pre = 0U;
+
+    uint16_t vbus_min = 65535U, vbus_max = 0U;
+    uint16_t ibus_min = 65535U, ibus_max = 0U;
+    uint16_t vdd_min  = 65535U, vdd_max  = 0U;
+    uint16_t vbus_min_idx = 0U, ibus_max_idx = 0U;
+
+    uint32_t t_start = get_uptime_ms();
+    uint32_t next_tick = t_start;
+
+    for (uint16_t i = 0; i < n; i++) {
+        while ((int32_t)(get_uptime_ms() - next_tick) < 0) {}
+        next_tick += dt_ms;
+
+        if (trig != TRIG_NONE && i == pre) {
+            execute_trigger(trig, trig_val);
+        }
+
+        uint16_t sv = adc_read_sum2_fast(ADC_MUXPOS_INTREF_gc);
+        uint16_t sp = adc_read_sum2_fast(ADC_MUXPOS_AIN5_gc);
+        uint16_t si = adc_read_sum2_fast(ADC_MUXPOS_AIN7_gc);
+        if (sv == 0U) sv = 1U;
+
+        uint32_t vdd_mv  = (2250600UL + (sv >> 1)) / sv;
+        uint32_t vbus_mv = ((uint32_t)sp * vdd_mv * 2UL + 1023UL) / 2046UL;
+        uint32_t ibus_ma = ((uint32_t)si * vdd_mv + 1023UL) / 2046UL;
+
+        uint8_t fl = 0;
+        if (btn_is_pressed())      fl |= 0x01;
+        if (PORTA.IN & PIN3_bm)    fl |= 0x02;
+        if (PORTA.IN & PIN4_bm)    fl |= 0x04;
+
+        g_cap_vbus[i]  = (uint16_t)vbus_mv;
+        g_cap_ibus[i]  = (uint16_t)ibus_ma;
+        g_cap_flags[i] = fl;
+
+        if (vdd_mv  < vdd_min)  vdd_min  = (uint16_t)vdd_mv;
+        if (vdd_mv  > vdd_max)  vdd_max  = (uint16_t)vdd_mv;
+        if (vbus_mv < vbus_min) { vbus_min = (uint16_t)vbus_mv; vbus_min_idx = i; }
+        if (vbus_mv > vbus_max) vbus_max = (uint16_t)vbus_mv;
+        if (ibus_ma < ibus_min) ibus_min = (uint16_t)ibus_ma;
+        if (ibus_ma > ibus_max) { ibus_max = (uint16_t)ibus_ma; ibus_max_idx = i; }
+    }
+
+    uint32_t elapsed_ms = get_uptime_ms() - t_start;
+
+    uart_puts("{\"ok\":true,\"dt_ms\":");
+    uart_put_u32(dt_ms);
+    uart_puts(",\"n\":");
+    uart_put_u32(n);
+    uart_puts(",\"pre\":");
+    uart_put_u32(pre);
+    uart_puts(",\"elapsed_ms\":");
+    uart_put_u32(elapsed_ms);
+    uart_puts(",\"trigger\":\"");
+    uart_puts(trig_label);
+    uart_puts("\",\"trig_val\":");
+    uart_put_u32(trig_val);
+    uart_puts(",\"vdd_min_mv\":");
+    uart_put_u32(vdd_min);
+    uart_puts(",\"vdd_max_mv\":");
+    uart_put_u32(vdd_max);
+    uart_puts(",\"vbus_min_mv\":");
+    uart_put_u32(vbus_min);
+    uart_puts(",\"vbus_max_mv\":");
+    uart_put_u32(vbus_max);
+    uart_puts(",\"vbus_min_idx\":");
+    uart_put_u32(vbus_min_idx);
+    uart_puts(",\"ibus_min_ma\":");
+    uart_put_u32(ibus_min);
+    uart_puts(",\"ibus_peak_ma\":");
+    uart_put_u32(ibus_max);
+    uart_puts(",\"ibus_peak_idx\":");
+    uart_put_u32(ibus_max_idx);
+
+    uart_puts(",\"vbus\":[");
+    for (uint16_t i = 0; i < n; i++) {
+        if (i) uart_putc(',');
+        uart_put_u32(g_cap_vbus[i]);
+    }
+    uart_puts("],\"ibus\":[");
+    for (uint16_t i = 0; i < n; i++) {
+        if (i) uart_putc(',');
+        uart_put_u32(g_cap_ibus[i]);
+    }
+    uart_puts("],\"flags\":[");
+    for (uint16_t i = 0; i < n; i++) {
+        if (i) uart_putc(',');
+        uart_put_u32(g_cap_flags[i]);
+    }
+    uart_puts("]}\n");
+}
+
+static void handle_waitbtn(const char *args) {
+    uint16_t timeout_ms = 10000U;
+    if (*args != '\0') {
+        if (!parse_u16(args, &timeout_ms) || timeout_ms < 100U || timeout_ms > 30000U) {
+            uart_puts("{\"ok\":false,\"err\":\"timeout_range_100_30000\"}\n");
+            return;
+        }
+    }
+
+    cli();
+    uint16_t start_cnt = g_btn_count;
+    sei();
+    uint32_t t0 = get_uptime_ms();
+
+    /* If already pressed, report immediately */
+    if (btn_is_pressed()) {
+        uart_puts("{\"ok\":true,\"pressed\":true,\"already_down\":true,\"wait_ms\":0,\"btn_count\":");
+        uart_put_u32(start_cnt);
+        uart_puts("}\n");
+        return;
+    }
+
+    while (1) {
+        cli();
+        uint16_t cur_cnt = g_btn_count;
+        sei();
+        uint32_t waited = get_uptime_ms() - t0;
+        if (cur_cnt != start_cnt || btn_is_pressed()) {
+            uart_puts("{\"ok\":true,\"pressed\":true,\"already_down\":false,\"wait_ms\":");
+            uart_put_u32(waited);
+            uart_puts(",\"btn_count\":");
+            uart_put_u32(cur_cnt);
+            uart_puts("}\n");
+            return;
+        }
+        if (waited >= (uint32_t)timeout_ms) {
+            uart_puts("{\"ok\":true,\"pressed\":false,\"already_down\":false,\"wait_ms\":");
+            uart_put_u32(waited);
+            uart_puts(",\"btn_count\":");
+            uart_put_u32(cur_cnt);
+            uart_puts("}\n");
+            return;
+        }
+    }
 }
 
 static void handle_line(char *line) {
@@ -357,12 +646,34 @@ static void handle_line(char *line) {
     }
 
     if (strcmp(line, "PING") == 0) {
-        uart_puts("{\"ok\":true,\"fw\":\"core-u-v3-mcp\",\"ver\":\"0.1.0\",\"mcu\":\"attiny1616\",\"mhz\":10}\n");
+        uart_puts("{\"ok\":true,\"fw\":\"core-u-v3-mcp\",\"ver\":\"0.2.0\",\"mcu\":\"attiny1616\",\"mhz\":10,\"cap_max\":150}\n");
         return;
     }
 
     if (strcmp(line, "SENSE") == 0) {
         reply_sense();
+        return;
+    }
+
+    if (strcmp(line, "BTN_RESET") == 0) {
+        cli();
+        g_btn_count = 0;
+        sei();
+        uart_puts("{\"ok\":true,\"btn_count\":0}\n");
+        return;
+    }
+
+    if (strcmp(line, "WAITBTN") == 0) {
+        handle_waitbtn("");
+        return;
+    }
+    if (strncmp(line, "WAITBTN ", 8) == 0) {
+        handle_waitbtn(line + 8);
+        return;
+    }
+
+    if (strncmp(line, "CAP ", 4) == 0) {
+        handle_cap(line + 4);
         return;
     }
 
@@ -446,6 +757,7 @@ int main(void) {
     clock_init_10mhz();
     led_init();
     adc_init();
+    button_init();
     systick_and_tach_init();
     uart_init();
     set_mode_idle();
