@@ -7,7 +7,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 - **作成日**: 2026-12-15
 - **ステータス**: 構想・アイデア整理メモ（1 個ずつ検証して育てる前提）
-- **現行開発版（`v1`）**: [v1/README.md](v1/README.md)（ミニパワーオシロ＋M5 Button 対応・ビルド＆オフライン検証済）
+- **現行開発版（`v1`）**: [v1/README.md](v1/README.md)（ミニパワーオシロ＋M5 Button 実機検証＆Gate 1 PASS 済・[REVIEW_REPORT.md](v1/REVIEW_REPORT.md)）
 - **出発点（`v0.1.0` 初回ハンズオン記録）**: [hardware/CORE-U/v3/hands_on_review/mcp_experiment](../../../hardware/CORE-U/v3/hands_on_review/mcp_experiment)
 - **背景レポート**:
   - [MCU_MCP_ECOSYSTEM_AND_CORE_U_BENCHMARK_REPORT.md](../../../memo/REPORT/MCU_MCP_ECOSYSTEM_AND_CORE_U_BENCHMARK_REPORT.md)（既存マイコン × MCP 比較＆市場分析）
@@ -83,7 +83,7 @@ flowchart LR
     S4 -->|まだ改善余地あり| S2
 ```
 
-- Exp 04（`80 Hz UVLO 発振`）や Exp 05（`VBUS = 3069 mV` / `VDD = 3144 mV` 瞬間ドロップ）で **実際に起きたリアルな課題** を題材に、「オシロなし・ボタン操作ゼロで AI が電源サグを直した」という圧倒的に分かりやすいデモが作れる。
+- `v1` の Gate 1 検証では、ミニパワーオシロが **`USB-POW` 側のアイソレーター誤配置（`4.22 Ω` / UVLO ヒカップ）を特定し、直結化で `0.070 Ω`・`VDD` 変動 `≤ 4 mV`・`20 ms` 起動へ改善する** 実証に成功した。今後は柱 1（UPDI 自動書込）を組み合わせ、「突入ピーク抑制ソフトスタート FW の自律チューニング」等へ発展させる。
 
 ---
 
@@ -94,7 +94,7 @@ flowchart LR
 | Step | テーマ | やること（最小スコープ） | 完了の目安（実機で確認したいこと） |
 | :---: | :--- | :--- | :--- |
 | **Step 0** | 基礎プロトタイプ *(済)* | `v0.1.0`（`CH1` UART・7 ツール・スイープ） | Windows Antigravity からファン 6 点スイープ＆レポート自動生成（**PASS 済**） |
-| **Step 1-A** | **柱 3 単体：ミニパワーオシロ（`v1` 実装済）** | [v1/](v1/README.md) に `CAP` コマンド・M5 Button (`PC3`)・`core_u_capture_transient`（JSON＋SVG 自動保存）を実装 | ファン `0%→100%` や `10%` 起動、M5 Button 物理トリガの瞬間サグ波形を実機で取得・可視化できる |
+| **Step 1-A** | **柱 3 単体：ミニパワーオシロ（`v1` 実機 PASS 済）** | [v1/](v1/README.md) に `CAP` コマンド・M5 Button (`PC3`)・`core_u_capture_transient`（JSON＋SVG 自動保存）を実装 | 実機 6 波形すべてドリフト `0 ms`・M5 Button 物理トリガ同期・Gate 1 原因特定まで完遂（**PASS 済**） |
 | **Step 1-B** | **柱 1 単体：`CH0` UPDI 連携** | MCP に `core_u_detect_ports` / `core_u_updi_ping` / `core_u_flash_hex` / `core_u_restore_mcp_fw` / `core_u_serial_read` 追加 | MCP からボタンゼロで別 HEX を焼き、ログを読み、2 秒で MCP FW に書き戻せる |
 | **Step 2** | **柱 1 × 柱 3 合体デモ** | 必要に応じて `avr-gcc` ビルド連携を追加 | 「過渡サグ観測 → ソフトスタート FW 生成・焼込 → 改善波形比較」を自律完走 |
 | **Step 3** | **柱 4：安全ガードレール** | `idle_policy`（`hi_z` / `low` / `high`）と MCU 自律 Soft-eFuse / 通信断 Watchdog | 異常電流・PC 切断時に MCU が自律停止することを確認 |

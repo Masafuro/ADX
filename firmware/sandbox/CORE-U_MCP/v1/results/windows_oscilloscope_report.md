@@ -1,5 +1,9 @@
 # ADX CORE-U v3 × Windows Antigravity MCP v1 ミニパワーオシロ実験レポート
 
+> [!IMPORTANT]
+> **追記（2026-12-16 Gate 1 原因確定）**: 本レポート（Before 計測）で観測された大規模 `VBUS` サグ（`2.30–2.45 V`）・60〜80 Hz UVLO ヒカップ・`400 ms` 起動遅延は、**`USB-POW` 側に誤って挿入されていた USB アイソレーター（内蔵絶縁 DC-DC）＋ USB checker が真因** であることが [windows_gate1_direct_power_report.md](windows_gate1_direct_power_report.md) にて実証されました。  
+> `USB-POW` を直結しアイソレーターを `USB-COM` 側へ移設した After 計測では、$R_{\text{eff}} = 0.070\ \Omega$・UVLO 発振 **0 回**・`700 mA` 突入時の `VDD` 変動 **`≤ 4 mV`**・0→10% 起動 **`20 ms`** と CORE-U v3 本来の健全性が確認されています。そのため **§6 の v4 電源改版提言は一旦保留（Gate 2–3 の 5V 2A 定格試験後に再評価）** としています（詳細：[REVIEW_REPORT.md](../REVIEW_REPORT.md)）。
+
 - **実施日時**: 2026-12-16 (JST) / UTC `2026-12-15T23:15Z – 23:25Z`
 - **実行環境**: Windows Antigravity + MCP サーバー `adx-core-u-v3`（[v1/server/core_u_mcp_server.py](../server/core_u_mcp_server.py), 全 9 ツール）
 - **実機構成**:

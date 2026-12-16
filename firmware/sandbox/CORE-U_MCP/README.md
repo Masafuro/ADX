@@ -30,7 +30,7 @@ firmware/sandbox/CORE-U_MCP/
 | バージョン | ステータス | 主な内容 | パス |
 | :---: | :---: | :--- | :--- |
 | `v0.1.0` *(前身)* | 完了・アーカイブ | 初回ハンズオン実証（`CH1` UART・7ツール・ファン6点スイープ・`4.22 Ω` 回帰推定） | [hardware/CORE-U/v3/hands_on_review/mcp_experiment](../../../hardware/CORE-U/v3/hands_on_review/mcp_experiment) |
-| **`v1` (`1.0.0`)** | **開発中・実機検証待ち** | **ミニパワーオシロ（`CAP`: 1〜50 ms × 最大 150 点＋SVG 自動描画）＋ M5 Button Unit（`PC3` 物理トリガ）対応・全 9 ツール** | [v1/](v1/README.md) |
+| **`v1` (`1.0.0`)** | **実機検証・Gate 1 PASS 済** | **ミニパワーオシロ（`CAP`: 1〜50 ms × 150 点、ドリフト 0 ms）＋ M5 Button 物理トリガ・全 9 ツール**（[技術レビュー](v1/REVIEW_REPORT.md)） | [v1/](v1/README.md) |
 | `v2` *(予定)* | 構想中 | `CH0 (UPDI)` 統合（MCP から `.hex` 書込・暴走時 2 秒強制復旧・Pattern A ⇄ B 往復） | [CONCEPT.md](CONCEPT.md) |
 | `v3` *(予定)* | 構想中 | 物理安全ガードレール（負荷別 Safe State・Soft-eFuse・Watchdog）＋ ADX-BUS 汎用解放（I²C / ADC・DAC / GPIO） | [CONCEPT.md](CONCEPT.md) |
 
