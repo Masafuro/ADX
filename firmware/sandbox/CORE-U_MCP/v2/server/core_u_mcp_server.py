@@ -32,6 +32,9 @@ Usage:
 
   # Offline mock mode (simulates Pattern B -> Pattern A -> Hang -> Self-Recovery)
   python server/core_u_mcp_server.py --mock --self-test
+
+  # Remote field bridge mode (Ubuntu MCP server -> Windows/N100/RPi core_u_bridge.py)
+  python server/core_u_mcp_server.py --remote http://192.168.1.50:8765 --self-test
 """
 
 import argparse
@@ -46,6 +49,9 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from typing import Any, Dict, List, Optional, Tuple
 
 try:
@@ -731,6 +737,173 @@ class SerialCoreUTransport:
                 if attempt == 0:
                     time.sleep(0.15)
         raise RuntimeError(f"Serial command '{cmd}' failed: {last_err}")
+
+
+class RemoteBridgeClient:
+    """Thin HTTP JSON client for ADX CORE-U Field Edge Bridge (core_u_bridge.py)."""
+
+    def __init__(
+        self,
+        base_url: str,
+        token: Optional[str] = None,
+        device_id: str = "default",
+    ) -> None:
+        url = base_url.strip().rstrip("/")
+        if not (url.startswith("http://") or url.startswith("https://")):
+            url = "http://" + url
+        self.base_url = url
+        self.token = token or None
+        self.device_id = device_id or "default"
+        self.last_uart_port: Optional[str] = None
+        self.last_updi_port: Optional[str] = None
+
+    def request(
+        self,
+        method: str,
+        path: str,
+        payload: Optional[Dict[str, Any]] = None,
+        timeout_s: float = 15.0,
+    ) -> Dict[str, Any]:
+        full_url = f"{self.base_url}{path}"
+        headers = {"Accept": "application/json"}
+        if self.token:
+            headers["Authorization"] = f"Bearer {self.token}"
+        body_bytes: Optional[bytes] = None
+        if payload is not None:
+            body_bytes = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            headers["Content-Type"] = "application/json; charset=utf-8"
+
+        req = urllib.request.Request(full_url, data=body_bytes, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+                raw = resp.read().decode("utf-8", errors="replace")
+                env = json.loads(raw)
+        except urllib.error.HTTPError as e:
+            raw_err = e.read().decode("utf-8", errors="replace") if e.fp else ""
+            err_msg = raw_err or str(e)
+            err_type = ""
+            try:
+                err_obj = json.loads(raw_err)
+                err_msg = err_obj.get("error", err_msg)
+                err_type = err_obj.get("error_type", "")
+            except Exception:
+                pass
+            if e.code == 504 or err_type == "TimeoutError":
+                raise TimeoutError(f"Remote bridge timeout ({self.base_url}): {err_msg}") from e
+            if err_type == "PermissionError" or e.code in (401, 409):
+                raise PermissionError(f"Remote bridge error ({self.base_url}, HTTP {e.code}): {err_msg}") from e
+            if err_type == "ValueError" or e.code == 400:
+                raise ValueError(f"Remote bridge bad request ({self.base_url}): {err_msg}") from e
+            raise RuntimeError(f"Remote bridge error ({self.base_url}, HTTP {e.code}): {err_msg}") from e
+        except urllib.error.URLError as e:
+            raise RuntimeError(f"Cannot reach remote CORE-U bridge at {self.base_url}: {e.reason}") from e
+
+        if not env.get("ok"):
+            err_msg = env.get("error", "Unknown bridge error")
+            if env.get("error_type") == "TimeoutError":
+                raise TimeoutError(err_msg)
+            raise RuntimeError(f"Remote bridge error: {err_msg}")
+
+        if env.get("uart_port"):
+            self.last_uart_port = str(env["uart_port"])
+        if env.get("updi_port"):
+            self.last_updi_port = str(env["updi_port"])
+        return env.get("data", env)
+
+    def device_path(self, suffix: str) -> str:
+        dev = urllib.parse.quote(self.device_id, safe="")
+        return f"/v1/devices/{dev}/{suffix.lstrip('/')}"
+
+
+class RemoteCoreUTransport:
+    """CH1 UART transport delegating to a remote core_u_bridge.py over HTTP."""
+
+    def __init__(self, client: RemoteBridgeClient, timeout: float = 2.0) -> None:
+        self.client = client
+        self.timeout = timeout
+
+    @property
+    def resolved_port(self) -> Optional[str]:
+        if self.client.last_uart_port:
+            return f"{self.client.last_uart_port}@{self.client.base_url}"
+        return None
+
+    def close(self) -> None:
+        pass
+
+    def flush_input(self) -> None:
+        self.client.request("POST", self.client.device_path("uart/flush"), {}, timeout_s=10.0)
+
+    def read_raw_lines(
+        self, duration_ms: int = 1500, send_text: Optional[str] = None, max_lines: int = 50
+    ) -> Dict[str, Any]:
+        http_timeout = max(10.0, (duration_ms / 1000.0) + 8.0)
+        return self.client.request(
+            "POST",
+            self.client.device_path("uart/read_raw"),
+            {"duration_ms": duration_ms, "send_text": send_text, "max_lines": max_lines},
+            timeout_s=http_timeout,
+        )
+
+    def command(self, cmd: str, timeout_s: Optional[float] = None) -> Dict[str, Any]:
+        eff = float(timeout_s) if timeout_s is not None else self.timeout
+        http_timeout = max(10.0, eff + 8.0)
+        return self.client.request(
+            "POST",
+            self.client.device_path("uart/command"),
+            {"cmd": cmd, "timeout_s": eff},
+            timeout_s=http_timeout,
+        )
+
+
+class RemoteUpdiController:
+    """CH0 SerialUPDI controller delegating pymcuprog execution to a remote core_u_bridge.py."""
+
+    def __init__(self, client: RemoteBridgeClient) -> None:
+        self.client = client
+        self.configured_port = f"remote:{client.base_url}"
+
+    @property
+    def resolved_port(self) -> Optional[str]:
+        if self.client.last_updi_port:
+            return f"{self.client.last_updi_port}@{self.client.base_url}"
+        return None
+
+    def detect_ports(self) -> Dict[str, Any]:
+        res = self.client.request("GET", self.client.device_path("ports"), timeout_s=15.0)
+        res["remote_bridge"] = self.client.base_url
+        res["device_id"] = self.client.device_id
+        return res
+
+    def ping(self) -> Dict[str, Any]:
+        res = self.client.request("POST", self.client.device_path("updi/ping"), {}, timeout_s=25.0)
+        res["remote_bridge"] = self.client.base_url
+        return res
+
+    def read_fuses(self) -> Dict[str, Any]:
+        res = self.client.request("POST", self.client.device_path("updi/fuses"), {}, timeout_s=30.0)
+        res["remote_bridge"] = self.client.base_url
+        return res
+
+    def flash_hex(self, hex_path: str, erase: bool = True, verify: bool = True) -> Dict[str, Any]:
+        resolved = resolve_hex_path(hex_path)
+        if resolved.suffix.lower() != ".hex":
+            raise ValueError(f"Expected a .hex file, got: {resolved.name}")
+        hex_content = resolved.read_text(encoding="utf-8")
+        res = self.client.request(
+            "POST",
+            self.client.device_path("updi/flash"),
+            {
+                "filename": resolved.name,
+                "hex_content": hex_content,
+                "erase": erase,
+                "verify": verify,
+            },
+            timeout_s=60.0,
+        )
+        res["hex_path"] = str(resolved)
+        res["remote_bridge"] = self.client.base_url
+        return res
 
 
 def save_result_json(save_name: str, payload: Dict[str, Any]) -> str:
@@ -1504,6 +1677,21 @@ def main() -> None:
         help="CH0 SerialUPDI port (e.g. COM25, /dev/ttyACM0, or 'auto')",
     )
     parser.add_argument("--baud", type=int, default=DEFAULT_BAUD)
+    parser.add_argument(
+        "--remote",
+        default=os.environ.get("CORE_U_REMOTE", ""),
+        help="Remote core_u_bridge.py base URL (e.g. http://192.168.1.50:8765)",
+    )
+    parser.add_argument(
+        "--remote-token",
+        default=os.environ.get("CORE_U_BRIDGE_TOKEN", ""),
+        help="Optional Bearer token for --remote bridge",
+    )
+    parser.add_argument(
+        "--device-id",
+        default=os.environ.get("CORE_U_DEVICE_ID", "default"),
+        help="Target device_id on --remote bridge (default: 'default')",
+    )
     parser.add_argument("--mock", action="store_true", help="Run offline mock hardware (both CH0 and CH1)")
     parser.add_argument("--self-test", action="store_true", help="Run quick dual-channel self-test and exit")
     args = parser.parse_args()
@@ -1513,6 +1701,15 @@ def main() -> None:
         tx: Any = MockCoreUTransport(state)
         updi: Any = MockUpdiController(state)
         port_label = "MOCK_UART"
+    elif args.remote:
+        client = RemoteBridgeClient(
+            base_url=args.remote,
+            token=args.remote_token or None,
+            device_id=args.device_id,
+        )
+        tx = RemoteCoreUTransport(client)
+        updi = RemoteUpdiController(client)
+        port_label = f"remote:{client.base_url}"
     else:
         tx = SerialCoreUTransport(args.port, baud=args.baud)
         updi = SerialUpdiController(args.updi_port)

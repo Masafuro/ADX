@@ -64,6 +64,44 @@ python .\server\core_u_mcp_server.py --port auto --updi-port auto --self-test
 }
 ```
 
+### 2-4. リモート運用（Ubuntu 開発機 ⇄ 現場 Windows 11 / N100 / ラズパイ）
+
+現場 PC に [server/core_u_bridge.py](server/core_u_bridge.py)（単体動作・標準ライブラリ＋`pyserial`＋`pymcuprog` のみ）を常駐させると、Ubuntu 側の `avr-gcc` ビルド・`.hex` 書き込み・MCP 全 14 ツールを LAN 経由で直接実行できます。
+
+1. **現場 PC（Windows 11）でブリッジ起動**
+   - **ダブルクリック起動（おすすめ）**: [server/core_u_bridge.py](server/core_u_bridge.py) と [server/start_core_u_bridge.bat](server/start_core_u_bridge.bat) を同じフォルダに置き、`start_core_u_bridge.bat` をダブルクリック（起動時に IPv4 を自動表示、停止・エラー時も勝手に閉じず `y=終了 / r=再起動` を確認）。
+   - **コマンド起動（PowerShell / Linux / ラズパイ共通）**:
+     ```powershell
+     python .\server\core_u_bridge.py --host 0.0.0.0 --port 8765 --token adx-dev-token
+     ```
+   *(初回起動時に Windows Defender ファイアウォールが出たら「プライベートネットワーク」を許可してください)*
+
+2. **Ubuntu 側から疎通セルフテスト**
+   ```bash
+   python3 server/core_u_mcp_server.py \
+     --remote http://<Windows-IP>:8765 \
+     --remote-token adx-dev-token \
+     --self-test
+   ```
+
+3. **Ubuntu 側 Antigravity への MCP 登録（`mcp_config.json`）**
+   ```json
+   {
+     "mcpServers": {
+       "adx-core-u-v3": {
+         "command": "python3",
+         "args": [
+           "/home/ubuntu/AgentWorkspace/Dev/github/ADX/firmware/sandbox/CORE-U_MCP/v2/server/core_u_mcp_server.py",
+           "--remote",
+           "http://<Windows-IP>:8765",
+           "--remote-token",
+           "adx-dev-token"
+         ]
+       }
+     }
+   }
+   ```
+
 ---
 
 ## 3. 新設 5 ツール（`CH0` UPDI ＆ Pattern A ⇄ B ライフサイクル）

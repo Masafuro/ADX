@@ -35,6 +35,7 @@ size: $(FW_ELF) $(SAMPLE_ELFS)
 
 test:
 	python3 server/core_u_mcp_server.py --mock --self-test
+	python3 server/test_bridge_loopback.py
 
 clean:
 	rm -f $(FW_ELF) $(FW_HEX) $(SAMPLE_ELFS) $(SAMPLE_HEXS)
