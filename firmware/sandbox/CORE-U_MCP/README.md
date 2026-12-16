@@ -15,12 +15,14 @@ SPDX-License-Identifier: CC-BY-4.0
 firmware/sandbox/CORE-U_MCP/
 ├── README.md        # 本ファイル（開発ディレクトリ総合案内）
 ├── CONCEPT.md       # 構想メモ（4本柱・1個ずつ進めるステップ計画）
-└── v1/              # 現行バージョン v1.0.0（ミニパワーオシロ ＋ M5 Button ＋ 9ツール）
-    ├── README.md    # v1 配線・書込・Antigravity 登録・実験プロンプト手順書
-    ├── Makefile     # FW ビルド・サイズ計測・オフライン検証
-    ├── fw/          # ATtiny1616 エージェント FW (C / ELF / HEX)
-    ├── server/      # Python STDIO MCP サーバー（依存: 標準ライブラリ + pyserial のみ）
-    └── results/     # 実機実験の計測 JSON / SVG オシロ波形 / レポート保存先
+├── v1/              # v1.0.0（ミニパワーオシロ ＋ M5 Button・Gate 1 PASS 済）
+└── v2/              # ★現行 v2.0.0（CH0 UPDI 統合・Pattern B⇄A 往復・2秒自己修復・全14ツール）
+    ├── README.md    # v2 配線・登録・ゼロタッチ自己修復デモ手順書
+    ├── Makefile     # v2 FW ＋ Pattern A デモサンプル一括ビルド＆テスト
+    ├── fw/          # ATtiny1616 エージェント FW v2.0.0 (C / ELF / HEX)
+    ├── samples/     # Pattern A 実証用サンプル FW (demo_beacon / demo_hang_test)
+    ├── server/      # Python STDIO MCP サーバー v2.0.0（CH0 UPDI + CH1 UART 統合）
+    └── results/     # 実機実験レポート・JSON・SVG 保存先
 ```
 
 ---
@@ -31,7 +33,7 @@ firmware/sandbox/CORE-U_MCP/
 | :---: | :---: | :--- | :--- |
 | `v0.1.0` *(前身)* | 完了・アーカイブ | 初回ハンズオン実証（`CH1` UART・7ツール・ファン6点スイープ・`4.22 Ω` 回帰推定） | [hardware/CORE-U/v3/hands_on_review/mcp_experiment](../../../hardware/CORE-U/v3/hands_on_review/mcp_experiment) |
 | **`v1` (`1.0.0`)** | **実機検証・Gate 1 PASS 済** | **ミニパワーオシロ（`CAP`: 1〜50 ms × 150 点、ドリフト 0 ms）＋ M5 Button 物理トリガ・全 9 ツール**（[技術レビュー](v1/REVIEW_REPORT.md)） | [v1/](v1/README.md) |
-| `v2` *(予定)* | 構想中 | `CH0 (UPDI)` 統合（MCP から `.hex` 書込・暴走時 2 秒強制復旧・Pattern A ⇄ B 往復） | [CONCEPT.md](CONCEPT.md) |
+| **`v2` (`2.0.0`)** | **実機検証 ALL PASS 済** *(2026-12-16)* | **`CH0 (UPDI)` 統合（ペア自動検出・ヒューズ読出・`.hex` 書込・ゼロタッチ自律自己修復 `7.47 s`・`CH1` 生ログ観測）＋ v1 全機能（全 14 ツール、`VDD` 揺らぎ `0 mV`）**（[実機レポート](v2/results/windows_v2_self_recovery_report.md)） | [v2/](v2/README.md) |
 | `v3` *(予定)* | 構想中 | 物理安全ガードレール（負荷別 Safe State・Soft-eFuse・Watchdog）＋ ADX-BUS 汎用解放（I²C / ADC・DAC / GPIO） | [CONCEPT.md](CONCEPT.md) |
 
 ---

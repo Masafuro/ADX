@@ -153,3 +153,22 @@ SPDX-License-Identifier: CC-BY-4.0
   - **ヒューズ実測確認**: `BODCFG = 0x00`（工場デフォルト BOD 無効）であることを確認。今後の実運用レシピでは `BODLEVEL2 (2.6 V)` 設定を推奨。
   - **v4 改版への重要な結論**: CORE-U v3 の電源・eFuse・3.3V LDO 設計自体は極めて健全であり、誤配線時の波形を理由とした電源大幅改版は不要（LDO ホールドアップ／後段バルク容量の要否は今後の 5V 3A 電源・2A 定格ステップ負荷試験後に最終判断する）。
 
+---
+
+## Exp 07：MCP `v2`（`CH0` UPDI 統合・Pattern B ⇄ Pattern A 往復 ＆ ゼロタッチ自己修復）（`2026/12/16`）
+
+- **開発ディレクトリ**: [firmware/sandbox/CORE-U_MCP/v2](../../../../firmware/sandbox/CORE-U_MCP/v2/README.md)（`v2.0.0`, 全 14 ツール、Flash `5,882 B` / SRAM `775 B`）
+- **構成**: Gate 1 確定標準結線（`USB-POW` 5V 1A 直結 ＋ `USB-COM` 12 Mbps USB アイソレーター経由 `CH342K`：`COM25` UPDI / `COM26` UART）
+- **一次成果物**:
+  - 実機検証レポート: [windows_v2_self_recovery_report.md](../../../../firmware/sandbox/CORE-U_MCP/v2/results/windows_v2_self_recovery_report.md)
+  - 復帰直後オシロ波形: [v2_post_recovery_osc.svg](../../../../firmware/sandbox/CORE-U_MCP/v2/results/v2_post_recovery_osc.svg) / [v2_post_recovery_osc.json](../../../../firmware/sandbox/CORE-U_MCP/v2/results/v2_post_recovery_osc.json)
+
+### 結果
+- **判定**: **`PASS`（全 11 フェーズ ALL PASS・物理操作完全ゼロ・USB アイソレーター経由エラーゼロ）**
+- **主な成果と実測値**:
+  1. **デュアルポート自動検出 ＆ 手動操作ゼロの `v1 → v2` 自動更新**: `COM25 (CH0 UPDI)` / `COM26 (CH1 UART)` を自動同定し、`core_u_restore_agent_fw` により `7,453 ms` で `v2.0.0` へ自動更新（書込 `6,977 ms` ＋ 起動確認 `476 ms`）。
+  2. **Pattern B → Pattern A（`samples/demo_beacon.hex`, `1,330 B`）**: 書込 `3,613 ms`、`t = 3 ms` で起動バナー捕捉、`seq = 0..20`（周期 `513–514 ms`）を欠損ゼロで受信（`PA4 = LOW` によりファン静音 `10–11 mA` 維持）。
+  3. **意図的フリーズ（`samples/demo_hang_test.hex`, `186 B`）からのゼロタッチ自律自己修復**: `cli()`＋`while(1)`＋UART 無効で `CH1` 完全無応答を実証した状態から、`CH0` UPDI で `1E9421` 生存を確認し、基板非接触のまま **`7,472 ms`**（書込 `6,996 ms` ＋ 復帰確認 `476 ms`）で `v2.0.0` へ完全復帰。
+  4. **復帰直後のミニパワーオシロ ＆ `INTREF 60 µs` 改善実証**: `0→100%`（`dt=2 ms × 150`）で `elapsed_ms = 298 ms`（ドリフト `0 ms`）、`VBUS min = 5,043 mV`（サグ `75.0 mV`）、`IBUS peak = 653 mA`、**`VDD = 3,290–3,290 mV`（全 150 点で `Δ0 mV`）** を達成。
+  5. **次回（`v2.1`）向け高速化・UX 課題抽出**: 所要時間 `7.47 s` の内訳（Windows `pymcuprog` サブプロセス起動 `~2.9 s` ＋ 115200 bps 書込 `~4.1 s` ＋ 復帰確認 `0.48 s`）を特定。インプロセス呼び出し＋`230400 bps` 化、`flush_before_read` オプション、ポート占有エラー明示をバックログ化。
+

@@ -7,7 +7,8 @@ SPDX-License-Identifier: CC-BY-4.0
 
 - **作成日**: 2026-12-15
 - **ステータス**: 構想・アイデア整理メモ（1 個ずつ検証して育てる前提）
-- **現行開発版（`v1`）**: [v1/README.md](v1/README.md)（ミニパワーオシロ＋M5 Button 実機検証＆Gate 1 PASS 済・[REVIEW_REPORT.md](v1/REVIEW_REPORT.md)）
+- **現行開発版（`v2` 実機 PASS 済）**: [v2/README.md](v2/README.md) / [実機レポート](v2/results/windows_v2_self_recovery_report.md)（`CH0` UPDI 統合・Pattern B⇄A 往復・ゼロタッチ自己修復・全 14 ツール — **11/11 ALL PASS 済**）
+- **前版（`v1` 実機 PASS 済）**: [v1/README.md](v1/README.md) / [v1/REVIEW_REPORT.md](v1/REVIEW_REPORT.md)（ミニパワーオシロ＋M5 Button・Gate 1 PASS 済）
 - **出発点（`v0.1.0` 初回ハンズオン記録）**: [hardware/CORE-U/v3/hands_on_review/mcp_experiment](../../../hardware/CORE-U/v3/hands_on_review/mcp_experiment)
 - **背景レポート**:
   - [MCU_MCP_ECOSYSTEM_AND_CORE_U_BENCHMARK_REPORT.md](../../../memo/REPORT/MCU_MCP_ECOSYSTEM_AND_CORE_U_BENCHMARK_REPORT.md)（既存マイコン × MCP 比較＆市場分析）
@@ -95,7 +96,7 @@ flowchart LR
 | :---: | :--- | :--- | :--- |
 | **Step 0** | 基礎プロトタイプ *(済)* | `v0.1.0`（`CH1` UART・7 ツール・スイープ） | Windows Antigravity からファン 6 点スイープ＆レポート自動生成（**PASS 済**） |
 | **Step 1-A** | **柱 3 単体：ミニパワーオシロ（`v1` 実機 PASS 済）** | [v1/](v1/README.md) に `CAP` コマンド・M5 Button (`PC3`)・`core_u_capture_transient`（JSON＋SVG 自動保存）を実装 | 実機 6 波形すべてドリフト `0 ms`・M5 Button 物理トリガ同期・Gate 1 原因特定まで完遂（**PASS 済**） |
-| **Step 1-B** | **柱 1 単体：`CH0` UPDI 連携** | MCP に `core_u_detect_ports` / `core_u_updi_ping` / `core_u_flash_hex` / `core_u_restore_mcp_fw` / `core_u_serial_read` 追加 | MCP からボタンゼロで別 HEX を焼き、ログを読み、2 秒で MCP FW に書き戻せる |
+| **Step 1-B** | **柱 1 単体：`CH0` UPDI 連携（`v2` 実機 PASS 済）** | [v2/](v2/README.md) に `core_u_detect_ports` / `core_u_updi_info` / `core_u_flash_hex` / `core_u_restore_agent_fw` / `core_u_serial_read` と Pattern A デモ 2 本を追加 | 物理操作ゼロで `demo_beacon` 生ログ欠損ゼロ受信、`demo_hang_test` 完全フリーズから **`7.47 s` で自律復旧** → オシロ即時復帰（`VDD Δ0 mV`）まで **11/11 ALL PASS 済** |
 | **Step 2** | **柱 1 × 柱 3 合体デモ** | 必要に応じて `avr-gcc` ビルド連携を追加 | 「過渡サグ観測 → ソフトスタート FW 生成・焼込 → 改善波形比較」を自律完走 |
 | **Step 3** | **柱 4：安全ガードレール** | `idle_policy`（`hi_z` / `low` / `high`）と MCU 自律 Soft-eFuse / 通信断 Watchdog | 異常電流・PC 切断時に MCU が自律停止することを確認 |
 | **Step 4** | **柱 2：ADX-BUS 汎用解放** | `I2C`（スキャン・送受信）・`PA6 (ADC/DAC)`・汎用 `GPIO` を追加 | M5Unit / Grove 等の I²C センサを繋いで、FW 書換ゼロで AI が値を取得できる |
@@ -111,3 +112,7 @@ flowchart LR
 - **波形出力フォーマット**: `CAP` の生データ転送量を抑える形式（例：CSV 的なコンパクト配列 `{"dt_ms":2,"vbus":[...],"ibus":[...]}` にして 115200 bps でも 150 ms 以内で返し切る）。
 - **コードの配置**: `hardware/CORE-U/v3/hands_on_review/mcp_experiment/` の実験版でどこまで検証し、どのタイミングで `firmware/sandbox/CORE-U_MCP/`（あるいは正式パッケージ）へ本体を移すか。
 - **ツール数の上限意識**: 機能が増えても LLM が迷わないよう、MCP 公開ツールは全体で **10〜14 ツール前後** に整理して保つ。
+- **`v2.1` 向け現場フィードバック（改修保留・バックログ）**:
+  1. 自己修復の高速化（実測 `7.47 s` の内訳：Windows `pymcuprog` サブプロセス起動 `~2.9 s` ＋ 115200 bps 書込 `~4.1 s` ＋ 復帰確認 `0.48 s` → インプロセス `import` 化 ＆ UPDI `230400 bps` オプションで `~2.5〜3 s` 狙い）
+  2. `core_u_serial_read` への `flush_before_read: bool` オプション追加
+  3. ポート占有（`PermissionError`）時のエラーメッセージ明示化
