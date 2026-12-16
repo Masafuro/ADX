@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 setlocal EnableExtensions
-title ADX CORE-U v3 Field Edge Bridge
+title ADX CORE-U v3 Field Bridge
 
 rem === Configuration (edit as needed) ===
 set "BRIDGE_HOST=0.0.0.0"
@@ -35,7 +35,7 @@ if not exist "%~dp0core_u_bridge.py" (
 
 :run_bridge
 echo ============================================================
-echo  ADX CORE-U v3 Field Edge Bridge
+echo  ADX CORE-U v3 Field Bridge
 echo  Script : %~dp0core_u_bridge.py
 echo  Listen : http://%BRIDGE_HOST%:%BRIDGE_PORT%
 echo  Ports  : UART=%UART_PORT% / UPDI=%UPDI_PORT%

@@ -64,7 +64,9 @@ python .\server\core_u_mcp_server.py --port auto --updi-port auto --self-test
 }
 ```
 
-### 2-4. リモート運用（Ubuntu 開発機 ⇄ 現場 Windows 11 / N100 / ラズパイ）
+### 2-4. Field Bridge リモート運用（Ubuntu 開発機 ⇄ 現場 Windows 11 / N100 / ラズパイ）
+
+詳細は専用ガイド **[FIELD_BRIDGE.md](../FIELD_BRIDGE.md)**（API 仕様・トラブルシュート・3 層アーキテクチャ解説）を参照してください。
 
 現場 PC に [server/core_u_bridge.py](server/core_u_bridge.py)（単体動作・標準ライブラリ＋`pyserial`＋`pymcuprog` のみ）を常駐させると、Ubuntu 側の `avr-gcc` ビルド・`.hex` 書き込み・MCP 全 14 ツールを LAN 経由で直接実行できます。
 

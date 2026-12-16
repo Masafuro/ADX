@@ -14,14 +14,15 @@ SPDX-License-Identifier: CC-BY-4.0
 ```text
 firmware/sandbox/CORE-U_MCP/
 ├── README.md        # 本ファイル（開発ディレクトリ総合案内）
-├── CONCEPT.md       # 構想メモ（4本柱・1個ずつ進めるステップ計画）
+├── CONCEPT.md       # 構想メモ（4本柱＋3層構成・1個ずつ進めるステップ計画）
+├── FIELD_BRIDGE.md  # Field Bridge ガイド（v0.1 LAN HTTP 方式・起動/API/トラブルシュート）
 ├── v1/              # v1.0.0（ミニパワーオシロ ＋ M5 Button・Gate 1 PASS 済）
-└── v2/              # ★現行 v2.0.0（CH0 UPDI 統合・Pattern B⇄A 往復・2秒自己修復・全14ツール）
+└── v2/              # ★現行 v2.0.0（CH0 UPDI 統合・Pattern B⇄A 往復・自己修復・Field Bridge）
     ├── README.md    # v2 配線・登録・ゼロタッチ自己修復デモ手順書
     ├── Makefile     # v2 FW ＋ Pattern A デモサンプル一括ビルド＆テスト
     ├── fw/          # ATtiny1616 エージェント FW v2.0.0 (C / ELF / HEX)
     ├── samples/     # Pattern A 実証用サンプル FW (demo_beacon / demo_hang_test)
-    ├── server/      # Python STDIO MCP サーバー v2.0.0（CH0 UPDI + CH1 UART 統合）
+    ├── server/      # MCP サーバー (`--remote` 対応) ＋ Field Bridge (`core_u_bridge.py` / `.bat`)
     └── results/     # 実機実験レポート・JSON・SVG 保存先
 ```
 
@@ -41,6 +42,7 @@ firmware/sandbox/CORE-U_MCP/
 ## 関連ドキュメント
 
 - 構想メモ: [CONCEPT.md](CONCEPT.md)
+- Field Bridge ガイド（リモート運用・3 層構成）: [FIELD_BRIDGE.md](FIELD_BRIDGE.md)
 - 市場調査＆ベンチマーク比較レポート: [MCU_MCP_ECOSYSTEM_AND_CORE_U_BENCHMARK_REPORT.md](../../../memo/REPORT/MCU_MCP_ECOSYSTEM_AND_CORE_U_BENCHMARK_REPORT.md)
 - CORE-U AI フレンドリー構想書: [CORE-U_AI_friendly_microcontroller_board.md](../../../hardware/CORE-U/CORE-U_AI_friendly_microcontroller_board.md)
 - CORE-U v3 ピン配置・開発者リファレンス: [DEVELOPER_REFERENCE.md](../../../hardware/SANDBOX/ADX/CORE-U_v3/8_UX/DEVELOPER_REFERENCE.md)

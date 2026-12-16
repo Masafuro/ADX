@@ -3,7 +3,7 @@
 Copyright (c) 2026 ADX Project Contributors
 SPDX-License-Identifier: MIT
 
-ADX CORE-U v3 Field Edge Bridge (HTTP JSON -> CH0 SerialUPDI + CH1 UART, v0.1.0)
+ADX CORE-U v3 Field Bridge (HTTP JSON -> CH0 SerialUPDI + CH1 UART, v0.1.0)
 
 Zero third-party web framework dependencies — requires only Python 3 stdlib + pyserial (+ pymcuprog for CH0 UPDI).
 Designed as a thin, stateless, OS-independent hardware bridge that runs on the field host
@@ -949,7 +949,7 @@ def build_server(
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="ADX CORE-U v3 Field Edge Bridge (HTTP JSON -> CH0 SerialUPDI + CH1 UART)"
+        description="ADX CORE-U v3 Field Bridge (HTTP JSON -> CH0 SerialUPDI + CH1 UART)"
     )
     parser.add_argument("--host", default=os.environ.get("CORE_U_BRIDGE_HOST", DEFAULT_HOST), help="Bind host (default: 0.0.0.0)")
     parser.add_argument("--port", type=int, default=int(os.environ.get("CORE_U_BRIDGE_PORT", str(DEFAULT_PORT))), help="Listen TCP port (default: 8765)")

@@ -740,7 +740,7 @@ class SerialCoreUTransport:
 
 
 class RemoteBridgeClient:
-    """Thin HTTP JSON client for ADX CORE-U Field Edge Bridge (core_u_bridge.py)."""
+    """Thin HTTP JSON client for ADX CORE-U Field Bridge (core_u_bridge.py)."""
 
     def __init__(
         self,
