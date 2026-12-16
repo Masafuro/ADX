@@ -23,6 +23,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | [server/core_u_mcp_server.py](server/core_u_mcp_server.py) | STDIO JSON-RPC 2.0 MCP サーバー（全 9 ツール・`--port auto`・JSON＆SVG 自動保存） |
 | [Makefile](Makefile) | `make all`（ビルド＋サイズ確認） / `make test`（オフライン `--mock` 検証） |
 | [REVIEW_REPORT.md](REVIEW_REPORT.md) | **v1 技術レビュー**（電源インピーダンス切り分け・8-bit ミニオシロ計装レビュー・5V3A/2A 検証計画） |
+| [TEST_GATE1_DIRECT_POWER.md](TEST_GATE1_DIRECT_POWER.md) | **Windows 試験指示書（Gate 1）**：`USB-POW` 直結給電 Before/After 比較 ＆ ヒューズ確認 |
 | `results/` | 実機実験の計測 JSON・SVG 波形グラフ・レポート保存先 |
 
 ---
