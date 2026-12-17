@@ -1,38 +1,39 @@
 ---
 title: ADX 概要（ADX とは）
-description: ARLE.cc が開発する筐体親和型オープンハードウェア規格「ADX（はたらく Arduino）」の概要。
+description: ARLE.cc が開発するオープン・モジュラーハードウェア規格「ADX」— Build, Mount, and Run Your Board Anywhere.
 ---
 
 import { Aside, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-**ADX (Advanced Devices eXtended)** は、**ARLE.cc** が開発する筐体親和型（Enclosure-Native）のオープンハードウェア・モジュラーエコシステムです。
+**ADX (Advanced Devices eXtended)** は、**ARLE.cc** が開発するオープン・モジュラーハードウェア規格です。
 
-合言葉は **「はたらく Arduino（The Working Arduino）」**。ブレッドボードや机の上で動かしたスケッチを、実際のケースや設置場所へ無理なく収め、長く安心して動かし続けるための物理・電気規格として設計されています。
+**`Build, Mount, and Run Your Board Anywhere.`** —— **Open Board. Open Enclosure. Open Control.** の 3 本柱のもと、ブレッドボードの上で動いた基板を実際の筐体や現場へ据え付け、専用 IDE に縛られず人間にも AI にも開かれた形で運用し続けるための共通仕様を定義しています。
 
-<Aside type="note" title="ドキュメントポータル構築状況">
-  現在、実基板の試作進捗に合わせて公式ポータルを段階的に立ち上げています。最新の仕様書やガーバーデータは <a href="https://github.com/Masafuro/ADX">Masafuro/ADX GitHub リポジトリ</a> にて常時公開しています。
+<Aside type="note" title="規格とコア実装の切り分け">
+  ADX 自体は汎用的なモジュラーハードウェア規格であり、MCP 専用規格ではありません。ボタンレス自己修復やオンボード電力オシロといった機能は、物理分離された UPDI/UART と電力計測回路を持つ <strong>ADX CORE-U v3</strong> 固有の特性であり、「蓋を閉じたまま運用できるハードウェア」の可能性を実証する最初のモデルです。最新の仕様書やガーバーデータは <a href="https://github.com/Masafuro/ADX">Masafuro/ADX GitHub リポジトリ</a> で公開しています。
 </Aside>
 
-## 共通の土台となる 2 つのオープン規格
+## 3 つのオープン基盤
 
-ADX のすべての Core ボードと拡張 CARD は、以下の 2 つのオープン規格を共有します。
+ADX の Core ボードと拡張 CARD は、以下の 3 層のオープン契約を共有します。
 
-| レイヤー | 現行規格 | 主な特徴 |
+| レイヤー | 現行規格・アプローチ | 主な特徴 |
 | :--- | :--- | :--- |
-| **物理・機械規格** | **8858 フォームファクタ**（正式 α 版） | `88.0 × 58.0 mm` 完全矩形（C0）、M3 取付穴ピッチ `76.0 × 46.0 mm`＋`Φ10.0 mm` 座面クリアランス、左右 `3.0 mm` カードガイド、片辺集約 `66.0 mm` I/O Edge、`M1–M4` キラル光学マーカー |
-| **共通拡張バス** | **ADX 20 ピンバス**（`ADX-BUS-SPEC-v5.0`） | 2×10P 2.54mm ラッチ対応ボックスヘッダー、MCU 非依存の論理ピン ID（`P01`–`P11`）、RS-485 専用 `UART_DE`（`P03`）、連続 GND コプレーナ保護（`Pins 1, 3, 5`）、底面大電流 `VBUS`（`4.5–5.5V`, `2A–3A`）、Pin 16 `GND` 防火壁、`3.3V` ネイティブ論理 |
+| **Open Enclosure** | **8858 フォームファクタ**（正式 α 版） | `88.0 × 58.0 mm` 完全矩形（C0）、M3 取付穴ピッチ `76.0 × 46.0 mm`＋`Φ10.0 mm` 座面クリアランス、左右 `3.0 mm` カードガイド、片辺集約 `66.0 mm` I/O Edge、`M1–M4` キラル光学マーカー |
+| **Open Board** | **ADX 20 ピンバス**（`ADX-BUS-SPEC-v5.0`） | 2×10P 2.54mm ラッチ対応ボックスヘッダー、MCU 非依存の論理ピン ID（`P01`–`P11`）、RS-485 専用 `UART_DE`（`P03`）、連続 GND コプレーナ保護（`Pins 1, 3, 5`）、底面大電流 `VBUS`（`4.5–5.5V`, `2A–3A`）、Pin 16 `GND` 防火壁、`3.3V` ネイティブ論理 |
+| **Open Control** | **CLI / ベアメタル C / MCP・Bridge** | 専用 IDE やラダー不要の直接制御。`CORE-U v3` 実機上で 600B SRAM パワーオシロ・`7.47 s` ゼロタッチ UPDI 自己修復・3 層 `Field Bridge` 疎通を実証済み |
 
-## 展開予定の初期ハードウェア群
+## 現行ハードウェアラインナップ（Wave 1 ＆ 次期候補）
 
 <CardGrid>
-  <Card title="ADX CORE-U（rev6 フラッグシップ・仕様確定）" icon="rocket">
-    Microchip **ATtiny1616-MNR**（`3.3V / 10MHz`、Full embedded `-40℃〜+85℃` 理論仕様）＋ WCH **CH342K**（非接続時 0mW 完全遮断）＋ `TPS259470` eFuse ＋ V/I/W 観測を備えた `ADX-BUS-SPEC-v5.0` 準拠フラッグシップボード。
+  <Card title="ADX CORE-U v3（フラッグシップ・実機検証済）" icon="rocket">
+    Microchip **ATtiny1616-MNR**（`3.3V / 10MHz`）＋ WCH **CH342K**（`CH0` UPDI / `CH1` UART 物理分離・非接続時 `0 mW`）＋ `TPS259470` 5V 2A eFuse ＋ オンボード `VBUS`/`IBUS` 計測。実機 Bring-Up（Exp 01〜07）および MCP v2 自己修復 PASS 済み。
   </Card>
-  <Card title="ADX Reference CARD v1（8858 / ADX-BUS v5.0・仕様確定）" icon="approve-check">
-    `8858` キープアウト、`ADX-BUS-SPEC-v5.0`（`4.5–5.5V`・`2×2` `VBUS` ベタ島）、標準 THT Eject Header（`C9039`）、`M1–M4` キラル光学マーカーを具現化した公式リファレンス基板（CAD ガーバー更新待ち）。
+  <Card title="ADX Prototype CARD（8858・試作発注済）" icon="pencil">
+    `8858` 外形・ENIG ベア PCB。`2×20P` バス引き出し、THT（`2.54 mm`）＋ SMD（`1.27 mm`）ユニバーサル領域、2.54/5.08mm 兼用 I/O Edge を備えた汎用試作カード。
   </Card>
-  <Card title="ADX Prototype CARD v0（8854・ガーバー検証済）" icon="pencil">
-    THT（`2.54 mm` / 342 穴）と表面専用 SMD（`1.27 mm` / 240 パッド）の両ユニバーサルエリアと `2×20P` バス引き出し（`H1`）を備えた試作用カード。
+  <Card title="ADX 5V Drive I/O CARD（次期有力候補・仕様案策定済）" icon="approve-check">
+    3.3V マイコンから市販ステッピングドライバ（`TB6600` / `DM542T` フォトカプラ入力）や 5V リレー・SSR・センサを片側端子台で確実に駆動する汎用 `4×4` 5V I/O カード。
   </Card>
 </CardGrid>
 

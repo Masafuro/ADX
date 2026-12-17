@@ -1,10 +1,10 @@
 ---
-title: ARLE.cc — 現場で動く、箱に入れやすいハードウェア
-description: ARLE.cc は、現場適合・筐体親和型のオープンハードウェア規格「ADX」を開発する独立ハードウェアブランドです。
+title: ARLE.cc — Build, Mount, and Run Your Board Anywhere.
+description: ARLE.cc は、Open Board. Open Enclosure. Open Control. を掲げるオープン・モジュラーハードウェア規格「ADX」を開発する独立ハードウェアブランドです。
 template: splash
 hero:
-  title: Hardware Engineered for the Real World.
-  tagline: ARLE.cc は「箱に入れやすく、ちょっとタフな」オープンハードウェア規格とボードを開発しています。ブレッドボード上のスケッチを実際の設置空間へ連れ出すエコシステム「ADX（はたらく Arduino）」の公式ポータルです。
+  title: Build, Mount, and Run Your Board Anywhere.
+  tagline: Open Board. Open Enclosure. Open Control. 基板を作って、箱に据え付けて、あらゆる物理空間と環境で動かし続けるオープン・モジュラーハードウェア規格「ADX」の公式ポータルです。
   actions:
     - text: ADX ドキュメントを見る
       link: /ja/adx/
@@ -30,22 +30,22 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
   <span>長崎県佐世保市 · CERN-OHL-P-v2 / MIT / CC-BY-4.0</span>
 </div>
 
-## 3 つの視点から整理されたオープン規格
+## 3 つの層すべてを Open に
 
-ADX は、ボード単体ではなく「筐体設計」と「拡張回路設計」が無理なく噛み合うことを前提に物理・電気規格を定義しています。
+ADX は、回路・筐体・制御の 3 層を一貫したオープンな契約で結び、机の上のプロトタイプをそのまま現場へ持ち出せる設計を目指しています。
 
 <CardGrid>
-  <Card title="ボード図鑑（Hardware）" icon="laptop">
-    **ADX CORE-U**、**Reference CARD v1**、**Prototype CARD v0** の外観写真・ピンアウト図・主要スペック・製造データを 1 ボード 1 ページで順次公開していきます。
+  <Card title="Open Board（CORE-U v3 実機検証済）" icon="laptop">
+    実機 Bring-Up 完了済みのフラッグシップ **ADX CORE-U v3**（`ATtiny1616`・`CH342K` 分離 UPDI/UART・`TPS259470` 5V 2A eFuse・電力計測）と **ADX Prototype CARD** を共通 **ADX 20 ピンバス（`v5.0`）** で接続。
   </Card>
-  <Card title="筐体設計者向け（Enclosure）" icon="setting">
-    **8858 フォームファクタ（`88.0 × 58.0 mm`）** の寸法・`Φ10.0 mm` M3 座面クリアランス・左右 `3.0 mm` カードガイド・片辺集約 `66.0 mm` I/O 開口・光学マーカー仕様。
+  <Card title="Open Enclosure（8858 フォームファクタ）" icon="setting">
+    `88.0 × 58.0 mm` 完全矩形、`Φ10.0 mm` M3 座面クリアランス、左右 `3.0 mm` カードガイド、片辺集約 `66.0 mm` I/O 開口、V カット `2×3` 面付け、`M1–M4` 光学マーカー仕様。
   </Card>
-  <Card title="回路・CARD 設計者向け（Circuit）" icon="puzzle">
-    **ADX 20 ピンバス（`v5.0`）** の MCU 非依存ピン ID（`P01`–`P11`）、RS-485 専用 `UART_DE`（`P03`）、底面 `VBUS`（`2A–3A`）、両側 GND コプレーナアナログ保護、3.3V ネイティブ論理・保護回路ルール。
+  <Card title="Open Control（CLI / MCP / Bridge）" icon="rocket">
+    専用 IDE やラダーに縛られず、ベアメタル C・素の CLI・MCP から直接制御。`CORE-U v3` 実機上で 600B SRAM パワーオシロやゼロタッチ UPDI 自己修復を実証済みです。
   </Card>
   <Card title="英語 SSOT ＋ 日本語ガイド" icon="open-book">
-    厳密な規格原典（SSOT）は英語 1 本で管理しつつ、日本語の設計思想・ガイドを併設。未翻訳ページも英語版へ自動フォールバックし、情報のズレを防ぎます。
+    厳密な規格原典（`docs/spec/`）は英語 1 本で管理しつつ、日本語の設計解説を併設。未翻訳ページも英語版へ自動フォールバックし、情報のズレを防ぎます。
   </Card>
 </CardGrid>
 

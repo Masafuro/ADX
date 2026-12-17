@@ -1,36 +1,39 @@
 ---
 title: ADX Overview
-description: Introduction to ADX (Advanced Devices eXtended) — The Working Arduino open-hardware ecosystem by ARLE.cc.
+description: Introduction to ADX (Advanced Devices eXtended) — Build, Mount, and Run Your Board Anywhere.
 ---
 
 import { Aside, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-**ADX (Advanced Devices eXtended)** is an enclosure-native open-hardware modular ecosystem developed by **ARLE.cc**. Its goal is grounded and practical: **"The Working Arduino"** — making it straightforward to take sketches that work on a workbench and mount, wire, and operate them reliably inside real enclosures.
+**ADX (Advanced Devices eXtended)** is a modular open-hardware standard developed by **ARLE.cc**.
 
-<Aside type="note" title="Portal Rollout Status">
-  This documentation portal is being rolled out incrementally alongside physical prototype boards. Authoritative specifications, schematics, and Gerbers are always available in the <a href="https://github.com/Masafuro/ADX">Masafuro/ADX GitHub repository</a>.
+**`Build, Mount, and Run Your Board Anywhere.`** — Built around three open layers (**Open Board. Open Enclosure. Open Control.**), ADX makes it practical to move electronics off the breadboard, bolt them into real enclosures, and keep them observable and controllable by humans or AI without vendor IDEs.
+
+<Aside type="note" title="Standard vs. Core Implementation">
+  ADX itself is a general-purpose modular hardware standard—not an MCP-only specification. Capabilities such as buttonless zero-touch self-recovery and onboard power oscillography are hardware properties of <strong>ADX CORE-U v3</strong>, demonstrating what becomes possible when a board is engineered to stay reachable without opening the enclosure. Authoritative specs, schematics, and Gerbers live in the <a href="https://github.com/Masafuro/ADX">Masafuro/ADX GitHub repository</a>.
 </Aside>
 
-## Core Physical & Electrical Foundation
+## Core Physical, Electrical & Control Foundation
 
-Every ADX Core board and expansion CARD shares two open standards:
+Every ADX Core board and expansion CARD shares open standards across three layers:
 
-| Layer | Active Standard | Key Highlights |
+| Layer | Active Standard / Approach | Key Highlights |
 | :--- | :--- | :--- |
-| **Mechanical Profile** | **8858 Form Factor** (`v0.1-alpha`) | `88.0 × 58.0 mm` C0 profile, `76.0 × 46.0 mm` M3 pitch with `Φ10.0 mm` washer keep-out, `3.0 mm` card guides, single-edge `66.0 mm` I/O Edge, `M1–M4` chiral optical markers |
-| **Interconnect Bus** | **ADX 20-Pin Bus** (`ADX-BUS-SPEC-v5.0`) | 2×10P 2.54 mm shrouded/latched IDC header, logical pin IDs (`P01`–`P11`), dedicated RS-485 `UART_DE` (`P03`), dual-GND coplanar shielding (`Pins 1, 3, 5`), panel-aligned bottom `VBUS` (`4.5–5.5V`, `2A–3A`), Pin 16 `GND` boundary wall, native `3.3V` LVCMOS I/O |
+| **Open Enclosure** | **8858 Form Factor** (`v0.1-alpha`) | `88.0 × 58.0 mm` C0 profile, `76.0 × 46.0 mm` M3 pitch with `Φ10.0 mm` washer keep-out, `3.0 mm` card guides, single-edge `66.0 mm` I/O Edge, `M1–M4` chiral optical markers |
+| **Open Board** | **ADX 20-Pin Bus** (`ADX-BUS-SPEC-v5.0`) | 2×10P 2.54 mm shrouded/latched IDC header, logical pin IDs (`P01`–`P11`), dedicated RS-485 `UART_DE` (`P03`), dual-GND coplanar shielding (`Pins 1, 3, 5`), panel-aligned bottom `VBUS` (`4.5–5.5V`, `2A–3A`), Pin 16 `GND` boundary wall, native `3.3V` LVCMOS I/O |
+| **Open Control** | **Direct CLI / Bare-Metal C / MCP** | Vendor-IDE-free programming, telemetry, and remote relay (`Field Bridge`)—demonstrated on `CORE-U v3` with a 600-byte SRAM power oscilloscope and `7.47 s` zero-touch UPDI recovery |
 
-## Upcoming Hardware Lineup
+## Active Hardware Lineup (Wave 1 & Next Candidate)
 
 <CardGrid>
-  <Card title="ADX CORE-U (rev6 Flagship — Spec Finalized)" icon="rocket">
-    3-Mode flagship Core board built around Microchip **ATtiny1616-MNR** (`3.3V / 10MHz`, `-40°C~+85°C` Full Embedded target), WCH **CH342K** (0mW isolated when unplugged), `TPS259470` eFuse, `V/I/W` telemetry, and `ADX-BUS-SPEC-v5.0`.
+  <Card title="ADX CORE-U v3 (Flagship — First Silicon Verified)" icon="rocket">
+    Microchip **ATtiny1616-MNR** (`3.3V / 10MHz`), WCH **CH342K** (physically separated `CH0` UPDI & `CH1` UART, `0 mW` when unplugged), TI `TPS259470` 5V 2A eFuse, onboard `VBUS`/`IBUS` telemetry, and `ADX-BUS-SPEC-v5.0`. Exp 01–07 bring-up and MCP v2 self-recovery verified on real hardware.
   </Card>
-  <Card title="ADX Reference CARD v1 (8858 / ADX-BUS v5.0 — Spec Finalized)" icon="approve-check">
-    Official mechanical, electrical, and silkscreen reference board embodying `8858` keep-outs, `ADX-BUS-SPEC-v5.0` (`4.5–5.5V`, `2×2` `VBUS` island), standard THT Eject Header (`C9039`), and `M1–M4` chiral optical markers *(CAD Gerber update next)*.
+  <Card title="ADX Prototype CARD (8858 — Bare PCB Ordered)" icon="pencil">
+    ENIG universal prototyping card on the `8858` form factor with full `2×20P` bus breakout, THT (`2.54 mm`) + SMD (`1.27 mm`) zones, and dual-pitch (`2.54 / 5.08 mm`) single-edge I/O.
   </Card>
-  <Card title="ADX Prototype CARD v0 (8854 — Gerber Verified)" icon="pencil">
-    Dual THT (`2.54 mm`, 342 holes) and top-only SMD (`1.27 mm`, 240 pads) universal prototyping card with full `2×20P` bus breakout (`H1`).
+  <Card title="ADX 5V Drive I/O CARD (Next Candidate — Spec Drafted)" icon="approve-check">
+    General-purpose `4-ch out × 4-ch in` 5V interface card designed to drive external NEMA stepper drivers (`TB6600` / `DM542T` optocoupler inputs), 5V relays, SSRs, and sensors from 3.3V MCUs with single-edge terminals.
   </Card>
 </CardGrid>
 

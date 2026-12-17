@@ -1,10 +1,10 @@
 ---
-title: ARLE.cc — Hardware Engineered for the Real World
-description: Independent hardware label creating field-ready, enclosure-native open-hardware tools and the ADX modular ecosystem.
+title: ARLE.cc — Build, Mount, and Run Your Board Anywhere.
+description: Independent open-hardware label behind ADX — Open Board. Open Enclosure. Open Control.
 template: splash
 hero:
-  title: Hardware Engineered for the Real World.
-  tagline: ARLE.cc builds enclosure-native open-hardware standards and boards. Meet ADX — "The Working Arduino" designed to step off the breadboard and run reliably inside real enclosures.
+  title: Build, Mount, and Run Your Board Anywhere.
+  tagline: Open Board. Open Enclosure. Open Control. ARLE.cc builds ADX — a modular open-hardware standard engineered to leave the breadboard, bolt cleanly into real enclosures, and stay controllable by humans or AI without vendor IDEs.
   actions:
     - text: Explore ADX Docs
       link: /adx/
@@ -30,22 +30,22 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
   <span>SASEBO, NAGASAKI, JAPAN · CERN-OHL-P-v2 / MIT / CC-BY-4.0</span>
 </div>
 
-## Built Around Three Perspectives
+## Three Layers, All Open
 
-ADX is designed from day one so hardware boards, enclosures, and expansion circuits share one clean physical and electrical contract.
+ADX aligns circuit hardware, mechanical enclosures, and direct software control under one clean, open contract.
 
 <CardGrid>
-  <Card title="Hardware Catalog" icon="laptop">
-    Board-by-board visual pinouts, specifications, and fabrication data for **ADX CORE-U**, **Reference CARD v1**, and **Prototype CARD v0** *(rolling out as physical boards arrive)*.
+  <Card title="Open Board (CORE-U v3 Verified)" icon="laptop">
+    First-silicon **ADX CORE-U v3** (`ATtiny1616`, `CH342K` separated UPDI/UART, `TPS259470` 5V 2A eFuse, onboard `VBUS`/`IBUS` telemetry) plus **ADX Prototype CARD** on the standardized **ADX 20-Pin Bus (`v5.0`)**.
   </Card>
-  <Card title="For Enclosure Designers" icon="setting">
-    The **8858 Form Factor (`88.0 × 58.0 mm`)** with `Φ10.0 mm` M3 washer clearances, `3.0 mm` card guides, single-edge `66.0 mm` I/O alignment, and `M1–M4` optical alignment markers.
+  <Card title="Open Enclosure (8858 Form Factor)" icon="setting">
+    Pure `88.0 × 58.0 mm` profile with `Φ10.0 mm` M3 washer clearances, `3.0 mm` card guides, single-edge `66.0 mm` I/O alignment, straight V-cut `2×3` panelization, and `M1–M4` chiral optical markers.
   </Card>
-  <Card title="For Circuit & CARD Designers" icon="puzzle">
-    The **ADX 20-Pin Bus (`v5.0`)** featuring MCU-independent logical pin IDs (`P01`–`P11`), dedicated RS-485 `UART_DE` (`P03`), bottom-aligned `VBUS` (`2A–3A`), dual-GND coplanar analog shielding, and native `3.3V` LVCMOS signaling.
+  <Card title="Open Control (CLI / MCP / Bridge)" icon="rocket">
+    No mandatory proprietary IDE or ladder lock-in. Flash, measure, and recover directly via bare-metal C, plain CLI tools, or MCP—demonstrated on `CORE-U v3` with a 600-byte SRAM power oscilloscope and zero-touch UPDI recovery.
   </Card>
   <Card title="Open Standards & SSOT" icon="open-book">
-    Specifications are maintained in English as a Single Source of Truth in GitHub and surfaced here alongside Japanese guides and CUD-compliant visual reference sheets.
+    Authoritative technical specifications (`docs/spec/` and `docs/en/`) are maintained in English as a Single Source of Truth on GitHub and surfaced here alongside Japanese guides.
   </Card>
 </CardGrid>
 
