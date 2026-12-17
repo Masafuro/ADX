@@ -42,7 +42,8 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
     private lateinit var usbManager: UsbManager
     private var serialPort: UsbSerialPort? = null
     private var ioManager: SerialInputOutputManager? = null
-    private val ioExecutor = Executors.newSingleThreadExecutor()
+    private val readExecutor = Executors.newSingleThreadExecutor()
+    private val writeExecutor = Executors.newSingleThreadExecutor()
 
     private val lineBuffer = StringBuilder()
 
@@ -168,7 +169,8 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
         } catch (_: Exception) {}
         disconnectUsb("Closed")
         toneGen?.release()
-        ioExecutor.shutdownNow()
+        readExecutor.shutdownNow()
+        writeExecutor.shutdownNow()
     }
 
     private fun bindViews() {
@@ -393,7 +395,7 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
 
             val mgr = SerialInputOutputManager(port, this)
             ioManager = mgr
-            ioExecutor.submit(mgr)
+            readExecutor.submit(mgr)
 
             btnConnect.text = "DISCONNECT"
             btnConnect.setBackgroundColor(Color.parseColor("#EF4444"))
@@ -433,7 +435,7 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
     private fun sendCommand(cmd: String) {
         val port = serialPort ?: return
         val bytes = "$cmd\n".toByteArray(StandardCharsets.UTF_8)
-        ioExecutor.execute {
+        writeExecutor.execute {
             try {
                 port.write(bytes, 500)
             } catch (_: Exception) {}
@@ -489,6 +491,8 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
 
     private fun renderMeasurement(f: MeasurementFrame) {
         if (isHold) return
+        // Ignore stale in-flight frames from previous mode during mode transition
+        if (f.mode != currentMode) return
 
         // Update continuity beep if active
         if (f.mode == "CONT" && (f.isContinuity || f.aux >= 0.5)) {
@@ -499,13 +503,17 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
             }
         }
 
-        updateBadges(f.isSimulated, f.isContinuity, f.isOverload)
+        updateBadges(f.isSimulated, f.isContinuity, f.isOverload, f.isOvervoltage)
 
         if (f.isOverload || f.value == null) {
             lastNumericValue = null
-            tvValue.text = "OL"
+            tvValue.text = if (f.isOvervoltage) "OV!" else "OL"
             tvUnit.text = prettyUnit(f.unit)
-            tvAux.text = if (f.mode == "CONT") "OPEN CIRCUIT" else "OVER RANGE"
+            tvAux.text = when {
+                f.isOvervoltage -> "LIVE VOLTAGE DETECTED — PROTECTED"
+                f.mode == "CONT" -> "OPEN CIRCUIT"
+                else -> "OVER RANGE"
+            }
             return
         }
 
@@ -520,7 +528,7 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
         tvAux.text = when (f.mode) {
             "ACV" -> String.format(Locale.US, "FREQ: %.2f Hz", f.aux)
             "CONT" -> if (f.isContinuity) "CONTINUITY DETECTED (BUZZER ON)" else "NO CONTINUITY"
-            "DIODE" -> "Test ~1.0 mA / Open 2.50 V"
+            "DIODE" -> "Test ~0.5 mA / Open 2.52 V"
             else -> if (relOffset != null) String.format(Locale.US, "REL BASE: %.4f", relOffset) else "TS: ${f.timestampMs} ms"
         }
 
@@ -539,11 +547,12 @@ class MainActivity : AppCompatActivity(), SerialInputOutputManager.Listener {
         trendGraph.addSample(displayVal)
     }
 
-    private fun updateBadges(isSim: Boolean, isCont: Boolean, isOl: Boolean) {
+    private fun updateBadges(isSim: Boolean, isCont: Boolean, isOl: Boolean, isOv: Boolean = false) {
         val parts = ArrayList<String>()
         if (isSim) parts.add("[SIM]")
         if (isHold) parts.add("[HOLD]")
         if (relOffset != null) parts.add("[REL]")
+        if (isOv) parts.add("[OV!]")
         if (isCont) parts.add("[BEEP]")
         if (isOl) parts.add("[OL]")
         tvBadges.text = parts.joinToString(" ")

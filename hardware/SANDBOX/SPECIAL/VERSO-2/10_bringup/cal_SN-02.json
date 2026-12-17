@@ -1,0 +1,36 @@
+{
+  "device": "VERSO-2 Rev1.0",
+  "serial": "SN-02",
+  "usb_serial": "E77761BA25058F35",
+  "fw_version": "FW0.3",
+  "calibrated_at_utc": "2026-12-17T08:02:00Z",
+  "reference_equipment": [
+    "SANWA PM3 (transfer reference)",
+    "DC Bench Power Supply (5.00 V / 23.91 V)",
+    "1% Metal Film Resistors (1.000 kOhm / 101.4 kOhm)"
+  ],
+  "flash_storage": {
+    "src": "FLASH",
+    "offset_hex": "0x1FF000",
+    "crc32": "0xFBD456E6",
+    "mask_hex": "0x1F",
+    "uf2_reflash_persistence_verified": true
+  },
+  "parameters": {
+    "off_g16_v": 0.019029,
+    "gain_g16": 0.999752,
+    "off_g2_v": 0.116776,
+    "gain_g2": 1.006982,
+    "ch1_to_ch2": 0.998314,
+    "r_ref_lo_ohm": 1004.78,
+    "r_ref_hi_ohm": 299828.43,
+    "r_div_ohm": 1008000.0
+  },
+  "post_cal_verification": {
+    "zero_v": -0.00037,
+    "dcv_5v_ref_5_00v": 4.99988,
+    "dcv_24v_ref_23_91v": 23.9102,
+    "ohm_1k_ref_1000ohm": 1000.3,
+    "ohm_100k_ref_101400ohm": 101505.0
+  }
+}

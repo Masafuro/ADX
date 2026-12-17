@@ -35,6 +35,8 @@ add_executable(verso2_fw
 
 target_link_libraries(verso2_fw
     pico_stdlib
+    pico_flash
+    hardware_flash
     hardware_spi
     hardware_pwm
     hardware_watchdog
