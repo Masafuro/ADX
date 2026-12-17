@@ -5,14 +5,24 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # ARLE.cc / ADX サイト開発メモ (`site/dev_memo.md`)
 
-- **最終更新**: 2026-11-23
-- **現在フェーズ**: **M1 完了 ＋ ビジュアル刷新（白 / 黒 / JIS CUD 黄）ローカル実装完了**
+- **最終更新**: 2026-12-17
+- **現在フェーズ**: **Open Sky Blue（Triple Open）全面再編成ローカル実装完了**（カスタム Astro LP `/`・`/ja/` ＋ Starlight Docs `/adx/` 統一刷新）
 - **本番 URL**: `https://arle.cc`（Cloudflare Pages 自動ビルド）
 - **注意**: 本ファイルは `site/` 直下に配置しているため Astro のビルド出力（`dist/`）には含まれません（開発者・AI エージェントの再開用メモ）。
 
 ---
 
-## 1. 現在の状況（2026-11-23 時点の到達点）
+## 0. 2026-12-17 再編成サマリー（Open Sky / Triple Open への刷新）
+
+新コンセプト **`Build, Mount, and Run Your Board Anywhere.`** / **`Open Board. Open Enclosure. Open Control.`** に合わせて、旧「黒銘板 × JIS 警告黄（`#F2E700`）」から **Open Sky Blue（純白 `#FFFFFF` × アイス灰 `#F4F8FC` × 深スレート `#0F172A` × スカイブルー `#0284C7` / `#0EA5E9`）** へ全面刷新：
+
+- **トップページ（`/`・`/ja/`）のカスタム Astro LP 化**: 旧 Starlight `index.mdx` を廃止し、`src/components/LandingPage.astro` ＋ `src/pages/index.astro` / `src/pages/ja/index.astro` へ移行。実機写真に頼らず、**8858 精密ブループリント SVG（`CORE-U v3` レイアウト）** と **600B SRAM オシロ波形＆MCP v2 実測ログパネル** を配置。
+- **Starlight Docs（`/adx/` 以下）の統一**: `src/styles/custom.css`・`public/favicon.svg`・`astro.config.mjs` をすべて Open Sky Blue テーマへ統一（`astro build` 7 ページ正常生成確認済）。
+- **次の確認ステップ**: `cd site && npm run dev` または `npm run preview` で実ブラウザの見た目を確認し、方向性が確定したら `memo/ARLE_VISUAL_TONE_AND_MANNER.md` を正式改訂する。
+
+---
+
+## 1. 過去の構築履歴（2026-11-23 時点の到達点）
 
 ### 完了済み
 1. **Astro 5 ＋ Starlight 基盤の立ち上げ ＆ Cloudflare Pages 開通（M1）**

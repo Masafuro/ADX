@@ -1,8 +1,7 @@
 /*
- * ARLE.cc / ADX Visual Tone & Manner (ARLE-GUIDELINE-VISUAL-001)
- * White Blueprint (#FFFFFF / RAL 7035 #F4F5F7)
- * × Black Industrial Nameplate (#12151C)
- * × JIS Z 9103 CUD Signal Yellow (#F2E700, ~3% precision accent)
+ * ARLE.cc / ADX Visual System — Open Sky / Triple Open Blue
+ * Pure White (#FFFFFF) × Ice Blueprint (#F4F8FC) × Deep Slate (#0F172A)
+ * × Open Sky Blue (#0284C7 / #0EA5E9 / #38BDF8)
  */
 
 :root {
@@ -11,171 +10,132 @@
   --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, monospace;
 
-  /* ARLE.cc Canonical Tokens */
+  /* ARLE.cc Open Sky Tokens */
   --arle-bg-canvas: #ffffff;
-  --arle-bg-surface: #f4f5f7;
-  --arle-bg-surface-alt: #eaecef;
-  --arle-border: #d8dce3;
-  --arle-border-strong: #b8c0cc;
+  --arle-bg-surface: #f4f8fc;
+  --arle-bg-surface-alt: #eaf2fa;
+  --arle-border: #dce6f1;
+  --arle-border-strong: #bfd3e6;
 
-  --arle-ink-primary: #12151c;
-  --arle-ink-secondary: #3f4754;
-  --arle-ink-muted: #5b6472;
-  --arle-dark-border: #252a35;
+  --arle-ink-primary: #0f172a;
+  --arle-ink-secondary: #334155;
+  --arle-ink-muted: #64748b;
 
-  /* JIS Z 9103 (2018) CUD Safety Yellow */
-  --arle-signal-yellow: #f2e700;
-  --arle-signal-yellow-soft: #faf7b8;
+  /* Open Sky Blue Palette */
+  --arle-sky-primary: #0284c7;
+  --arle-sky-hover: #0369a1;
+  --arle-sky-bright: #0ea5e9;
+  --arle-sky-light: #38bdf8;
+  --arle-sky-tint: #e0f2fe;
+  --arle-sky-wash: #f0f9ff;
 
-  /* JIS Z 9103 / CUD v4 Semantic Family */
-  --arle-cud-red: #ff4b00;
-  --arle-cud-orange: #f6aa00;
-  --arle-cud-green: #00b06b;
-  --arle-cud-blue: #005a9c;
-  --arle-cud-sky: #4dc4ff;
-  --arle-cud-purple: #990099;
+  /* Hardware Signal Accents (used sparingly for LED/telemetry cues) */
+  --arle-signal-cyan: #06b6d4;
+  --arle-signal-amber: #f59e0b;
+  --arle-signal-emerald: #10b981;
 
-  /* Dark Mode Defaults (when data-theme="dark") */
-  --sl-color-accent-low: #272508;
-  --sl-color-accent: #f2e700;
-  --sl-color-accent-high: #faf7b8;
+  /* Dark Mode Defaults (data-theme="dark") */
+  --sl-color-accent-low: #0c2740;
+  --sl-color-accent: #38bdf8;
+  --sl-color-accent-high: #bae6fd;
 
-  --sl-color-white: #f4f4f5;
-  --sl-color-gray-1: #e4e4e7;
-  --sl-color-gray-2: #a8b0bc;
-  --sl-color-gray-3: #7c8594;
-  --sl-color-gray-4: #3a4150;
-  --sl-color-gray-5: #232834;
-  --sl-color-gray-6: #161b24;
-  --sl-color-black: #0e1117;
+  --sl-color-white: #f8fafc;
+  --sl-color-gray-1: #e2e8f0;
+  --sl-color-gray-2: #94a3b8;
+  --sl-color-gray-3: #64748b;
+  --sl-color-gray-4: #334155;
+  --sl-color-gray-5: #1e293b;
+  --sl-color-gray-6: #0f172a;
+  --sl-color-black: #080d1a;
 
-  --sl-color-bg: #0e1117;
-  --sl-color-bg-nav: #12151c;
-  --sl-color-bg-sidebar: #131720;
-  --sl-color-hairline-light: rgba(255, 255, 255, 0.08);
-  --sl-color-hairline: rgba(255, 255, 255, 0.12);
+  --sl-color-bg: #080d1a;
+  --sl-color-bg-nav: #0c1425;
+  --sl-color-bg-sidebar: #0b1222;
+  --sl-color-hairline-light: rgba(148, 163, 184, 0.14);
+  --sl-color-hairline: rgba(148, 163, 184, 0.2);
 }
 
-/* Canonical Light Theme (White-Base Industrial Standard) */
+/* Canonical Light Theme (Open Sky White-Base) */
 :root[data-theme='light'] {
-  --sl-color-accent-low: #faf7b8;
-  --sl-color-accent: #12151c;
-  --sl-color-accent-high: #12151c;
+  --sl-color-accent-low: #e0f2fe;
+  --sl-color-accent: #0284c7;
+  --sl-color-accent-high: #0369a1;
 
-  --sl-color-white: #12151c;
-  --sl-color-gray-1: #232833;
-  --sl-color-gray-2: #3f4754;
-  --sl-color-gray-3: #5b6472;
-  --sl-color-gray-4: #8e97a6;
-  --sl-color-gray-5: #d8dce3;
-  --sl-color-gray-6: #f4f5f7;
-  --sl-color-gray-7: #f8f9fb;
+  --sl-color-white: #0f172a;
+  --sl-color-gray-1: #1e293b;
+  --sl-color-gray-2: #334155;
+  --sl-color-gray-3: #64748b;
+  --sl-color-gray-4: #94a3b8;
+  --sl-color-gray-5: #dce6f1;
+  --sl-color-gray-6: #f4f8fc;
+  --sl-color-gray-7: #f8fbfe;
   --sl-color-black: #ffffff;
 
   --sl-color-bg: #ffffff;
-  --sl-color-bg-nav: #12151c;
-  --sl-color-bg-sidebar: #f8f9fb;
-  --sl-color-bg-inline-code: #f0f2f5;
-  --sl-color-hairline-light: #e4e7ec;
-  --sl-color-hairline: #d8dce3;
-  --sl-color-hairline-shade: #d8dce3;
-  --sl-color-text-accent: #12151c;
+  --sl-color-bg-nav: rgba(255, 255, 255, 0.92);
+  --sl-color-bg-sidebar: #f8fbfe;
+  --sl-color-bg-inline-code: #eef6fc;
+  --sl-color-hairline-light: #e6eff8;
+  --sl-color-hairline: #dce6f1;
+  --sl-color-hairline-shade: #dce6f1;
+  --sl-color-text-accent: #0284c7;
   --sl-color-text-invert: #ffffff;
 }
 
 /* ==========================================================================
-   1. Black Industrial Nameplate Header (Consistent across Light & Dark)
+   1. Clean Open-Sky Header (Starlight Docs)
    ========================================================================== */
 
-header.header {
-  background-color: #12151c !important;
-  border-top: 2px solid var(--arle-signal-yellow);
-  border-bottom: 1px solid #252a35;
-  color: #f4f4f5;
+:root[data-theme='light'] header.header {
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-top: 2px solid var(--arle-sky-primary);
+  border-bottom: 1px solid var(--arle-border);
+}
+
+:root[data-theme='dark'] header.header {
+  background-color: rgba(12, 20, 37, 0.92);
+  backdrop-filter: blur(12px);
+  border-top: 2px solid var(--arle-sky-light);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
 }
 
 header.header .site-title {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
-  color: #ffffff;
+  gap: 0.6rem;
 }
 
-/* 10x10px JIS CUD Yellow precision mark left of ARLE.cc logo */
 header.header .site-title::before {
   content: '';
   display: inline-block;
-  width: 0.625rem;
-  height: 0.625rem;
-  border-radius: 1px;
-  background-color: var(--arle-signal-yellow);
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.18);
   flex-shrink: 0;
 }
 
 header.header .site-title img {
-  height: 1.45rem;
+  height: 1.4rem;
   width: auto;
+}
+
+:root[data-theme='dark'] header.header .site-title img {
   filter: invert(1);
 }
 
-/* Search button inside black nameplate */
-header.header site-search button[data-open-modal] {
-  background-color: #1b202b;
-  border: 1px solid #2f3646;
-  border-radius: 3px;
-  color: #d4d8e0;
-}
-
-header.header site-search button[data-open-modal]:hover {
-  border-color: var(--arle-signal-yellow);
-  color: #ffffff;
-}
-
-header.header site-search kbd {
-  background-color: #12151c;
-  color: #a8b0bc;
-  border: 1px solid #323949;
-}
-
-/* Social icons & right controls inside black nameplate */
-header.header .social-icons a {
-  color: #d4d8e0;
-}
-
 header.header .social-icons a:hover {
-  color: var(--arle-signal-yellow);
-  opacity: 1;
+  color: var(--arle-sky-primary);
 }
 
-header.header .social-icons::after {
-  border-inline-end-color: #2c3342;
-}
-
-header.header label,
-header.header select {
-  color: #e4e7ec;
-}
-
-header.header select option {
-  background-color: #12151c;
-  color: #f4f4f5;
-}
-
-header.header label:hover,
-header.header select:hover {
-  color: var(--arle-signal-yellow);
-}
-
-/* Mobile menu button inside dark header */
-starlight-menu-button button {
-  background-color: #1b202b;
-  color: #ffffff;
-  border: 1px solid #323949;
-  border-radius: 3px;
+:root[data-theme='dark'] header.header .social-icons a:hover {
+  color: var(--arle-sky-light);
 }
 
 /* ==========================================================================
-   2. Sidebar & Navigation (Light White-Base Precision)
+   2. Sidebar & Navigation
    ========================================================================== */
 
 :root[data-theme='light'] nav.sidebar .sidebar-pane {
@@ -184,341 +144,115 @@ starlight-menu-button button {
 
 :root[data-theme='light'] nav.sidebar a[aria-current='page'],
 :root[data-theme='light'] nav.sidebar a[aria-current='page']:hover {
-  background-color: #12151c;
-  color: #ffffff;
-  border-radius: 2px;
-  border-inline-start: 3px solid var(--arle-signal-yellow);
+  background-color: var(--arle-sky-tint);
+  color: var(--arle-sky-hover);
+  border-radius: 6px;
+  border-inline-start: 3px solid var(--arle-sky-primary);
   font-weight: 600;
 }
 
 :root[data-theme='dark'] nav.sidebar a[aria-current='page'],
 :root[data-theme='dark'] nav.sidebar a[aria-current='page']:hover {
-  background-color: #1c222e;
-  color: #ffffff;
-  border-radius: 2px;
-  border-inline-start: 3px solid var(--arle-signal-yellow);
+  background-color: rgba(56, 189, 248, 0.14);
+  color: #e0f2fe;
+  border-radius: 6px;
+  border-inline-start: 3px solid var(--arle-sky-light);
   font-weight: 600;
 }
 
 /* ==========================================================================
-   3. Top Landing Page Hybrid (④ Dark Industrial Hero → Pure White Sections)
+   3. Documentation Typography, Links, Tables & Cards
    ========================================================================== */
 
-[data-has-hero] .content-panel:has(.hero) {
-  background-color: #111318;
-  background-image:
-    radial-gradient(ellipse at 50% 0%, rgba(242, 231, 0, 0.08) 0%, transparent 55%),
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 100% 100%, 24px 24px, 24px 24px;
-  border-bottom: 3px solid var(--arle-signal-yellow);
-  color: #f4f4f5;
-}
-
-[data-has-hero] .hero {
-  padding-block: clamp(2.75rem, 6vw, 4.75rem);
-}
-
-[data-has-hero] .hero h1 {
-  color: #ffffff;
-  letter-spacing: -0.03em;
-}
-
-[data-has-hero] .hero .tagline {
-  color: #c4c9d4;
-  max-width: 44rem;
-}
-
-/* Hero Primary CTA: JIS CUD Yellow fill + Black ink (14.1:1 AAA) */
-[data-has-hero] .hero .sl-link-button.primary {
-  background-color: var(--arle-signal-yellow);
-  border-color: var(--arle-signal-yellow);
-  color: #12151c;
-  font-weight: 700;
-  border-radius: 3px;
-}
-
-[data-has-hero] .hero .sl-link-button.primary:hover {
-  background-color: #fff21a;
-  border-color: #fff21a;
-  color: #090a0d;
-}
-
-/* Hero Secondary CTA */
-[data-has-hero] .hero .sl-link-button.secondary {
-  background-color: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  color: #f4f4f5;
-  border-radius: 3px;
-}
-
-[data-has-hero] .hero .sl-link-button.secondary:hover {
-  border-color: var(--arle-signal-yellow);
-  color: #ffffff;
-}
-
-/* Hero Minimal CTA */
-[data-has-hero] .hero .sl-link-button.minimal {
-  color: #d4d8e0;
-}
-
-[data-has-hero] .hero .sl-link-button.minimal:hover {
-  color: var(--arle-signal-yellow);
-}
-
-/* ==========================================================================
-   4. Documentation Typography, Links (3-Color Pure), Tables & Cards
-   ========================================================================== */
-
-/* Doc page H1 precision left tick */
-:root:not([data-has-hero]) main h1#_top {
-  border-inline-start: 4px solid var(--arle-signal-yellow);
-  padding-inline-start: 0.75rem;
+main h1#_top {
   letter-spacing: -0.025em;
+  border-inline-start: 4px solid var(--arle-sky-primary);
+  padding-inline-start: 0.8rem;
 }
 
-/* Pure 3-Color Markdown Links (18:1 AAA contrast on white) */
-:root[data-theme='light'] .sl-markdown-content a:not(.sl-link-button):not(.arle-btn):not(.sl-anchor-link) {
-  color: #12151c;
-  font-weight: 600;
+:root[data-theme='dark'] main h1#_top {
+  border-inline-start-color: var(--arle-sky-light);
+}
+
+:root[data-theme='light'] .sl-markdown-content a:not(.sl-link-button):not(.sl-anchor-link) {
+  color: var(--arle-sky-hover);
+  font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: var(--arle-signal-yellow);
-  text-decoration-thickness: 2px;
+  text-decoration-color: rgba(2, 132, 199, 0.38);
+  text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
-  background: linear-gradient(transparent 72%, var(--arle-signal-yellow-soft) 72%);
-  transition: background-color 0.15s ease, text-decoration-color 0.15s ease;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
-:root[data-theme='light'] .sl-markdown-content a:not(.sl-link-button):not(.arle-btn):not(.sl-anchor-link):hover {
-  background: var(--arle-signal-yellow-soft);
-  text-decoration-color: #12151c;
+:root[data-theme='light'] .sl-markdown-content a:not(.sl-link-button):not(.sl-anchor-link):hover {
+  color: var(--arle-sky-primary);
+  text-decoration-color: var(--arle-sky-primary);
 }
 
-:root[data-theme='dark'] .sl-markdown-content a:not(.sl-link-button):not(.arle-btn):not(.sl-anchor-link) {
-  color: #f4f4f5;
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: var(--arle-signal-yellow);
-  text-decoration-thickness: 2px;
+:root[data-theme='dark'] .sl-markdown-content a:not(.sl-link-button):not(.sl-anchor-link) {
+  color: var(--arle-sky-light);
+  text-decoration-color: rgba(56, 189, 248, 0.45);
   text-underline-offset: 3px;
 }
 
-:root[data-theme='dark'] .sl-markdown-content a:not(.sl-link-button):not(.arle-btn):not(.sl-anchor-link):hover {
-  background-color: var(--arle-signal-yellow);
-  color: #12151c;
-  text-decoration-color: #12151c;
-}
-
-/* Sharp industrial corners & control-panel datasheet tables */
 .sl-markdown-content table {
   border-collapse: collapse;
-  font-variant-numeric: tabular-nums;
+  font-size: 0.92rem;
 }
 
 :root[data-theme='light'] .sl-markdown-content thead th {
-  background-color: #181c24;
-  color: #ffffff;
+  background-color: var(--arle-bg-surface);
+  color: var(--arle-ink-primary);
+  border-bottom: 2px solid var(--arle-sky-primary);
+  font-weight: 700;
+}
+
+.sl-markdown-content code:not(pre code) {
   font-family: var(--sl-font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.03em;
-  border-color: #2c3342;
+  font-size: 0.87em;
+  border-radius: 4px;
+  padding: 0.12em 0.36em;
+  border: 1px solid var(--sl-color-hairline);
 }
 
-:root[data-theme='light'] .sl-markdown-content tbody tr:nth-child(even) {
-  background-color: #f7f8fa;
-}
-
-:root[data-theme='light'] .sl-markdown-content td {
-  border-color: var(--arle-border);
-}
-
-/* Starlight Cards & LinkCards: sharp 4px border, zero blurry shadows */
-.card,
-.sl-link-card {
-  border-radius: 4px !important;
-  box-shadow: none !important;
-}
-
+/* Starlight Card & LinkCard Polish */
 :root[data-theme='light'] .card {
   background-color: #ffffff;
   border: 1px solid var(--arle-border);
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+:root[data-theme='light'] .card:hover {
+  border-color: var(--arle-sky-bright);
+  box-shadow: 0 8px 24px -8px rgba(2, 132, 199, 0.14);
 }
 
 :root[data-theme='light'] .card .icon {
-  background-color: #12151c;
-  border-color: #12151c;
-  color: var(--arle-signal-yellow);
-  border-radius: 3px;
+  background-color: var(--arle-sky-tint);
+  color: var(--arle-sky-hover);
+  border: 1px solid rgba(2, 132, 199, 0.22);
+  border-radius: 6px;
 }
 
 :root[data-theme='light'] .sl-link-card {
-  background-color: #f8f9fb;
-  border: 1px solid var(--arle-border);
+  border-radius: 10px;
+  border-color: var(--arle-border);
 }
 
 :root[data-theme='light'] .sl-link-card:hover {
-  background-color: #ffffff;
-  border-color: #12151c;
-  border-inline-start: 3px solid var(--arle-signal-yellow);
+  border-color: var(--arle-sky-primary);
+  background-color: var(--arle-sky-wash);
 }
 
-.starlight-aside {
-  border-radius: 4px;
+/* Aside accent polish */
+:root[data-theme='light'] .starlight-aside--note {
+  background-color: var(--arle-sky-wash);
+  border-inline-start-color: var(--arle-sky-primary);
 }
 
-/* ==========================================================================
-   5. Custom ARLE.cc Sections (Status Bar, Podcast Strip, Heritage Footer)
-   ========================================================================== */
-
-.arle-status-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  margin-bottom: 1.75rem;
-  padding: 0.65rem 1rem;
-  border: 1px solid var(--sl-color-hairline);
-  border-inline-start: 3px solid var(--arle-signal-yellow);
-  border-radius: 3px;
-  background: var(--sl-color-gray-6);
-  font-family: var(--sl-font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--sl-color-gray-2);
-}
-
-.arle-status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--sl-color-white);
-  font-weight: 600;
-}
-
-.arle-status-dot {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 1px;
-  background-color: var(--arle-signal-yellow);
-  outline: 1px solid #12151c;
-}
-
-/* Podcast Feature Strip ("Off the Breadboard") */
-.arle-podcast-strip {
-  margin-top: 2rem;
-  padding: 1.25rem 1.5rem;
-  border-radius: 4px;
-  background-color: #12151c;
-  border: 1px solid #252a35;
-  border-inline-start: 4px solid var(--arle-signal-yellow);
-  color: #f4f4f5;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
-}
-
-.arle-podcast-copy {
-  flex: 1 1 22rem;
-}
-
-.arle-podcast-eyebrow {
-  font-family: var(--sl-font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--arle-signal-yellow);
-  margin-bottom: 0.35rem;
-}
-
-.arle-podcast-copy h3 {
-  margin: 0 0 0.35rem 0 !important;
-  font-size: 1.05rem;
-  color: #ffffff;
-}
-
-.arle-podcast-copy p {
-  margin: 0 !important;
-  font-size: 0.875rem;
-  color: #c4c9d4;
-  line-height: 1.55;
-}
-
-.arle-podcast-note {
-  margin-top: 0.45rem !important;
-  font-family: var(--sl-font-mono);
-  font-size: 0.72rem !important;
-  color: #8e97a6 !important;
-}
-
-.arle-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.6rem 1.05rem;
-  border-radius: 3px;
-  font-family: var(--sl-font-mono);
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-decoration: none !important;
-  background-color: var(--arle-signal-yellow) !important;
-  color: #12151c !important;
-  border: 1px solid var(--arle-signal-yellow);
-  white-space: nowrap;
-  transition: background-color 0.15s ease;
-}
-
-.arle-btn:hover {
-  background-color: #fff21a !important;
-  color: #090a0d !important;
-}
-
-/* Heritage Footer Strip */
-.arle-heritage {
-  margin-top: 2rem;
-  padding: 1.35rem 1.5rem;
-  border: 1px solid var(--sl-color-hairline);
-  border-radius: 4px;
-  background: var(--sl-color-gray-6);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-}
-
-.arle-heritage-copy {
-  flex: 1 1 20rem;
-}
-
-.arle-heritage-copy h3 {
-  margin-top: 0 !important;
-  font-size: 1rem;
-}
-
-.arle-heritage-copy p {
-  margin-bottom: 0 !important;
-  font-size: 0.9rem;
-  color: var(--sl-color-gray-2);
-}
-
-.arle-heritage-meta {
-  font-family: var(--sl-font-mono);
-  font-size: 0.75rem;
-  color: var(--sl-color-gray-3);
-  margin-top: 0.6rem;
-}
-
-.arle-heritage-logo img {
-  max-height: 2.15rem;
-  width: auto;
-  display: block;
-}
-
-:root[data-theme='dark'] .arle-brand-invert {
-  filter: invert(1);
+:root[data-theme='light'] .starlight-aside--tip {
+  background-color: #f0fdf4;
+  border-inline-start-color: var(--arle-signal-emerald);
 }

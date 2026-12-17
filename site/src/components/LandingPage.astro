@@ -1,0 +1,1243 @@
+---
+interface Props {
+  lang: 'en' | 'ja';
+}
+
+const { lang } = Astro.props;
+const isJa = lang === 'ja';
+
+const copy = isJa
+  ? {
+      pageTitle: 'ARLE.cc — Build, Mount, and Run Your Board Anywhere.',
+      description:
+        'Open Board. Open Enclosure. Open Control. 基板を作って、箱に据え付けて、あらゆる物理空間と環境で動かし続けるオープン・モジュラーハードウェア規格「ADX」の公式ポータル。',
+      nav: {
+        docs: 'ADX ドキュメント',
+        standards: '規格 SSOT',
+        github: 'GitHub',
+        podcast: 'Podcast',
+        switchLabel: 'English',
+        switchHref: '/',
+      },
+      hero: {
+        eyebrow: 'TRIPLE OPEN HARDWARE STANDARD · 8858 + ADX-BUS v5.0',
+        title: 'Build, Mount, and Run Your Board Anywhere.',
+        pillars: 'Open Board. Open Enclosure. Open Control.',
+        lead: 'ブレッドボードの上で動いた基板を、実際の筐体や現場へそのまま据え付け、専用 IDE に縛られず人間にも AI にも開かれた形で動かし続けるためのモジュラーハードウェア規格。',
+        primaryCta: 'ADX ドキュメントを見る',
+        primaryHref: '/ja/adx/',
+        secondaryCta: 'CORE-U v3（GitHub）',
+        secondaryHref: 'https://github.com/Masafuro/ADX/blob/main/hardware/CORE-U/v3/README.md',
+        tertiaryCta: 'デモ動画（YouTube）',
+        tertiaryHref: 'https://www.youtube.com/watch?v=Kft6qNpibCk',
+        blueprintCaption: '8858 FORM FACTOR · 88.0 × 58.0 mm · ADX CORE-U v3 実機検証済レイアウト',
+      },
+      triple: {
+        eyebrow: 'TRIPLE OPEN ARCHITECTURE',
+        heading: '3 つの層すべてを、オープンに貫く。',
+        sub: '従来の開発ボードは「回路だけ Open」で箱入れと運用は丸投げ。産業用 PLC は全部クローズド。ADX は回路・筐体・制御の 3 層をひとつの開かれた契約で結びます。',
+        cards: [
+          {
+            num: '01',
+            badge: 'CERN-OHL-P-v2',
+            title: 'Open Board',
+            summary: '共通 20 ピンバス（ADX-BUS v5.0）と保護・観測の標準化',
+            body: '底面 5V/2A–3A 幹線、Pin 16 GND 防火壁、連続 GND コプレーナ保護、RS-485 専用 UART_DE、書込線のバス非露出。コア基板側の電源保護と電力観測で安全境界を固めます。',
+            linkLabel: 'バス規格 SSOT を読む →',
+            linkHref: '/ja/adx/standards/',
+          },
+          {
+            num: '02',
+            badge: '8858 FORM FACTOR',
+            title: 'Open Enclosure',
+            summary: '箱に固定し、量産し、どこへでも据え付けられる物理寸法',
+            body: '88.0 × 58.0 mm 完全矩形、四隅 Φ10.0 mm 座面クリアランス付き M3 取付穴、左右 3.0 mm カードガイド、片辺 66.0 mm I/O 集約、ストレート V カット 2×3 面付け対応。',
+            linkLabel: 'ADX 概要を見る →',
+            linkHref: '/ja/adx/',
+          },
+          {
+            num: '03',
+            badge: 'MIT LICENSE',
+            title: 'Open Control',
+            summary: '専用 IDE もラダー縛りも不要。人間にも AI にも開かれた制御',
+            body: 'ベアメタル C、素の CLI、MCP（Model Context Protocol）、薄い HTTP Field Bridge から直接書込・計測・制御。上位ツールを選ばない開かれたソフトウェアハンドリング。',
+            linkLabel: 'CORE-U × MCP を見る →',
+            linkHref: 'https://github.com/Masafuro/ADX/tree/main/firmware/sandbox/CORE-U_MCP',
+          },
+        ],
+      },
+      showcase: {
+        eyebrow: 'FIRST SILICON REFERENCE · ADX CORE-U v3',
+        heading: '蓋を閉じたまま、測り、書き換え、蘇生する。',
+        body: 'ADX 自体は汎用的なモジュラーハードウェア規格です。その最初の実機モデルである ADX CORE-U v3（ATtiny1616 / 想定 $27）は、物理分離された UPDI/UART（CH342K）、5V 2A eFuse、VBUS/IBUS 計測を 1 枚に統合。物理ボタンに触れずに 600B SRAM パワーオシロ計測や 7.47 秒のゼロタッチ自己修復が回ることを実機（Exp 01〜07）で実証しました。',
+        note: '※ ボタンレス自己修復や電力オシロは、CH342K 2ch 分離と計測回路を備えた CORE-U v3 固有のハードウェア特性です。',
+        stats: [
+          { value: '0.070 Ω', label: '電源実効抵抗 (Gate 1)' },
+          { value: 'Δ0 mV', label: '3.3V VDD 変動 (3290 mV)' },
+          { value: '600 B', label: 'SRAM ミニパワーオシロ' },
+          { value: '7.47 s', label: 'ゼロタッチ UPDI 自己修復' },
+        ],
+        ctaLabel: '実機実験ログ（Exp 01–07）を読む →',
+        ctaHref: 'https://github.com/Masafuro/ADX/blob/main/hardware/CORE-U/v3/hands_on_review/experiment_log.md',
+        panelTitle: 'CORE-U v3 · 600-Byte SRAM Oscilloscope & MCP v2',
+        panelBadge: '11/11 PASS · REAL SILICON',
+      },
+      podcast: {
+        eyebrow: 'PODCAST · OFF THE BREADBOARD（英語音声）',
+        heading: '机の上では動く。でも、箱に入れた瞬間に壊れ始める。',
+        body: 'ADX 開発ログをもとに、600 バイト SRAM オシロによる AI 誤診ストップや筐体公差・BOM のリアルな格闘を 3〜5 分で語るショートポッドキャスト。',
+        note: '※ AI ナレーションによる脚色ストーリーです（データシートではありません）。正確な規格は GitHub および ADX Docs をご参照ください。',
+        cta: 'Spotify で聴く ↗',
+      },
+      footer: {
+        backedBy: 'Backed by 古川企画（Furukawa Kikaku）',
+        desc: 'ARLE.cc は、長崎県佐世保市の組込システム開発ファーム「古川企画」が運営する独立オープンハードウェアブランドです。',
+        license: 'Hardware: CERN-OHL-P-v2 · Firmware/Software: MIT · Docs: CC-BY-4.0',
+      },
+    }
+  : {
+      pageTitle: 'ARLE.cc — Build, Mount, and Run Your Board Anywhere.',
+      description:
+        'Open Board. Open Enclosure. Open Control. Official portal for ARLE.cc and the ADX modular open-hardware standard.',
+      nav: {
+        docs: 'ADX Docs',
+        standards: 'Standards SSOT',
+        github: 'GitHub',
+        podcast: 'Podcast',
+        switchLabel: '日本語',
+        switchHref: '/ja/',
+      },
+      hero: {
+        eyebrow: 'TRIPLE OPEN HARDWARE STANDARD · 8858 + ADX-BUS v5.0',
+        title: 'Build, Mount, and Run Your Board Anywhere.',
+        pillars: 'Open Board. Open Enclosure. Open Control.',
+        lead: 'A modular open-hardware standard engineered to move electronics off the breadboard—bolted cleanly into real enclosures, protected and observable, and directly controllable by humans or AI without vendor IDEs.',
+        primaryCta: 'Explore ADX Docs',
+        primaryHref: '/adx/',
+        secondaryCta: 'CORE-U v3 on GitHub',
+        secondaryHref: 'https://github.com/Masafuro/ADX/blob/main/hardware/CORE-U/v3/README.md',
+        tertiaryCta: 'Watch Demo (YouTube)',
+        tertiaryHref: 'https://www.youtube.com/watch?v=Kft6qNpibCk',
+        blueprintCaption: '8858 FORM FACTOR · 88.0 × 58.0 mm · ADX CORE-U v3 VERIFIED SILICON LAYOUT',
+      },
+      triple: {
+        eyebrow: 'TRIPLE OPEN ARCHITECTURE',
+        heading: 'Three layers. All open.',
+        sub: 'Conventional dev boards open the schematic, then leave mounting, protection, and recovery to you. Industrial PLCs lock all three layers behind proprietary walls. ADX opens every layer under one clean contract.',
+        cards: [
+          {
+            num: '01',
+            badge: 'CERN-OHL-P-v2',
+            title: 'Open Board',
+            summary: 'Standardized 20-pin bus (ADX-BUS v5.0) with protection & telemetry',
+            body: 'Panel-aligned bottom 5V/2A–3A VBUS, Pin 16 GND barrier wall, dual-GND coplanar analog shielding, dedicated RS-485 UART_DE, and programming lines kept safely off the ribbon cable.',
+            linkLabel: 'Read Bus SSOT →',
+            linkHref: '/adx/standards/',
+          },
+          {
+            num: '02',
+            badge: '8858 FORM FACTOR',
+            title: 'Open Enclosure',
+            summary: 'Built to bolt in, slide in, panelize, and deploy anywhere',
+            body: 'Pure 88.0 × 58.0 mm rectangle with Φ10.0 mm M3 washer clearances, 3.0 mm side card guides, single-edge 66.0 mm I/O alignment, chiral optical markers, and 2×3 straight V-cut panelization.',
+            linkLabel: 'Explore ADX Overview →',
+            linkHref: '/adx/',
+          },
+          {
+            num: '03',
+            badge: 'MIT LICENSE',
+            title: 'Open Control',
+            summary: 'No proprietary IDE or ladder lock-in. Open to humans and AI.',
+            body: 'Flash, observe, and control directly through bare-metal C, plain CLI tools, Model Context Protocol (MCP), or a thin stateless HTTP Field Bridge—with zero vendor middleware.',
+            linkLabel: 'Inspect CORE-U × MCP →',
+            linkHref: 'https://github.com/Masafuro/ADX/tree/main/firmware/sandbox/CORE-U_MCP',
+          },
+        ],
+      },
+      showcase: {
+        eyebrow: 'FIRST SILICON REFERENCE · ADX CORE-U v3',
+        heading: 'Measure, reflash, and recover—without opening the lid.',
+        body: 'ADX itself is a general-purpose modular hardware standard. Its first reference board, ADX CORE-U v3 (ATtiny1616 / $27 target), integrates physically separated UPDI/UART (CH342K), a 5V 2A eFuse, and VBUS/IBUS telemetry—enabling a 600-byte SRAM power oscilloscope and 7.47 s zero-touch recovery verified across Exp 01–07 on real silicon.',
+        note: 'Note: Buttonless self-recovery and power oscillography are specific hardware capabilities of CORE-U v3 rather than mandatory requirements for every ADX board.',
+        stats: [
+          { value: '0.070 Ω', label: 'Effective R_eff (Gate 1)' },
+          { value: 'Δ0 mV', label: '3.3V VDD Stability (3290 mV)' },
+          { value: '600 B', label: 'SRAM Power Oscilloscope' },
+          { value: '7.47 s', label: 'Zero-Touch UPDI Recovery' },
+        ],
+        ctaLabel: 'Read Hardware Experiment Log (Exp 01–07) →',
+        ctaHref: 'https://github.com/Masafuro/ADX/blob/main/hardware/CORE-U/v3/hands_on_review/experiment_log.md',
+        panelTitle: 'CORE-U v3 · 600-Byte SRAM Oscilloscope & MCP v2',
+        panelBadge: '11/11 PASS · REAL SILICON',
+      },
+      podcast: {
+        eyebrow: 'PODCAST · OFF THE BREADBOARD',
+        heading: 'Everything works on a breadboard. Then you put it inside a box.',
+        body: 'Short 3-to-5-minute hardware stories inspired by real ADX dev logs—from a 600-byte SRAM oscilloscope stopping an unnecessary PCB redesign to enclosure tolerances and field constraints.',
+        note: 'Note: AI-narrated dramatized stories (not a datasheet). See verified specifications on GitHub or in ADX Docs.',
+        cta: 'Listen on Spotify ↗',
+      },
+      footer: {
+        backedBy: 'Backed by Furukawa Kikaku (古川企画)',
+        desc: 'ARLE.cc is an independent open-hardware label founded by Furukawa Kikaku, an embedded engineering firm in Sasebo, Nagasaki, Japan.',
+        license: 'Hardware: CERN-OHL-P-v2 · Firmware/Software: MIT · Docs: CC-BY-4.0',
+      },
+    };
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{copy.pageTitle}</title>
+    <meta name="description" content={copy.description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href={isJa ? '/ja/' : '/'} class="brand-link" aria-label="ARLE.cc Home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <img src="/assets/logos/arle_logo.png" alt="ARLE.cc" class="brand-logo" />
+        </a>
+        <nav class="header-nav" aria-label="Primary">
+          <a href={copy.hero.primaryHref}>{copy.nav.docs}</a>
+          <a href={isJa ? '/ja/adx/standards/' : '/adx/standards/'}>{copy.nav.standards}</a>
+          <a href="https://github.com/Masafuro/ADX" target="_blank" rel="noopener">{copy.nav.github}</a>
+          <a
+            href="https://open.spotify.com/show/79cvRtpnEFaMkGB9mDjPpd"
+            target="_blank"
+            rel="noopener"
+          >
+            {copy.nav.podcast}
+          </a>
+          <a href={copy.nav.switchHref} class="lang-pill">{copy.nav.switchLabel}</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>{copy.hero.eyebrow}</span>
+            </div>
+            <h1>{copy.hero.title}</h1>
+            <p class="hero-pillars">{copy.hero.pillars}</p>
+            <p class="hero-lead">{copy.hero.lead}</p>
+            <div class="hero-actions">
+              <a href={copy.hero.primaryHref} class="btn btn-primary">{copy.hero.primaryCta}</a>
+              <a
+                href={copy.hero.secondaryHref}
+                target="_blank"
+                rel="noopener"
+                class="btn btn-secondary"
+              >
+                {copy.hero.secondaryCta}
+              </a>
+              <a
+                href={copy.hero.tertiaryHref}
+                target="_blank"
+                rel="noopener"
+                class="btn btn-ghost"
+              >
+                {copy.hero.tertiaryCta} ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- 8858 Precision Blueprint Card (SVG — Crisp Without Stock Photos) -->
+          <div class="hero-visual">
+            <div class="blueprint-card">
+              <div class="blueprint-header">
+                <span class="mono-tag">ADX-8858 // REV 1.3</span>
+                <span class="status-chip">FIRST SILICON PASS</span>
+              </div>
+              <svg
+                class="blueprint-svg"
+                viewBox="0 0 460 320"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="ADX 8858 Form Factor and CORE-U v3 Blueprint Diagram"
+              >
+                <!-- Subtle engineering grid -->
+                <defs>
+                  <pattern id="bpGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#bae6fd" stroke-opacity="0.45" stroke-width="0.7" />
+                  </pattern>
+                </defs>
+                <rect x="0" y="0" width="460" height="320" fill="url(#bpGrid)" />
+
+                <!-- Outer dimension lines (88.0 mm × 58.0 mm) -->
+                <g stroke="#0284c7" stroke-width="1" stroke-opacity="0.65">
+                  <line x1="54" y1="24" x2="406" y2="24" />
+                  <line x1="54" y1="19" x2="54" y2="29" />
+                  <line x1="406" y1="19" x2="406" y2="29" />
+                  <line x1="428" y1="42" x2="428" y2="274" />
+                  <line x1="423" y1="42" x2="433" y2="42" />
+                  <line x1="423" y1="274" x2="433" y2="274" />
+                </g>
+                <text x="230" y="18" text-anchor="middle" fill="#0369a1" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600">88.0 mm (3465 mil)</text>
+                <text x="444" y="158" text-anchor="middle" fill="#0369a1" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" transform="rotate(90 444 158)">58.0 mm</text>
+
+                <!-- PCB Body (88:58 exact ratio -> 352 x 232) -->
+                <rect x="54" y="42" width="352" height="232" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="2" />
+                <!-- 3.0mm side card guide keep-out bands -->
+                <rect x="55" y="43" width="12" height="230" fill="#e0f2fe" fill-opacity="0.7" />
+                <rect x="393" y="43" width="12" height="230" fill="#e0f2fe" fill-opacity="0.7" />
+
+                <!-- 4 Corner M3 Mounting Holes + Φ10mm Clearances -->
+                <g>
+                  <circle cx="78" cy="66" r="17" fill="#f0f9ff" stroke="#38bdf8" stroke-dasharray="3 2" stroke-width="1" />
+                  <circle cx="78" cy="66" r="6.5" fill="#e2e8f0" stroke="#0284c7" stroke-width="1.5" />
+
+                  <circle cx="382" cy="66" r="17" fill="#f0f9ff" stroke="#38bdf8" stroke-dasharray="3 2" stroke-width="1" />
+                  <circle cx="382" cy="66" r="6.5" fill="#e2e8f0" stroke="#0284c7" stroke-width="1.5" />
+
+                  <circle cx="78" cy="250" r="17" fill="#f0f9ff" stroke="#38bdf8" stroke-dasharray="3 2" stroke-width="1" />
+                  <circle cx="78" cy="250" r="6.5" fill="#e2e8f0" stroke="#0284c7" stroke-width="1.5" />
+
+                  <circle cx="382" cy="250" r="17" fill="#f0f9ff" stroke="#38bdf8" stroke-dasharray="3 2" stroke-width="1" />
+                  <circle cx="382" cy="250" r="6.5" fill="#e2e8f0" stroke="#0284c7" stroke-width="1.5" />
+                </g>
+
+                <!-- Top 20-Pin Latched IDC Header (CN1001 / ADX-BUS v5.0) -->
+                <rect x="136" y="49" width="188" height="34" rx="2" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6" />
+                <rect x="148" y="55" width="164" height="22" rx="1" fill="#0f172a" fill-opacity="0.06" stroke="#334155" stroke-width="1" />
+                <!-- 2x10 Pin Dots (Pins 1-16 signals/GND in slate/sky, Pins 17-20 VBUS in sky accent) -->
+                <g>
+                  <circle cx="158" cy="62" r="2.2" fill="#334155" /><circle cx="158" cy="70" r="2.2" fill="#334155" />
+                  <circle cx="174" cy="62" r="2.2" fill="#0284c7" /><circle cx="174" cy="70" r="2.2" fill="#334155" />
+                  <circle cx="190" cy="62" r="2.2" fill="#0284c7" /><circle cx="190" cy="70" r="2.2" fill="#334155" />
+                  <circle cx="206" cy="62" r="2.2" fill="#0284c7" /><circle cx="206" cy="70" r="2.2" fill="#0284c7" />
+                  <circle cx="222" cy="62" r="2.2" fill="#0284c7" /><circle cx="222" cy="70" r="2.2" fill="#0284c7" />
+                  <circle cx="238" cy="62" r="2.2" fill="#0284c7" /><circle cx="238" cy="70" r="2.2" fill="#334155" />
+                  <circle cx="254" cy="62" r="2.2" fill="#0284c7" /><circle cx="254" cy="70" r="2.2" fill="#0284c7" />
+                  <circle cx="270" cy="62" r="2.2" fill="#0284c7" /><circle cx="270" cy="70" r="2.2" fill="#0284c7" />
+                  <circle cx="286" cy="62" r="2.2" fill="#334155" /><circle cx="286" cy="70" r="2.2" fill="#0284c7" />
+                  <circle cx="302" cy="62" r="2.6" fill="#0ea5e9" /><circle cx="302" cy="70" r="2.6" fill="#0ea5e9" />
+                </g>
+                <text x="230" y="96" text-anchor="middle" fill="#0369a1" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">CN1001 · ADX-BUS v5.0 (20P LATCHED IDC)</text>
+
+                <!-- Internal functional blocks -->
+                <!-- ATtiny1616 -->
+                <rect x="206" y="114" width="48" height="48" rx="4" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5" />
+                <text x="230" y="135" text-anchor="middle" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700">ATtiny</text>
+                <text x="230" y="147" text-anchor="middle" fill="#0284c7" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600">1616</text>
+
+                <!-- CH342K Dual CDC -->
+                <rect x="116" y="148" width="54" height="44" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="1.3" />
+                <text x="143" y="167" text-anchor="middle" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700">CH342K</text>
+                <text x="143" y="179" text-anchor="middle" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="7.5">UPDI+UART</text>
+
+                <!-- TPS259470 eFuse + Sense -->
+                <rect x="292" y="140" width="68" height="52" rx="4" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.3" />
+                <text x="326" y="160" text-anchor="middle" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="700">eFuse 5V</text>
+                <text x="326" y="172" text-anchor="middle" fill="#0284c7" font-family="JetBrains Mono, monospace" font-size="7.5">VBUS/IBUS</text>
+                <text x="326" y="183" text-anchor="middle" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="7">TPS259470</text>
+
+                <!-- Routing lines -->
+                <g stroke="#0ea5e9" stroke-width="1.4" stroke-linecap="round">
+                  <path d="M 143 192 L 143 242" />
+                  <path d="M 170 165 L 206 146" stroke-dasharray="3 2" />
+                  <path d="M 326 192 L 326 242" stroke="#0284c7" stroke-width="2.2" />
+                  <path d="M 292 152 L 254 142" stroke-dasharray="3 2" />
+                  <path d="M 326 140 L 326 105 L 302 105 L 302 83" stroke="#0284c7" stroke-width="2.2" />
+                </g>
+
+                <!-- Status LEDs (Amber MCU LED + Cyan SYS LED) -->
+                <circle cx="206" cy="242" r="5" fill="#f59e0b" fill-opacity="0.25" />
+                <circle cx="206" cy="242" r="2.8" fill="#f59e0b" />
+                <text x="206" y="258" text-anchor="middle" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="7">MCU</text>
+
+                <circle cx="254" cy="242" r="5" fill="#06b6d4" fill-opacity="0.28" />
+                <circle cx="254" cy="242" r="2.8" fill="#06b6d4" />
+                <text x="254" y="258" text-anchor="middle" fill="#0369a1" font-family="JetBrains Mono, monospace" font-size="7">SYS</text>
+
+                <!-- Bottom Dual USB Type-C (Single-Edge I/O) -->
+                <rect x="122" y="244" width="42" height="32" rx="3" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" />
+                <text x="143" y="263" text-anchor="middle" fill="#0f172a" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700">USB-COM</text>
+
+                <rect x="305" y="244" width="42" height="32" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6" />
+                <text x="326" y="263" text-anchor="middle" fill="#0369a1" font-family="JetBrains Mono, monospace" font-size="7.5" font-weight="700">USB-POW</text>
+
+                <!-- Bottom 66.0 mm I/O Edge label -->
+                <g stroke="#0284c7" stroke-width="1" stroke-opacity="0.65">
+                  <line x1="98" y1="296" x2="362" y2="296" />
+                  <line x1="98" y1="291" x2="98" y2="301" />
+                  <line x1="362" y1="291" x2="362" y2="301" />
+                </g>
+                <text x="230" y="311" text-anchor="middle" fill="#0369a1" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">66.0 mm UNIDIRECTIONAL I/O EDGE</text>
+              </svg>
+              <div class="blueprint-footer">
+                <span>{copy.hero.blueprintCaption}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Triple Open Section -->
+      <section class="section triple-section">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-eyebrow">{copy.triple.eyebrow}</span>
+            <h2>{copy.triple.heading}</h2>
+            <p>{copy.triple.sub}</p>
+          </div>
+          <div class="triple-grid">
+            {
+              copy.triple.cards.map((card) => (
+                <article class="triple-card">
+                  <div class="triple-card-top">
+                    <span class="card-num">{card.num}</span>
+                    <span class="card-badge">{card.badge}</span>
+                  </div>
+                  <h3>{card.title}</h3>
+                  <p class="card-summary">{card.summary}</p>
+                  <p class="card-body">{card.body}</p>
+                  <a
+                    href={card.linkHref}
+                    class="card-link"
+                    target={card.linkHref.startsWith('http') ? '_blank' : undefined}
+                    rel={card.linkHref.startsWith('http') ? 'noopener' : undefined}
+                  >
+                    {card.linkLabel}
+                  </a>
+                </article>
+              ))
+            }
+          </div>
+        </div>
+      </section>
+
+      <!-- First Silicon Showcase: CORE-U v3 + 600B Oscilloscope -->
+      <section class="section showcase-section">
+        <div class="container showcase-grid">
+          <div class="showcase-copy">
+            <span class="section-eyebrow">{copy.showcase.eyebrow}</span>
+            <h2>{copy.showcase.heading}</h2>
+            <p class="showcase-body">{copy.showcase.body}</p>
+            <p class="showcase-note">{copy.showcase.note}</p>
+
+            <div class="stats-grid">
+              {
+                copy.showcase.stats.map((s) => (
+                  <div class="stat-tile">
+                    <div class="stat-val">{s.value}</div>
+                    <div class="stat-label">{s.label}</div>
+                  </div>
+                ))
+              }
+            </div>
+
+            <a
+              href={copy.showcase.ctaHref}
+              target="_blank"
+              rel="noopener"
+              class="inline-cta"
+            >
+              {copy.showcase.ctaLabel}
+            </a>
+          </div>
+
+          <div class="instrument-panel">
+            <div class="instrument-bar">
+              <div class="instrument-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="instrument-title">{copy.showcase.panelTitle}</span>
+              <span class="instrument-badge">{copy.showcase.panelBadge}</span>
+            </div>
+
+            <!-- Real-data SVG Oscilloscope Trace (Gate 1 Direct Power + v2 Post-Recovery) -->
+            <div class="scope-box">
+              <div class="scope-legend">
+                <span><i class="leg-vbus"></i> VBUS (5.12 V → min 5.04 V)</span>
+                <span><i class="leg-vdd"></i> VDD (3290 mV · Δ0 mV)</span>
+                <span><i class="leg-ibus"></i> IBUS (peak 653 mA)</span>
+              </div>
+              <svg viewBox="0 0 420 150" class="scope-svg" role="img" aria-label="Measured 600-byte SRAM power oscilloscope waveform on ADX CORE-U v3">
+                <!-- Grid -->
+                <g stroke="#1e293b" stroke-width="1">
+                  <line x1="0" y1="30" x2="420" y2="30" />
+                  <line x1="0" y1="60" x2="420" y2="60" />
+                  <line x1="0" y1="90" x2="420" y2="90" />
+                  <line x1="0" y1="120" x2="420" y2="120" />
+                  <line x1="70" y1="0" x2="70" y2="150" stroke-dasharray="3 3" />
+                  <line x1="210" y1="0" x2="210" y2="150" stroke-dasharray="3 3" />
+                  <line x1="350" y1="0" x2="350" y2="150" stroke-dasharray="3 3" />
+                </g>
+                <!-- Trigger line at t=0 -->
+                <line x1="70" y1="0" x2="70" y2="150" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" />
+                <text x="75" y="14" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="9">TRIG 0→100% FAN</text>
+
+                <!-- VBUS trace (flat 5.12V with clean 75mV dip, zero UVLO hiccups) -->
+                <path
+                  d="M 0 34 L 70 34 L 76 42 L 88 39 L 110 36 L 210 36 L 420 36"
+                  fill="none"
+                  stroke="#38bdf8"
+                  stroke-width="2.2"
+                  stroke-linejoin="round"
+                />
+
+                <!-- VDD 3.3V trace (rock-solid 3290 mV flat line) -->
+                <path
+                  d="M 0 76 L 420 76"
+                  fill="none"
+                  stroke="#10b981"
+                  stroke-width="2"
+                  stroke-dasharray="5 3"
+                />
+
+                <!-- IBUS inrush spike + settled run current -->
+                <path
+                  d="M 0 134 L 70 134 L 74 44 L 82 68 L 94 94 L 118 106 L 160 110 L 420 110"
+                  fill="none"
+                  stroke="#f59e0b"
+                  stroke-width="2.2"
+                  stroke-linejoin="round"
+                />
+                <text x="355" y="144" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="8.5">dt=2ms × 150</text>
+              </svg>
+            </div>
+
+            <pre class="terminal-log"><code><span class="t-dim">$</span> <span class="t-cmd">core_u_restore_agent_fw</span> <span class="t-dim">--from hang_test.hex</span>
+<span class="t-ok">✓</span> CH0 UPDI ping: <span class="t-hl">ATtiny1616 (1E9421)</span> alive
+<span class="t-ok">✓</span> Flashed core_u_mcp_fw.hex (5,882 B) in <span class="t-hl">7.47 s</span>
+<span class="t-dim">$</span> <span class="t-cmd">core_u_capture_transient</span> <span class="t-dim">target=fan 0→100%</span>
+<span class="t-ok">✓</span> vbus_min=<span class="t-hl">5043 mV</span> · vdd_delta=<span class="t-ok">0 mV</span> · uvlo_hiccups=<span class="t-ok">0</span></code></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- Podcast Strip -->
+      <section class="section podcast-section">
+        <div class="container">
+          <div class="podcast-card">
+            <div class="podcast-copy">
+              <span class="section-eyebrow">{copy.podcast.eyebrow}</span>
+              <h3>{copy.podcast.heading}</h3>
+              <p>{copy.podcast.body}</p>
+              <p class="podcast-note">{copy.podcast.note}</p>
+            </div>
+            <a
+              href="https://open.spotify.com/show/79cvRtpnEFaMkGB9mDjPpd"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >
+              {copy.podcast.cta}
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-copy">
+          <h3>{copy.footer.backedBy}</h3>
+          <p>{copy.footer.desc}</p>
+          <p class="footer-license">{copy.footer.license}</p>
+        </div>
+        <a
+          href="https://furukawakikaku.jp"
+          target="_blank"
+          rel="noopener"
+          class="footer-logo-link"
+          title="Furukawa Kikaku"
+        >
+          <img
+            src="/assets/logos/furukawakikaku_logo.png"
+            alt="Furukawa Kikaku"
+            class="footer-logo"
+          />
+        </a>
+      </div>
+    </footer>
+
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f4f8fc;
+        --surface-2: #eaf3fb;
+        --border: #dce6f1;
+        --ink: #0f172a;
+        --ink-2: #334155;
+        --muted: #64748b;
+        --sky: #0284c7;
+        --sky-hover: #0369a1;
+        --sky-bright: #0ea5e9;
+        --sky-tint: #e0f2fe;
+        --sky-wash: #f0f9ff;
+      }
+
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Hiragino Sans',
+          'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+
+      /* Header */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(12px);
+        border-top: 2px solid var(--sky);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .header-inner {
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+
+      .brand-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, #0ea5e9, #0284c7);
+        box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.18);
+      }
+
+      .brand-logo {
+        height: 22px;
+        width: auto;
+        display: block;
+      }
+
+      .header-nav {
+        display: flex;
+        align-items: center;
+        gap: 1.25rem;
+        font-size: 0.92rem;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+
+      .header-nav a:hover {
+        color: var(--sky);
+      }
+
+      .lang-pill {
+        padding: 0.28rem 0.7rem;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        background: var(--surface);
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .lang-pill:hover {
+        border-color: var(--sky);
+        background: var(--sky-wash);
+      }
+
+      /* Hero */
+      .hero-section {
+        position: relative;
+        padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(3.5rem, 6vw, 5.25rem);
+        background:
+          radial-gradient(ellipse 75% 60% at 50% -10%, rgba(14, 165, 233, 0.15), transparent 70%),
+          linear-gradient(rgba(2, 132, 199, 0.045) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(2, 132, 199, 0.045) 1px, transparent 1px),
+          #ffffff;
+        background-size: 100% 100%, 32px 32px, 32px 32px, 100% 100%;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: clamp(2rem, 4vw, 3.75rem);
+        align-items: center;
+      }
+
+      .eyebrow-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.32rem 0.78rem;
+        border-radius: 999px;
+        background: var(--sky-wash);
+        border: 1px solid #bae6fd;
+        color: var(--sky-hover);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        margin-bottom: 1.25rem;
+      }
+
+      .pulse-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: var(--sky-bright);
+      }
+
+      .hero-copy h1 {
+        margin: 0 0 0.85rem;
+        font-size: clamp(2.2rem, 4.4vw, 3.45rem);
+        font-weight: 800;
+        line-height: 1.08;
+        letter-spacing: -0.035em;
+        color: var(--ink);
+      }
+
+      .hero-pillars {
+        margin: 0 0 1.1rem;
+        font-size: clamp(1.05rem, 1.8vw, 1.22rem);
+        font-weight: 700;
+        color: var(--sky);
+        letter-spacing: -0.01em;
+      }
+
+      .hero-lead {
+        margin: 0 0 1.85rem;
+        font-size: 1.02rem;
+        color: var(--ink-2);
+        max-width: 36rem;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+        padding: 0.74rem 1.3rem;
+        border-radius: 8px;
+        font-size: 0.94rem;
+        font-weight: 600;
+        transition: all 0.16s ease;
+        white-space: nowrap;
+      }
+
+      .btn-primary {
+        background: var(--sky);
+        color: #ffffff;
+        box-shadow: 0 8px 20px -8px rgba(2, 132, 199, 0.55);
+      }
+
+      .btn-primary:hover {
+        background: var(--sky-hover);
+        transform: translateY(-1px);
+      }
+
+      .btn-secondary {
+        background: #ffffff;
+        color: var(--ink);
+        border: 1px solid var(--border);
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--sky);
+        color: var(--sky-hover);
+        background: var(--sky-wash);
+      }
+
+      .btn-ghost {
+        color: var(--ink-2);
+        padding-inline: 0.7rem;
+      }
+
+      .btn-ghost:hover {
+        color: var(--sky);
+      }
+
+      /* Blueprint Card */
+      .blueprint-card {
+        background: #ffffff;
+        border: 1px solid #cbdcf0;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 20px 45px -20px rgba(2, 132, 199, 0.22);
+      }
+
+      .blueprint-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.72rem 1rem;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.72rem;
+      }
+
+      .mono-tag {
+        color: var(--ink-2);
+        font-weight: 600;
+      }
+
+      .status-chip {
+        padding: 0.16rem 0.52rem;
+        border-radius: 999px;
+        background: #dcfce7;
+        color: #15803d;
+        font-weight: 700;
+        font-size: 0.68rem;
+      }
+
+      .blueprint-svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        background: #ffffff;
+      }
+
+      .blueprint-footer {
+        padding: 0.65rem 1rem;
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.7rem;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      /* Sections */
+      .section {
+        padding: clamp(3.5rem, 6vw, 5.25rem) 0;
+      }
+
+      .section-eyebrow {
+        display: inline-block;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.74rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--sky);
+        margin-bottom: 0.6rem;
+      }
+
+      .section-head {
+        max-width: 44rem;
+        margin-bottom: 2.5rem;
+      }
+
+      .section-head h2,
+      .showcase-copy h2 {
+        margin: 0 0 0.8rem;
+        font-size: clamp(1.65rem, 3vw, 2.35rem);
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        line-height: 1.2;
+      }
+
+      .section-head p {
+        margin: 0;
+        color: var(--ink-2);
+        font-size: 1rem;
+      }
+
+      /* Triple Open Grid */
+      .triple-section {
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .triple-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.35rem;
+      }
+
+      .triple-card {
+        display: flex;
+        flex-direction: column;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.55rem;
+        transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+      }
+
+      .triple-card:hover {
+        border-color: var(--sky-bright);
+        box-shadow: 0 12px 28px -12px rgba(2, 132, 199, 0.2);
+        transform: translateY(-2px);
+      }
+
+      .triple-card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1rem;
+        font-family: 'JetBrains Mono', monospace;
+      }
+
+      .card-num {
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: var(--sky);
+      }
+
+      .card-badge {
+        font-size: 0.68rem;
+        font-weight: 600;
+        padding: 0.18rem 0.5rem;
+        border-radius: 999px;
+        background: var(--sky-wash);
+        color: var(--sky-hover);
+        border: 1px solid #bae6fd;
+      }
+
+      .triple-card h3 {
+        margin: 0 0 0.45rem;
+        font-size: 1.28rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .card-summary {
+        margin: 0 0 0.7rem;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      .card-body {
+        margin: 0 0 1.25rem;
+        font-size: 0.9rem;
+        color: var(--ink-2);
+        flex: 1;
+      }
+
+      .card-link {
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--sky);
+      }
+
+      .card-link:hover {
+        color: var(--sky-hover);
+        text-decoration: underline;
+      }
+
+      /* Showcase Section */
+      .showcase-section {
+        background: #ffffff;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .showcase-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.05fr;
+        gap: clamp(2rem, 4vw, 3.5rem);
+        align-items: center;
+      }
+
+      .showcase-body {
+        margin: 0 0 0.85rem;
+        color: var(--ink-2);
+        font-size: 0.98rem;
+      }
+
+      .showcase-note {
+        margin: 0 0 1.5rem;
+        font-size: 0.84rem;
+        color: var(--muted);
+        padding-left: 0.75rem;
+        border-left: 3px solid #bae6fd;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.8rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .stat-tile {
+        padding: 0.85rem 1rem;
+        border-radius: 10px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+      }
+
+      .stat-val {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--sky-hover);
+      }
+
+      .stat-label {
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+
+      .inline-cta {
+        font-weight: 600;
+        font-size: 0.94rem;
+        color: var(--sky);
+      }
+
+      .inline-cta:hover {
+        color: var(--sky-hover);
+        text-decoration: underline;
+      }
+
+      /* Precision Instrument Panel (Dark Contrast Anchor on Open Sky Canvas) */
+      .instrument-panel {
+        background: #0b1222;
+        border: 1px solid #1e293b;
+        border-radius: 14px;
+        overflow: hidden;
+        color: #e2e8f0;
+        box-shadow: 0 24px 48px -20px rgba(15, 23, 42, 0.35);
+      }
+
+      .instrument-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding: 0.7rem 1rem;
+        background: #0f172a;
+        border-bottom: 1px solid #1e293b;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.7rem;
+      }
+
+      .instrument-dots {
+        display: inline-flex;
+        gap: 5px;
+      }
+
+      .instrument-dots span {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: #334155;
+      }
+
+      .instrument-title {
+        color: #94a3b8;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .instrument-badge {
+        padding: 0.14rem 0.45rem;
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.14);
+        color: #7dd3fc;
+        font-weight: 600;
+        flex-shrink: 0;
+      }
+
+      .scope-box {
+        padding: 0.95rem 1rem 0.6rem;
+        border-bottom: 1px solid #1e293b;
+      }
+
+      .scope-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.9rem;
+        margin-bottom: 0.55rem;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.7rem;
+        color: #cbd5e1;
+      }
+
+      .scope-legend i {
+        display: inline-block;
+        width: 10px;
+        height: 3px;
+        vertical-align: middle;
+        margin-right: 4px;
+        border-radius: 2px;
+      }
+
+      .leg-vbus { background: #38bdf8; }
+      .leg-vdd { background: #10b981; }
+      .leg-ibus { background: #f59e0b; }
+
+      .scope-svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      .terminal-log {
+        margin: 0;
+        padding: 0.95rem 1.1rem 1.1rem;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.76rem;
+        line-height: 1.65;
+        overflow-x: auto;
+        color: #cbd5e1;
+      }
+
+      .t-dim { color: #64748b; }
+      .t-cmd { color: #7dd3fc; font-weight: 600; }
+      .t-ok { color: #34d399; font-weight: 700; }
+      .t-hl { color: #f8fafc; font-weight: 600; }
+
+      /* Podcast */
+      .podcast-section {
+        background: var(--surface);
+        padding: 3rem 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .podcast-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        padding: 1.85rem 2rem;
+        background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+        border: 1px solid #bae6fd;
+        border-radius: 14px;
+      }
+
+      .podcast-copy h3 {
+        margin: 0 0 0.45rem;
+        font-size: 1.25rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .podcast-copy p {
+        margin: 0 0 0.5rem;
+        color: var(--ink-2);
+        font-size: 0.94rem;
+        max-width: 44rem;
+      }
+
+      .podcast-note {
+        margin: 0 !important;
+        font-size: 0.78rem !important;
+        color: var(--muted) !important;
+      }
+
+      /* Footer */
+      .site-footer {
+        background: #ffffff;
+        padding: 2.5rem 0;
+      }
+
+      .footer-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+      }
+
+      .footer-copy h3 {
+        margin: 0 0 0.35rem;
+        font-size: 1rem;
+        font-weight: 700;
+      }
+
+      .footer-copy p {
+        margin: 0 0 0.35rem;
+        font-size: 0.88rem;
+        color: var(--ink-2);
+      }
+
+      .footer-license {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.75rem !important;
+        color: var(--muted) !important;
+      }
+
+      .footer-logo {
+        height: 44px;
+        width: auto;
+        opacity: 0.88;
+      }
+
+      .footer-logo:hover {
+        opacity: 1;
+      }
+
+      /* Responsive */
+      @media (max-width: 960px) {
+        .hero-grid,
+        .showcase-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .triple-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .podcast-card {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .header-nav {
+          gap: 0.75rem;
+          font-size: 0.82rem;
+        }
+
+        .header-nav a:nth-child(2),
+        .header-nav a:nth-child(4) {
+          display: none;
+        }
+      }
+    </style>
+  </body>
+</html>

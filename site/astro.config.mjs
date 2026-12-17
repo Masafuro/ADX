@@ -8,7 +8,7 @@ export default defineConfig({
     starlight({
       title: 'ARLE.cc',
       description:
-        'Hardware engineered for the real world. Official documentation and open-hardware standards for ARLE.cc and the ADX ecosystem.',
+        'Build, Mount, and Run Your Board Anywhere. Open Board. Open Enclosure. Open Control. Official portal for ARLE.cc and the ADX open-hardware standard.',
       favicon: '/favicon.svg',
       logo: {
         src: './src/assets/logos/arle_logo.png',
@@ -35,6 +35,11 @@ export default defineConfig({
           icon: 'github',
           label: 'GitHub',
           href: 'https://github.com/Masafuro/ADX',
+        },
+        {
+          icon: 'youtube',
+          label: 'YouTube Demo',
+          href: 'https://www.youtube.com/watch?v=Kft6qNpibCk',
         },
         {
           icon: 'external',
@@ -71,7 +76,7 @@ export default defineConfig({
           tag: 'link',
           attrs: {
             rel: 'stylesheet',
-            href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap',
+            href: 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap',
           },
         },
       ],
