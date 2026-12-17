@@ -202,11 +202,11 @@ agent/build123d/
 
 ```powershell
 # 1. WSL2 Ubuntu へ素の Docker Engine (docker.io) を導入
-wsl -d Ubuntu -- bash -lc "sudo apt-get update && sudo apt-get install -y docker.io && sudo usermod -aG docker \$USER && sudo systemctl enable --now docker && /usr/bin/docker --version"
+wsl -d Ubuntu -- bash -lc 'sudo apt-get update && sudo apt-get install -y docker.io && sudo usermod -aG docker "$USER" && sudo systemctl enable --now docker && /usr/bin/docker --version'
 
 # 2. docker グループ反映のため一度再起動して疎通確認
 wsl --terminate Ubuntu
-wsl -d Ubuntu -- bash -lc "/usr/bin/docker info --format '{{.ServerVersion}}'"
+wsl -d Ubuntu -- bash -lc '/usr/bin/docker info --format "ServerVersion={{.ServerVersion}}"'
 ```
 
 ---

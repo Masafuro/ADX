@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>build123d Local 3D Viewer</title>
+  <style>
+    :root {
+      --bg: #0e131b;
+      --panel: #161d29;
+      --border: #263245;
+      --text: #e6edf3;
+      --muted: #8b9bb4;
+      --accent: #4da3ff;
+      --ok: #3fb950;
+      --err: #f85149;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      height: 100vh;
+      overflow: hidden;
+    }
+    aside {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    header {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 15px;
+      letter-spacing: 0.3px;
+    }
+    button {
+      background: #223047;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button:hover { background: #2c3e5c; }
+    .job-list {
+      overflow-y: auto;
+      flex: 1;
+      padding: 8px;
+    }
+    .job-item {
+      padding: 10px 12px;
+      margin-bottom: 6px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      cursor: pointer;
+      background: #121822;
+    }
+    .job-item.active {
+      border-color: var(--accent);
+      background: #192538;
+    }
+    .job-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      word-break: break-all;
+    }
+    .job-meta {
+      margin-top: 4px;
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .badge-ok { color: var(--ok); font-weight: 600; }
+    .badge-err { color: var(--err); font-weight: 600; }
+    main {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .toolbar {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      background: var(--panel);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .toolbar a.dl {
+      color: var(--text);
+      text-decoration: none;
+      background: #1f334f;
+      border: 1px solid #355480;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+    }
+    .toolbar a.dl:hover { background: #29446a; }
+    .spacer { flex: 1; }
+    #viewport {
+      flex: 1;
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+    #status {
+      position: absolute;
+      left: 14px;
+      bottom: 12px;
+      background: rgba(14, 19, 27, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 12px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+    #preview-modal {
+      display: none;
+      position: absolute;
+      inset: 52px 16px 16px 16px;
+      background: rgba(10, 14, 20, 0.96);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      z-index: 20;
+      overflow: auto;
+      text-align: center;
+    }
+    #preview-modal img {
+      max-width: 100%;
+      max-height: calc(100vh - 110px);
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <header>
+      <h1>build123d Viewer</h1>
+      <button id="refreshBtn">Refresh</button>
+    </header>
+    <div id="jobList" class="job-list">Loading...</div>
+  </aside>
+  <main>
+    <div class="toolbar">
+      <button id="resetCamBtn">Reset Camera</button>
+      <button id="wireframeBtn">Wireframe</button>
+      <button id="togglePngBtn">4-View PNG</button>
+      <div class="spacer"></div>
+      <div id="downloads"></div>
+    </div>
+    <div id="viewport">
+      <div id="status">Select a job on the left to view its 3D model.</div>
+    </div>
+    <div id="preview-modal">
+      <img id="previewImg" alt="4-view preview" />
+    </div>
+  </main>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module">
+    import * as THREE from "three";
+    import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+    import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+    import { STLLoader } from "three/addons/loaders/STLLoader.js";
+
+    const viewport = document.getElementById("viewport");
+    const statusEl = document.getElementById("status");
+    const jobListEl = document.getElementById("jobList");
+    const downloadsEl = document.getElementById("downloads");
+    const previewModal = document.getElementById("preview-modal");
+    const previewImg = document.getElementById("previewImg");
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0e131b);
+
+    const camera = new THREE.PerspectiveCamera(42, viewport.clientWidth / viewport.clientHeight, 0.1, 20000);
+    camera.position.set(80, 70, 90);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(viewport.clientWidth, viewport.clientHeight);
+    viewport.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+
+    scene.add(new THREE.HemisphereLight(0xdceeff, 0x223044, 0.9));
+    const dir1 = new THREE.DirectionalLight(0xffffff, 1.1);
+    dir1.position.set(120, 180, 140);
+    scene.add(dir1);
+    const dir2 = new THREE.DirectionalLight(0x88bbff, 0.5);
+    dir2.position.set(-140, -80, -100);
+    scene.add(dir2);
+
+    const grid = new THREE.GridHelper(200, 20, 0x3b4d68, 0x1e2838);
+    scene.add(grid);
+    scene.add(new THREE.AxesHelper(30));
+
+    let currentGroup = null;
+    let wireframe = false;
+    let activeJobId = new URLSearchParams(location.search).get("job") || "";
+    let jobsCache = [];
+
+    function fitCamera(obj) {
+      const box = new THREE.Box3().setFromObject(obj);
+      if (box.isEmpty()) return;
+      const size = box.getSize(new THREE.Vector3());
+      const center = box.getCenter(new THREE.Vector3());
+      const maxDim = Math.max(size.x, size.y, size.z, 1);
+      controls.target.copy(center);
+      const dist = maxDim * 1.9;
+      camera.position.set(center.x + dist * 0.75, center.y + dist * 0.65, center.z + dist * 0.85);
+      camera.near = Math.max(0.05, maxDim / 500);
+      camera.far = Math.max(2000, maxDim * 40);
+      camera.updateProjectionMatrix();
+      controls.update();
+    }
+
+    function applyWireframe() {
+      if (!currentGroup) return;
+      currentGroup.traverse((c) => {
+        if (c.isMesh && c.material) {
+          c.material.wireframe = wireframe;
+        }
+      });
+    }
+
+    function clearModel() {
+      if (currentGroup) {
+        scene.remove(currentGroup);
+        currentGroup = null;
+      }
+    }
+
+    async function selectJob(job) {
+      activeJobId = job.job_id;
+      previewModal.style.display = "none";
+      renderJobList();
+
+      const files = job.exported_files || [];
+      downloadsEl.innerHTML = "";
+      for (const f of ["model.step", "model.3mf", "model.stl", "model.glb", "script.py"]) {
+        if (f === "script.py" || files.includes(f)) {
+          const a = document.createElement("a");
+          a.className = "dl";
+          a.href = `/artifacts/${encodeURIComponent(job.job_id)}/${encodeURIComponent(f)}`;
+          a.download = "";
+          a.textContent = f.replace("model.", "").toUpperCase();
+          downloadsEl.appendChild(a);
+        }
+      }
+
+      if (files.includes("preview_4view.png")) {
+        previewImg.src = `/artifacts/${encodeURIComponent(job.job_id)}/preview_4view.png`;
+      } else {
+        previewImg.removeAttribute("src");
+      }
+
+      clearModel();
+      if (!job.ok) {
+        statusEl.textContent = `Job failed: ${job.error || "Unknown error"}`;
+        return;
+      }
+
+      const bb = job.metrics?.bounding_box?.size;
+      const dimLabel = bb ? ` | Size: ${bb[0]} x ${bb[1]} x ${bb[2]} mm` : "";
+      const volLabel = job.metrics?.volume != null ? ` | Vol: ${job.metrics.volume} mm³` : "";
+
+      if (files.includes("model.glb")) {
+        statusEl.textContent = `Loading ${job.job_id}/model.glb ...`;
+        const loader = new GLTFLoader();
+        loader.load(
+          `/artifacts/${encodeURIComponent(job.job_id)}/model.glb`,
+          (gltf) => {
+            // Convert CAD Z-up to Three.js Y-up
+            gltf.scene.rotation.x = -Math.PI / 2;
+            currentGroup = gltf.scene;
+            scene.add(currentGroup);
+            applyWireframe();
+            fitCamera(currentGroup);
+            statusEl.textContent = `${job.job_id}${dimLabel}${volLabel}`;
+          },
+          undefined,
+          (err) => { statusEl.textContent = `Failed to load GLB: ${err.message || err}`; }
+        );
+      } else if (files.includes("model.stl")) {
+        statusEl.textContent = `Loading ${job.job_id}/model.stl ...`;
+        const loader = new STLLoader();
+        loader.load(
+          `/artifacts/${encodeURIComponent(job.job_id)}/model.stl`,
+          (geom) => {
+            geom.computeVertexNormals();
+            const mat = new THREE.MeshStandardMaterial({ color: 0x6ba6e0, roughness: 0.4, metalness: 0.15 });
+            const mesh = new THREE.Mesh(geom, mat);
+            mesh.rotation.x = -Math.PI / 2;
+            currentGroup = mesh;
+            scene.add(currentGroup);
+            applyWireframe();
+            fitCamera(currentGroup);
+            statusEl.textContent = `${job.job_id}${dimLabel}${volLabel}`;
+          },
+          undefined,
+          (err) => { statusEl.textContent = `Failed to load STL: ${err.message || err}`; }
+        );
+      } else {
+        statusEl.textContent = `No GLB/STL artifact in ${job.job_id}`;
+      }
+    }
+
+    function renderJobList() {
+      jobListEl.innerHTML = "";
+      if (!jobsCache.length) {
+        jobListEl.innerHTML = `<div style="padding:12px;color:var(--muted);font-size:12px;">No jobs yet. Run build123d_run from your AI agent.</div>`;
+        return;
+      }
+      for (const job of jobsCache) {
+        const div = document.createElement("div");
+        div.className = "job-item" + (job.job_id === activeJobId ? " active" : "");
+        const bb = job.metrics?.bounding_box?.size;
+        const sizeTxt = bb ? `${bb[0]}×${bb[1]}×${bb[2]} mm` : "";
+        div.innerHTML = `
+          <div class="job-id">${job.job_id}</div>
+          <div class="job-meta">
+            <span class="${job.ok ? "badge-ok" : "badge-err"}">${job.ok ? "OK" : "FAIL"}</span>
+            <span>${sizeTxt}</span>
+          </div>
+        `;
+        div.addEventListener("click", () => selectJob(job));
+        jobListEl.appendChild(div);
+      }
+    }
+
+    async function loadJobs(autoSelect = false) {
+      try {
+        const res = await fetch("/api/jobs");
+        const data = await res.json();
+        jobsCache = data.jobs || [];
+        renderJobList();
+        if (autoSelect && jobsCache.length) {
+          const target = jobsCache.find((j) => j.job_id === activeJobId) || jobsCache[0];
+          selectJob(target);
+        }
+      } catch (e) {
+        jobListEl.textContent = `Failed to load jobs: ${e}`;
+      }
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", () => loadJobs(false));
+    document.getElementById("resetCamBtn").addEventListener("click", () => currentGroup && fitCamera(currentGroup));
+    document.getElementById("wireframeBtn").addEventListener("click", () => {
+      wireframe = !wireframe;
+      applyWireframe();
+    });
+    document.getElementById("togglePngBtn").addEventListener("click", () => {
+      if (!previewImg.getAttribute("src")) return;
+      previewModal.style.display = previewModal.style.display === "block" ? "none" : "block";
+    });
+
+    window.addEventListener("resize", () => {
+      camera.aspect = viewport.clientWidth / viewport.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(viewport.clientWidth, viewport.clientHeight);
+    });
+
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+    loadJobs(true);
+  </script>
+</body>
+</html>
