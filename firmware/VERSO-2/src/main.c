@@ -53,9 +53,16 @@
 #define K_DIV_PATH_A     100.8      /* (499k + 499k + 10.0k) / 10.0k */
 #define R_DIV_PATH_A     1008000.0  /* 1.008 MOhm */
 #define K_DIV_CH12       3.0        /* (20.0k + 10.0k) / 10.0k */
-#define R_REF_LO_OHM     1000.0     /* 1.00 kOhm 0.1% */
-#define R_REF_HI_OHM     300000.0   /* 300 kOhm 0.1% */
+#define R_REF_LO_OHM     1006.0     /* 1.00 kOhm 0.1% + ~6 Ohm SN74LVC1G3157 R_ON */
+#define R_REF_HI_OHM     300006.0   /* 300 kOhm 0.1% + ~6 Ohm SN74LVC1G3157 R_ON */
 #define OHM_OV_LIMIT_V   3.5        /* Live over-voltage cutoff in OHM/CONT/DIODE */
+
+/* Per-Gain Calibration (SN-02 Rev1.0 verified +/-24V & +/-5V) */
+#define CAL_G2_GAIN_DEFAULT   1.010746  /* Compensates ADS131M04 Gain=2 Zin (-1.06%) */
+#define CAL_G2_OFF_DEFAULT    0.112750  /* Gain=2 zero offset before gain scale (V) */
+#define CAL_G16_GAIN_DEFAULT  0.999665  /* Gain=16 precharge buffer scale */
+#define CAL_G16_OFF_DEFAULT   0.018460  /* Gain=16 zero offset before gain scale (V) */
+#define CAL_CH1_TO_CH2_RATIO  0.998315  /* Equalizes VCLMP/VEX divider & ADC channel gain */
 
 /* Watchdog Auto-BOOTSEL Safety Net */
 #define WDT_MAGIC        0x56324253u /* "V2BS" */
@@ -89,9 +96,22 @@ static uint32_t g_rate_hz = 20;
 static bool g_stream_enabled = true;
 static float g_cont_threshold_ohm = 50.0f;
 
-/* Calibration (runtime adjustable via CAL_DCV) */
+/* Calibration (per-gain defaults baked in; runtime trimmable via CAL_DCV) */
 static double g_dcv_gain_cal = 1.0;
 static double g_dcv_offset_v = 0.0;
+
+static inline double convert_ch0_to_vj1(double v0_adc, uint8_t gain_code) {
+    double raw_vj1 = v0_adc * K_DIV_PATH_A;
+    double cal_vj1;
+    if (gain_code <= 2u) {
+        /* Gain = 1, 2, 4 (switched-capacitor Zin mode) */
+        cal_vj1 = (raw_vj1 + CAL_G2_OFF_DEFAULT) * CAL_G2_GAIN_DEFAULT;
+    } else {
+        /* Gain = 8..128 (high-Z precharge buffer mode) */
+        cal_vj1 = (raw_vj1 + CAL_G16_OFF_DEFAULT) * CAL_G16_GAIN_DEFAULT;
+    }
+    return cal_vj1 * g_dcv_gain_cal + g_dcv_offset_v;
+}
 
 /* Hardware & diagnostics state */
 static ads131m04_state_t g_adc;
@@ -286,8 +306,8 @@ static void print_raw(void) {
     double v0 = ads131m04_counts_to_volts(fr.ch[0], g_adc.ch0_gain_code);
     double v1 = ads131m04_counts_to_volts(fr.ch[1], 0u);
     double v2 = ads131m04_counts_to_volts(fr.ch[2], 0u);
-    double vj1 = v0 * K_DIV_PATH_A * g_dcv_gain_cal + g_dcv_offset_v;
-    double vclmp = v1 * K_DIV_CH12;
+    double vj1 = convert_ch0_to_vj1(v0, g_adc.ch0_gain_code);
+    double vclmp = v1 * K_DIV_CH12 * CAL_CH1_TO_CH2_RATIO;
     double vex = v2 * K_DIV_CH12;
 
     printf("OK,RAW,CH0=%ld,CH1=%ld,CH2=%ld,CH3=%ld,V0_MV=%.4f,V1_MV=%.4f,V2_MV=%.4f,VJ1=%.5f,VCLMP=%.5f,VEX=%.5f,G0=%u\n",
@@ -536,8 +556,8 @@ static bool read_averaged_voltages(int n_avg, double *out_vj1, double *out_vclmp
         sum_v2 += ads131m04_counts_to_volts(fr.ch[2], 0u);
     }
     double inv = 1.0 / (double)n_avg;
-    *out_vj1   = (sum_v0 * inv) * K_DIV_PATH_A * g_dcv_gain_cal + g_dcv_offset_v;
-    *out_vclmp = (sum_v1 * inv) * K_DIV_CH12;
+    *out_vj1   = convert_ch0_to_vj1(sum_v0 * inv, g_adc.ch0_gain_code);
+    *out_vclmp = (sum_v1 * inv) * K_DIV_CH12 * CAL_CH1_TO_CH2_RATIO;
     *out_vex   = (sum_v2 * inv) * K_DIV_CH12;
     return true;
 }
