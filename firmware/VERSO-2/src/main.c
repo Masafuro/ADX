@@ -211,6 +211,10 @@ static void str_to_upper(char *s) {
 
 static void apply_mode_afe(verso_mode_t m) {
     g_ohm_manual_override = false;
+    buzzer_set(false);
+    if (!g_led_manual_override) {
+        gpio_put(PIN_LED_ALERT, 0);
+    }
 #if !VERSO2_SIM
     switch (m) {
         case MODE_DCV:
@@ -791,9 +795,15 @@ int main(void) {
         if (g_stream_enabled && stdio_usb_connected() && (now_ms - last_sample_ms >= interval_ms)) {
             last_sample_ms = now_ms;
             emit_sample(now_ms);
-        } else if (!stdio_usb_connected() && !g_led_manual_override) {
-            /* Gentle heartbeat when waiting for USB host */
-            gpio_put(PIN_LED_STAT, ((now_ms / 1000u) % 2u) == 0 ? 1 : 0);
+        } else if (!stdio_usb_connected()) {
+            /* Safe idle when USB CDC host disconnects: silence buzzer & clear alert */
+            if (g_beep_until_ms == 0) {
+                buzzer_set(false);
+            }
+            if (!g_led_manual_override) {
+                gpio_put(PIN_LED_STAT, ((now_ms / 1000u) % 2u) == 0 ? 1 : 0);
+                gpio_put(PIN_LED_ALERT, 0);
+            }
         }
 
         sleep_us(500);
