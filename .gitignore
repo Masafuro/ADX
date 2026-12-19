@@ -67,6 +67,17 @@ Thumbs.db
 *~
 *.swp
 
+# ==========================================
+# Large Media / Raw Video Footage
+# ==========================================
+**/movie/
+*.mp4
+*.MP4
+*.lrf
+*.LRF
+*.mov
+*.MOV
+
 # VSCode: ignore workspace storage and user cache, keep configs
 .vscode/*
 !.vscode/settings.json
