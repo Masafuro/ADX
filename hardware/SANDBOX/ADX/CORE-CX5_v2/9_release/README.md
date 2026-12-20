@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # Gate 9 (`9_release/`): 最終製造バイナリ検証・独立監査・リリース凍結
 
 - **プロジェクト**: `Sandbox_ADX_CORE_CX5_v2_91596`
-- **ステータス**: **`REVIEW_READY`**（最終 **`9_release/approval.md`** ご承認待ち）
+- **ステータス**: **`FROZEN`**（2026-12-21 01:00 `masafuro` 承認済：[`approval.md`](approval.md)）
 - **独立監査判定**: **`PASS WITH ADVISORIES`（ブロッキング問題 `0` 件）**
 
 ---
