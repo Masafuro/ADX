@@ -8,7 +8,7 @@ window.PROTOTYPE_COPY = {
     'common.proto.badge': 'MOCK',
     'common.proto.tip': 'Toggle DEV MODE in the footer to inspect element keys',
     'common.nav.arle.home': 'Entrance',
-    'common.nav.arle.adx': 'Open Lab (ADX)',
+    'common.nav.arle.adx': 'ADX',
     'common.nav.arle.projects': 'Exhibition',
     'common.nav.adx.back': '← ARLE.cc',
     'common.nav.adx.overview': 'Overview',
@@ -25,7 +25,7 @@ window.PROTOTYPE_COPY = {
 
     /* ARLE.cc Entrance (/) — Quiet Foyer */
     'arle.home.eyebrow': 'ARLE.CC // ENTRANCE',
-    'arle.home.lead': 'A quiet foyer into an open hardware lab and a curated gallery of independent works.',
+    'arle.home.lead': 'An applied hardware lab.',
     'arle.home.artwork.a.title': 'Study A — The Absent Workbench',
     'arle.home.artwork.a.note': 'Caliper, open enclosure, drafting paper. Human presence without a figure.',
     'arle.home.artwork.b.title': 'Study B — Architecture, Light & Harbor Mist',
@@ -184,7 +184,7 @@ window.PROTOTYPE_COPY = {
     'common.proto.badge': 'MOCK',
     'common.proto.tip': '要素キーの確認はフッターの DEV MODE ボタンから切替',
     'common.nav.arle.home': 'エントランス',
-    'common.nav.arle.adx': '見学可能なラボ（ADX）',
+    'common.nav.arle.adx': 'ADX',
     'common.nav.arle.projects': '展示室',
     'common.nav.adx.back': '← ARLE.cc',
     'common.nav.adx.overview': '概要',
@@ -201,7 +201,7 @@ window.PROTOTYPE_COPY = {
 
     /* ARLE.cc Entrance (/) — Quiet Foyer */
     'arle.home.eyebrow': 'ARLE.CC // エントランス',
-    'arle.home.lead': '見学可能なオープンハードウェア・ラボと、その他の作品が並ぶ展示室への静かな前室。',
+    'arle.home.lead': '応用ハードウェア・ラボ。',
     'arle.home.artwork.a.title': '試作 A — 不在の作業台',
     'arle.home.artwork.a.note': 'ノギス、開きかけの箱、折った製図紙。人は不在だが、思考の気配が残る。',
     'arle.home.artwork.b.title': '試作 B — 建築・光・港の霧',
