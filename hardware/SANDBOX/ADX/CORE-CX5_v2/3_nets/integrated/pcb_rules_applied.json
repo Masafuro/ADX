@@ -1,0 +1,228 @@
+{
+  "schema_version": "2.0",
+  "appliedAt": "2026-12-20T14:37:46.635Z",
+  "project": "Sandbox_ADX_CORE_CX5_v2_91596",
+  "projectUuid": "ca4594ac9ef735e1bac1b39ea9eafc31a3a9c2b8d5a11202be8647d77d7b0045",
+  "pcbUuid": "e59225a77e251a86",
+  "source_sheets_sha256": {
+    "S01_USB_POW_6P": "86a0ccecb64cf35110d4f0d34880d3e365bfcf7f5ff225285e1e5e19829659e0",
+    "S02_EFUSE_SY6280": "1445a6bdd26262d36f7820123267092205b0ab621b0747a86b50ff8cae488a98",
+    "S03_SW_POW": "297170fdc7d41094e0ad541d01cacb6d65d99b0ed5ba2ac6f0ded0fc240356d3",
+    "S04_LDO_ME6211": "a6a3a5f689567288ec0356859516822564a96f51b67650c741aea06731bc1179",
+    "S05_USB_COM_16P": "3344acaeebb1c22197b584c10f917210bff9e8dac267d6becf4650d3e7b77106",
+    "S06_USB_COM_ESD": "4f359b03e47df855d655d48f0db3d3bb8a41d031ac8f5630a5deac5236b9b25d",
+    "S07_MCU_CH32X035": "d25cdd1ccd827dfbe1ea09c4145f145213abf5d3524a2bfbb14c02f4860a1e1e",
+    "S08_SW_UF2_BOOT": "3423740f6c70476de955e7e6a0cb00e5f99c6546842ada1541fb946b318447d3",
+    "S09_SW_ROM_BOOT": "f89207ae1f8e49016c662a11304fc0c2baf8394a1e1a70eedc19bcab322361a5",
+    "S10_BUS_IDC20P": "53c833d73a4dc94519dff3e2c9624819ca3b3e153e53f81f30c598d186438e5c",
+    "S11_DBG_SDI_4P": "ffb32263234daa97d3c8f9b5f54c55035e1fb7cefaa0c1bbe253d8f2d0f8f9ae"
+  },
+  "result": {
+    "importOk": true,
+    "pcbCompCount": 41,
+    "pcbDesignators": [
+      "CN1001",
+      "J0101",
+      "J0501",
+      "J1101",
+      "LED0401",
+      "LED0701",
+      "LED0702",
+      "NT0101",
+      "NT0102",
+      "NT0201",
+      "NT0202",
+      "NT0301",
+      "NT0401",
+      "NT0701",
+      "N_C0201",
+      "N_C0202",
+      "N_C0401",
+      "N_C0402",
+      "N_C0403",
+      "N_C0601",
+      "N_C0701",
+      "N_C0702",
+      "R0101",
+      "R0102",
+      "R0201",
+      "R0202",
+      "R0401",
+      "R0501",
+      "R0502",
+      "R0701",
+      "R0702",
+      "R0703",
+      "R0801",
+      "R0901",
+      "SW0301",
+      "SW0801",
+      "SW0901",
+      "U0201",
+      "U0401",
+      "U0601",
+      "U0701"
+    ],
+    "ntPcbComps": [
+      "NT0101",
+      "NT0102",
+      "NT0201",
+      "NT0202",
+      "NT0301",
+      "NT0401",
+      "NT0701"
+    ],
+    "pcbNetCount": 40,
+    "pcbNetNames": [
+      "3V3",
+      "3V3_MCU",
+      "ADX_P01_AIN",
+      "ADX_P02_EXTCLK",
+      "ADX_P03_DE",
+      "ADX_P04_TX",
+      "ADX_P05_RX",
+      "ADX_P06_SCL",
+      "ADX_P07_SDA",
+      "ADX_P08_CS",
+      "ADX_P09_MOSI",
+      "ADX_P10_MISO",
+      "ADX_P11_SCK",
+      "GND",
+      "LED_PWR_A",
+      "LED_USER1_A",
+      "LED_USER2_A",
+      "MCU_LED1",
+      "MCU_LED2",
+      "POW_SW_EN",
+      "ROM_BOOT_SW",
+      "SDI_SWCLK",
+      "SDI_SWDIO",
+      "SW_POW_VIN",
+      "SY6280_ISET",
+      "UF2_BOOT",
+      "USB_COM_CC1",
+      "USB_COM_CC2",
+      "USB_COM_VBUS",
+      "USB_DN",
+      "USB_DP",
+      "USB_POW_CC1",
+      "USB_POW_CC2",
+      "USB_POW_VBUS",
+      "USB_POW_VBUS_IN_IC",
+      "USB_POW_VBUS_PINA",
+      "USB_POW_VBUS_PINB",
+      "VBUS",
+      "VBUS_LDO_IN",
+      "VBUS_OUT_IC"
+    ],
+    "overwriteCfgOk": true,
+    "saveCfgOk": true,
+    "overwriteNetRulesOk": true,
+    "classCreateResults": [
+      {
+        "name": "GND",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "name": "POWER_2A",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "name": "POWER_1A_PIN",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "name": "POWER_IC_PIN",
+        "count": 3,
+        "ok": true
+      },
+      {
+        "name": "POWER_LOGIC",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "name": "MCU_VDD_FINE",
+        "count": 1,
+        "ok": true
+      },
+      {
+        "name": "USB_DIFF",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "name": "COPLANAR_SIG",
+        "count": 2,
+        "ok": true
+      },
+      {
+        "name": "STD_SIG",
+        "count": 26,
+        "ok": true
+      }
+    ],
+    "diffCreateResults": [
+      {
+        "name": "USB_FS",
+        "pos": "USB_DP",
+        "neg": "USB_DN",
+        "ok": true
+      }
+    ],
+    "colorOkCount": 40,
+    "colorFailList": [],
+    "liveFootprintPadDrcErrorCount": 0,
+    "liveFootprintPadDrcErrors": [],
+    "readbackClassesCount": 9,
+    "readbackDiffs": [
+      {
+        "name": "USB_FS",
+        "positiveNet": "USB_DP",
+        "negativeNet": "USB_DN"
+      }
+    ],
+    "readbackCfgName": "自定义配置14",
+    "readbackTrackRuleKeys": [
+      "copperThickness1oz",
+      "copperThickness2oz",
+      "TRK_GND",
+      "TRK_POWER_2A",
+      "TRK_POWER_1A_PIN",
+      "TRK_POWER_IC_PIN",
+      "TRK_POWER_LOGIC",
+      "TRK_MCU_VDD_FINE",
+      "TRK_USB_DIFF",
+      "TRK_COPLANAR_SIG",
+      "TRK_STD_SIG"
+    ],
+    "readbackViaRuleKeys": [
+      "viaSize",
+      "VIA_GND",
+      "VIA_POWER_2A",
+      "VIA_POWER_1A_PIN",
+      "VIA_POWER_IC_PIN",
+      "VIA_POWER_LOGIC",
+      "VIA_MCU_VDD_FINE",
+      "VIA_USB_DIFF",
+      "VIA_COPLANAR_SIG",
+      "VIA_STD_SIG"
+    ],
+    "readbackSpacingRuleKeys": [
+      "copperThickness1oz",
+      "copperThickness2oz",
+      "CLR_GND",
+      "CLR_POWER_2A",
+      "CLR_POWER_1A_PIN",
+      "CLR_POWER_IC_PIN",
+      "CLR_POWER_LOGIC",
+      "CLR_MCU_VDD_FINE",
+      "CLR_USB_DIFF",
+      "CLR_COPLANAR_SIG",
+      "CLR_STD_SIG"
+    ]
+  }
+}

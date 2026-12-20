@@ -1,0 +1,470 @@
+{
+  "schema_version": "2.0",
+  "andon_gate": "G4",
+  "project": "Sandbox_ADX_CORE_CX5_v2_91596",
+  "projectUuid": "ca4594ac9ef735e1bac1b39ea9eafc31a3a9c2b8d5a11202be8647d77d7b0045",
+  "pcbUuid": "e59225a77e251a86",
+  "source_sheets_sha256": {
+    "S01_USB_POW_6P": "86a0ccecb64cf35110d4f0d34880d3e365bfcf7f5ff225285e1e5e19829659e0",
+    "S02_EFUSE_SY6280": "1445a6bdd26262d36f7820123267092205b0ab621b0747a86b50ff8cae488a98",
+    "S03_SW_POW": "297170fdc7d41094e0ad541d01cacb6d65d99b0ed5ba2ac6f0ded0fc240356d3",
+    "S04_LDO_ME6211": "a6a3a5f689567288ec0356859516822564a96f51b67650c741aea06731bc1179",
+    "S05_USB_COM_16P": "3344acaeebb1c22197b584c10f917210bff9e8dac267d6becf4650d3e7b77106",
+    "S06_USB_COM_ESD": "4f359b03e47df855d655d48f0db3d3bb8a41d031ac8f5630a5deac5236b9b25d",
+    "S07_MCU_CH32X035": "d25cdd1ccd827dfbe1ea09c4145f145213abf5d3524a2bfbb14c02f4860a1e1e",
+    "S08_SW_UF2_BOOT": "3423740f6c70476de955e7e6a0cb00e5f99c6546842ada1541fb946b318447d3",
+    "S09_SW_ROM_BOOT": "f89207ae1f8e49016c662a11304fc0c2baf8394a1e1a70eedc19bcab322361a5",
+    "S10_BUS_IDC20P": "53c833d73a4dc94519dff3e2c9624819ca3b3e153e53f81f30c598d186438e5c",
+    "S11_DBG_SDI_4P": "ffb32263234daa97d3c8f9b5f54c55035e1fb7cefaa0c1bbe253d8f2d0f8f9ae"
+  },
+  "mechanical": {
+    "form_factor": "8858 v0.2",
+    "width_mm": 88.0,
+    "height_mm": 58.0,
+    "corner_radius_mm": 4.0,
+    "m3_mounting_holes": [
+      {
+        "name": "MH1",
+        "x_mm": 6.0,
+        "y_mm": 6.0,
+        "drill_mm": 3.3
+      },
+      {
+        "name": "MH2",
+        "x_mm": 6.0,
+        "y_mm": 52.0,
+        "drill_mm": 3.3
+      },
+      {
+        "name": "MH3",
+        "x_mm": 82.0,
+        "y_mm": 6.0,
+        "drill_mm": 3.3
+      },
+      {
+        "name": "MH4",
+        "x_mm": 82.0,
+        "y_mm": 52.0,
+        "drill_mm": 3.3
+      }
+    ],
+    "optical_markers_reserved": [
+      {
+        "id": "M1",
+        "x_mm": 6.0,
+        "y_mm": 44.0
+      },
+      {
+        "id": "M2",
+        "x_mm": 82.0,
+        "y_mm": 44.0
+      },
+      {
+        "id": "M3",
+        "x_mm": 6.0,
+        "y_mm": 14.0
+      },
+      {
+        "id": "M4",
+        "x_mm": 82.0,
+        "y_mm": 14.0
+      }
+    ]
+  },
+  "validation": {
+    "body_overlap_count": 0,
+    "pad_keepout_violation_count": 0,
+    "key_distances_mm": {
+      "NT0201.2 -> U0201.5 (F-04 <=1.0? target short)": 1.154,
+      "NT0202.2 -> U0201.1 (F-04 <=1.0? target short)": 1.154,
+      "N_C0201.1 -> U0201.5": 3.736,
+      "N_C0202.1 -> U0201.1": 3.737,
+      "N_C0401.1 -> U0401.1 (F-01)": 2.534,
+      "N_C0402.1 -> U0401.5": 2.572,
+      "N_C0403.1 -> U0401.5": 2.813,
+      "N_C0601.1 -> U0601.5 (USB_COM_VBUS)": 1.603,
+      "NT0701.2 -> U0701.2 (3V3_MCU)": 1.299,
+      "N_C0701.1 -> NT0701.2 (100nF)": 1.972,
+      "R0901.2 -> U0701.27 (F-02 USB_DP)": 1.695,
+      "U0601.3 -> J0501.A6 (USB_DP)": 4.392,
+      "U0601.1 -> J0501.A7 (USB_DN)": 4.392,
+      "U0601.4 -> U0701.27 (USB_DP)": 10.054,
+      "U0601.6 -> U0701.26 (USB_DN)": 10.143,
+      "CN1001.1 world": [
+        32.57,
+        45.731
+      ]
+    }
+  },
+  "placements": [
+    {
+      "ref": "CN1001",
+      "x": 44.0,
+      "y": 47.0,
+      "rot": 180,
+      "lock": "hard",
+      "zone": "BUS_REAR",
+      "note": "C9144 Box Header, +Y rear opening, Pin 1 at (32.570, 45.731) mm"
+    },
+    {
+      "ref": "SW0901",
+      "x": 16.5,
+      "y": 2.15,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "FRONT_IO",
+      "note": "ROM ISP BOOT (PC17), actuator -Y"
+    },
+    {
+      "ref": "SW0801",
+      "x": 26.0,
+      "y": 2.15,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "FRONT_IO",
+      "note": "UF2 BOOT (PC0), actuator -Y"
+    },
+    {
+      "ref": "J0501",
+      "x": 38.0,
+      "y": 4.05,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "FRONT_IO",
+      "note": "USB-COM 16P, ~+0.93mm front overhang, front slot pad edge Y=0.522mm (clear of EDGE_B 0.508mm)"
+    },
+    {
+      "ref": "SW0301",
+      "x": 52.5,
+      "y": 2.65,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "FRONT_IO",
+      "note": "POW_SW / HW RESET (MSK12C02), knob -Y (+1.00mm overhang)"
+    },
+    {
+      "ref": "J0101",
+      "x": 67.5,
+      "y": 3.5,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "FRONT_IO",
+      "note": "USB-POW 6P, +1.12mm front overhang, front slot pad edge Y=0.87mm"
+    },
+    {
+      "ref": "R0101",
+      "x": 65.5,
+      "y": 8.0,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S01_USB_POW",
+      "note": "5.1k CC1 Rd close to J0101.A5"
+    },
+    {
+      "ref": "R0102",
+      "x": 69.5,
+      "y": 8.0,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S01_USB_POW",
+      "note": "5.1k CC2 Rd close to J0101.B5"
+    },
+    {
+      "ref": "NT0101",
+      "x": 72.5,
+      "y": 9.0,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S01_USB_POW",
+      "note": "ADX_RED_150_070: J0101.A9 (0.70mm) -> USB_POW_VBUS (1.20mm)"
+    },
+    {
+      "ref": "NT0102",
+      "x": 62.5,
+      "y": 9.0,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S01_USB_POW",
+      "note": "ADX_RED_150_070: J0101.B9 (0.70mm) -> USB_POW_VBUS (1.20mm)"
+    },
+    {
+      "ref": "NT0301",
+      "x": 51.0,
+      "y": 7.4,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S03_SW_POW",
+      "note": "ADX_RED_150_070: USB_POW_VBUS (1.20mm) -> SW_POW_VIN (0.40mm)"
+    },
+    {
+      "ref": "U0201",
+      "x": 67.5,
+      "y": 19.0,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S02_EFUSE",
+      "note": "SY6280AAAC 5V/2A eFuse; P5(IN) faces -Y, P1(OUT) faces +Y, P4(EN) faces SW0301"
+    },
+    {
+      "ref": "NT0201",
+      "x": 68.45,
+      "y": 16.0,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S02_EFUSE",
+      "note": "ADX_RED_150_070: USB_POW_VBUS (1.20mm) -> IN_IC (0.40mm), <=1.0mm neck to U0201.5 (F-04)"
+    },
+    {
+      "ref": "N_C0201",
+      "x": 71.8,
+      "y": 15.2,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S02_EFUSE",
+      "note": "10uF 0805 IN decoupling close to NT0201/U0201.5"
+    },
+    {
+      "ref": "NT0202",
+      "x": 68.45,
+      "y": 22.0,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S02_EFUSE",
+      "note": "ADX_RED_150_070: VBUS (1.20mm) -> OUT_IC (0.40mm), <=1.0mm neck to U0201.1 (F-04)"
+    },
+    {
+      "ref": "N_C0202",
+      "x": 71.8,
+      "y": 22.8,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S02_EFUSE",
+      "note": "10uF 0805 OUT decoupling close to NT0202/U0201.1"
+    },
+    {
+      "ref": "R0201",
+      "x": 63.0,
+      "y": 21.0,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "S02_EFUSE",
+      "note": "3.3k ISET close to U0201.3"
+    },
+    {
+      "ref": "R0202",
+      "x": 62.5,
+      "y": 15.8,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "S02_EFUSE",
+      "note": "10k EN pull-up between SW0301 and U0201.4"
+    },
+    {
+      "ref": "U0401",
+      "x": 61.0,
+      "y": 32.0,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S04_LDO",
+      "note": "ME6211C33M5G-N; VIN/CE face +X (VBUS), VOUT faces -X (MCU 3V3)"
+    },
+    {
+      "ref": "NT0401",
+      "x": 65.5,
+      "y": 31.0,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S04_LDO",
+      "note": "ADX_RED_150_070: VBUS (1.20mm) -> VBUS_LDO_IN (0.40mm)"
+    },
+    {
+      "ref": "N_C0401",
+      "x": 62.8,
+      "y": 27.6,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S04_LDO",
+      "note": "1uF 0805 VIN decoupling directly beside U0401.1 (F-01)"
+    },
+    {
+      "ref": "N_C0402",
+      "x": 57.5,
+      "y": 29.0,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S04_LDO",
+      "note": "1uF 0805 VOUT decoupling directly beside U0401.5"
+    },
+    {
+      "ref": "N_C0403",
+      "x": 56.8,
+      "y": 32.6,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S04_LDO",
+      "note": "100nF 0603 VOUT bypass beside U0401.5"
+    },
+    {
+      "ref": "R0401",
+      "x": 69.0,
+      "y": 35.5,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "S04_LDO",
+      "note": "1k PWR LED resistor"
+    },
+    {
+      "ref": "LED0401",
+      "x": 74.0,
+      "y": 35.5,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S04_LDO",
+      "note": "PWR LED (KT-0805G, green), visible right side"
+    },
+    {
+      "ref": "R0501",
+      "x": 34.0,
+      "y": 8.8,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S05_USB_COM",
+      "note": "5.1k CC1 Rd close to J0501.A5"
+    },
+    {
+      "ref": "R0502",
+      "x": 42.0,
+      "y": 8.8,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S05_USB_COM",
+      "note": "5.1k CC2 Rd close to J0501.B5"
+    },
+    {
+      "ref": "U0601",
+      "x": 38.0,
+      "y": 11.8,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "S06_ESD",
+      "note": "USBLC6-2SC6 directly inline between J0501 and U0701"
+    },
+    {
+      "ref": "N_C0601",
+      "x": 38.0,
+      "y": 15.25,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S06_ESD",
+      "note": "100nF 0603 isolated USB_COM_VBUS bypass adjacent to U0601.5 (vertical = clear parallel USB_DP/DN lanes)"
+    },
+    {
+      "ref": "U0701",
+      "x": 38.0,
+      "y": 25.0,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "CH32X035G8U6 QFN-28; USB_DP/DN face -Y (U0601), SPI faces +Y (CN1001), 3V3_MCU faces +X (U0401)"
+    },
+    {
+      "ref": "NT0701",
+      "x": 41.8,
+      "y": 24.2,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "ADX_RED_040_020: 3V3 (0.40mm) -> 3V3_MCU (0.20mm), directly beside U0701.2"
+    },
+    {
+      "ref": "N_C0701",
+      "x": 42.3,
+      "y": 21.8,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "100nF 0603 MCU VDD bypass directly beside NT0701/U0701.2"
+    },
+    {
+      "ref": "N_C0702",
+      "x": 48.0,
+      "y": 24.5,
+      "rot": 270,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "4.7uF 1206 MCU bulk bypass"
+    },
+    {
+      "ref": "R0901",
+      "x": 39.2,
+      "y": 20.6,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S09_ROM_BOOT",
+      "note": "1k ROM ISP series R directly beside U0701.27 (USB_DP) per F-02!"
+    },
+    {
+      "ref": "R0801",
+      "x": 44.5,
+      "y": 27.5,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S08_UF2_BOOT",
+      "note": "10k UF2 BOOT pull-up close to U0701.3"
+    },
+    {
+      "ref": "R0703",
+      "x": 33.5,
+      "y": 21.5,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "10k SWDIO pull-up close to U0701.25"
+    },
+    {
+      "ref": "R0701",
+      "x": 28.0,
+      "y": 25.4,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "1k USER1 LED resistor close to U0701.17"
+    },
+    {
+      "ref": "LED0701",
+      "x": 22.5,
+      "y": 25.4,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "USER1 LED (KT-0805Y, yellow)"
+    },
+    {
+      "ref": "R0702",
+      "x": 28.0,
+      "y": 28.4,
+      "rot": 180,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "1k USER2 LED resistor close to U0701.18"
+    },
+    {
+      "ref": "LED0702",
+      "x": 22.5,
+      "y": 28.4,
+      "rot": 0,
+      "lock": "collab",
+      "zone": "S07_MCU",
+      "note": "USER2 LED (KT-0805Y, yellow)"
+    },
+    {
+      "ref": "J1101",
+      "x": 15.5,
+      "y": 25.5,
+      "rot": 90,
+      "lock": "collab",
+      "zone": "S11_SDI",
+      "note": "KH-2.54PH180-1X4P-L11.5 vertical debug header (clear of M1/M3/CN1001)"
+    }
+  ]
+}

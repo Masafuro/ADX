@@ -84,10 +84,10 @@ hardware/SANDBOX/ADX/CORE-CX5_v2/
 ## 5. 進捗トラッカー（G0 → G9）
 
 - [x] **G0**：環境プリフライト・仕様全項目確定・`parts.sqlite` 構築＆原本 PDF・EasyEDA 実測完備 → `plan/approval.md` 凍結
-- [ ] **G1**：`1_architecture/` 全体契約・3M 親頁マニフェスト・初期記名規約・`NT*` マップ → `1_architecture/approval.md`
-- [ ] **G2**：`2_pages/` `Schematic Ranking`・PBP 生成・毎頁独立 PDF 監査・バッチ検収 → `2_pages/approval.md`
-- [ ] **G3**：`3_nets/` 統合・`One Net, One Rule`・パッド幅事前監査・BOM ロック・横断監査 → `3_nets/approval.md`
-- [ ] **G4**：`4_preplace/` `8858 v0.2` 禁止帯・協働 Pre-Place → `4_preplace/approval.md`
+- [x] **G1**：`1_architecture/` 全体契約・3M 親頁マニフェスト・初期記名規約・`NT*` マップ → `1_architecture/approval.md`
+- [x] **G2**：`2_pages/` `Schematic Ranking`・PBP 生成・毎頁独立 PDF 監査・バッチ検収 → `2_pages/approval.md`
+- [x] **G3**：`3_nets/` 統合・`One Net, One Rule`・パッド幅事前監査・BOM ロック・横断監査 → `3_nets/approval.md`
+- [x] **G4**：`4_preplace/` `8858 v0.2` 禁止帯・協働 Pre-Place → `4_preplace/approval.md`
 - [ ] **G5**：`5_route/` 厳密 Net Ranking・小バッチ協働配線・`NT*` 同期 → `5_route/approval.md`
 - [ ] **G6**：`6_finish/` 電気的フィニッシュ・Total DRC `0` → `6_finish/approval.md`
 - [ ] **G7**：`7_total_finish/` トータル銅箔フィニッシュ・`copper_lock_sha256` 確定 → `7_total_finish/approval.md`

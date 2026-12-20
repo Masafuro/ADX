@@ -1,0 +1,433 @@
+{
+  "appliedAt": "2026-12-20T15:08:38.252Z",
+  "createdTracks": 81,
+  "createdVias": 25,
+  "nonConnErrorCount": 37,
+  "nonConnErrors": [
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (UF2_BOOT): e713",
+      "obj2": "Track (3V3_MCU): e364",
+      "param": {
+        "minDistance": "7.8mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (USB_COM_CC1): e735",
+      "obj2": "Track (USB_COM_VBUS): e700",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (USB_COM_CC2): e739",
+      "obj2": "Track (USB_COM_VBUS): e707",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED1): e745",
+      "obj2": "Track (ADX_P06_SCL): e795",
+      "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED1): e745",
+      "obj2": "Track (MCU_LED2): e749",
+      "param": {
+        "minDistance": "7.8mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED1): e747",
+      "obj2": "Track (ADX_P03_DE): e815",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED2): e749",
+      "obj2": "Track (ADX_P06_SCL): e795",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P07_SDA): e799",
+      "obj2": "Track (MCU_LED2): e749",
+      "param": {
+        "minDistance": "2mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P03_DE): e815",
+      "obj2": "Track (MCU_LED2): e752",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ROM_BOOT_SW): e709",
+      "obj2": "Track (3V3): e391",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED1): e746",
+      "obj2": "Track (MCU_LED2): e750",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_USB_DIFF",
+      "obj1": "Track (USB_DP): e304",
+      "obj2": "Via (ROM_BOOT_SW): e107",
+      "param": {
+        "minDistance": "2mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_USB_DIFF",
+      "obj1": "Track (USB_DP): e305",
+      "obj2": "Via (ROM_BOOT_SW): e107",
+      "param": {
+        "minDistance": "2mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_MCU_VDD_FINE",
+      "obj1": "Track (3V3_MCU): e364",
+      "obj2": "Via (UF2_BOOT): e109",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_COPLANAR_SIG",
+      "obj1": "Track (ADX_P01_AIN): e764",
+      "obj2": "Via (UF2_BOOT): e109",
+      "param": {
+        "minDistance": "7.9mil",
+        "shouldBe": ">= 11.8mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_MCU_VDD_FINE",
+      "obj1": "Track (3V3_MCU): e365",
+      "obj2": "Via (UF2_BOOT): e109",
+      "param": {
+        "minDistance": "0.4mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_COPLANAR_SIG",
+      "obj1": "Track (ADX_P01_AIN): e765",
+      "obj2": "Via (UF2_BOOT): e109",
+      "param": {
+        "minDistance": "7.9mil",
+        "shouldBe": ">= 11.8mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P06_SCL): e795",
+      "obj2": "Via (MCU_LED1): e114",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED2): e749",
+      "obj2": "Via (MCU_LED1): e114",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P03_DE): e815",
+      "obj2": "Via (MCU_LED1): e115",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P07_SDA): e799",
+      "obj2": "Via (MCU_LED2): e116",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P03_DE): e815",
+      "obj2": "Via (MCU_LED2): e117",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_POWER_LOGIC",
+      "obj1": "Track (3V3): e391",
+      "obj2": "Via (ROM_BOOT_SW): e107",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Track to Via",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED1): e746",
+      "obj2": "Via (MCU_LED2): e116",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Hole to Track",
+      "rule": "CLR_MCU_VDD_FINE",
+      "obj1": "Track (3V3_MCU): e364",
+      "obj2": "Hole (UF2_BOOT): e109",
+      "param": {
+        "minDistance": "5.9mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Hole to Track",
+      "rule": "CLR_MCU_VDD_FINE",
+      "obj1": "Track (3V3_MCU): e365",
+      "obj2": "Hole (UF2_BOOT): e109",
+      "param": {
+        "minDistance": "6.4mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Hole to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P06_SCL): e795",
+      "obj2": "Hole (MCU_LED1): e114",
+      "param": {
+        "minDistance": "2mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Hole to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (MCU_LED2): e749",
+      "obj2": "Hole (MCU_LED1): e114",
+      "param": {
+        "minDistance": "5.9mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Hole to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P03_DE): e815",
+      "obj2": "Hole (MCU_LED1): e115",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    },
+    {
+      "cat": "Clearance Error",
+      "sub": "Hole to Track",
+      "rule": "CLR_STD_SIG",
+      "obj1": "Track (ADX_P07_SDA): e799",
+      "obj2": "Hole (MCU_LED2): e116",
+      "param": {
+        "minDistance": "0mil",
+        "shouldBe": ">= 7.9mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+      }
+    }
+  ],
+  "b2Unrouted": [],
+  "unroutedByNet": {
+    "UNKNOWN": 94
+  },
+  "saved": false
+}
