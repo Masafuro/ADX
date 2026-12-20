@@ -1,0 +1,206 @@
+[
+  {
+    "ref": "J0501",
+    "lcsc_id": "C36936538",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "c56a9d24a10b8825",
+    "x": 560,
+    "y": 440,
+    "actualRot": 0,
+    "pins": {
+      "17": {
+        "primitiveId": "c56a9d24a10b8825-e40",
+        "number": "17",
+        "name": "EH",
+        "x": 540,
+        "y": 360
+      },
+      "18": {
+        "primitiveId": "c56a9d24a10b8825-e36",
+        "number": "18",
+        "name": "EH",
+        "x": 580,
+        "y": 360
+      },
+      "19": {
+        "primitiveId": "c56a9d24a10b8825-e76",
+        "number": "19",
+        "name": "EH",
+        "x": 580,
+        "y": 530
+      },
+      "20": {
+        "primitiveId": "c56a9d24a10b8825-e80",
+        "number": "20",
+        "name": "EH",
+        "x": 540,
+        "y": 530
+      },
+      "B1": {
+        "primitiveId": "c56a9d24a10b8825-e4",
+        "number": "B1",
+        "name": "GND",
+        "x": 620,
+        "y": 390
+      },
+      "B4": {
+        "primitiveId": "c56a9d24a10b8825-e8",
+        "number": "B4",
+        "name": "VBUS",
+        "x": 620,
+        "y": 420
+      },
+      "B5": {
+        "primitiveId": "c56a9d24a10b8825-e12",
+        "number": "B5",
+        "name": "CC2",
+        "x": 620,
+        "y": 430
+      },
+      "B6": {
+        "primitiveId": "c56a9d24a10b8825-e16",
+        "number": "B6",
+        "name": "Dp2",
+        "x": 620,
+        "y": 440
+      },
+      "B7": {
+        "primitiveId": "c56a9d24a10b8825-e20",
+        "number": "B7",
+        "name": "Dn2",
+        "x": 620,
+        "y": 450
+      },
+      "B8": {
+        "primitiveId": "c56a9d24a10b8825-e24",
+        "number": "B8",
+        "name": "SBU2",
+        "x": 620,
+        "y": 460
+      },
+      "B9": {
+        "primitiveId": "c56a9d24a10b8825-e28",
+        "number": "B9",
+        "name": "VBUS",
+        "x": 620,
+        "y": 470
+      },
+      "B12": {
+        "primitiveId": "c56a9d24a10b8825-e32",
+        "number": "B12",
+        "name": "GND",
+        "x": 620,
+        "y": 500
+      },
+      "A1": {
+        "primitiveId": "c56a9d24a10b8825-e44",
+        "number": "A1",
+        "name": "GND",
+        "x": 500,
+        "y": 500
+      },
+      "A4": {
+        "primitiveId": "c56a9d24a10b8825-e48",
+        "number": "A4",
+        "name": "VBUS",
+        "x": 500,
+        "y": 470
+      },
+      "A5": {
+        "primitiveId": "c56a9d24a10b8825-e52",
+        "number": "A5",
+        "name": "CC1",
+        "x": 500,
+        "y": 460
+      },
+      "A6": {
+        "primitiveId": "c56a9d24a10b8825-e56",
+        "number": "A6",
+        "name": "Dp1",
+        "x": 500,
+        "y": 450
+      },
+      "A7": {
+        "primitiveId": "c56a9d24a10b8825-e60",
+        "number": "A7",
+        "name": "Dn1",
+        "x": 500,
+        "y": 440
+      },
+      "A8": {
+        "primitiveId": "c56a9d24a10b8825-e64",
+        "number": "A8",
+        "name": "SBU1",
+        "x": 500,
+        "y": 430
+      },
+      "A9": {
+        "primitiveId": "c56a9d24a10b8825-e68",
+        "number": "A9",
+        "name": "VBUS",
+        "x": 500,
+        "y": 420
+      },
+      "A12": {
+        "primitiveId": "c56a9d24a10b8825-e72",
+        "number": "A12",
+        "name": "GND",
+        "x": 500,
+        "y": 390
+      }
+    }
+  },
+  {
+    "ref": "R0501",
+    "lcsc_id": "C23186",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "ae8e28fd5b7ff08c",
+    "x": 340,
+    "y": 460,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "ae8e28fd5b7ff08c-e7",
+        "number": "1",
+        "name": "1",
+        "x": 320,
+        "y": 460
+      },
+      "2": {
+        "primitiveId": "ae8e28fd5b7ff08c-e3",
+        "number": "2",
+        "name": "2",
+        "x": 360,
+        "y": 460
+      }
+    }
+  },
+  {
+    "ref": "R0502",
+    "lcsc_id": "C23186",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "b098e72eb79e9e7c",
+    "x": 780,
+    "y": 430,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "b098e72eb79e9e7c-e7",
+        "number": "1",
+        "name": "1",
+        "x": 760,
+        "y": 430
+      },
+      "2": {
+        "primitiveId": "b098e72eb79e9e7c-e3",
+        "number": "2",
+        "name": "2",
+        "x": 800,
+        "y": 430
+      }
+    }
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "ref": "NT0401",
+    "lcsc_id": null,
+    "reducer_device": "ADX_RED_150_040",
+    "add_into_bom": false,
+    "pid": "3829fc78eaf6271c",
+    "x": 280,
+    "y": 470,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "3829fc78eaf6271c-e1",
+        "number": "1",
+        "name": "W",
+        "x": 260,
+        "y": 470
+      },
+      "2": {
+        "primitiveId": "3829fc78eaf6271c-e5",
+        "number": "2",
+        "name": "T",
+        "x": 300,
+        "y": 470
+      }
+    }
+  },
+  {
+    "ref": "N_C0401",
+    "lcsc_id": "C28323",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "f47b9fba15ba9437",
+    "x": 390,
+    "y": 420,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "f47b9fba15ba9437-e5",
+        "number": "1",
+        "name": "1",
+        "x": 390,
+        "y": 435
+      },
+      "2": {
+        "primitiveId": "f47b9fba15ba9437-e9",
+        "number": "2",
+        "name": "2",
+        "x": 390,
+        "y": 405
+      }
+    }
+  },
+  {
+    "ref": "U0401",
+    "lcsc_id": "C82942",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "d31bd2e4f82c53cc",
+    "x": 520,
+    "y": 460,
+    "actualRot": 0,
+    "pins": {
+      "1": {
+        "primitiveId": "d31bd2e4f82c53cc-e6",
+        "number": "1",
+        "name": "VIN",
+        "x": 470,
+        "y": 470
+      },
+      "2": {
+        "primitiveId": "d31bd2e4f82c53cc-e10",
+        "number": "2",
+        "name": "VSS",
+        "x": 470,
+        "y": 460
+      },
+      "3": {
+        "primitiveId": "d31bd2e4f82c53cc-e14",
+        "number": "3",
+        "name": "CE",
+        "x": 470,
+        "y": 450
+      },
+      "4": {
+        "primitiveId": "d31bd2e4f82c53cc-e18",
+        "number": "4",
+        "name": "NC",
+        "x": 570,
+        "y": 450
+      },
+      "5": {
+        "primitiveId": "d31bd2e4f82c53cc-e22",
+        "number": "5",
+        "name": "VOUT",
+        "x": 570,
+        "y": 470
+      }
+    }
+  },
+  {
+    "ref": "N_C0402",
+    "lcsc_id": "C28323",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "9d02d04b9bac916d",
+    "x": 640,
+    "y": 420,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "9d02d04b9bac916d-e5",
+        "number": "1",
+        "name": "1",
+        "x": 640,
+        "y": 435
+      },
+      "2": {
+        "primitiveId": "9d02d04b9bac916d-e9",
+        "number": "2",
+        "name": "2",
+        "x": 640,
+        "y": 405
+      }
+    }
+  },
+  {
+    "ref": "N_C0403",
+    "lcsc_id": "C14663",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "7096ba6e80e24a80",
+    "x": 715,
+    "y": 420,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "7096ba6e80e24a80-e1",
+        "number": "1",
+        "name": "1",
+        "x": 715,
+        "y": 440
+      },
+      "2": {
+        "primitiveId": "7096ba6e80e24a80-e7",
+        "number": "2",
+        "name": "2",
+        "x": 715,
+        "y": 400
+      }
+    }
+  },
+  {
+    "ref": "R0401",
+    "lcsc_id": "C21190",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "09b146f059841824",
+    "x": 795,
+    "y": 420,
+    "actualRot": 90,
+    "pins": {
+      "1": {
+        "primitiveId": "09b146f059841824-e7",
+        "number": "1",
+        "name": "1",
+        "x": 795,
+        "y": 440
+      },
+      "2": {
+        "primitiveId": "09b146f059841824-e3",
+        "number": "2",
+        "name": "2",
+        "x": 795,
+        "y": 400
+      }
+    }
+  },
+  {
+    "ref": "LED0401",
+    "lcsc_id": "C2297",
+    "reducer_device": null,
+    "add_into_bom": true,
+    "pid": "fc4a3a7d895e0224",
+    "x": 795,
+    "y": 340,
+    "actualRot": 270,
+    "pins": {
+      "1": {
+        "primitiveId": "fc4a3a7d895e0224-e11",
+        "number": "1",
+        "name": "A",
+        "x": 795,
+        "y": 360
+      },
+      "2": {
+        "primitiveId": "fc4a3a7d895e0224-e5",
+        "number": "2",
+        "name": "K",
+        "x": 795,
+        "y": 320
+      }
+    }
+  }
+]

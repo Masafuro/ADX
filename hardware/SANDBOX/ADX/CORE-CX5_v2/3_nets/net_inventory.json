@@ -1,0 +1,1843 @@
+{
+  "schema_version": "2.0",
+  "andon_gate": "G3",
+  "project": "Sandbox_ADX_CORE_CX5_v2_91596",
+  "projectUuid": "ca4594ac9ef735e1bac1b39ea9eafc31a3a9c2b8d5a11202be8647d77d7b0045",
+  "source_sheets_sha256": {
+    "S01_USB_POW_6P": "86a0ccecb64cf35110d4f0d34880d3e365bfcf7f5ff225285e1e5e19829659e0",
+    "S02_EFUSE_SY6280": "1445a6bdd26262d36f7820123267092205b0ab621b0747a86b50ff8cae488a98",
+    "S03_SW_POW": "297170fdc7d41094e0ad541d01cacb6d65d99b0ed5ba2ac6f0ded0fc240356d3",
+    "S04_LDO_ME6211": "a6a3a5f689567288ec0356859516822564a96f51b67650c741aea06731bc1179",
+    "S05_USB_COM_16P": "3344acaeebb1c22197b584c10f917210bff9e8dac267d6becf4650d3e7b77106",
+    "S06_USB_COM_ESD": "4f359b03e47df855d655d48f0db3d3bb8a41d031ac8f5630a5deac5236b9b25d",
+    "S07_MCU_CH32X035": "d25cdd1ccd827dfbe1ea09c4145f145213abf5d3524a2bfbb14c02f4860a1e1e",
+    "S08_SW_UF2_BOOT": "3423740f6c70476de955e7e6a0cb00e5f99c6546842ada1541fb946b318447d3",
+    "S09_SW_ROM_BOOT": "f89207ae1f8e49016c662a11304fc0c2baf8394a1e1a70eedc19bcab322361a5",
+    "S10_BUS_IDC20P": "53c833d73a4dc94519dff3e2c9624819ca3b3e153e53f81f30c598d186438e5c",
+    "S11_DBG_SDI_4P": "ffb32263234daa97d3c8f9b5f54c55035e1fb7cefaa0c1bbe253d8f2d0f8f9ae"
+  },
+  "net_count": 40,
+  "nets": [
+    {
+      "net": "3V3",
+      "pin_count": 10,
+      "pages": [
+        "S04_LDO_ME6211",
+        "S07_MCU_CH32X035",
+        "S08_SW_UF2_BOOT",
+        "S09_SW_ROM_BOOT",
+        "S11_DBG_SDI_4P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J1101.1",
+          "ref": "J1101",
+          "pin_number": "1",
+          "page": "S11_DBG_SDI_4P",
+          "lcsc_id": "C2905435",
+          "mpn": "1x4P 2.54mm",
+          "is_reducer": false
+        },
+        {
+          "pin": "NT0701.1",
+          "ref": "NT0701",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_040_020",
+          "is_reducer": true
+        },
+        {
+          "pin": "N_C0402.1",
+          "ref": "N_C0402",
+          "pin_number": "1",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C28323",
+          "mpn": "1uF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0403.1",
+          "ref": "N_C0403",
+          "pin_number": "1",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C14663",
+          "mpn": "100nF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0702.1",
+          "ref": "N_C0702",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C29823",
+          "mpn": "4.7uF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0401.1",
+          "ref": "R0401",
+          "pin_number": "1",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0703.1",
+          "ref": "R0703",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C25804",
+          "mpn": "10k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0801.1",
+          "ref": "R0801",
+          "pin_number": "1",
+          "page": "S08_SW_UF2_BOOT",
+          "lcsc_id": "C25804",
+          "mpn": "10k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0901.1",
+          "ref": "SW0901",
+          "pin_number": "1",
+          "page": "S09_SW_ROM_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0401.5",
+          "ref": "U0401",
+          "pin_number": "5",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C82942",
+          "mpn": "ME6211C33M5G-N",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "3V3_MCU",
+      "pin_count": 3,
+      "pages": [
+        "S07_MCU_CH32X035"
+      ],
+      "pin_details": [
+        {
+          "pin": "NT0701.2",
+          "ref": "NT0701",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_040_020",
+          "is_reducer": true
+        },
+        {
+          "pin": "N_C0701.1",
+          "ref": "N_C0701",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C14663",
+          "mpn": "100nF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.2",
+          "ref": "U0701",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P01_AIN",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.2",
+          "ref": "CN1001",
+          "pin_number": "2",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.6",
+          "ref": "U0701",
+          "pin_number": "6",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P02_EXTCLK",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.4",
+          "ref": "CN1001",
+          "pin_number": "4",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.7",
+          "ref": "U0701",
+          "pin_number": "7",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.6",
+          "ref": "CN1001",
+          "pin_number": "6",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.23",
+          "ref": "U0701",
+          "pin_number": "23",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.7",
+          "ref": "CN1001",
+          "pin_number": "7",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.21",
+          "ref": "U0701",
+          "pin_number": "21",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.8",
+          "ref": "CN1001",
+          "pin_number": "8",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.22",
+          "ref": "U0701",
+          "pin_number": "22",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.9",
+          "ref": "CN1001",
+          "pin_number": "9",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.19",
+          "ref": "U0701",
+          "pin_number": "19",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.10",
+          "ref": "CN1001",
+          "pin_number": "10",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.20",
+          "ref": "U0701",
+          "pin_number": "20",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.12",
+          "ref": "CN1001",
+          "pin_number": "12",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.9",
+          "ref": "U0701",
+          "pin_number": "9",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.13",
+          "ref": "CN1001",
+          "pin_number": "13",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.12",
+          "ref": "U0701",
+          "pin_number": "12",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.14",
+          "ref": "CN1001",
+          "pin_number": "14",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.11",
+          "ref": "U0701",
+          "pin_number": "11",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.15",
+          "ref": "CN1001",
+          "pin_number": "15",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.10",
+          "ref": "U0701",
+          "pin_number": "10",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "pin_count": 47,
+      "pages": [
+        "S01_USB_POW_6P",
+        "S02_EFUSE_SY6280",
+        "S03_SW_POW",
+        "S04_LDO_ME6211",
+        "S05_USB_COM_16P",
+        "S06_USB_COM_ESD",
+        "S07_MCU_CH32X035",
+        "S08_SW_UF2_BOOT",
+        "S09_SW_ROM_BOOT",
+        "S10_BUS_IDC20P",
+        "S11_DBG_SDI_4P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.1",
+          "ref": "CN1001",
+          "pin_number": "1",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "CN1001.11",
+          "ref": "CN1001",
+          "pin_number": "11",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "CN1001.16",
+          "ref": "CN1001",
+          "pin_number": "16",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "CN1001.3",
+          "ref": "CN1001",
+          "pin_number": "3",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "CN1001.5",
+          "ref": "CN1001",
+          "pin_number": "5",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0101.7",
+          "ref": "J0101",
+          "pin_number": "7",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C52711237",
+          "mpn": "HH 6P TYPE-C",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0101.A12",
+          "ref": "J0101",
+          "pin_number": "A12",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C52711237",
+          "mpn": "HH 6P TYPE-C",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0101.B12",
+          "ref": "J0101",
+          "pin_number": "B12",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C52711237",
+          "mpn": "HH 6P TYPE-C",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.17",
+          "ref": "J0501",
+          "pin_number": "17",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.18",
+          "ref": "J0501",
+          "pin_number": "18",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.19",
+          "ref": "J0501",
+          "pin_number": "19",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.20",
+          "ref": "J0501",
+          "pin_number": "20",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.A1",
+          "ref": "J0501",
+          "pin_number": "A1",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.A12",
+          "ref": "J0501",
+          "pin_number": "A12",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.B1",
+          "ref": "J0501",
+          "pin_number": "B1",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.B12",
+          "ref": "J0501",
+          "pin_number": "B12",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J1101.2",
+          "ref": "J1101",
+          "pin_number": "2",
+          "page": "S11_DBG_SDI_4P",
+          "lcsc_id": "C2905435",
+          "mpn": "1x4P 2.54mm",
+          "is_reducer": false
+        },
+        {
+          "pin": "LED0401.2",
+          "ref": "LED0401",
+          "pin_number": "2",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C2297",
+          "mpn": "KT-0805G",
+          "is_reducer": false
+        },
+        {
+          "pin": "LED0701.2",
+          "ref": "LED0701",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C2296",
+          "mpn": "KT-0805Y",
+          "is_reducer": false
+        },
+        {
+          "pin": "LED0702.2",
+          "ref": "LED0702",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C2296",
+          "mpn": "KT-0805Y",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0201.2",
+          "ref": "N_C0201",
+          "pin_number": "2",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C15850",
+          "mpn": "10uF 25V X5R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0202.2",
+          "ref": "N_C0202",
+          "pin_number": "2",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C15850",
+          "mpn": "10uF 25V X5R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0401.2",
+          "ref": "N_C0401",
+          "pin_number": "2",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C28323",
+          "mpn": "1uF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0402.2",
+          "ref": "N_C0402",
+          "pin_number": "2",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C28323",
+          "mpn": "1uF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0403.2",
+          "ref": "N_C0403",
+          "pin_number": "2",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C14663",
+          "mpn": "100nF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0601.2",
+          "ref": "N_C0601",
+          "pin_number": "2",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C14663",
+          "mpn": "100nF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0701.2",
+          "ref": "N_C0701",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C14663",
+          "mpn": "100nF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0702.2",
+          "ref": "N_C0702",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C29823",
+          "mpn": "4.7uF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0101.1",
+          "ref": "R0101",
+          "pin_number": "1",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0102.1",
+          "ref": "R0102",
+          "pin_number": "1",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0201.1",
+          "ref": "R0201",
+          "pin_number": "1",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C22978",
+          "mpn": "3.3k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0202.2",
+          "ref": "R0202",
+          "pin_number": "2",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C25804",
+          "mpn": "10k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0501.1",
+          "ref": "R0501",
+          "pin_number": "1",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0502.2",
+          "ref": "R0502",
+          "pin_number": "2",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0301.3",
+          "ref": "SW0301",
+          "pin_number": "3",
+          "page": "S03_SW_POW",
+          "lcsc_id": "C431540",
+          "mpn": "MSK12C02",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0301.4",
+          "ref": "SW0301",
+          "pin_number": "4",
+          "page": "S03_SW_POW",
+          "lcsc_id": "C431540",
+          "mpn": "MSK12C02",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0801.2",
+          "ref": "SW0801",
+          "pin_number": "2",
+          "page": "S08_SW_UF2_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0801.3",
+          "ref": "SW0801",
+          "pin_number": "3",
+          "page": "S08_SW_UF2_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0801.4",
+          "ref": "SW0801",
+          "pin_number": "4",
+          "page": "S08_SW_UF2_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0801.5",
+          "ref": "SW0801",
+          "pin_number": "5",
+          "page": "S08_SW_UF2_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0901.3",
+          "ref": "SW0901",
+          "pin_number": "3",
+          "page": "S09_SW_ROM_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0901.4",
+          "ref": "SW0901",
+          "pin_number": "4",
+          "page": "S09_SW_ROM_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0901.5",
+          "ref": "SW0901",
+          "pin_number": "5",
+          "page": "S09_SW_ROM_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0201.2",
+          "ref": "U0201",
+          "pin_number": "2",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C207620",
+          "mpn": "SY6280AAAC",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0401.2",
+          "ref": "U0401",
+          "pin_number": "2",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C82942",
+          "mpn": "ME6211C33M5G-N",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0601.2",
+          "ref": "U0601",
+          "pin_number": "2",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C2827654",
+          "mpn": "USBLC6-2SC6",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.29",
+          "ref": "U0701",
+          "pin_number": "29",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "LED_PWR_A",
+      "pin_count": 2,
+      "pages": [
+        "S04_LDO_ME6211"
+      ],
+      "pin_details": [
+        {
+          "pin": "LED0401.1",
+          "ref": "LED0401",
+          "pin_number": "1",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C2297",
+          "mpn": "KT-0805G",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0401.2",
+          "ref": "R0401",
+          "pin_number": "2",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "LED_USER1_A",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035"
+      ],
+      "pin_details": [
+        {
+          "pin": "LED0701.1",
+          "ref": "LED0701",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C2296",
+          "mpn": "KT-0805Y",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0701.2",
+          "ref": "R0701",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "LED_USER2_A",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035"
+      ],
+      "pin_details": [
+        {
+          "pin": "LED0702.1",
+          "ref": "LED0702",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C2296",
+          "mpn": "KT-0805Y",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0702.2",
+          "ref": "R0702",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "MCU_LED1",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035"
+      ],
+      "pin_details": [
+        {
+          "pin": "R0701.1",
+          "ref": "R0701",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.17",
+          "ref": "U0701",
+          "pin_number": "17",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "MCU_LED2",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035"
+      ],
+      "pin_details": [
+        {
+          "pin": "R0702.1",
+          "ref": "R0702",
+          "pin_number": "1",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.18",
+          "ref": "U0701",
+          "pin_number": "18",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "POW_SW_EN",
+      "pin_count": 3,
+      "pages": [
+        "S02_EFUSE_SY6280",
+        "S03_SW_POW"
+      ],
+      "pin_details": [
+        {
+          "pin": "R0202.1",
+          "ref": "R0202",
+          "pin_number": "1",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C25804",
+          "mpn": "10k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0301.2",
+          "ref": "SW0301",
+          "pin_number": "2",
+          "page": "S03_SW_POW",
+          "lcsc_id": "C431540",
+          "mpn": "MSK12C02",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0201.4",
+          "ref": "U0201",
+          "pin_number": "4",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C207620",
+          "mpn": "SY6280AAAC",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "ROM_BOOT_SW",
+      "pin_count": 2,
+      "pages": [
+        "S09_SW_ROM_BOOT"
+      ],
+      "pin_details": [
+        {
+          "pin": "R0901.1",
+          "ref": "R0901",
+          "pin_number": "1",
+          "page": "S09_SW_ROM_BOOT",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0901.2",
+          "ref": "SW0901",
+          "pin_number": "2",
+          "page": "S09_SW_ROM_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "SDI_SWCLK",
+      "pin_count": 2,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S11_DBG_SDI_4P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J1101.4",
+          "ref": "J1101",
+          "pin_number": "4",
+          "page": "S11_DBG_SDI_4P",
+          "lcsc_id": "C2905435",
+          "mpn": "1x4P 2.54mm",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.24",
+          "ref": "U0701",
+          "pin_number": "24",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "SDI_SWDIO",
+      "pin_count": 3,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S11_DBG_SDI_4P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J1101.3",
+          "ref": "J1101",
+          "pin_number": "3",
+          "page": "S11_DBG_SDI_4P",
+          "lcsc_id": "C2905435",
+          "mpn": "1x4P 2.54mm",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0703.2",
+          "ref": "R0703",
+          "pin_number": "2",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C25804",
+          "mpn": "10k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.25",
+          "ref": "U0701",
+          "pin_number": "25",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "SW_POW_VIN",
+      "pin_count": 2,
+      "pages": [
+        "S03_SW_POW"
+      ],
+      "pin_details": [
+        {
+          "pin": "NT0301.2",
+          "ref": "NT0301",
+          "pin_number": "2",
+          "page": "S03_SW_POW",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_025",
+          "is_reducer": true
+        },
+        {
+          "pin": "SW0301.1",
+          "ref": "SW0301",
+          "pin_number": "1",
+          "page": "S03_SW_POW",
+          "lcsc_id": "C431540",
+          "mpn": "MSK12C02",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "SY6280_ISET",
+      "pin_count": 2,
+      "pages": [
+        "S02_EFUSE_SY6280"
+      ],
+      "pin_details": [
+        {
+          "pin": "R0201.2",
+          "ref": "R0201",
+          "pin_number": "2",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C22978",
+          "mpn": "3.3k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0201.3",
+          "ref": "U0201",
+          "pin_number": "3",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C207620",
+          "mpn": "SY6280AAAC",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "UF2_BOOT",
+      "pin_count": 3,
+      "pages": [
+        "S07_MCU_CH32X035",
+        "S08_SW_UF2_BOOT"
+      ],
+      "pin_details": [
+        {
+          "pin": "R0801.2",
+          "ref": "R0801",
+          "pin_number": "2",
+          "page": "S08_SW_UF2_BOOT",
+          "lcsc_id": "C25804",
+          "mpn": "10k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "SW0801.1",
+          "ref": "SW0801",
+          "pin_number": "1",
+          "page": "S08_SW_UF2_BOOT",
+          "lcsc_id": "C720474",
+          "mpn": "TS-1086EV-AR03526",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.3",
+          "ref": "U0701",
+          "pin_number": "3",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_CC1",
+      "pin_count": 2,
+      "pages": [
+        "S05_USB_COM_16P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0501.A5",
+          "ref": "J0501",
+          "pin_number": "A5",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0501.2",
+          "ref": "R0501",
+          "pin_number": "2",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_CC2",
+      "pin_count": 2,
+      "pages": [
+        "S05_USB_COM_16P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0501.B5",
+          "ref": "J0501",
+          "pin_number": "B5",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0502.1",
+          "ref": "R0502",
+          "pin_number": "1",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "pin_count": 6,
+      "pages": [
+        "S05_USB_COM_16P",
+        "S06_USB_COM_ESD"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0501.A4",
+          "ref": "J0501",
+          "pin_number": "A4",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.A9",
+          "ref": "J0501",
+          "pin_number": "A9",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.B4",
+          "ref": "J0501",
+          "pin_number": "B4",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.B9",
+          "ref": "J0501",
+          "pin_number": "B9",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "N_C0601.1",
+          "ref": "N_C0601",
+          "pin_number": "1",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C14663",
+          "mpn": "100nF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0601.5",
+          "ref": "U0601",
+          "pin_number": "5",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C2827654",
+          "mpn": "USBLC6-2SC6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_DN",
+      "pin_count": 5,
+      "pages": [
+        "S05_USB_COM_16P",
+        "S06_USB_COM_ESD",
+        "S07_MCU_CH32X035"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0501.A7",
+          "ref": "J0501",
+          "pin_number": "A7",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.B7",
+          "ref": "J0501",
+          "pin_number": "B7",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0601.1",
+          "ref": "U0601",
+          "pin_number": "1",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C2827654",
+          "mpn": "USBLC6-2SC6",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0601.6",
+          "ref": "U0601",
+          "pin_number": "6",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C2827654",
+          "mpn": "USBLC6-2SC6",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.26",
+          "ref": "U0701",
+          "pin_number": "26",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "pin_count": 6,
+      "pages": [
+        "S05_USB_COM_16P",
+        "S06_USB_COM_ESD",
+        "S07_MCU_CH32X035",
+        "S09_SW_ROM_BOOT"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0501.A6",
+          "ref": "J0501",
+          "pin_number": "A6",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "J0501.B6",
+          "ref": "J0501",
+          "pin_number": "B6",
+          "page": "S05_USB_COM_16P",
+          "lcsc_id": "C36936538",
+          "mpn": "UC09-0B16F00P11",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0901.2",
+          "ref": "R0901",
+          "pin_number": "2",
+          "page": "S09_SW_ROM_BOOT",
+          "lcsc_id": "C21190",
+          "mpn": "1k 1%",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0601.3",
+          "ref": "U0601",
+          "pin_number": "3",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C2827654",
+          "mpn": "USBLC6-2SC6",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0601.4",
+          "ref": "U0601",
+          "pin_number": "4",
+          "page": "S06_USB_COM_ESD",
+          "lcsc_id": "C2827654",
+          "mpn": "USBLC6-2SC6",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0701.27",
+          "ref": "U0701",
+          "pin_number": "27",
+          "page": "S07_MCU_CH32X035",
+          "lcsc_id": "C7437027",
+          "mpn": "CH32X035G8U6",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_CC1",
+      "pin_count": 2,
+      "pages": [
+        "S01_USB_POW_6P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0101.A5",
+          "ref": "J0101",
+          "pin_number": "A5",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C52711237",
+          "mpn": "HH 6P TYPE-C",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0101.2",
+          "ref": "R0101",
+          "pin_number": "2",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_CC2",
+      "pin_count": 2,
+      "pages": [
+        "S01_USB_POW_6P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0101.B5",
+          "ref": "J0101",
+          "pin_number": "B5",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C52711237",
+          "mpn": "HH 6P TYPE-C",
+          "is_reducer": false
+        },
+        {
+          "pin": "R0102.2",
+          "ref": "R0102",
+          "pin_number": "2",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C23186",
+          "mpn": "5.1k 1%",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "pin_count": 5,
+      "pages": [
+        "S01_USB_POW_6P",
+        "S02_EFUSE_SY6280",
+        "S03_SW_POW"
+      ],
+      "pin_details": [
+        {
+          "pin": "NT0101.1",
+          "ref": "NT0101",
+          "pin_number": "1",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_070",
+          "is_reducer": true
+        },
+        {
+          "pin": "NT0102.1",
+          "ref": "NT0102",
+          "pin_number": "1",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_070",
+          "is_reducer": true
+        },
+        {
+          "pin": "NT0201.1",
+          "ref": "NT0201",
+          "pin_number": "1",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_040",
+          "is_reducer": true
+        },
+        {
+          "pin": "NT0301.1",
+          "ref": "NT0301",
+          "pin_number": "1",
+          "page": "S03_SW_POW",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_025",
+          "is_reducer": true
+        },
+        {
+          "pin": "N_C0201.1",
+          "ref": "N_C0201",
+          "pin_number": "1",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C15850",
+          "mpn": "10uF 25V X5R",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_IN_IC",
+      "pin_count": 2,
+      "pages": [
+        "S02_EFUSE_SY6280"
+      ],
+      "pin_details": [
+        {
+          "pin": "NT0201.2",
+          "ref": "NT0201",
+          "pin_number": "2",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_040",
+          "is_reducer": true
+        },
+        {
+          "pin": "U0201.5",
+          "ref": "U0201",
+          "pin_number": "5",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C207620",
+          "mpn": "SY6280AAAC",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_PINA",
+      "pin_count": 2,
+      "pages": [
+        "S01_USB_POW_6P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0101.A9",
+          "ref": "J0101",
+          "pin_number": "A9",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C52711237",
+          "mpn": "HH 6P TYPE-C",
+          "is_reducer": false
+        },
+        {
+          "pin": "NT0101.2",
+          "ref": "NT0101",
+          "pin_number": "2",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_070",
+          "is_reducer": true
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_PINB",
+      "pin_count": 2,
+      "pages": [
+        "S01_USB_POW_6P"
+      ],
+      "pin_details": [
+        {
+          "pin": "J0101.B9",
+          "ref": "J0101",
+          "pin_number": "B9",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": "C52711237",
+          "mpn": "HH 6P TYPE-C",
+          "is_reducer": false
+        },
+        {
+          "pin": "NT0102.2",
+          "ref": "NT0102",
+          "pin_number": "2",
+          "page": "S01_USB_POW_6P",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_070",
+          "is_reducer": true
+        }
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pin_count": 7,
+      "pages": [
+        "S02_EFUSE_SY6280",
+        "S04_LDO_ME6211",
+        "S10_BUS_IDC20P"
+      ],
+      "pin_details": [
+        {
+          "pin": "CN1001.17",
+          "ref": "CN1001",
+          "pin_number": "17",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "CN1001.18",
+          "ref": "CN1001",
+          "pin_number": "18",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "CN1001.19",
+          "ref": "CN1001",
+          "pin_number": "19",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "CN1001.20",
+          "ref": "CN1001",
+          "pin_number": "20",
+          "page": "S10_BUS_IDC20P",
+          "lcsc_id": "C9144",
+          "mpn": "2.54-2*10PBent Header",
+          "is_reducer": false
+        },
+        {
+          "pin": "NT0202.1",
+          "ref": "NT0202",
+          "pin_number": "1",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_040",
+          "is_reducer": true
+        },
+        {
+          "pin": "NT0401.1",
+          "ref": "NT0401",
+          "pin_number": "1",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_040",
+          "is_reducer": true
+        },
+        {
+          "pin": "N_C0202.1",
+          "ref": "N_C0202",
+          "pin_number": "1",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C15850",
+          "mpn": "10uF 25V X5R",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "pin_count": 4,
+      "pages": [
+        "S04_LDO_ME6211"
+      ],
+      "pin_details": [
+        {
+          "pin": "NT0401.2",
+          "ref": "NT0401",
+          "pin_number": "2",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_040",
+          "is_reducer": true
+        },
+        {
+          "pin": "N_C0401.1",
+          "ref": "N_C0401",
+          "pin_number": "1",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C28323",
+          "mpn": "1uF 50V X7R",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0401.1",
+          "ref": "U0401",
+          "pin_number": "1",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C82942",
+          "mpn": "ME6211C33M5G-N",
+          "is_reducer": false
+        },
+        {
+          "pin": "U0401.3",
+          "ref": "U0401",
+          "pin_number": "3",
+          "page": "S04_LDO_ME6211",
+          "lcsc_id": "C82942",
+          "mpn": "ME6211C33M5G-N",
+          "is_reducer": false
+        }
+      ]
+    },
+    {
+      "net": "VBUS_OUT_IC",
+      "pin_count": 2,
+      "pages": [
+        "S02_EFUSE_SY6280"
+      ],
+      "pin_details": [
+        {
+          "pin": "NT0202.2",
+          "ref": "NT0202",
+          "pin_number": "2",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": null,
+          "mpn": "ADX_RED_150_040",
+          "is_reducer": true
+        },
+        {
+          "pin": "U0201.1",
+          "ref": "U0201",
+          "pin_number": "1",
+          "page": "S02_EFUSE_SY6280",
+          "lcsc_id": "C207620",
+          "mpn": "SY6280AAAC",
+          "is_reducer": false
+        }
+      ]
+    }
+  ]
+}

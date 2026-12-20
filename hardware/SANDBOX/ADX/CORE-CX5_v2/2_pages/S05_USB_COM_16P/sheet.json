@@ -1,0 +1,525 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S05",
+    "parent_ref": "J0501",
+    "parent_lcsc_id": "C36936538",
+    "parent_mpn": "UC09-0B16F00P11",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 5,
+    "name": "S05_USB_COM_16P",
+    "title": "S05: USB-COM 16P TYPE-C (ISOLATED VBUS)",
+    "subtitle": "USB_COM_VBUS isolated from main rails (routes ONLY to S06 USBLC6 Pin 5) | Independent CC1/CC2 5.1k Rd"
+  },
+  "components": [
+    {
+      "ref": "J0501",
+      "value": "UC09-0B16F00P11",
+      "role": "[PARENT] Data-only 16P Type-C",
+      "x": 560,
+      "y": 440,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C36936538"
+    },
+    {
+      "ref": "R0501",
+      "value": "5.1k 1%",
+      "role": "CC1 Rd pull-down (0603 Basic)",
+      "x": 340,
+      "y": 460,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C23186"
+    },
+    {
+      "ref": "R0502",
+      "value": "5.1k 1%",
+      "role": "CC2 Rd pull-down (0603 Basic)",
+      "x": 780,
+      "y": 430,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C23186"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_USB_COM_VBUS_OUT",
+      "net": "USB_COM_VBUS",
+      "dir": "OUT",
+      "x": 820,
+      "y": 580,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_DP",
+      "net": "USB_DP",
+      "dir": "BI",
+      "x": 820,
+      "y": 310,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_DN",
+      "net": "USB_DN",
+      "dir": "BI",
+      "x": 820,
+      "y": 290,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_R0501_1_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 290.0,
+      "y": 460.0,
+      "rot": 0
+    },
+    {
+      "id": "F_R0502_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 830.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_A1_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 470.0,
+      "y": 500.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_A12_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 470.0,
+      "y": 390.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_B12_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 650.0,
+      "y": 500.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_B1_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 650.0,
+      "y": 390.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_17_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 540.0,
+      "y": 335.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_18_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 580.0,
+      "y": 335.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_19_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 580.0,
+      "y": 555.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0501_20_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 540.0,
+      "y": 555.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "J0501",
+      "pin": "A8",
+      "reason": "SBU1 unused"
+    },
+    {
+      "ref": "J0501",
+      "pin": "B8",
+      "reason": "SBU2 unused"
+    }
+  ],
+  "connections": {
+    "USB_COM_CC1": [
+      "R0501.2",
+      "J0501.A5"
+    ],
+    "GND": [
+      "FLAG:F_R0501_1_GND",
+      "R0501.1",
+      "FLAG:F_R0502_2_GND",
+      "R0502.2",
+      "FLAG:F_J0501_A1_GND",
+      "J0501.A1",
+      "FLAG:F_J0501_A12_GND",
+      "J0501.A12",
+      "FLAG:F_J0501_B12_GND",
+      "J0501.B12",
+      "FLAG:F_J0501_B1_GND",
+      "J0501.B1",
+      "FLAG:F_J0501_17_GND",
+      "J0501.17",
+      "FLAG:F_J0501_18_GND",
+      "J0501.18",
+      "FLAG:F_J0501_19_GND",
+      "J0501.19",
+      "FLAG:F_J0501_20_GND",
+      "J0501.20"
+    ],
+    "USB_COM_CC2": [
+      "R0502.1",
+      "J0501.B5"
+    ],
+    "USB_COM_VBUS": [
+      "PORT:P_USB_COM_VBUS_OUT",
+      "J0501.A4",
+      "J0501.A9",
+      "J0501.B9",
+      "J0501.B4"
+    ],
+    "USB_DP": [
+      "PORT:P_USB_DP",
+      "J0501.A6",
+      "J0501.B6"
+    ],
+    "USB_DN": [
+      "PORT:P_USB_DN",
+      "J0501.A7",
+      "J0501.B7"
+    ]
+  },
+  "wires": [
+    {
+      "net": "USB_COM_CC1",
+      "path": [
+        "R0501.2",
+        "J0501.A5"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0501.1",
+        "FLAG:F_R0501_1_GND"
+      ]
+    },
+    {
+      "net": "USB_COM_CC2",
+      "path": [
+        "R0502.1",
+        "J0501.B5"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0502.2",
+        "FLAG:F_R0502_2_GND"
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        "J0501.A4",
+        [
+          420,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        "J0501.A9",
+        [
+          420,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        [
+          420,
+          470
+        ],
+        [
+          420,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        [
+          420,
+          470
+        ],
+        [
+          420,
+          580
+        ],
+        [
+          700,
+          580
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        "J0501.B9",
+        [
+          700,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        "J0501.B4",
+        [
+          700,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        [
+          700,
+          470
+        ],
+        [
+          700,
+          420
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        [
+          700,
+          470
+        ],
+        [
+          700,
+          580
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        [
+          700,
+          580
+        ],
+        "PORT:P_USB_COM_VBUS_OUT"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "path": [
+        "J0501.A6",
+        [
+          450,
+          450
+        ],
+        [
+          450,
+          310
+        ],
+        [
+          670,
+          310
+        ]
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "path": [
+        "J0501.B6",
+        [
+          670,
+          440
+        ],
+        [
+          670,
+          310
+        ]
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "path": [
+        [
+          670,
+          310
+        ],
+        "PORT:P_USB_DP"
+      ]
+    },
+    {
+      "net": "USB_DN",
+      "path": [
+        "J0501.A7",
+        [
+          440,
+          440
+        ],
+        [
+          440,
+          290
+        ],
+        [
+          680,
+          290
+        ]
+      ]
+    },
+    {
+      "net": "USB_DN",
+      "path": [
+        "J0501.B7",
+        [
+          680,
+          450
+        ],
+        [
+          680,
+          290
+        ]
+      ]
+    },
+    {
+      "net": "USB_DN",
+      "path": [
+        [
+          680,
+          290
+        ],
+        "PORT:P_USB_DN"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.A1",
+        "FLAG:F_J0501_A1_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.A12",
+        "FLAG:F_J0501_A12_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.B12",
+        "FLAG:F_J0501_B12_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.B1",
+        "FLAG:F_J0501_B1_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.17",
+        "FLAG:F_J0501_17_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.18",
+        "FLAG:F_J0501_18_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.19",
+        "FLAG:F_J0501_19_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0501.20",
+        "FLAG:F_J0501_20_GND"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S05_USB_COM_16P — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "USB_COM_VBUS isolated from main rails (routes ONLY to S06 USBLC6 Pin 5) | Independent CC1/CC2 5.1k Rd",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 230,
+      "text": "OPTION A: USB_COM_VBUS stays completely isolated from main 5V/3V3 (routes ONLY to S06 USBLC6 Pin 5 + 100nF).",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

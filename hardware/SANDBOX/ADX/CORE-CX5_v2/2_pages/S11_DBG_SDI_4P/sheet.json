@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S11",
+    "parent_ref": "J1101",
+    "parent_lcsc_id": "C2905435",
+    "parent_mpn": "KH-2.54PH180-1X4P-L11.5",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 11,
+    "name": "S11_DBG_SDI_4P",
+    "title": "S11: ONBOARD 1x4P SDI DEBUG HEADER (C2905435)",
+    "subtitle": "OSP-safe 2.54mm straight header for WCH-LinkE: 1=3V3, 2=GND, 3=SWDIO(PC18), 4=SWCLK(PC19)"
+  },
+  "components": [
+    {
+      "ref": "J1101",
+      "value": "1x4P 2.54mm",
+      "role": "[PARENT] OSP-safe onboard 2-wire SDI debug header",
+      "x": 560,
+      "y": 440,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C2905435"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_J1101_3_SDI_SWDIO",
+      "net": "SDI_SWDIO",
+      "dir": "BI",
+      "x": 480.0,
+      "y": 435.0,
+      "rot": 180
+    },
+    {
+      "id": "P_J1101_4_SDI_SWCLK",
+      "net": "SDI_SWCLK",
+      "dir": "BI",
+      "x": 480.0,
+      "y": 425.0,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_J1101_1_3V3",
+      "type": "Power",
+      "net": "3V3",
+      "x": 500.0,
+      "y": 455.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J1101_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 500.0,
+      "y": 445.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3": [
+      "FLAG:F_J1101_1_3V3",
+      "J1101.1"
+    ],
+    "GND": [
+      "FLAG:F_J1101_2_GND",
+      "J1101.2"
+    ],
+    "SDI_SWDIO": [
+      "PORT:P_J1101_3_SDI_SWDIO",
+      "J1101.3"
+    ],
+    "SDI_SWCLK": [
+      "PORT:P_J1101_4_SDI_SWCLK",
+      "J1101.4"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3",
+      "path": [
+        "J1101.1",
+        "FLAG:F_J1101_1_3V3"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J1101.2",
+        "FLAG:F_J1101_2_GND"
+      ]
+    },
+    {
+      "net": "SDI_SWDIO",
+      "path": [
+        "J1101.3",
+        "PORT:P_J1101_3_SDI_SWDIO"
+      ]
+    },
+    {
+      "net": "SDI_SWCLK",
+      "path": [
+        "J1101.4",
+        "PORT:P_J1101_4_SDI_SWCLK"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S11_DBG_SDI_4P — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "OSP-safe 2.54mm straight header for WCH-LinkE: 1=3V3, 2=GND, 3=SWDIO(PC18), 4=SWCLK(PC19)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 310,
+      "text": "Pin order: 1=3V3, 2=GND, 3=SWDIO(PC18), 4=SWCLK(PC19). Label clearly on PCB silk.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

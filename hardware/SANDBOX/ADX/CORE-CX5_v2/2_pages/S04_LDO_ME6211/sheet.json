@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S04",
+    "parent_ref": "U0401",
+    "parent_lcsc_id": "C82942",
+    "parent_mpn": "ME6211C33M5G-N",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 4,
+    "name": "S04_LDO_ME6211",
+    "title": "S04: 3.3V 500mA LDO & PWR GREEN LED (ME6211C33M5G-N)",
+    "subtitle": "VBUS -> NT0401 -> VBUS_LDO_IN -> N_C0401(1uF) -> ME6211 (CE=VIN) -> N_C0402(1uF)/N_C0403(100nF) -> 3V3 + PWR LED"
+  },
+  "components": [
+    {
+      "ref": "NT0401",
+      "value": "1.50->0.40mm",
+      "role": "[REDUCER] VBUS (1.50) -> VBUS_LDO_IN (0.40)",
+      "x": 280,
+      "y": 470,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": false,
+      "reducer_device": "ADX_RED_150_040"
+    },
+    {
+      "ref": "N_C0401",
+      "value": "1uF 50V X7R",
+      "role": "[NEAR] ME6211 CIN 1uF (0805 Basic)",
+      "x": 390,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C28323"
+    },
+    {
+      "ref": "U0401",
+      "value": "ME6211C33M5G-N",
+      "role": "[PARENT] Ultra-low-cost 3.3V 500mA LDO (Vin max 6.0V, CE Active-HIGH)",
+      "x": 520,
+      "y": 460,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C82942"
+    },
+    {
+      "ref": "N_C0402",
+      "value": "1uF 50V X7R",
+      "role": "[NEAR] ME6211 CL 1uF (0805 Basic)",
+      "x": 640,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C28323"
+    },
+    {
+      "ref": "N_C0403",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] ME6211 OUT HF bypass (0603 Basic)",
+      "x": 715,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C14663"
+    },
+    {
+      "ref": "R0401",
+      "value": "1k 1%",
+      "role": "PWR LED resistor (~1.0mA @ 3.3V, 0603 Basic)",
+      "x": 795,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C21190"
+    },
+    {
+      "ref": "LED0401",
+      "value": "KT-0805G",
+      "role": "PWR Green LED (0805 Basic, Pin1=A, Pin2=K)",
+      "x": 795,
+      "y": 340,
+      "rot": 270,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C2297"
+    }
+  ],
+  "net_ports": [],
+  "net_flags": [
+    {
+      "id": "F_NT0401_1_VBUS",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 215.0,
+      "y": 470.0,
+      "rot": 0
+    },
+    {
+      "id": "F_N_C0401_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 390.0,
+      "y": 375.0,
+      "rot": 0
+    },
+    {
+      "id": "F_U0401_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 440,
+      "y": 415,
+      "rot": 0
+    },
+    {
+      "id": "F_3V3_OUT",
+      "type": "Power",
+      "net": "3V3",
+      "x": 860,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "F_N_C0402_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 640.0,
+      "y": 375.0,
+      "rot": 0
+    },
+    {
+      "id": "F_N_C0403_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 715.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_LED0401_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 795.0,
+      "y": 290.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0401",
+      "pin": "4",
+      "reason": "ME6211 NC pin"
+    }
+  ],
+  "connections": {
+    "VBUS": [
+      "FLAG:F_NT0401_1_VBUS",
+      "NT0401.1"
+    ],
+    "VBUS_LDO_IN": [
+      "NT0401.2",
+      "N_C0401.1",
+      "U0401.1",
+      "U0401.3"
+    ],
+    "GND": [
+      "FLAG:F_N_C0401_2_GND",
+      "N_C0401.2",
+      "FLAG:F_U0401_2_GND",
+      "U0401.2",
+      "FLAG:F_N_C0402_2_GND",
+      "N_C0402.2",
+      "FLAG:F_N_C0403_2_GND",
+      "N_C0403.2",
+      "FLAG:F_LED0401_2_GND",
+      "LED0401.2"
+    ],
+    "3V3": [
+      "U0401.5",
+      "N_C0402.1",
+      "N_C0403.1",
+      "R0401.1",
+      "FLAG:F_3V3_OUT"
+    ],
+    "LED_PWR_A": [
+      "R0401.2",
+      "LED0401.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "VBUS",
+      "path": [
+        "NT0401.1",
+        "FLAG:F_NT0401_1_VBUS"
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        "NT0401.2",
+        [
+          390,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        [
+          390,
+          470
+        ],
+        "N_C0401.1"
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        [
+          390,
+          470
+        ],
+        [
+          455,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        [
+          455,
+          470
+        ],
+        "U0401.1"
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "path": [
+        [
+          455,
+          470
+        ],
+        [
+          455,
+          450
+        ],
+        "U0401.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0401.2",
+        "FLAG:F_N_C0401_2_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U0401.2",
+        [
+          440,
+          460
+        ],
+        "FLAG:F_U0401_2_GND"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "U0401.5",
+        [
+          640,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          640,
+          470
+        ],
+        "N_C0402.1"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          640,
+          470
+        ],
+        [
+          715,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          715,
+          470
+        ],
+        "N_C0403.1"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          715,
+          470
+        ],
+        [
+          795,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          795,
+          470
+        ],
+        "R0401.1"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          795,
+          470
+        ],
+        "FLAG:F_3V3_OUT"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0402.2",
+        "FLAG:F_N_C0402_2_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0403.2",
+        "FLAG:F_N_C0403_2_GND"
+      ]
+    },
+    {
+      "net": "LED_PWR_A",
+      "path": [
+        "R0401.2",
+        "LED0401.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "LED0401.2",
+        "FLAG:F_LED0401_2_GND"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S04_LDO_ME6211 — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "VBUS -> NT0401 -> VBUS_LDO_IN -> N_C0401(1uF) -> ME6211 (CE=VIN) -> N_C0402(1uF)/N_C0403(100nF) -> 3V3 + PWR LED",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 260,
+      "text": "CAUTION: ME6211 Vin rec max = 6.0V (abs max 6.5V, ultra-low-cost choice). Keep N_C0401 close to U0401.1 to damp ringing.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

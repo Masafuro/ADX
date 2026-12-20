@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S03",
+    "parent_ref": "SW0301",
+    "parent_lcsc_id": "C431540",
+    "parent_mpn": "MSK12C02",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 3,
+    "name": "S03_SW_POW",
+    "title": "S03: FRONT POWER / RESET SLIDE SWITCH (MSK12C02)",
+    "subtitle": "SPDT Side Slide SW: ON -> USB_POW_VBUS (via NT0301), OFF -> GND | Common -> POW_SW_EN"
+  },
+  "components": [
+    {
+      "ref": "SW0301",
+      "value": "MSK12C02",
+      "role": "[PARENT] Front side slide SW (POW_SW / RESET by power-cycle)",
+      "x": 560,
+      "y": 430,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C431540"
+    },
+    {
+      "ref": "NT0301",
+      "value": "1.50->0.25mm",
+      "role": "[REDUCER] USB_POW_VBUS (1.50) -> SW_POW_VIN (0.25)",
+      "x": 400,
+      "y": 500,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": false,
+      "reducer_device": "ADX_RED_150_025"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_NT0301_1_USB_POW_VBUS",
+      "net": "USB_POW_VBUS",
+      "dir": "IN",
+      "x": 320.0,
+      "y": 500.0,
+      "rot": 180
+    },
+    {
+      "id": "P_SW0301_2_POW_SW_EN",
+      "net": "POW_SW_EN",
+      "dir": "OUT",
+      "x": 570.0,
+      "y": 540.0,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_SW0301_3_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 580.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0301_4_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 645.0,
+      "y": 430.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "USB_POW_VBUS": [
+      "PORT:P_NT0301_1_USB_POW_VBUS",
+      "NT0301.1"
+    ],
+    "SW_POW_VIN": [
+      "NT0301.2",
+      "SW0301.1"
+    ],
+    "POW_SW_EN": [
+      "PORT:P_SW0301_2_POW_SW_EN",
+      "SW0301.2"
+    ],
+    "GND": [
+      "FLAG:F_SW0301_3_GND",
+      "SW0301.3",
+      "FLAG:F_SW0301_4_GND",
+      "SW0301.4"
+    ]
+  },
+  "wires": [
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        "NT0301.1",
+        "PORT:P_NT0301_1_USB_POW_VBUS"
+      ]
+    },
+    {
+      "net": "SW_POW_VIN",
+      "path": [
+        "NT0301.2",
+        [
+          540,
+          500
+        ],
+        "SW0301.1"
+      ]
+    },
+    {
+      "net": "POW_SW_EN",
+      "path": [
+        "SW0301.2",
+        [
+          570.0,
+          460.0
+        ],
+        "PORT:P_SW0301_2_POW_SW_EN"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0301.3",
+        "FLAG:F_SW0301_3_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0301.4",
+        "FLAG:F_SW0301_4_GND"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S03_SW_POW — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "SPDT Side Slide SW: ON -> USB_POW_VBUS (via NT0301), OFF -> GND | Common -> POW_SW_EN",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 310,
+      "text": "QFN-28 has NO HW RST pin: toggling POW_SW acts as hardware reset.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

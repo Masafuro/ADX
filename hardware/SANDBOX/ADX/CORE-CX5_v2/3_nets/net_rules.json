@@ -1,0 +1,295 @@
+{
+  "schema_version": "2.0",
+  "andon_gate": "G3",
+  "project": "Sandbox_ADX_CORE_CX5_v2_91596",
+  "projectUuid": "ca4594ac9ef735e1bac1b39ea9eafc31a3a9c2b8d5a11202be8647d77d7b0045",
+  "source_sheets_sha256": {
+    "S01_USB_POW_6P": "86a0ccecb64cf35110d4f0d34880d3e365bfcf7f5ff225285e1e5e19829659e0",
+    "S02_EFUSE_SY6280": "1445a6bdd26262d36f7820123267092205b0ab621b0747a86b50ff8cae488a98",
+    "S03_SW_POW": "297170fdc7d41094e0ad541d01cacb6d65d99b0ed5ba2ac6f0ded0fc240356d3",
+    "S04_LDO_ME6211": "a6a3a5f689567288ec0356859516822564a96f51b67650c741aea06731bc1179",
+    "S05_USB_COM_16P": "3344acaeebb1c22197b584c10f917210bff9e8dac267d6becf4650d3e7b77106",
+    "S06_USB_COM_ESD": "4f359b03e47df855d655d48f0db3d3bb8a41d031ac8f5630a5deac5236b9b25d",
+    "S07_MCU_CH32X035": "d25cdd1ccd827dfbe1ea09c4145f145213abf5d3524a2bfbb14c02f4860a1e1e",
+    "S08_SW_UF2_BOOT": "3423740f6c70476de955e7e6a0cb00e5f99c6546842ada1541fb946b318447d3",
+    "S09_SW_ROM_BOOT": "f89207ae1f8e49016c662a11304fc0c2baf8394a1e1a70eedc19bcab322361a5",
+    "S10_BUS_IDC20P": "53c833d73a4dc94519dff3e2c9624819ca3b3e153e53f81f30c598d186438e5c",
+    "S11_DBG_SDI_4P": "ffb32263234daa97d3c8f9b5f54c55035e1fb7cefaa0c1bbe253d8f2d0f8f9ae"
+  },
+  "manufacturing_target": {
+    "mode": "full_pcba",
+    "surface_finish": "OSP",
+    "grade": "Standard (Commercial)",
+    "add_into_bom_policy": "34 real components = true (20 BOM lines); 7 NT* reducer pads = false (0 leaks)"
+  },
+  "pcb_stackup": {
+    "layers": 2,
+    "material": "FR4",
+    "thickness_mm": 1.6,
+    "copper_oz": {
+      "top": 1.0,
+      "bottom": 1.0
+    },
+    "surface_finish": "OSP"
+  },
+  "board_mechanical_ref": {
+    "form_factor": "8858 v0.2 (88.0 x 58.0 mm, R=4.0 mm corners, origin bottom-left (0,0))",
+    "mounting_holes": "4x M3 NPTH Phi3.30mm at (6,6), (6,52), (82,6), (82,52) mm (R=5.0mm keepout, Phi7.0mm washer silk)",
+    "idc_header": "CN1001 = C9144 (BOOMELE Box Header) at (44.0, 47.0) mm rot=180 deg (+Y rear opening, Pin 1 lower-left (32.570, 45.730) mm)",
+    "front_io_edge": "Y=0..66mm: USB-POW (J0101), USB-COM (J0501), POW_SW (SW0301), UF2 BOOT (SW0801), ROM BOOT (SW0901)"
+  },
+  "global_drc_defaults_mm": {
+    "min_trace_width": 0.2,
+    "default_trace_width": 0.2,
+    "min_clearance": 0.15,
+    "min_via_od": 0.6,
+    "min_via_drill": 0.3,
+    "copper_to_board_outline": 0.508
+  },
+  "net_classes": [
+    {
+      "name": "GND",
+      "color": "#2E7D32",
+      "trace_width_mm": {
+        "min": 0.25,
+        "default": 0.4,
+        "max": 3.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "GND"
+      ],
+      "rationale": "Bottom continuous solid GND reference plane + QFN-28 EPAD (Pin 29) thermal vias + SY6280AAAC thermal GND pour + CN1001 coplanar guard."
+    },
+    {
+      "name": "POWER_2A",
+      "color": "#D32F2F",
+      "trace_width_mm": {
+        "min": 1.2,
+        "default": 1.2,
+        "max": 5.0
+      },
+      "via_mm": {
+        "od": 0.7,
+        "drill": 0.35
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "USB_POW_VBUS",
+        "VBUS"
+      ],
+      "rationale": "2A 5V (4.5-5.5V) trunk on 1oz 2-layer (uniform 1.20mm fits 0805 N_C0201/0202 1.349mm pads with 0 exceptions; +2x2 VBUS pour at CN1001)."
+    },
+    {
+      "name": "POWER_1A_PIN",
+      "color": "#C62828",
+      "trace_width_mm": {
+        "min": 0.7,
+        "default": 0.7,
+        "max": 1.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "USB_POW_VBUS_PINA",
+        "USB_POW_VBUS_PINB"
+      ],
+      "rationale": "Type-C 6P VBUS dual parallel 1A entries (0.70mm x2 = 1.40mm eq) from J0101.A9/B9 into NT0101/NT0102."
+    },
+    {
+      "name": "POWER_IC_PIN",
+      "color": "#E65100",
+      "trace_width_mm": {
+        "min": 0.4,
+        "default": 0.4,
+        "max": 1.0
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "USB_POW_VBUS_IN_IC",
+        "VBUS_OUT_IC",
+        "VBUS_LDO_IN"
+      ],
+      "rationale": "Short (<=1.0mm for SY6280!) entries from NT0201/0202/0401 into SY6280AAAC (0.531mm) & ME6211 (0.490mm)."
+    },
+    {
+      "name": "POWER_LOGIC",
+      "color": "#F57C00",
+      "trace_width_mm": {
+        "min": 0.4,
+        "default": 0.4,
+        "max": 1.5
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "nets": [
+        "3V3"
+      ],
+      "rationale": "3.3V main logic rail from ME6211.5 (0.490mm) to NT0701.1 (0.400mm), N_C0702, J1101.1, R0401, R0703, R0801, SW0901.1."
+    },
+    {
+      "name": "MCU_VDD_FINE",
+      "color": "#FB8C00",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.2,
+        "max": 0.4
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.12,
+      "nets": [
+        "3V3_MCU"
+      ],
+      "rationale": "Ultra-short (<1.5mm) link from NT0701.2 (0.200mm) + N_C0701.1 (100nF) into CH32X035 Pin 2 VDD (0.201mm)."
+    },
+    {
+      "name": "USB_DIFF",
+      "color": "#7B1FA2",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.2,
+        "max": 0.4
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.12,
+      "nets": [
+        "USB_DP",
+        "USB_DN"
+      ],
+      "rationale": "USB 2.0 FS 12Mbps differential pair (J0501 -> U0601 -> U0701). Place R0901 near U0701.27 (F-02)."
+    },
+    {
+      "name": "COPLANAR_SIG",
+      "color": "#00838F",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.2,
+        "max": 0.6
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.3,
+      "pad_fanout_clearance_mm": 0.12,
+      "nets": [
+        "ADX_P01_AIN",
+        "ADX_P02_EXTCLK"
+      ],
+      "rationale": "ADX-BUS-SPEC-v5.0 coplanar-guarded analog/clock lines (Pins 2 & 4 flanked by GND Pins 1, 3, 5). Uniform 0.20mm width."
+    },
+    {
+      "name": "STD_SIG",
+      "color": "#1976D2",
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.2,
+        "max": 0.6
+      },
+      "via_mm": {
+        "od": 0.6,
+        "drill": 0.3
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.12,
+      "nets": [
+        "ADX_P03_DE",
+        "ADX_P04_TX",
+        "ADX_P05_RX",
+        "ADX_P06_SCL",
+        "ADX_P07_SDA",
+        "ADX_P08_CS",
+        "ADX_P09_MOSI",
+        "ADX_P10_MISO",
+        "ADX_P11_SCK",
+        "LED_PWR_A",
+        "LED_USER1_A",
+        "LED_USER2_A",
+        "MCU_LED1",
+        "MCU_LED2",
+        "POW_SW_EN",
+        "ROM_BOOT_SW",
+        "SDI_SWCLK",
+        "SDI_SWDIO",
+        "SW_POW_VIN",
+        "SY6280_ISET",
+        "UF2_BOOT",
+        "USB_COM_CC1",
+        "USB_COM_CC2",
+        "USB_COM_VBUS",
+        "USB_POW_CC1",
+        "USB_POW_CC2"
+      ],
+      "rationale": "Standard 3.3V digital bus, LED, CC Rd, SW/EN/ISET, SDI, isolated USB_COM_VBUS. Uniform 0.20mm width."
+    }
+  ],
+  "differential_pairs": [
+    {
+      "name": "USB_FS",
+      "pos": "USB_DP",
+      "neg": "USB_DN",
+      "target_width_mm": 0.2,
+      "target_gap_mm": 0.2
+    }
+  ],
+  "region_rules_phase4_5": [],
+  "topology_and_dfm_constraints": [
+    {
+      "id": "TOPO-01",
+      "title": "USB Protection Order & F-02 Stub Shielding",
+      "requirement": "Route J0501 -> U0601 (USBLC6-2SC6) -> U0701 with no bypass stub. Place R0901 (1k) directly beside U0701.27 (USB_DP)."
+    },
+    {
+      "id": "TOPO-02",
+      "title": "USB_COM_VBUS Strict Isolation (Option A)",
+      "requirement": "USB_COM_VBUS connects ONLY J0501.{A4,A9,B4,B9}, U0601.5, and N_C0601.1 (100nF near U0601.5). Zero link to main 5V/3V3."
+    },
+    {
+      "id": "TOPO-03",
+      "title": "SY6280AAAC Thermal & NT0201/0202 <=1.0mm Neck (F-04)",
+      "requirement": "Place NT0201/0202 within 1.0mm of U0201.5/1. Generous copper pour + thermal vias on U0201.2 (GND). N_C0201/N_C0202 (10uF) adjacent."
+    },
+    {
+      "id": "TOPO-04",
+      "title": "ME6211 6V-Margin Decoupling (F-01)",
+      "requirement": "Place N_C0401 (1uF) directly adjacent to U0401.1 (VIN). Keep N_C0402/N_C0403 directly beside U0401.5."
+    },
+    {
+      "id": "TOPO-05",
+      "title": "CH32X035 EPAD & 3V3_MCU Fine Entry",
+      "requirement": "U0701.29 (EPAD GND) connects to Bottom GND plane via >=4 thermal vias (0.30mm drill). Place N_C0701 (100nF) directly beside U0701.2 via NT0701."
+    },
+    {
+      "id": "TOPO-06",
+      "title": "G4 3D Orientation Verification (F-03)",
+      "requirement": "Visually confirm CN1001 (C9144) Pin 1 ▼ / key notch facing +Y and SW0801/0901 (C720474) front-edge actuator facing -Y in EasyEDA 3D."
+    }
+  ]
+}

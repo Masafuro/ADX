@@ -1,0 +1,779 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S07",
+    "parent_ref": "U0701",
+    "parent_lcsc_id": "C7437027",
+    "parent_mpn": "CH32X035G8U6",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 7,
+    "name": "S07_MCU_CH32X035",
+    "title": "S07: MAIN MCU — CH32X035G8U6 (QFN-28, NO XTAL)",
+    "subtitle": "48MHz HSI | NOT 5V-tolerant (VIN<=3.6V) | QFN-28 No HW RST | EPAD=Pin29 GND | ADX-BUS v5.0"
+  },
+  "components": [
+    {
+      "ref": "U0701",
+      "value": "CH32X035G8U6",
+      "role": "[PARENT] 32-bit RISC-V4C 48MHz MCU (62KB/20KB)",
+      "x": 580,
+      "y": 470,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C7437027"
+    },
+    {
+      "ref": "N_C0701",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] U0701.2 VDD HF bypass (0603 Basic)",
+      "x": 230,
+      "y": 585,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C14663"
+    },
+    {
+      "ref": "NT0701",
+      "value": "0.40->0.20mm",
+      "role": "[REDUCER] 3V3 (0.40) -> 3V3_MCU (0.20) for QFN-28 0.201mm pad",
+      "x": 170,
+      "y": 625,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": false,
+      "reducer_device": "ADX_RED_040_020"
+    },
+    {
+      "ref": "N_C0702",
+      "value": "4.7uF 50V X7R",
+      "role": "[NEAR] U0701 VDD bulk on 3V3 side (1206 Basic)",
+      "x": 110,
+      "y": 585,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C29823"
+    },
+    {
+      "ref": "R0701",
+      "value": "1k 1%",
+      "role": "USER1 LED resistor (0603 Basic)",
+      "x": 965,
+      "y": 365,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C21190"
+    },
+    {
+      "ref": "LED0701",
+      "value": "KT-0805Y",
+      "role": "USER1 Yellow LED (PB6, Active-HIGH)",
+      "x": 1050,
+      "y": 365,
+      "rot": 180,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C2296"
+    },
+    {
+      "ref": "R0702",
+      "value": "1k 1%",
+      "role": "USER2 LED resistor (0603 Basic)",
+      "x": 965,
+      "y": 290,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C21190"
+    },
+    {
+      "ref": "LED0702",
+      "value": "KT-0805Y",
+      "role": "USER2 Yellow LED (PB7, Active-HIGH)",
+      "x": 1050,
+      "y": 290,
+      "rot": 180,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C2296"
+    },
+    {
+      "ref": "R0703",
+      "value": "10k 1%",
+      "role": "SWDIO weak pull-up to 3V3 (0603 Basic)",
+      "x": 960,
+      "y": 565,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C25804"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_U0701_3_UF2_BOOT",
+      "net": "UF2_BOOT",
+      "dir": "IN",
+      "x": 250.0,
+      "y": 510.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0701_6_ADX_P01_AIN",
+      "net": "ADX_P01_AIN",
+      "dir": "BI",
+      "x": 250.0,
+      "y": 480.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0701_7_ADX_P02_EXTCLK",
+      "net": "ADX_P02_EXTCLK",
+      "dir": "BI",
+      "x": 250.0,
+      "y": 470.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0701_9_ADX_P08_CS",
+      "net": "ADX_P08_CS",
+      "dir": "BI",
+      "x": 250.0,
+      "y": 450.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0701_10_ADX_P11_SCK",
+      "net": "ADX_P11_SCK",
+      "dir": "BI",
+      "x": 250.0,
+      "y": 440.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0701_11_ADX_P10_MISO",
+      "net": "ADX_P10_MISO",
+      "dir": "BI",
+      "x": 250.0,
+      "y": 430.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0701_12_ADX_P09_MOSI",
+      "net": "ADX_P09_MOSI",
+      "dir": "BI",
+      "x": 250.0,
+      "y": 420.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0701_19_ADX_P06_SCL",
+      "net": "ADX_P06_SCL",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 440.0,
+      "rot": 0
+    },
+    {
+      "id": "P_U0701_20_ADX_P07_SDA",
+      "net": "ADX_P07_SDA",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 450.0,
+      "rot": 0
+    },
+    {
+      "id": "P_U0701_21_ADX_P04_TX",
+      "net": "ADX_P04_TX",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 460.0,
+      "rot": 0
+    },
+    {
+      "id": "P_U0701_22_ADX_P05_RX",
+      "net": "ADX_P05_RX",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 470.0,
+      "rot": 0
+    },
+    {
+      "id": "P_U0701_23_ADX_P03_DE",
+      "net": "ADX_P03_DE",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 480.0,
+      "rot": 0
+    },
+    {
+      "id": "P_U0701_24_SDI_SWCLK",
+      "net": "SDI_SWCLK",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 490.0,
+      "rot": 0
+    },
+    {
+      "id": "P_SDI_SWDIO",
+      "net": "SDI_SWDIO",
+      "dir": "BI",
+      "x": 1030,
+      "y": 500,
+      "rot": 0
+    },
+    {
+      "id": "P_U0701_26_USB_DN",
+      "net": "USB_DN",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 510.0,
+      "rot": 0
+    },
+    {
+      "id": "P_U0701_27_USB_DP",
+      "net": "USB_DP",
+      "dir": "BI",
+      "x": 915.0,
+      "y": 520.0,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_3V3_MCU_IN",
+      "type": "Power",
+      "net": "3V3",
+      "x": 60,
+      "y": 625,
+      "rot": 0
+    },
+    {
+      "id": "F_N_C0702_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 110.0,
+      "y": 540.0,
+      "rot": 0
+    },
+    {
+      "id": "F_N_C0701_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 230.0,
+      "y": 535.0,
+      "rot": 0
+    },
+    {
+      "id": "F_U0701_29_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 580.0,
+      "y": 580.0,
+      "rot": 0
+    },
+    {
+      "id": "F_LED0701_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 1095.0,
+      "y": 365.0,
+      "rot": 0
+    },
+    {
+      "id": "F_LED0702_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 1095.0,
+      "y": 290.0,
+      "rot": 0
+    },
+    {
+      "id": "F_R0703_1_3V3",
+      "type": "Power",
+      "net": "3V3",
+      "x": 960.0,
+      "y": 610.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [
+    {
+      "ref": "U0701",
+      "pin": "1",
+      "reason": "PC15 unused"
+    },
+    {
+      "ref": "U0701",
+      "pin": "4",
+      "reason": "PC3 unused (QFN-28 has NO HW RST)"
+    },
+    {
+      "ref": "U0701",
+      "pin": "5",
+      "reason": "PA0 unused"
+    },
+    {
+      "ref": "U0701",
+      "pin": "8",
+      "reason": "PA3 unused (Note 3 ADC3)"
+    },
+    {
+      "ref": "U0701",
+      "pin": "13",
+      "reason": "PB0 unused"
+    },
+    {
+      "ref": "U0701",
+      "pin": "14",
+      "reason": "PB3 unused"
+    },
+    {
+      "ref": "U0701",
+      "pin": "15",
+      "reason": "PB4 unused"
+    },
+    {
+      "ref": "U0701",
+      "pin": "16",
+      "reason": "PB1/PB5 internal short (Note 5) - MUST NC"
+    },
+    {
+      "ref": "U0701",
+      "pin": "28",
+      "reason": "PC14 unused"
+    }
+  ],
+  "connections": {
+    "3V3": [
+      "NT0701.1",
+      "N_C0702.1",
+      "FLAG:F_3V3_MCU_IN",
+      "FLAG:F_R0703_1_3V3",
+      "R0703.1"
+    ],
+    "GND": [
+      "FLAG:F_N_C0702_2_GND",
+      "N_C0702.2",
+      "FLAG:F_N_C0701_2_GND",
+      "N_C0701.2",
+      "FLAG:F_U0701_29_GND",
+      "U0701.29",
+      "FLAG:F_LED0701_2_GND",
+      "LED0701.2",
+      "FLAG:F_LED0702_2_GND",
+      "LED0702.2"
+    ],
+    "3V3_MCU": [
+      "NT0701.2",
+      "N_C0701.1",
+      "U0701.2"
+    ],
+    "UF2_BOOT": [
+      "PORT:P_U0701_3_UF2_BOOT",
+      "U0701.3"
+    ],
+    "ADX_P01_AIN": [
+      "PORT:P_U0701_6_ADX_P01_AIN",
+      "U0701.6"
+    ],
+    "ADX_P02_EXTCLK": [
+      "PORT:P_U0701_7_ADX_P02_EXTCLK",
+      "U0701.7"
+    ],
+    "ADX_P08_CS": [
+      "PORT:P_U0701_9_ADX_P08_CS",
+      "U0701.9"
+    ],
+    "ADX_P11_SCK": [
+      "PORT:P_U0701_10_ADX_P11_SCK",
+      "U0701.10"
+    ],
+    "ADX_P10_MISO": [
+      "PORT:P_U0701_11_ADX_P10_MISO",
+      "U0701.11"
+    ],
+    "ADX_P09_MOSI": [
+      "PORT:P_U0701_12_ADX_P09_MOSI",
+      "U0701.12"
+    ],
+    "MCU_LED1": [
+      "U0701.17",
+      "R0701.1"
+    ],
+    "LED_USER1_A": [
+      "R0701.2",
+      "LED0701.1"
+    ],
+    "MCU_LED2": [
+      "U0701.18",
+      "R0702.1"
+    ],
+    "LED_USER2_A": [
+      "R0702.2",
+      "LED0702.1"
+    ],
+    "ADX_P06_SCL": [
+      "PORT:P_U0701_19_ADX_P06_SCL",
+      "U0701.19"
+    ],
+    "ADX_P07_SDA": [
+      "PORT:P_U0701_20_ADX_P07_SDA",
+      "U0701.20"
+    ],
+    "ADX_P04_TX": [
+      "PORT:P_U0701_21_ADX_P04_TX",
+      "U0701.21"
+    ],
+    "ADX_P05_RX": [
+      "PORT:P_U0701_22_ADX_P05_RX",
+      "U0701.22"
+    ],
+    "ADX_P03_DE": [
+      "PORT:P_U0701_23_ADX_P03_DE",
+      "U0701.23"
+    ],
+    "SDI_SWCLK": [
+      "PORT:P_U0701_24_SDI_SWCLK",
+      "U0701.24"
+    ],
+    "SDI_SWDIO": [
+      "U0701.25",
+      "R0703.2",
+      "PORT:P_SDI_SWDIO"
+    ],
+    "USB_DN": [
+      "PORT:P_U0701_26_USB_DN",
+      "U0701.26"
+    ],
+    "USB_DP": [
+      "PORT:P_U0701_27_USB_DP",
+      "U0701.27"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3",
+      "path": [
+        "NT0701.1",
+        [
+          110,
+          625
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          110,
+          625
+        ],
+        "N_C0702.1"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        [
+          110,
+          625
+        ],
+        "FLAG:F_3V3_MCU_IN"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0702.2",
+        "FLAG:F_N_C0702_2_GND"
+      ]
+    },
+    {
+      "net": "3V3_MCU",
+      "path": [
+        "NT0701.2",
+        [
+          230,
+          625
+        ]
+      ]
+    },
+    {
+      "net": "3V3_MCU",
+      "path": [
+        [
+          230,
+          625
+        ],
+        "N_C0701.1"
+      ]
+    },
+    {
+      "net": "3V3_MCU",
+      "path": [
+        [
+          230,
+          625
+        ],
+        [
+          270,
+          625
+        ],
+        [
+          270,
+          520
+        ],
+        "U0701.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0701.2",
+        "FLAG:F_N_C0701_2_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U0701.29",
+        "FLAG:F_U0701_29_GND"
+      ]
+    },
+    {
+      "net": "UF2_BOOT",
+      "path": [
+        "U0701.3",
+        "PORT:P_U0701_3_UF2_BOOT"
+      ]
+    },
+    {
+      "net": "ADX_P01_AIN",
+      "path": [
+        "U0701.6",
+        "PORT:P_U0701_6_ADX_P01_AIN"
+      ]
+    },
+    {
+      "net": "ADX_P02_EXTCLK",
+      "path": [
+        "U0701.7",
+        "PORT:P_U0701_7_ADX_P02_EXTCLK"
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "path": [
+        "U0701.9",
+        "PORT:P_U0701_9_ADX_P08_CS"
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "path": [
+        "U0701.10",
+        "PORT:P_U0701_10_ADX_P11_SCK"
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "path": [
+        "U0701.11",
+        "PORT:P_U0701_11_ADX_P10_MISO"
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "path": [
+        "U0701.12",
+        "PORT:P_U0701_12_ADX_P09_MOSI"
+      ]
+    },
+    {
+      "net": "MCU_LED1",
+      "path": [
+        "U0701.17",
+        [
+          915,
+          420
+        ],
+        [
+          915,
+          365
+        ],
+        "R0701.1"
+      ]
+    },
+    {
+      "net": "LED_USER1_A",
+      "path": [
+        "R0701.2",
+        "LED0701.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "LED0701.2",
+        "FLAG:F_LED0701_2_GND"
+      ]
+    },
+    {
+      "net": "MCU_LED2",
+      "path": [
+        "U0701.18",
+        [
+          900,
+          430
+        ],
+        [
+          900,
+          290
+        ],
+        "R0702.1"
+      ]
+    },
+    {
+      "net": "LED_USER2_A",
+      "path": [
+        "R0702.2",
+        "LED0702.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "LED0702.2",
+        "FLAG:F_LED0702_2_GND"
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "path": [
+        "U0701.19",
+        "PORT:P_U0701_19_ADX_P06_SCL"
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "path": [
+        "U0701.20",
+        "PORT:P_U0701_20_ADX_P07_SDA"
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "path": [
+        "U0701.21",
+        "PORT:P_U0701_21_ADX_P04_TX"
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "path": [
+        "U0701.22",
+        "PORT:P_U0701_22_ADX_P05_RX"
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "path": [
+        "U0701.23",
+        "PORT:P_U0701_23_ADX_P03_DE"
+      ]
+    },
+    {
+      "net": "SDI_SWCLK",
+      "path": [
+        "U0701.24",
+        "PORT:P_U0701_24_SDI_SWCLK"
+      ]
+    },
+    {
+      "net": "SDI_SWDIO",
+      "path": [
+        "U0701.25",
+        [
+          960,
+          500
+        ]
+      ]
+    },
+    {
+      "net": "SDI_SWDIO",
+      "path": [
+        [
+          960,
+          500
+        ],
+        "R0703.2"
+      ]
+    },
+    {
+      "net": "SDI_SWDIO",
+      "path": [
+        [
+          960,
+          500
+        ],
+        "PORT:P_SDI_SWDIO"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R0703.1",
+        "FLAG:F_R0703_1_3V3"
+      ]
+    },
+    {
+      "net": "USB_DN",
+      "path": [
+        "U0701.26",
+        "PORT:P_U0701_26_USB_DN"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "path": [
+        "U0701.27",
+        "PORT:P_U0701_27_USB_DP"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S07_MCU_CH32X035 — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "48MHz HSI | NOT 5V-tolerant (VIN<=3.6V) | QFN-28 No HW RST | EPAD=Pin29 GND | ADX-BUS v5.0",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 290,
+      "text": "CRITICAL: NOT 5V-tolerant (VIN<=VDD+0.3V). Note 3 batch errata: SW I2C on PB8/PB9; PA7 for SPI1_MOSI only.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S09",
+    "parent_ref": "SW0901",
+    "parent_lcsc_id": "C720474",
+    "parent_mpn": "TS-1086EV-AR03526",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 9,
+    "name": "S09_SW_ROM_BOOT",
+    "title": "S09: FRONT ROM ISP BOOT BUTTON (TS-1086EV-AR03526)",
+    "subtitle": "F-02: 3V3 -> SW0901 -> R0901(1k near U0701.27) -> PC17 (USB_DP) | Shields USB_DP from SW cap & ESD"
+  },
+  "components": [
+    {
+      "ref": "SW0901",
+      "value": "TS-1086EV-AR03526",
+      "role": "[PARENT] Front ROM ISP BOOT tactile SW",
+      "x": 490,
+      "y": 440,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C720474"
+    },
+    {
+      "ref": "R0901",
+      "value": "1k 1%",
+      "role": "Series resistor placed near U0701.27 (F-02: isolates SW cap & ESD from USB_DP)",
+      "x": 610,
+      "y": 440,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C21190"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_R0901_2_USB_DP",
+      "net": "USB_DP",
+      "dir": "OUT",
+      "x": 695.0,
+      "y": 440.0,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_SW0901_1_3V3",
+      "type": "Power",
+      "net": "3V3",
+      "x": 425.0,
+      "y": 440.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0901_3_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 555.0,
+      "y": 405.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0901_4_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 425.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0901_5_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 510.0,
+      "y": 380.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "3V3": [
+      "FLAG:F_SW0901_1_3V3",
+      "SW0901.1"
+    ],
+    "ROM_BOOT_SW": [
+      "SW0901.2",
+      "R0901.1"
+    ],
+    "USB_DP": [
+      "PORT:P_R0901_2_USB_DP",
+      "R0901.2"
+    ],
+    "GND": [
+      "FLAG:F_SW0901_3_GND",
+      "SW0901.3",
+      "FLAG:F_SW0901_4_GND",
+      "SW0901.4",
+      "FLAG:F_SW0901_5_GND",
+      "SW0901.5"
+    ]
+  },
+  "wires": [
+    {
+      "net": "3V3",
+      "path": [
+        "SW0901.1",
+        "FLAG:F_SW0901_1_3V3"
+      ]
+    },
+    {
+      "net": "ROM_BOOT_SW",
+      "path": [
+        "SW0901.2",
+        "R0901.1"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "path": [
+        "R0901.2",
+        "PORT:P_R0901_2_USB_DP"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0901.3",
+        [
+          555.0,
+          430.0
+        ],
+        "FLAG:F_SW0901_3_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0901.4",
+        "FLAG:F_SW0901_4_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0901.5",
+        "FLAG:F_SW0901_5_GND"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S09_SW_ROM_BOOT — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "F-02: 3V3 -> SW0901 -> R0901(1k near U0701.27) -> PC17 (USB_DP) | Shields USB_DP from SW cap & ESD",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 310,
+      "text": "Datasheet V2.2 Note 8: PC17 HIGH at power-on enters unbrickable WCH ROM ISP.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S02",
+    "parent_ref": "U0201",
+    "parent_lcsc_id": "C207620",
+    "parent_mpn": "SY6280AAAC",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 2,
+    "name": "S02_EFUSE_SY6280",
+    "title": "S02: 5V/2A CURRENT-LIMIT SWITCH (SY6280AAAC)",
+    "subtitle": "USB_POW_VBUS -> N_C0201(10uF) -> NT0201 -> U0201(63mR, RCB) -> NT0202 -> N_C0202(10uF) -> VBUS | RSET=3.3k (2.06A typ)"
+  },
+  "components": [
+    {
+      "ref": "U0201",
+      "value": "SY6280AAAC",
+      "role": "[PARENT] 5.5V 2A low-loss switch w/ RCB (no output discharge)",
+      "x": 560,
+      "y": 460,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C207620"
+    },
+    {
+      "ref": "NT0201",
+      "value": "1.50->0.40mm",
+      "role": "[REDUCER] USB_POW_VBUS -> USB_POW_VBUS_IN_IC",
+      "x": 670,
+      "y": 470,
+      "rot": 180,
+      "mirror": false,
+      "add_into_bom": false,
+      "reducer_device": "ADX_RED_150_040"
+    },
+    {
+      "ref": "N_C0201",
+      "value": "10uF 25V X5R",
+      "role": "[NEAR] SY6280 IN 10uF (0805 Basic)",
+      "x": 750,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C15850"
+    },
+    {
+      "ref": "NT0202",
+      "value": "1.50->0.40mm",
+      "role": "[REDUCER] VBUS -> VBUS_OUT_IC",
+      "x": 450,
+      "y": 470,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": false,
+      "reducer_device": "ADX_RED_150_040"
+    },
+    {
+      "ref": "N_C0202",
+      "value": "10uF 25V X5R",
+      "role": "[NEAR] SY6280 OUT 10uF (0805 Basic)",
+      "x": 370,
+      "y": 420,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C15850"
+    },
+    {
+      "ref": "R0201",
+      "value": "3.3k 1%",
+      "role": "ISET: I_LIM = 6800/3300 = 2.06A typ (0603 Basic)",
+      "x": 430,
+      "y": 380,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C22978"
+    },
+    {
+      "ref": "R0202",
+      "value": "10k 1%",
+      "role": "EN pull-down (0603 Basic)",
+      "x": 690,
+      "y": 380,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C25804"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_USB_POW_VBUS_IN",
+      "net": "USB_POW_VBUS",
+      "dir": "IN",
+      "x": 830,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "P_POW_SW_EN_IN",
+      "net": "POW_SW_EN",
+      "dir": "IN",
+      "x": 830,
+      "y": 310,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_N_C0201_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 750.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_VBUS_OUT",
+      "type": "Power",
+      "net": "VBUS",
+      "x": 290,
+      "y": 470,
+      "rot": 0
+    },
+    {
+      "id": "F_N_C0202_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 370.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_U0201_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 480.0,
+      "y": 460.0,
+      "rot": 0
+    },
+    {
+      "id": "F_R0201_1_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 380.0,
+      "y": 380.0,
+      "rot": 0
+    },
+    {
+      "id": "F_R0202_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 740.0,
+      "y": 380.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "USB_POW_VBUS_IN_IC": [
+      "U0201.5",
+      "NT0201.2"
+    ],
+    "USB_POW_VBUS": [
+      "NT0201.1",
+      "N_C0201.1",
+      "PORT:P_USB_POW_VBUS_IN"
+    ],
+    "GND": [
+      "FLAG:F_N_C0201_2_GND",
+      "N_C0201.2",
+      "FLAG:F_N_C0202_2_GND",
+      "N_C0202.2",
+      "FLAG:F_U0201_2_GND",
+      "U0201.2",
+      "FLAG:F_R0201_1_GND",
+      "R0201.1",
+      "FLAG:F_R0202_2_GND",
+      "R0202.2"
+    ],
+    "VBUS_OUT_IC": [
+      "U0201.1",
+      "NT0202.2"
+    ],
+    "VBUS": [
+      "NT0202.1",
+      "N_C0202.1",
+      "FLAG:F_VBUS_OUT"
+    ],
+    "SY6280_ISET": [
+      "U0201.3",
+      "R0201.2"
+    ],
+    "POW_SW_EN": [
+      "U0201.4",
+      "R0202.1",
+      "PORT:P_POW_SW_EN_IN"
+    ]
+  },
+  "wires": [
+    {
+      "net": "USB_POW_VBUS_IN_IC",
+      "path": [
+        "U0201.5",
+        "NT0201.2"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        "NT0201.1",
+        [
+          750,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          750,
+          470
+        ],
+        "N_C0201.1"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          750,
+          470
+        ],
+        "PORT:P_USB_POW_VBUS_IN"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0201.2",
+        "FLAG:F_N_C0201_2_GND"
+      ]
+    },
+    {
+      "net": "VBUS_OUT_IC",
+      "path": [
+        "U0201.1",
+        "NT0202.2"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        "NT0202.1",
+        [
+          370,
+          470
+        ]
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          370,
+          470
+        ],
+        "N_C0202.1"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "path": [
+        [
+          370,
+          470
+        ],
+        "FLAG:F_VBUS_OUT"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0202.2",
+        "FLAG:F_N_C0202_2_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U0201.2",
+        "FLAG:F_U0201_2_GND"
+      ]
+    },
+    {
+      "net": "SY6280_ISET",
+      "path": [
+        "U0201.3",
+        [
+          490,
+          450
+        ],
+        [
+          490,
+          380
+        ],
+        "R0201.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0201.1",
+        "FLAG:F_R0201_1_GND"
+      ]
+    },
+    {
+      "net": "POW_SW_EN",
+      "path": [
+        "U0201.4",
+        [
+          630,
+          460
+        ]
+      ]
+    },
+    {
+      "net": "POW_SW_EN",
+      "path": [
+        [
+          630,
+          460
+        ],
+        [
+          630,
+          380
+        ],
+        "R0202.1"
+      ]
+    },
+    {
+      "net": "POW_SW_EN",
+      "path": [
+        [
+          630,
+          380
+        ],
+        [
+          630,
+          310
+        ],
+        "PORT:P_POW_SW_EN_IN"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0202.2",
+        "FLAG:F_R0202_2_GND"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S02_EFUSE_SY6280 — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "USB_POW_VBUS -> N_C0201(10uF) -> NT0201 -> U0201(63mR, RCB) -> NT0202 -> N_C0202(10uF) -> VBUS | RSET=3.3k (2.06A typ)",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 260,
+      "text": "SY6280AAAC: 2A cont (~0.25W loss -> copper pour + thermal vias). RCB blocks VOUT>VIN when EN=LOW. No output discharge.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

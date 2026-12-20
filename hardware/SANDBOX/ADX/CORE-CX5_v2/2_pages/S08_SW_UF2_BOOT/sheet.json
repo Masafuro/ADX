@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S08",
+    "parent_ref": "SW0801",
+    "parent_lcsc_id": "C720474",
+    "parent_mpn": "TS-1086EV-AR03526",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 8,
+    "name": "S08_SW_UF2_BOOT",
+    "title": "S08: FRONT UF2 BOOT BUTTON (TS-1086EV-AR03526)",
+    "subtitle": "PC0 pulled HIGH by R0801 (10k); pressed LOW to GND for UF2 bootloader"
+  },
+  "components": [
+    {
+      "ref": "SW0801",
+      "value": "TS-1086EV-AR03526",
+      "role": "[PARENT] Front UF2 BOOT tactile SW",
+      "x": 560,
+      "y": 440,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C720474"
+    },
+    {
+      "ref": "R0801",
+      "value": "10k 1%",
+      "role": "UF2_BOOT pull-up to 3V3 (0603 Basic)",
+      "x": 450,
+      "y": 505,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C25804"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_UF2_BOOT_OUT",
+      "net": "UF2_BOOT",
+      "dir": "OUT",
+      "x": 370,
+      "y": 440,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_R0801_1_3V3",
+      "type": "Power",
+      "net": "3V3",
+      "x": 450.0,
+      "y": 550.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0801_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 625.0,
+      "y": 440.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0801_3_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 625.0,
+      "y": 405.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0801_4_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 495.0,
+      "y": 430.0,
+      "rot": 0
+    },
+    {
+      "id": "F_SW0801_5_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 580.0,
+      "y": 380.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "UF2_BOOT": [
+      "SW0801.1",
+      "R0801.2",
+      "PORT:P_UF2_BOOT_OUT"
+    ],
+    "3V3": [
+      "FLAG:F_R0801_1_3V3",
+      "R0801.1"
+    ],
+    "GND": [
+      "FLAG:F_SW0801_2_GND",
+      "SW0801.2",
+      "FLAG:F_SW0801_3_GND",
+      "SW0801.3",
+      "FLAG:F_SW0801_4_GND",
+      "SW0801.4",
+      "FLAG:F_SW0801_5_GND",
+      "SW0801.5"
+    ]
+  },
+  "wires": [
+    {
+      "net": "UF2_BOOT",
+      "path": [
+        "SW0801.1",
+        [
+          450,
+          440
+        ]
+      ]
+    },
+    {
+      "net": "UF2_BOOT",
+      "path": [
+        [
+          450,
+          440
+        ],
+        "R0801.2"
+      ]
+    },
+    {
+      "net": "UF2_BOOT",
+      "path": [
+        [
+          450,
+          440
+        ],
+        "PORT:P_UF2_BOOT_OUT"
+      ]
+    },
+    {
+      "net": "3V3",
+      "path": [
+        "R0801.1",
+        "FLAG:F_R0801_1_3V3"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0801.2",
+        "FLAG:F_SW0801_2_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0801.3",
+        [
+          625.0,
+          430.0
+        ],
+        "FLAG:F_SW0801_3_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0801.4",
+        "FLAG:F_SW0801_4_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "SW0801.5",
+        "FLAG:F_SW0801_5_GND"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S08_SW_UF2_BOOT — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "PC0 pulled HIGH by R0801 (10k); pressed LOW to GND for UF2 bootloader",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 310,
+      "text": "Verify C720474 pins 1-2 (contact) vs 3/4/5 (shell) on EasyEDA PCB footprint at G4.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

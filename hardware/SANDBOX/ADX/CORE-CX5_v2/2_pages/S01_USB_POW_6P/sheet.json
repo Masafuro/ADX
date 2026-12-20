@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S01",
+    "parent_ref": "J0101",
+    "parent_lcsc_id": "C52711237",
+    "parent_mpn": "HH 6P TYPE-C (Y026X)",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 1,
+    "name": "S01_USB_POW_6P",
+    "title": "S01: USB-POW 6P TYPE-C INPUT (+ NT0101/NT0102)",
+    "subtitle": "5V/2A Input: J0101.A9/B9 (0.70mm) -> NT0101/0102 -> USB_POW_VBUS (1.50mm) | Independent 5.1k CC1/CC2 Rd"
+  },
+  "components": [
+    {
+      "ref": "J0101",
+      "value": "HH 6P TYPE-C",
+      "role": "[PARENT] Power-only 6P USB Type-C receptacle",
+      "x": 650,
+      "y": 440,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C52711237"
+    },
+    {
+      "ref": "NT0101",
+      "value": "1.50->0.70mm",
+      "role": "[REDUCER] USB_POW_VBUS (1.50) -> USB_POW_VBUS_PINA (0.70) for J0101.A9",
+      "x": 510,
+      "y": 460,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": false,
+      "reducer_device": "ADX_RED_150_070"
+    },
+    {
+      "ref": "NT0102",
+      "value": "1.50->0.70mm",
+      "role": "[REDUCER] USB_POW_VBUS (1.50) -> USB_POW_VBUS_PINB (0.70) for J0101.B9",
+      "x": 510,
+      "y": 430,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": false,
+      "reducer_device": "ADX_RED_150_070"
+    },
+    {
+      "ref": "R0101",
+      "value": "5.1k 1%",
+      "role": "CC1 Rd pull-down (0603 Basic)",
+      "x": 400,
+      "y": 520,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C23186"
+    },
+    {
+      "ref": "R0102",
+      "value": "5.1k 1%",
+      "role": "CC2 Rd pull-down (0603 Basic)",
+      "x": 400,
+      "y": 370,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C23186"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_USB_POW_VBUS_OUT",
+      "net": "USB_POW_VBUS",
+      "dir": "OUT",
+      "x": 380,
+      "y": 445,
+      "rot": 180
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_R0101_1_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 350.0,
+      "y": 520.0,
+      "rot": 0
+    },
+    {
+      "id": "F_R0102_1_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 350.0,
+      "y": 370.0,
+      "rot": 0
+    },
+    {
+      "id": "F_J0101_A12_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 580,
+      "y": 450,
+      "rot": 0
+    },
+    {
+      "id": "F_J0101_B12_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 580,
+      "y": 440,
+      "rot": 0
+    },
+    {
+      "id": "F_J0101_7_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 725.0,
+      "y": 440.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "USB_POW_CC1": [
+      "R0101.2",
+      "J0101.A5"
+    ],
+    "GND": [
+      "FLAG:F_R0101_1_GND",
+      "R0101.1",
+      "FLAG:F_R0102_1_GND",
+      "R0102.1",
+      "FLAG:F_J0101_A12_GND",
+      "J0101.A12",
+      "FLAG:F_J0101_B12_GND",
+      "J0101.B12",
+      "FLAG:F_J0101_7_GND",
+      "J0101.7"
+    ],
+    "USB_POW_CC2": [
+      "R0102.2",
+      "J0101.B5"
+    ],
+    "USB_POW_VBUS_PINA": [
+      "NT0101.2",
+      "J0101.A9"
+    ],
+    "USB_POW_VBUS_PINB": [
+      "NT0102.2",
+      "J0101.B9"
+    ],
+    "USB_POW_VBUS": [
+      "PORT:P_USB_POW_VBUS_OUT",
+      "NT0101.1",
+      "NT0102.1"
+    ]
+  },
+  "wires": [
+    {
+      "net": "USB_POW_CC1",
+      "path": [
+        "R0101.2",
+        [
+          565,
+          520
+        ],
+        [
+          565,
+          470
+        ],
+        "J0101.A5"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0101.1",
+        "FLAG:F_R0101_1_GND"
+      ]
+    },
+    {
+      "net": "USB_POW_CC2",
+      "path": [
+        "R0102.2",
+        [
+          565,
+          370
+        ],
+        [
+          565,
+          420
+        ],
+        "J0101.B5"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "R0102.1",
+        "FLAG:F_R0102_1_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0101.A12",
+        "FLAG:F_J0101_A12_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0101.B12",
+        "FLAG:F_J0101_B12_GND"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "J0101.7",
+        "FLAG:F_J0101_7_GND"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_PINA",
+      "path": [
+        "NT0101.2",
+        "J0101.A9"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_PINB",
+      "path": [
+        "NT0102.2",
+        "J0101.B9"
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        "NT0101.1",
+        [
+          465,
+          460
+        ],
+        [
+          465,
+          445
+        ]
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        "NT0102.1",
+        [
+          465,
+          430
+        ],
+        [
+          465,
+          445
+        ]
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "path": [
+        [
+          465,
+          445
+        ],
+        "PORT:P_USB_POW_VBUS_OUT"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S01_USB_POW_6P — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "5V/2A Input: J0101.A9/B9 (0.70mm) -> NT0101/0102 -> USB_POW_VBUS (1.50mm) | Independent 5.1k CC1/CC2 Rd",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 310,
+      "text": "v1.1: NT0101/NT0102 (ADX_RED_150_070) added for 100% One-Net-One-Rule compliance (J0101.A9/B9 = 0.701mm pad).",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

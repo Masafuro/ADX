@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX CORE-CX5 v2 (ANDON G2 / 3M Parent + Reducer Pad)",
+  "pbp_meta": {
+    "page_id": "S06",
+    "parent_ref": "U0601",
+    "parent_lcsc_id": "C2827654",
+    "parent_mpn": "USBLC6-2SC6",
+    "status": "Draft",
+    "ref_convention": "pbp_naming_convention_v1.0",
+    "revision": "rev2"
+  },
+  "page": {
+    "index": 6,
+    "name": "S06_USB_COM_ESD",
+    "title": "S06: USB-COM ESD PROTECTION (USBLC6-2SC6, OPTION A)",
+    "subtitle": "Isolated USB_COM_VBUS -> Pin 5 + N_C0601(100nF) | PCB Order: J0501 -> U0601 -> U0701"
+  },
+  "components": [
+    {
+      "ref": "U0601",
+      "value": "USBLC6-2SC6",
+      "role": "[PARENT] USB 2.0 ESD array (SOT-23-6)",
+      "x": 520,
+      "y": 450,
+      "rot": 0,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C2827654"
+    },
+    {
+      "ref": "N_C0601",
+      "value": "100nF 50V X7R",
+      "role": "[NEAR] USB_COM_VBUS clamp bypass (0603 Basic)",
+      "x": 710,
+      "y": 395,
+      "rot": 90,
+      "mirror": false,
+      "add_into_bom": true,
+      "lcsc_id": "C14663"
+    }
+  ],
+  "net_ports": [
+    {
+      "id": "P_U0601_1_USB_DN",
+      "net": "USB_DN",
+      "dir": "BI",
+      "x": 400.0,
+      "y": 460.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0601_3_USB_DP",
+      "net": "USB_DP",
+      "dir": "BI",
+      "x": 400.0,
+      "y": 440.0,
+      "rot": 180
+    },
+    {
+      "id": "P_U0601_6_USB_DN",
+      "net": "USB_DN",
+      "dir": "BI",
+      "x": 660.0,
+      "y": 460.0,
+      "rot": 0
+    },
+    {
+      "id": "P_U0601_4_USB_DP",
+      "net": "USB_DP",
+      "dir": "BI",
+      "x": 660.0,
+      "y": 440.0,
+      "rot": 0
+    },
+    {
+      "id": "P_USB_COM_VBUS_IN",
+      "net": "USB_COM_VBUS",
+      "dir": "IN",
+      "x": 800,
+      "y": 450,
+      "rot": 0
+    }
+  ],
+  "net_flags": [
+    {
+      "id": "F_U0601_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 445.0,
+      "y": 450.0,
+      "rot": 0
+    },
+    {
+      "id": "F_N_C0601_2_GND",
+      "type": "Ground",
+      "net": "GND",
+      "x": 710.0,
+      "y": 345.0,
+      "rot": 0
+    }
+  ],
+  "intentional_nc": [],
+  "connections": {
+    "USB_DN": [
+      "PORT:P_U0601_1_USB_DN",
+      "U0601.1",
+      "PORT:P_U0601_6_USB_DN",
+      "U0601.6"
+    ],
+    "USB_DP": [
+      "PORT:P_U0601_3_USB_DP",
+      "U0601.3",
+      "PORT:P_U0601_4_USB_DP",
+      "U0601.4"
+    ],
+    "GND": [
+      "FLAG:F_U0601_2_GND",
+      "U0601.2",
+      "FLAG:F_N_C0601_2_GND",
+      "N_C0601.2"
+    ],
+    "USB_COM_VBUS": [
+      "U0601.5",
+      "N_C0601.1",
+      "PORT:P_USB_COM_VBUS_IN"
+    ]
+  },
+  "wires": [
+    {
+      "net": "USB_DN",
+      "path": [
+        "U0601.1",
+        "PORT:P_U0601_1_USB_DN"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "path": [
+        "U0601.3",
+        "PORT:P_U0601_3_USB_DP"
+      ]
+    },
+    {
+      "net": "USB_DN",
+      "path": [
+        "U0601.6",
+        "PORT:P_U0601_6_USB_DN"
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "path": [
+        "U0601.4",
+        "PORT:P_U0601_4_USB_DP"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "U0601.2",
+        "FLAG:F_U0601_2_GND"
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        "U0601.5",
+        [
+          710,
+          450
+        ]
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        [
+          710,
+          450
+        ],
+        "N_C0601.1"
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "path": [
+        [
+          710,
+          450
+        ],
+        "PORT:P_USB_COM_VBUS_IN"
+      ]
+    },
+    {
+      "net": "GND",
+      "path": [
+        "N_C0601.2",
+        "FLAG:F_N_C0601_2_GND"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "x": 110,
+      "y": 760,
+      "text": "S06_USB_COM_ESD — ADX CORE-CX5 v2 (ANDON G2)",
+      "size": 14,
+      "color": "#113388",
+      "bold": true
+    },
+    {
+      "x": 110,
+      "y": 738,
+      "text": "Isolated USB_COM_VBUS -> Pin 5 + N_C0601(100nF) | PCB Order: J0501 -> U0601 -> U0701",
+      "size": 9,
+      "color": "#2255AA",
+      "bold": false
+    },
+    {
+      "x": 180,
+      "y": 300,
+      "text": "PCB ORDER: Route J0501 -> U0601 (Pin 1/6 DN, Pin 3/4 DP) -> U0701 with no bypass stub.",
+      "size": 9,
+      "color": "#224466",
+      "bold": false
+    }
+  ]
+}

@@ -1,0 +1,1557 @@
+{
+  "schema_version": "1.0",
+  "andon_gate": "G3",
+  "total_nets": 40,
+  "total_pins_checked": 158,
+  "blocker_count": 0,
+  "status": "PASS",
+  "blockers": [],
+  "nets": [
+    {
+      "net": "3V3",
+      "netclass": "POWER_LOGIC",
+      "req_min_mm": 0.4,
+      "req_def_mm": 0.4,
+      "min_pad_mm": 0.4,
+      "min_pad_pin": "NT0701.1",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J1101.1",
+          "eff_pad_mm": 1.699,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C2905435.1"
+        },
+        {
+          "pin": "NT0701.1",
+          "eff_pad_mm": 0.4,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_040_020.wide"
+        },
+        {
+          "pin": "N_C0402.1",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C28323.1"
+        },
+        {
+          "pin": "N_C0403.1",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C14663.1"
+        },
+        {
+          "pin": "N_C0702.1",
+          "eff_pad_mm": 1.486,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C29823.1"
+        },
+        {
+          "pin": "R0401.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.1"
+        },
+        {
+          "pin": "R0703.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C25804.1"
+        },
+        {
+          "pin": "R0801.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C25804.1"
+        },
+        {
+          "pin": "SW0901.1",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C720474.1"
+        },
+        {
+          "pin": "U0401.5",
+          "eff_pad_mm": 0.49,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C82942.5"
+        }
+      ]
+    },
+    {
+      "net": "3V3_MCU",
+      "netclass": "MCU_VDD_FINE",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.2,
+      "min_pad_pin": "NT0701.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "NT0701.2",
+          "eff_pad_mm": 0.2,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_040_020.thin"
+        },
+        {
+          "pin": "N_C0701.1",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C14663.1"
+        },
+        {
+          "pin": "U0701.2",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.2"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P01_AIN",
+      "netclass": "COPLANAR_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.6",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.2",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.2"
+        },
+        {
+          "pin": "U0701.6",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.6"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P02_EXTCLK",
+      "netclass": "COPLANAR_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.7",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.4",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.4"
+        },
+        {
+          "pin": "U0701.7",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.7"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P03_DE",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.23",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.6",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.6"
+        },
+        {
+          "pin": "U0701.23",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.23"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P04_TX",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.21",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.7",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.7"
+        },
+        {
+          "pin": "U0701.21",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.21"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P05_RX",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.22",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.8",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.8"
+        },
+        {
+          "pin": "U0701.22",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.22"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P06_SCL",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.19",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.9",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.9"
+        },
+        {
+          "pin": "U0701.19",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.19"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P07_SDA",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.20",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.10",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.10"
+        },
+        {
+          "pin": "U0701.20",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.20"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P08_CS",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.9",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.12",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.12"
+        },
+        {
+          "pin": "U0701.9",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.9"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P09_MOSI",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.12",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.13",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.13"
+        },
+        {
+          "pin": "U0701.12",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.12"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P10_MISO",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.11",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.14",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.14"
+        },
+        {
+          "pin": "U0701.11",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.11"
+        }
+      ]
+    },
+    {
+      "net": "ADX_P11_SCK",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.10",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.15",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.15"
+        },
+        {
+          "pin": "U0701.10",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.10"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "netclass": "GND",
+      "req_min_mm": 0.25,
+      "req_def_mm": 0.4,
+      "min_pad_mm": 0.3,
+      "min_pad_pin": "J0501.A1",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.1",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.1"
+        },
+        {
+          "pin": "CN1001.11",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.11"
+        },
+        {
+          "pin": "CN1001.16",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.16"
+        },
+        {
+          "pin": "CN1001.3",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.3"
+        },
+        {
+          "pin": "CN1001.5",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.5"
+        },
+        {
+          "pin": "J0101.7",
+          "eff_pad_mm": 1.001,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C52711237.7"
+        },
+        {
+          "pin": "J0101.A12",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C52711237.A12"
+        },
+        {
+          "pin": "J0101.B12",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C52711237.B12"
+        },
+        {
+          "pin": "J0501.17",
+          "eff_pad_mm": 1.1,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.17"
+        },
+        {
+          "pin": "J0501.18",
+          "eff_pad_mm": 1.1,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.18"
+        },
+        {
+          "pin": "J0501.19",
+          "eff_pad_mm": 1.1,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.19"
+        },
+        {
+          "pin": "J0501.20",
+          "eff_pad_mm": 1.1,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.20"
+        },
+        {
+          "pin": "J0501.A1",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.A1"
+        },
+        {
+          "pin": "J0501.A12",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.A12"
+        },
+        {
+          "pin": "J0501.B1",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.B1"
+        },
+        {
+          "pin": "J0501.B12",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.B12"
+        },
+        {
+          "pin": "J1101.2",
+          "eff_pad_mm": 1.699,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C2905435.2"
+        },
+        {
+          "pin": "LED0401.2",
+          "eff_pad_mm": 1.001,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2297.2"
+        },
+        {
+          "pin": "LED0701.2",
+          "eff_pad_mm": 1.001,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2296.2"
+        },
+        {
+          "pin": "LED0702.2",
+          "eff_pad_mm": 1.001,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2296.2"
+        },
+        {
+          "pin": "N_C0201.2",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C15850.2"
+        },
+        {
+          "pin": "N_C0202.2",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C15850.2"
+        },
+        {
+          "pin": "N_C0401.2",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C28323.2"
+        },
+        {
+          "pin": "N_C0402.2",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C28323.2"
+        },
+        {
+          "pin": "N_C0403.2",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C14663.2"
+        },
+        {
+          "pin": "N_C0601.2",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C14663.2"
+        },
+        {
+          "pin": "N_C0701.2",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C14663.2"
+        },
+        {
+          "pin": "N_C0702.2",
+          "eff_pad_mm": 1.486,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C29823.2"
+        },
+        {
+          "pin": "R0101.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.1"
+        },
+        {
+          "pin": "R0102.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.1"
+        },
+        {
+          "pin": "R0201.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C22978.1"
+        },
+        {
+          "pin": "R0202.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C25804.2"
+        },
+        {
+          "pin": "R0501.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.1"
+        },
+        {
+          "pin": "R0502.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.2"
+        },
+        {
+          "pin": "SW0301.3",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C431540.3"
+        },
+        {
+          "pin": "SW0301.4",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C431540.4"
+        },
+        {
+          "pin": "SW0801.2",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C720474.2"
+        },
+        {
+          "pin": "SW0801.3",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C720474.3"
+        },
+        {
+          "pin": "SW0801.4",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C720474.4"
+        },
+        {
+          "pin": "SW0801.5",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C720474.5"
+        },
+        {
+          "pin": "SW0901.3",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C720474.3"
+        },
+        {
+          "pin": "SW0901.4",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C720474.4"
+        },
+        {
+          "pin": "SW0901.5",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SLOT",
+          "ok": true,
+          "src": "parts.sqlite:C720474.5"
+        },
+        {
+          "pin": "U0201.2",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C207620.2"
+        },
+        {
+          "pin": "U0401.2",
+          "eff_pad_mm": 0.49,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C82942.2"
+        },
+        {
+          "pin": "U0601.2",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2827654.2"
+        },
+        {
+          "pin": "U0701.29",
+          "eff_pad_mm": 2.799,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.29"
+        }
+      ]
+    },
+    {
+      "net": "LED_PWR_A",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.808,
+      "min_pad_pin": "R0401.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "LED0401.1",
+          "eff_pad_mm": 1.001,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2297.1"
+        },
+        {
+          "pin": "R0401.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.2"
+        }
+      ]
+    },
+    {
+      "net": "LED_USER1_A",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.808,
+      "min_pad_pin": "R0701.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "LED0701.1",
+          "eff_pad_mm": 1.001,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2296.1"
+        },
+        {
+          "pin": "R0701.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.2"
+        }
+      ]
+    },
+    {
+      "net": "LED_USER2_A",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.808,
+      "min_pad_pin": "R0702.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "LED0702.1",
+          "eff_pad_mm": 1.001,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2296.1"
+        },
+        {
+          "pin": "R0702.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.2"
+        }
+      ]
+    },
+    {
+      "net": "MCU_LED1",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.17",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "R0701.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.1"
+        },
+        {
+          "pin": "U0701.17",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.17"
+        }
+      ]
+    },
+    {
+      "net": "MCU_LED2",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.18",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "R0702.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.1"
+        },
+        {
+          "pin": "U0701.18",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.18"
+        }
+      ]
+    },
+    {
+      "net": "POW_SW_EN",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.531,
+      "min_pad_pin": "U0201.4",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "R0202.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C25804.1"
+        },
+        {
+          "pin": "SW0301.2",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C431540.2"
+        },
+        {
+          "pin": "U0201.4",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C207620.4"
+        }
+      ]
+    },
+    {
+      "net": "ROM_BOOT_SW",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.599,
+      "min_pad_pin": "SW0901.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "R0901.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.1"
+        },
+        {
+          "pin": "SW0901.2",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C720474.2"
+        }
+      ]
+    },
+    {
+      "net": "SDI_SWCLK",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.24",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J1101.4",
+          "eff_pad_mm": 1.699,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C2905435.4"
+        },
+        {
+          "pin": "U0701.24",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.24"
+        }
+      ]
+    },
+    {
+      "net": "SDI_SWDIO",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.25",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J1101.3",
+          "eff_pad_mm": 1.699,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C2905435.3"
+        },
+        {
+          "pin": "R0703.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C25804.2"
+        },
+        {
+          "pin": "U0701.25",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.25"
+        }
+      ]
+    },
+    {
+      "net": "SW_POW_VIN",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.25,
+      "min_pad_pin": "NT0301.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "NT0301.2",
+          "eff_pad_mm": 0.25,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_025.thin"
+        },
+        {
+          "pin": "SW0301.1",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C431540.1"
+        }
+      ]
+    },
+    {
+      "net": "SY6280_ISET",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.531,
+      "min_pad_pin": "U0201.3",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "R0201.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C22978.2"
+        },
+        {
+          "pin": "U0201.3",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C207620.3"
+        }
+      ]
+    },
+    {
+      "net": "UF2_BOOT",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.3",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "R0801.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C25804.2"
+        },
+        {
+          "pin": "SW0801.1",
+          "eff_pad_mm": 0.599,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C720474.1"
+        },
+        {
+          "pin": "U0701.3",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.3"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_CC1",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.3,
+      "min_pad_pin": "J0501.A5",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0501.A5",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.A5"
+        },
+        {
+          "pin": "R0501.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.2"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_CC2",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.3,
+      "min_pad_pin": "J0501.B5",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0501.B5",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.B5"
+        },
+        {
+          "pin": "R0502.1",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.1"
+        }
+      ]
+    },
+    {
+      "net": "USB_COM_VBUS",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.3,
+      "min_pad_pin": "J0501.A4",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0501.A4",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.A4"
+        },
+        {
+          "pin": "J0501.A9",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.A9"
+        },
+        {
+          "pin": "J0501.B4",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.B4"
+        },
+        {
+          "pin": "J0501.B9",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.B9"
+        },
+        {
+          "pin": "N_C0601.1",
+          "eff_pad_mm": 0.8,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C14663.1"
+        },
+        {
+          "pin": "U0601.5",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2827654.5"
+        }
+      ]
+    },
+    {
+      "net": "USB_DN",
+      "netclass": "USB_DIFF",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.26",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0501.A7",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.A7"
+        },
+        {
+          "pin": "J0501.B7",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.B7"
+        },
+        {
+          "pin": "U0601.1",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2827654.1"
+        },
+        {
+          "pin": "U0601.6",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2827654.6"
+        },
+        {
+          "pin": "U0701.26",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.26"
+        }
+      ]
+    },
+    {
+      "net": "USB_DP",
+      "netclass": "USB_DIFF",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.201,
+      "min_pad_pin": "U0701.27",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0501.A6",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.A6"
+        },
+        {
+          "pin": "J0501.B6",
+          "eff_pad_mm": 0.3,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C36936538.B6"
+        },
+        {
+          "pin": "R0901.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C21190.2"
+        },
+        {
+          "pin": "U0601.3",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2827654.3"
+        },
+        {
+          "pin": "U0601.4",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C2827654.4"
+        },
+        {
+          "pin": "U0701.27",
+          "eff_pad_mm": 0.201,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C7437027.27"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_CC1",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.701,
+      "min_pad_pin": "J0101.A5",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0101.A5",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C52711237.A5"
+        },
+        {
+          "pin": "R0101.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.2"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_CC2",
+      "netclass": "STD_SIG",
+      "req_min_mm": 0.2,
+      "req_def_mm": 0.2,
+      "min_pad_mm": 0.701,
+      "min_pad_pin": "J0101.B5",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0101.B5",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C52711237.B5"
+        },
+        {
+          "pin": "R0102.2",
+          "eff_pad_mm": 0.808,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C23186.2"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS",
+      "netclass": "POWER_2A",
+      "req_min_mm": 1.2,
+      "req_def_mm": 1.2,
+      "min_pad_mm": 1.349,
+      "min_pad_pin": "N_C0201.1",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "NT0101.1",
+          "eff_pad_mm": 1.5,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_070.wide"
+        },
+        {
+          "pin": "NT0102.1",
+          "eff_pad_mm": 1.5,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_070.wide"
+        },
+        {
+          "pin": "NT0201.1",
+          "eff_pad_mm": 1.5,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_040.wide"
+        },
+        {
+          "pin": "NT0301.1",
+          "eff_pad_mm": 1.5,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_025.wide"
+        },
+        {
+          "pin": "N_C0201.1",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C15850.1"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_IN_IC",
+      "netclass": "POWER_IC_PIN",
+      "req_min_mm": 0.4,
+      "req_def_mm": 0.4,
+      "min_pad_mm": 0.4,
+      "min_pad_pin": "NT0201.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "NT0201.2",
+          "eff_pad_mm": 0.4,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_040.thin"
+        },
+        {
+          "pin": "U0201.5",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C207620.5"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_PINA",
+      "netclass": "POWER_1A_PIN",
+      "req_min_mm": 0.7,
+      "req_def_mm": 0.7,
+      "min_pad_mm": 0.7,
+      "min_pad_pin": "NT0101.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0101.A9",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C52711237.A9"
+        },
+        {
+          "pin": "NT0101.2",
+          "eff_pad_mm": 0.7,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_070.thin"
+        }
+      ]
+    },
+    {
+      "net": "USB_POW_VBUS_PINB",
+      "netclass": "POWER_1A_PIN",
+      "req_min_mm": 0.7,
+      "req_def_mm": 0.7,
+      "min_pad_mm": 0.7,
+      "min_pad_pin": "NT0102.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "J0101.B9",
+          "eff_pad_mm": 0.701,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C52711237.B9"
+        },
+        {
+          "pin": "NT0102.2",
+          "eff_pad_mm": 0.7,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_070.thin"
+        }
+      ]
+    },
+    {
+      "net": "VBUS",
+      "netclass": "POWER_2A",
+      "req_min_mm": 1.2,
+      "req_def_mm": 1.2,
+      "min_pad_mm": 1.349,
+      "min_pad_pin": "N_C0202.1",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "CN1001.17",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.17"
+        },
+        {
+          "pin": "CN1001.18",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.18"
+        },
+        {
+          "pin": "CN1001.19",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.19"
+        },
+        {
+          "pin": "CN1001.20",
+          "eff_pad_mm": 1.801,
+          "pad_type": "THT",
+          "ok": true,
+          "src": "parts.sqlite:C9144.20"
+        },
+        {
+          "pin": "NT0202.1",
+          "eff_pad_mm": 1.5,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_040.wide"
+        },
+        {
+          "pin": "NT0401.1",
+          "eff_pad_mm": 1.5,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_040.wide"
+        },
+        {
+          "pin": "N_C0202.1",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C15850.1"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_LDO_IN",
+      "netclass": "POWER_IC_PIN",
+      "req_min_mm": 0.4,
+      "req_def_mm": 0.4,
+      "min_pad_mm": 0.4,
+      "min_pad_pin": "NT0401.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "NT0401.2",
+          "eff_pad_mm": 0.4,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_040.thin"
+        },
+        {
+          "pin": "N_C0401.1",
+          "eff_pad_mm": 1.349,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C28323.1"
+        },
+        {
+          "pin": "U0401.1",
+          "eff_pad_mm": 0.49,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C82942.1"
+        },
+        {
+          "pin": "U0401.3",
+          "eff_pad_mm": 0.49,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C82942.3"
+        }
+      ]
+    },
+    {
+      "net": "VBUS_OUT_IC",
+      "netclass": "POWER_IC_PIN",
+      "req_min_mm": 0.4,
+      "req_def_mm": 0.4,
+      "min_pad_mm": 0.4,
+      "min_pad_pin": "NT0202.2",
+      "status": "PASS",
+      "pins": [
+        {
+          "pin": "NT0202.2",
+          "eff_pad_mm": 0.4,
+          "pad_type": "SMD_REDUCER",
+          "ok": true,
+          "src": "reducer:ADX_RED_150_040.thin"
+        },
+        {
+          "pin": "U0201.1",
+          "eff_pad_mm": 0.531,
+          "pad_type": "SMD",
+          "ok": true,
+          "src": "parts.sqlite:C207620.1"
+        }
+      ]
+    }
+  ]
+}
