@@ -27,7 +27,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | **4** | フォントサイズの UX 区画・可読性改善 | **ユーザー向け / 開発者向け / 製造向け の 4 階層フォント規約** を定義（下限 `H ≥ 1.0 mm / 線幅 ≥ 0.15 mm`） |
 | **5** | IDC ピンアウトをボード表側へ記載 | コネクタ背面直下（`Y ≈ 39〜44 mm`）の空き帯に **表面 20P ピンアウト表** を配置 |
 | **6** | USB Type-C 端子の出し位置調整 | 基板下辺（`Y = 0`）から **`+1.0 〜 +1.5 mm` 突き出し** を標準基準化（壁厚 2 mm 筐体適合） |
-| **7** | `JLCJLCJLCJLC` 製造番号印字の失敗対策 | **ベンダー中立の「製造番号予約ゾーン」規定** ＋ JLCPCB 発注時手順（`Specify a location` 厳守 or `Remove Order Number`）を分離定義 |
+| **7** | `JLCJLCJLCJLC` 製造番号印字の失敗対策 | **ベンダー中立の「製造番号予約ゾーン」規定** ＋ JLCPCB の **`Order Number`（工場注文番号）と `Mark on PCB`（任意 2D/連番）を明確に分離定義** |
 
 ---
 
@@ -178,23 +178,45 @@ ADX は特定ベンダー（JLCPCB）に最適化された規格ではなく、*
        パネル外寸: 120 × 278 mm（SMT ライン標準適合）
 ```
 
-### 7.2 製造番号印字（`JLCJLCJLCJLC`）の調査結果と v4 運用方針
+### 7.2 製造番号印字（`Remove Order Number`）と `Mark on PCB` の調査結果・v4 運用方針
 
-JLCPCB の現行公式仕様を確認した結果、印字指定が機能する必須条件は以下の 4 点である：
-1. シルク層（Top または Bottom）に正確な大文字文字列 **`JLCJLCJLCJLC`** を配置すること。
-2. 発注画面の **Order Number (`Mark on PCB`) オプションで必ず `Specify a location` を選択すること**（デフォルトのまま発注すると、自動配置されて失敗する）。
-3. フォントは **標準ベクターフォント** を用い、**高さ `≥ 1.0 mm`・線幅 `≥ 0.15 mm`**（アスペクト比おおむね `1:6`）、パッド・ビア・レジスト開口から **`≥ 0.15 mm` のクリアランス** を確保すること。
-4. 文字列は部品下（例：コネクタや IC の裏面側空き地）や空きエリアに配置可能。
+JLCPCB の公式仕様では、**① 工場内部の注文番号（`Remove Order Number`：`JLCJLCJLCJLC`）** と、**② ユーザー任意のトレーサビリティ印字（`Mark on PCB`：2D バーコード／連番シリアル）** は **完全に別機能** である（詳細：[JLCPCB_ORDER_NUMBER_SPEC_REPORT.md](../../../memo/REPORT/development/JLCPCB_ORDER_NUMBER_SPEC_REPORT.md) / [JLCPCB_MARK_ON_PCB_REPORT.md](../../../memo/REPORT/development/JLCPCB_MARK_ON_PCB_REPORT.md)）。
+
+#### ① `Remove Order Number`（工場内部注文番号：`JLCJLCJLCJLC`）
+発注画面の 3 択は **`No`（既定・自動配置）** / **`Specify a location`（無料）** / **`Yes`（完全削除：層数・時期により 2 層無料〜多層約 \$1.50/batch）**。位置指定が機能する必須条件は以下の 4 点である：
+1. シルク層（推奨：`Bottom Silkscreen` の `FAB ID ZONE` 内）に正確な大文字 12 文字 **`JLCJLCJLCJLC`** のみを配置すること（枠内に `"FAB ID"` 等の文字や空白を残さない）。
+2. 発注画面の **`Remove Order Number` オプションで必ず `Specify a location` を選択すること**（選択し忘れると `JLCJLCJLCJLC` がそのまま印字された上で別位置に本物の注文番号が印刷される**二重印字**となる）。※ `Mark on PCB` とは別項目。
+3. フォントは **標準ベクターフォント** を用い、**高さ `H = 1.0〜1.1 mm`（`Caption 1.10 mm` 整合）・線幅 `W ≥ 0.15 mm`**（縦横比おおむね `1:6`）、文字間隔 `≥ 0.15 mm`、露出銅・パッド・レジスト開口から **`≥ 0.15 mm` のクリアランス** を確保すること（ヘルプ上の最小表記は `0.8 mm` だが、標準シルク能力および ADX タイポグラフィルール下限 `1.00 mm` に合わせる）。
+4. 部品下（IC・コネクタ裏面等）の空きエリアでも可。また **`Panel by JLCPCB`**（または自作パネルのエッジレール幅 `≥ 5 mm`）利用時は、通常エッジレール（捨て基板）上へ印字され製品本体を汚さない。
+
+> [!WARNING]
+> **実画面観測メモ（2026-12-20）**：`Prototype CARD v1` 実発注時の JLCPCB 発注画面では **`Remove Order Number` 項目が表示されず**、`Mark on PCB: 2D barcode (Serial Number)` のみ確認された（UI 改定による廃止・統合の可能性あり）。実発注ごとに最新オプション項目・料金を必ず画面確認すること。
+
+#### ② `Mark on PCB`（任意 2D バーコード／連番シリアル）
+- **既定挙動・費用**: デフォルトは **オフ**。標準の 2D バーコード／シリアル追加自体はサービス料無料（実発注時にカート画面の最新表示を必ず確認）。
+- **構成とサイズ**: `2D Barcode only` / `Serial Number only` / `Both 2D Barcode & Serial Number` を選択可能。2D コード種別は **QR Code** または **Data Matrix**（サイズは **`5×5` / `8×8` / `10×10 mm`**、最小 `5×5 mm`）。
+- **位置指定（`Specify Position`）の厳密ルール**:
+  - `2D Barcode only` または `Both`: 選択サイズと **完全一致する塗りつぶし正方形（Solid Square）** をシルク層へ配置する（併用時もシリアル用の別枠は不要で、バーコード **真下** に自動印字される）。
+  - `Serial Number only`: **`2×10 mm` の塗りつぶし長方形（Solid Rectangle）** をシルク層へ配置する。
+  - 一致する図形が見つからない場合、指定位置には印字されない（空き不足時は印字自体が見送られ、クレーム対象外）。
+  - 下地は配線・ドリル・他シルクから離した、広い銅箔ベタ上のソルダーマスク面または平坦な FR-4 素地が推奨される。
+- **シリアル構成と確認**: `Prefix`（併用時は基板面に印字されず 2D コード内にのみ格納）＋ `Unique Code`（`Remove` 可）＋ `Incremental Number`（4〜6 桁、パネル都合で欠番の可能性あり）。発注時に **`Confirm Production File`** を選択すると、追加された独立レイヤー **`qrt`（表面）/ `qrb`（裏面）** を事前確認できる。
+- **`CORE-U v4`（8858 標準）での配置適合性**:
+  - **`M4` 予約枠 `6.0 × 6.0 mm`（中心 `(82.0, 14.0)`）**: **`5×5 mm` `2D Barcode only`** は各辺 `0.5 mm` 余白で収まる。ただし **`Both 2D Barcode & Serial Number` は直下のシリアルが M3 座面・ワッシャ（中心 `(82.0, 6.0)` / `R=5.0 mm`）に衝突するため NG**。
+  - **`Serial Number only`（`2×10 mm`）**: 裏面の `FAB ID ZONE`（`14 × 3 mm`）等の平坦エリアへ配置可能。
+  - **自前 `M4` との使い分け**: ベンダー非依存の固定 Board ID（`4.0 × 4.0 mm` `DataMatrix ECC200`）は引き続き自前生成（[gen_adx_datamatrix.py](../../../software/tools/gen_adx_datamatrix.py)）を維持し、自動連番による個体管理が必要な場合のみ `Mark on PCB` と使い分ける。
 
 #### v4 におけるベンダー中立・二層運用方針
 「ADX は JLCPCB 専用規格にしない」という原則を守るため、設計データと発注データを以下のように分離する：
 
 * **Layer A（公式リポジトリ・汎用製造データ）**:
-  * `JLCJLCJLCJLC` は焼き込まない。代わりに **裏面（Bottom Silkscreen）の所定位置（または IDC 下の空き地）に `FAB ID ZONE`（約 `14 × 3 mm` の空白エリア）を予約** しておく。
-  * 一般工場（PCBWay / Seeed / 深セン EMS 等）へ出す際はそのままクリーンなデータとして使える。
-* **Layer B（JLCPCB 発注時ルール）**:
-  * **試作（5〜30 枚）**: 上記予約エリアへ `JLCJLCJLCJLC`（標準フォント `H = 1.0 mm / W = 0.15 mm`）を挿入した JLC 発注用ガーバーを出力し、発注時に **`Specify a location`** をチェックリストで確認する。
-  * **頒布・量産ロット（100 枚〜）**: 発注時の **`Remove Order Number`（有料オプション：約 \$1.5 / batch）** を標準採用し、ベンダー固有文字列自体を基板から完全に排除する（120 枚ロットなら 1 枚あたり約 2 円であり、外観品質・データ一元管理のメリットが圧倒的に大きい）。
+  * `JLCJLCJLCJLC`・`WayWayWay`（PCBWay / Seeed Fusion 系）などのベンダー固有文字列も、`Mark on PCB` 用の **塗りつぶし正方形／長方形** も焼き込まない（他社発注時の不要印字・白ベタ印字事故を防ぐため）。
+  * 代わりに **裏面（Bottom）の所定位置（または IDC 下の空き地）に `FAB ID ZONE`（約 `14.0 × 3.0〜3.5 mm` の完全空白エリア）を `DocumentLayer` 等で予約** しておく（枠内に `"FAB ID"` 等のプレースホルダ文字を残さない）。一般工場（Elecrow / NextPCB / 深セン EMS 等）へ出す際はそのままクリーンなデータとして使える。
+* **Layer B（各ベンダー発注時ルール）**:
+  * **第一選択（`Remove Order Number = Yes`）**: 発注画面に項目が存在し、無料または許容費用（目安：多層 ~\$1.50/batch）であれば、**公式ガーバー無改変のまま完全削除** を選ぶ。
+  * **第二選択（無料位置指定）**: `FAB ID ZONE` 内へ **`JLCJLCJLCJLC`**（JLCPCB）または **`WayWayWay`**（PCBWay / Seeed 系）を `H = 1.0〜1.1 mm / W = 0.15 mm` で挿入した発注用コピーを出力し、発注画面で **`Specify a location`** をチェックリストで必ず確認する（試作 5〜30 枚でも二重印字防止のため必須）。
+  * **パネル発注**: `Panel by JLCPCB` または自作パネル（エッジレール幅 `≥ 5 mm`）を利用し、製品本体への管理番号印字を回避する。
+  * **量産トレーサビリティ（任意）**: 個体連番を使う場合のみ、**`FAB_ID_MODE` 等の出力フラグで JLC 発注用ガーバーだけ** に予約ベタ図形を出力する（`M4` 流用時は **`5×5 mm` `2D Barcode only` 限定**、連番のみなら `FAB ID ZONE` 内へ **`2×10 mm` `Serial Number only`**）。発注時は **`Mark on PCB` → `Specify Position`** および **`Confirm Production File`（`qrt`/`qrb` 確認）** を併用する。
 
 ---
 
@@ -205,4 +227,5 @@ JLCPCB の現行公式仕様を確認した結果、印字指定が機能する�
 - [ ] **USB-C フットプリントの突き出し量調整**: `J0301`・`J0601` の基板端（`Y = 0`）からの突き出しを `+1.0 〜 +1.5 mm` に揃える。
 - [ ] **角フィレット `R = 4.0 mm` ＆ M3 `Φ7.0 mm` ワッシャ円** を EasyEDA Pro の `8858 v4` テンプレートへ反映する（`Reference CARD v1` にて構築・DRC 0/0 検証済）。
 - [ ] **`D0701` の配置調整 ＋ 表面 IDC ピン表シルク（`Y = 39〜44 mm`）＋ テストパッド（`5V/3V3/GND`）** を配置する。
+- [ ] **Board ID / `Mark on PCB` 方針の確定**: 公式ガーバーはクリーン維持（`JLCJLCJLCJLC`・ベタ予約図形なし）。固定 Board ID（自前 `M4` `4×4 mm`）を使うか、量産時に JLC 専用ガーバーで `Mark on PCB`（`M4` 流用時は `5×5 mm` `2D Barcode only` 限定、または `FAB ID ZONE` に `2×10 mm` `Serial Number only`）を使うか決定する。
 - [ ] **上位規格ドキュメント更新（後日）**: v4 実機検証が通った段階で、[8858 Form Factor 仕様書](../../../docs/ja/8858_formfactor.md) への角 R・Right-Angle 案 B・PLC `D=90 mm` 基準の反映を検討する。
