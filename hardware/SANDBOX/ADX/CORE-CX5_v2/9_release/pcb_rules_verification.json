@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.0",
+  "andon_gate": "G9",
+  "allGatesPass": true,
+  "passedGates": 10,
+  "totalGates": 10,
+  "gates": {
+    "G01_copper_lock_unchanged": true,
+    "G02_live_pcb_drc_zero": true,
+    "G03_reducer_pad_audit_pass": true,
+    "G04_board_outline_88x58_origin_0_0": true,
+    "G05_zero_micro_drills_ge_030mm": true,
+    "G06_m3_npth_4_corners_330mm": true,
+    "G07_bom_20lines_34parts_0_nt_leaks": true,
+    "G08_gerber_required_layers_present": true,
+    "G09_r9_sha256_11_pages_fresh": true,
+    "G10_user_silk_min_stroke_ge_015mm": true
+  },
+  "copperLockSha256": "f9d7826d87ba415f00a5d3b9451f06e0ad7dc27abd6db66406e6438ef6d04a53",
+  "boardOutlineGko": {
+    "minX_mm": 0.0,
+    "maxX_mm": 88.0,
+    "minY_mm": 0.0,
+    "maxY_mm": 58.0,
+    "width_mm": 88.0,
+    "height_mm": 58.0
+  },
+  "drills": {
+    "pthFile": "Drill_PTH_Through.DRL",
+    "viaFile": "Drill_PTH_Through_Via.DRL",
+    "npthFile": "Drill_NPTH_Through.DRL",
+    "viaCount": 106,
+    "minViaDrill_mm": 0.3,
+    "pthCount": 142,
+    "pthHistogram_mm": {
+      "0.3": 106,
+      "0.4": 4,
+      "0.5": 4,
+      "0.6": 4,
+      "1.1": 24
+    },
+    "npthCount": 8,
+    "microDrillCount": 0,
+    "m3Holes_mm": [
+      [
+        5.999,
+        5.999,
+        3.3
+      ],
+      [
+        5.999,
+        51.999,
+        3.3
+      ],
+      [
+        81.999,
+        5.999,
+        3.3
+      ],
+      [
+        81.999,
+        51.999,
+        3.3
+      ]
+    ]
+  },
+  "bottomViaTenting": {
+    "tentedCount": 106,
+    "totalVias": 106,
+    "untentedVias": [],
+    "tentingRatePct": 100.0
+  },
+  "silkscreenGerberStats": {
+    "topStrokes": 2510,
+    "topPolys": 4,
+    "topMinStroke_mm": 0.1,
+    "topThinVendorU0701TicksCount": 10,
+    "topThinOutsideU0701Count": 0,
+    "bottomStrokes": 2190,
+    "bottomPolys": 7,
+    "bottomMinStroke_mm": 0.15,
+    "bottomThinCount": 0
+  },
+  "bomAndGerber": {
+    "manufacturingMode": "Full PCBA (JLCPCB Economic SMT, 2-Layer FR4 1.6mm 1oz OSP)",
+    "easyedaBomRows": 20,
+    "easyedaBomParts": 34,
+    "jlcpcbBomRows": 20,
+    "jlcpcbBomParts": 34,
+    "jlcpcbBomMatches3Nets": true,
+    "ntLeaksEasyeda": [],
+    "ntLeaksJlcpcb": [],
+    "gerberZipSha256": "cc3bbb46a52f8637cf178a5ef14a1938aeb8da41d024ba718fcf82984ed6c733",
+    "gerberZipFiles": [
+      "Drill_NPTH_Through.DRL",
+      "Drill_PTH_Through.DRL",
+      "Drill_PTH_Through_Via.DRL",
+      "FlyingProbeTesting.json",
+      "Gerber_BoardOutlineLayer.GKO",
+      "Gerber_BottomLayer.GBL",
+      "Gerber_BottomSilkscreenLayer.GBO",
+      "Gerber_BottomSolderMaskLayer.GBS",
+      "Gerber_DocumentLayer.GDL",
+      "Gerber_DrillDrawingLayer.GDD",
+      "Gerber_TopAssemblyLayer.GTA",
+      "Gerber_TopLayer.GTL",
+      "Gerber_TopPasteMaskLayer.GTP",
+      "Gerber_TopSilkscreenLayer.GTO",
+      "Gerber_TopSolderMaskLayer.GTS",
+      "How-to-order-PCB.txt"
+    ]
+  },
+  "r9SheetSha256": {
+    "S01_USB_POW_6P": "86a0ccecb64cf35110d4f0d34880d3e365bfcf7f5ff225285e1e5e19829659e0",
+    "S02_EFUSE_SY6280": "1445a6bdd26262d36f7820123267092205b0ab621b0747a86b50ff8cae488a98",
+    "S03_SW_POW": "297170fdc7d41094e0ad541d01cacb6d65d99b0ed5ba2ac6f0ded0fc240356d3",
+    "S04_LDO_ME6211": "a6a3a5f689567288ec0356859516822564a96f51b67650c741aea06731bc1179",
+    "S05_USB_COM_16P": "3344acaeebb1c22197b584c10f917210bff9e8dac267d6becf4650d3e7b77106",
+    "S06_USB_COM_ESD": "4f359b03e47df855d655d48f0db3d3bb8a41d031ac8f5630a5deac5236b9b25d",
+    "S07_MCU_CH32X035": "d25cdd1ccd827dfbe1ea09c4145f145213abf5d3524a2bfbb14c02f4860a1e1e",
+    "S08_SW_UF2_BOOT": "3423740f6c70476de955e7e6a0cb00e5f99c6546842ada1541fb946b318447d3",
+    "S09_SW_ROM_BOOT": "f89207ae1f8e49016c662a11304fc0c2baf8394a1e1a70eedc19bcab322361a5",
+    "S10_BUS_IDC20P": "53c833d73a4dc94519dff3e2c9624819ca3b3e153e53f81f30c598d186438e5c",
+    "S11_DBG_SDI_4P": "ffb32263234daa97d3c8f9b5f54c55035e1fb7cefaa0c1bbe253d8f2d0f8f9ae"
+  },
+  "r9StalePages": []
+}

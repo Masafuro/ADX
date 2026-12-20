@@ -88,9 +88,9 @@ hardware/SANDBOX/ADX/CORE-CX5_v2/
 - [x] **G2**：`2_pages/` `Schematic Ranking`・PBP 生成・毎頁独立 PDF 監査・バッチ検収 → `2_pages/approval.md`
 - [x] **G3**：`3_nets/` 統合・`One Net, One Rule`・パッド幅事前監査・BOM ロック・横断監査 → `3_nets/approval.md`
 - [x] **G4**：`4_preplace/` `8858 v0.2` 禁止帯・協働 Pre-Place → `4_preplace/approval.md`
-- [ ] **G5**：`5_route/` 厳密 Net Ranking・小バッチ協働配線・`NT*` 同期 → `5_route/approval.md`
-- [ ] **G6**：`6_finish/` 電気的フィニッシュ・Total DRC `0` → `6_finish/approval.md`
-- [ ] **G7**：`7_total_finish/` トータル銅箔フィニッシュ・`copper_lock_sha256` 確定 → `7_total_finish/approval.md`
+- [x] **G5**：`5_route/` 厳密 Net Ranking・小バッチ協働配線・`NT*` 同期 → `5_route/approval.md`
+- [x] **G6**：`6_finish/` 電気的フィニッシュ・Total DRC `0` → `6_finish/approval.md`
+- [x] **G7**：`7_total_finish/` トータル銅箔フィニッシュ・`copper_lock_sha256` 確定 → `7_total_finish/approval.md`
 - [ ] **G8**：`8_ux_silk/` 多角 UX レビュー・シルク実装・ガイド作成 → `8_ux_silk/approval.md`
 - [ ] **G9**：`9_release/` 製造出図・独立バイナリ監査・`release_jlcpcb/` 確定 → `9_release/approval.md`
 - [ ] **Post (G10)**：実機 Bring-Up・`5V/2A` 実測・総括レポート

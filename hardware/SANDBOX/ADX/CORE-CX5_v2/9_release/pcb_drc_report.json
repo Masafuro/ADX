@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "andon_gate": "G9",
+  "generatedAt": "2026-12-20T15:59:20.809Z",
+  "project": "Sandbox_ADX_CORE_CX5_v2_91596",
+  "projectUuid": "ca4594ac9ef735e1bac1b39ea9eafc31a3a9c2b8d5a11202be8647d77d7b0045",
+  "pcbUuid": "e59225a77e251a86",
+  "expected_copper_lock_sha256": "f9d7826d87ba415f00a5d3b9451f06e0ad7dc27abd6db66406e6438ef6d04a53",
+  "current_copper_lock_sha256": "f9d7826d87ba415f00a5d3b9451f06e0ad7dc27abd6db66406e6438ef6d04a53",
+  "copper_lock_unchanged": true,
+  "counts": {
+    "tracks": 282,
+    "vias": 106,
+    "pours": 2
+  },
+  "totalErrors": 0,
+  "connectionDrcCount": 0,
+  "nonConnectionDrcCount": 0,
+  "strictPass": true,
+  "easyedaBomDataRows": 20,
+  "ntLeakInEasyedaBom": false,
+  "categories": [],
+  "exports": {
+    "gerberZip": {
+      "file": "manufacturing/ADX_CORE_CX5_v2_gerber.zip",
+      "bytes": 174336,
+      "sha256": "cc3bbb46a52f8637cf178a5ef14a1938aeb8da41d024ba718fcf82984ed6c733"
+    },
+    "cplRaw": {
+      "file": "manufacturing/ADX_CORE_CX5_v2_cpl_raw.xlsx",
+      "bytes": 10888,
+      "format": "xlsx",
+      "sha256": "3b606f342dfda6231e56aa47ba9010658c99842c0b508b4840a8e84b6b0fa55d"
+    },
+    "bomEasyeda": {
+      "file": "manufacturing/ADX_CORE_CX5_v2_bom_easyeda.csv",
+      "bytes": 1932,
+      "dataRows": 20,
+      "sha256": "067f0af6ed29166c78ec7f6dbb7a90b048e2134a0cf2d1f7b9fc763efa6b4e5e"
+    },
+    "bomJlcpcb": {
+      "file": "manufacturing/ADX_CORE_CX5_v2_bom_jlcpcb.csv",
+      "bytes": 1932,
+      "sha256": "067f0af6ed29166c78ec7f6dbb7a90b048e2134a0cf2d1f7b9fc763efa6b4e5e"
+    },
+    "eproArchive": {
+      "file": "manufacturing/Sandbox_ADX_CORE_CX5_v2_final.epro",
+      "bytes": 254433,
+      "sha256": "ca2b35d2d650bb10c2cb9d2b7b0f0ba1581be51fbe43ff77455011d21ed7cf4c"
+    }
+  }
+}

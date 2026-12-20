@@ -1,0 +1,117 @@
+{
+  "overall": "PASS",
+  "failCount": 0,
+  "passCount": 7,
+  "checks": [
+    {
+      "id": "CHK-01_ALL_REDUCERS_READY",
+      "status": "PASS",
+      "detail": {
+        "detectedCount": 7,
+        "notReady": []
+      }
+    },
+    {
+      "id": "CHK-02_ALL_BRIDGES_PERSISTED",
+      "status": "PASS",
+      "detail": {
+        "readyCount": 7,
+        "persistedCount": 7,
+        "missing": [],
+        "countMismatch": []
+      }
+    },
+    {
+      "id": "CHK-03_LIVE_PCB_DRC_ZERO",
+      "status": "PASS",
+      "detail": {
+        "totalErrors": 0,
+        "items": []
+      }
+    },
+    {
+      "id": "CHK-04_BOM_EXCLUDES_REDUCERS",
+      "status": "PASS",
+      "detail": {
+        "bomDesignatorCount": 34,
+        "leakedByRef": [],
+        "leakedByName": []
+      }
+    },
+    {
+      "id": "CHK-05_CPL_FILTERED_AND_MATCHES_BOM",
+      "status": "PASS",
+      "detail": {
+        "rawCplRows": 41,
+        "filteredReducers": [
+          "NT0101",
+          "NT0102",
+          "NT0201",
+          "NT0202",
+          "NT0301",
+          "NT0401",
+          "NT0701"
+        ],
+        "cleanCplRows": 34,
+        "cleanCplWritten": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/hardware/SANDBOX/ADX/CORE-CX5_v2/9_release/manufacturing/ADX_CORE_CX5_v2_cpl_clean.csv",
+        "bomCrossCheck": {
+          "onlyInBom": [],
+          "onlyInCleanCpl": []
+        }
+      }
+    },
+    {
+      "id": "CHK-06_GERBER_MASK_PASTE_ZERO_OPENINGS",
+      "status": "PASS",
+      "detail": {
+        "forbiddenOpeningsAtReducers": []
+      }
+    },
+    {
+      "id": "CHK-07_GERBER_COPPER_BRIDGE_CONTINUITY",
+      "status": "PASS",
+      "detail": {
+        "verifiedCount": 7,
+        "verified": [
+          {
+            "layer": "TopCopper",
+            "ref": "NT0101",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT0102",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT0301",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT0201",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT0202",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT0401",
+            "polyVertices": 5
+          },
+          {
+            "layer": "TopCopper",
+            "ref": "NT0701",
+            "polyVertices": 5
+          }
+        ],
+        "missing": []
+      }
+    }
+  ],
+  "fails": []
+}
