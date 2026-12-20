@@ -16,17 +16,28 @@
     h: './assets/paintings/painting_h_workbench_box.jpg',
     i: './assets/paintings/painting_i_workbench_pcb.jpg',
     j: './assets/paintings/painting_j_rembrandt.jpg',
+    k: './assets/paintings/painting_k_terminal.jpg',
+    l: './assets/paintings/painting_l_runway.jpg',
+    m: './assets/paintings/painting_m_corridor.jpg',
+    n: './assets/paintings/painting_n_morning_gate.jpg',
+    o: './assets/paintings/painting_o_gate_concourse.jpg',
+    p: './assets/paintings/painting_p_gate_6_8.jpg',
+    q: './assets/paintings/painting_q_gate_15_20.jpg',
+    r: './assets/paintings/painting_r_gate_28_35.jpg',
   };
 
   const state = {
     lang: localStorage.getItem('arle_proto_lang') === 'ja' ? 'ja' : 'en',
     dev: localStorage.getItem('arle_proto_dev') === '1',
     painting: 'i',
+    adxPainting: 'n',
     route: normalizeRoute(location.hash),
   };
 
   function normalizeRoute(hash) {
     const clean = (hash || '#/').replace(/^#/, '');
+    if (clean.startsWith('/adx/build')) return '/adx/build';
+    if (clean.startsWith('/adx/use')) return '/adx/use';
     if (clean.startsWith('/adx')) return '/adx';
     if (clean.startsWith('/projects')) return '/projects';
     if (clean.startsWith('/about')) return '/about';
@@ -75,11 +86,11 @@
               <a href="#/" class="brand-back" ${k('common.nav.adx.back')}>${t('common.nav.adx.back')}</a>
             </div>
             <nav class="header-nav" aria-label="ADX Navigation">
-              <a href="#/adx" class="active" ${k('common.nav.adx.overview')}>${t('common.nav.adx.overview')}</a>
-              <a href="#/adx#tracks" onclick="scrollToId(event,'tracks')" ${k('common.nav.adx.board')}>${t('common.nav.adx.board')}</a>
-              <a href="#/adx#tracks" onclick="scrollToId(event,'tracks')" ${k('common.nav.adx.enclosure')}>${t('common.nav.adx.enclosure')}</a>
-              <a href="#/adx#tracks" onclick="scrollToId(event,'tracks')" ${k('common.nav.adx.control')}>${t('common.nav.adx.control')}</a>
-              <a href="#/adx#compliance" onclick="scrollToId(event,'compliance')" ${k('common.nav.adx.compliance')}>${t('common.nav.adx.compliance')}</a>
+              <a href="#/adx" class="${state.route === '/adx' ? 'active' : ''}" ${k('common.nav.adx.overview')}>${t('common.nav.adx.overview')}</a>
+              <a href="#/adx/build" class="${state.route === '/adx/build' ? 'active' : ''}" ${k('common.nav.adx.build')}>${t('common.nav.adx.build')}</a>
+              <a href="#/adx/use" class="${state.route === '/adx/use' ? 'active' : ''}" ${k('common.nav.adx.use')}>${t('common.nav.adx.use')}</a>
+              <a href="#/adx#index" onclick="scrollToAdxIndex(event)" ${k('common.nav.adx.index')}>${t('common.nav.adx.index')}</a>
+              <a href="#/adx/build#compliance" onclick="scrollToCompliance(event)" ${k('common.nav.adx.compliance')}>${t('common.nav.adx.compliance')}</a>
               <div class="lang-switch" role="group" aria-label="Language">
                 <button type="button" data-set-lang="en" class="${state.lang === 'en' ? 'active' : ''}">EN</button>
                 <button type="button" data-set-lang="ja" class="${state.lang === 'ja' ? 'active' : ''}">JA</button>
@@ -283,6 +294,145 @@
                     <span ${k(`arle.projects.${id}.link`)}>${t(`arle.projects.${id}.link`)}</span>
                   </div>
                 </article>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        </section>
+      </main>
+    `;
+  }
+
+  function renderAdxCorridor() {
+    const indexItems = [
+      { id: 'i1', href: 'https://github.com/Masafuro/ADX/blob/main/docs/en/8858_formfactor.md' },
+      { id: 'i2', href: 'https://github.com/Masafuro/ADX/blob/main/docs/spec/ADX_PINOUT.md' },
+      { id: 'i3', href: 'https://github.com/Masafuro/ADX/blob/main/docs/en/adx_formfactor_guidelines.md' },
+      { id: 'i4', href: 'https://github.com/Masafuro/ADX/blob/main/docs/en/pcb_typography_rules.md' },
+      { id: 'i5', href: 'https://github.com/Masafuro/ADX/blob/main/hardware/CORE-U/v3/README.md' },
+    ];
+    return `
+      <main class="corridor-main" data-section="adx.corridor">
+        <section class="corridor-hero">
+          <div class="container corridor-inner">
+            <div class="corridor-head">
+              <div class="micro-label">
+                <span class="micro-tick"></span>
+                <span ${k('adx.corridor.eyebrow')}>${t('adx.corridor.eyebrow')}</span>
+              </div>
+              <p class="corridor-lead" ${k('adx.corridor.lead')}>${t('adx.corridor.lead')}</p>
+              <span class="corridor-status" ${k('adx.corridor.status')}>${t('adx.corridor.status')}</span>
+            </div>
+
+            <!-- Single painting hanging at the center of the fork (Provisional selection: Study N) -->
+            <figure class="corridor-artwork" data-section="adx.corridor.artwork">
+              <div class="artwork-frame corridor-frame">
+                <img src="${PAINTINGS[state.adxPainting]}" alt="${t(`adx.corridor.artwork.${state.adxPainting}.title`)}" />
+              </div>
+              <figcaption class="artwork-plaque">
+                <div class="artwork-plaque-text">
+                  <strong ${k(`adx.corridor.artwork.${state.adxPainting}.title`)}>${t(`adx.corridor.artwork.${state.adxPainting}.title`)}</strong>
+                  <span ${k(`adx.corridor.artwork.${state.adxPainting}.note`)}>${t(`adx.corridor.artwork.${state.adxPainting}.note`)}</span>
+                </div>
+              </figcaption>
+            </figure>
+
+            <!-- The Fork: Build (left / primary) vs Use (right) -->
+            <div class="fork-grid" data-section="adx.corridor.fork">
+              <a href="#/adx/build" class="fork-path fork-build">
+                <div class="fork-top">
+                  <span class="fork-code" ${k('adx.corridor.build.code')}>${t('adx.corridor.build.code')}</span>
+                  <span class="fork-role" ${k('adx.corridor.build.role')}>${t('adx.corridor.build.role')}</span>
+                </div>
+                <div class="fork-body">
+                  <h2 ${k('adx.corridor.build.title')}>${t('adx.corridor.build.title')}</h2>
+                  <p ${k('adx.corridor.build.desc')}>${t('adx.corridor.build.desc')}</p>
+                </div>
+                <div class="fork-bottom">
+                  <span>/adx/build/</span>
+                  <span class="fork-cta" ${k('adx.corridor.build.cta')}>${t('adx.corridor.build.cta')}</span>
+                </div>
+              </a>
+
+              <a href="#/adx/use" class="fork-path fork-use">
+                <div class="fork-top">
+                  <span class="fork-code" ${k('adx.corridor.use.code')}>${t('adx.corridor.use.code')}</span>
+                  <span class="fork-role" ${k('adx.corridor.use.role')}>${t('adx.corridor.use.role')}</span>
+                </div>
+                <div class="fork-body">
+                  <h2 ${k('adx.corridor.use.title')}>${t('adx.corridor.use.title')}</h2>
+                  <p ${k('adx.corridor.use.desc')}>${t('adx.corridor.use.desc')}</p>
+                </div>
+                <div class="fork-bottom">
+                  <span>/adx/use/</span>
+                  <span class="fork-cta" ${k('adx.corridor.use.cta')}>${t('adx.corridor.use.cta')}</span>
+                </div>
+              </a>
+            </div>
+
+            <!-- Quiet promise strip -->
+            <div class="corridor-boundary" data-section="adx.corridor.boundary">
+              <div class="corridor-boundary-text">
+                <span class="micro-label"><span class="micro-tick red"></span><span ${k('adx.corridor.boundary.k')}>${t('adx.corridor.boundary.k')}</span></span>
+                <p ${k('adx.corridor.boundary.v')}>${t('adx.corridor.boundary.v')}</p>
+              </div>
+              <a href="#/adx/build#compliance" onclick="scrollToCompliance(event)" class="corridor-boundary-link" ${k('adx.corridor.boundary.cta')}>${t('adx.corridor.boundary.cta')}</a>
+            </div>
+
+            <!-- Quiet catalog index -->
+            <section id="index" class="corridor-index" data-section="adx.corridor.index">
+              <div class="micro-label corridor-index-head">
+                <span class="micro-tick ink"></span>
+                <span ${k('adx.corridor.index.k')}>${t('adx.corridor.index.k')}</span>
+              </div>
+              <ul class="index-list">
+                ${indexItems
+                  .map(
+                    (it) => `
+                  <li>
+                    <a href="${it.href}" target="_blank" rel="noopener">
+                      <span class="index-title" ${k(`adx.corridor.index.${it.id}.t`)}>${t(`adx.corridor.index.${it.id}.t`)}</span>
+                      <span class="index-meta" ${k(`adx.corridor.index.${it.id}.m`)}>${t(`adx.corridor.index.${it.id}.m`)} ↗</span>
+                    </a>
+                  </li>
+                `
+                  )
+                  .join('')}
+              </ul>
+            </section>
+          </div>
+        </section>
+      </main>
+    `;
+  }
+
+  function renderAdxUse() {
+    return `
+      <main>
+        <section class="page-head" data-section="adx.use.head">
+          <div class="container about-container">
+            <div class="micro-label"><span class="micro-tick ink"></span><span>ADX // USE</span></div>
+            <h1 ${k('adx.corridor.use.title')}>${t('adx.corridor.use.title')}</h1>
+            <p ${k('adx.corridor.use.desc')}>${t('adx.corridor.use.desc')}</p>
+          </div>
+        </section>
+        <section class="section" data-section="adx.use.ux">
+          <div class="container about-container">
+            <div class="section-head">
+              <div class="micro-label"><span class="micro-tick yellow"></span><span ${k('adx.home.ux.eyebrow')}>${t('adx.home.ux.eyebrow')}</span></div>
+              <h2 ${k('adx.home.ux.title')}>${t('adx.home.ux.title')}</h2>
+              <p ${k('adx.home.ux.lead')}>${t('adx.home.ux.lead')}</p>
+            </div>
+            <div class="ux-grid">
+              ${['l1', 'l2', 'l3']
+                .map(
+                  (l) => `
+                <div class="ux-step">
+                  <div class="ux-step-num" ${k(`adx.home.ux.${l}.k`)}>${t(`adx.home.ux.${l}.k`)}</div>
+                  <h4 ${k(`adx.home.ux.${l}.t`)}>${t(`adx.home.ux.${l}.t`)}</h4>
+                  <p ${k(`adx.home.ux.${l}.d`)}>${t(`adx.home.ux.${l}.d`)}</p>
+                </div>
               `
                 )
                 .join('')}
@@ -501,21 +651,25 @@
   }
 
   function render() {
-    const isAdx = state.route === '/adx';
+    const isAdx = state.route.startsWith('/adx');
     document.body.classList.toggle('is-dev', state.dev);
     document.body.classList.toggle('space-adx', isAdx);
     document.documentElement.lang = state.lang;
 
     const main =
       state.route === '/adx'
-        ? renderAdxHome()
-        : state.route === '/projects'
-          ? renderProjects()
-          : state.route === '/about'
-            ? renderAbout()
-            : renderArleHome();
+        ? renderAdxCorridor()
+        : state.route === '/adx/build'
+          ? renderAdxHome()
+          : state.route === '/adx/use'
+            ? renderAdxUse()
+            : state.route === '/projects'
+              ? renderProjects()
+              : state.route === '/about'
+                ? renderAbout()
+                : renderArleHome();
 
-    app.innerHTML = `${renderHeader(isAdx)}${state.route === '/' ? '' : renderProtoStrip()}${main}${renderFooter(isAdx)}`;
+    app.innerHTML = `${renderHeader(isAdx)}${state.route === '/' || state.route === '/adx' ? '' : renderProtoStrip()}${main}${renderFooter(isAdx)}`;
 
     // Bind language buttons (EN / JA only)
     app.querySelectorAll('[data-set-lang]').forEach((btn) => {
@@ -535,6 +689,15 @@
       btn.addEventListener('click', () => {
         state.painting = btn.getAttribute('data-set-painting');
         localStorage.setItem('arle_proto_painting', state.painting);
+        render();
+      });
+    });
+
+    // Bind trial artwork switcher on ADX corridor
+    app.querySelectorAll('[data-set-adx-painting]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.adxPainting = btn.getAttribute('data-set-adx-painting');
+        localStorage.setItem('arle_proto_adx_painting', state.adxPainting);
         render();
       });
     });
@@ -570,6 +733,34 @@
     ev.preventDefault();
     const el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  window.scrollToAdxIndex = function (ev) {
+    ev.preventDefault();
+    if (state.route !== '/adx') {
+      location.hash = '#/adx';
+      setTimeout(() => {
+        const el = document.getElementById('index');
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 40);
+    } else {
+      const el = document.getElementById('index');
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  window.scrollToCompliance = function (ev) {
+    ev.preventDefault();
+    if (state.route !== '/adx/build') {
+      location.hash = '#/adx/build';
+      setTimeout(() => {
+        const el = document.getElementById('compliance');
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 40);
+    } else {
+      const el = document.getElementById('compliance');
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
   };
 
   window.addEventListener('hashchange', () => {

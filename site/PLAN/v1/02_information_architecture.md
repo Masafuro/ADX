@@ -61,14 +61,11 @@ flowchart TD
 - `/projects/`（`/ja/projects/`）— **その他のプロジェクト一覧**
 - `/about/`（`/ja/about/`）— **About**（活動概要・オープン哲学・運営元 古川企画・連絡先／外部リンク）
 
-### ADX 空間（サードパーティ1st）
-- `/adx/`（`/ja/adx/`）— **ADX トップ**（水平分業の地図、ロール別入口、ライセンス境界、ステータス）
-- `/adx/board/`（`/ja/adx/board/`）— ボード・拡張カードを作る（`ADX-BUS v5.0`、テンプレート、3層 UX、DFM/Typography）
-- `/adx/enclosure/`（`/ja/adx/enclosure/`）— 筐体・機構を作る（`8858 Form Factor v0.2`、CAD、スロットイン筐体）
-- `/adx/control/`（`/ja/adx/control/`）— 制御・ソフトを繋ぐ（`ADX_<BOARD>.h`、CLI / MCP 等）
-- `/adx/compliance/`（`/ja/adx/compliance/`）— 権利・ライセンス・準拠・互換性（商用・クローズド参入境界）
-- `/adx/specs/` — 厳密仕様 SSOT（英語正本、`docs/spec/` と同期またはリンク）
-- `/adx/reference/`（`/ja/adx/reference/`）— 第0号実装 / 3点セット（`CORE-U`、プロトタイピングカード、標準筐体）
+### ADX 空間（`01 // LIBRARY` — 分かれ道の回廊）
+- `/adx/`（`/ja/adx/`）— **分かれ道の回廊**（正面の 1 枚の絵、`Build` / `Use` の 2 道、`Open Boundary` 1 行、静かな蔵書目録 `Index`）
+- `/adx/build/`（`/ja/adx/build/`）— **作る（`Build with ADX`）**（設計者・サードパーティ向け主棚：水平分業、ボード／筐体／制御、ライセンス境界、仕様書 SSOT）
+  - `/adx/board/`・`/adx/enclosure/`・`/adx/control/`・`/adx/compliance/`・`/adx/specs/`
+- `/adx/use/`（`/ja/adx/use/`）— **使う（`Use ADX`）**（ユーザー向け：3 点セット、クイックスタート、3 層 UX、書込ツール、実機ログ）
 
 ---
 

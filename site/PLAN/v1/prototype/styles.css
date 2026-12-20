@@ -582,6 +582,10 @@ button {
   gap: 8px;
 }
 
+.artwork-strip-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
 .artwork-thumb {
   position: relative;
   padding: 0;
@@ -895,7 +899,226 @@ button {
 }
 
 /* =========================================================
-   ADX STANDARD PORTAL ( /adx ) — Third-Party First
+   ADX LIBRARY CORRIDOR ( /adx ) — Fork in the Road
+   One quiet painting at the end of the hall; Build / Use split.
+   ========================================================= */
+.corridor-main {
+  padding: clamp(44px, 7vh, 72px) 0 clamp(56px, 8vh, 88px);
+}
+
+.corridor-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: clamp(28px, 4.5vh, 42px);
+}
+
+.corridor-lead {
+  margin: 0;
+  font-size: clamp(18px, 2.3vw, 24px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+  color: var(--color-ink);
+  max-width: 680px;
+}
+
+.corridor-status {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  color: var(--color-ink-muted);
+}
+
+.corridor-artwork {
+  width: 100%;
+  margin: 0 0 clamp(36px, 6vh, 56px);
+}
+
+.corridor-frame {
+  max-height: 500px;
+}
+
+.fork-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid var(--color-border-strong);
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.fork-path {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+  padding: clamp(24px, 3vw, 36px);
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.fork-path + .fork-path {
+  border-left: 1px solid var(--color-border);
+}
+
+.fork-path::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 48px;
+  height: 2px;
+  transition: width 0.24s ease;
+}
+
+.fork-build::before {
+  background: var(--color-tri-blue);
+}
+
+.fork-use::before {
+  background: var(--color-ink-body);
+}
+
+.fork-path:hover {
+  background: var(--color-surface);
+}
+
+.fork-path:hover::before {
+  width: 100%;
+}
+
+.fork-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.fork-code {
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.fork-role {
+  color: var(--color-ink-muted);
+}
+
+.fork-body {
+  padding: 20px 0 18px;
+}
+
+.fork-body h2 {
+  margin: 0 0 8px;
+  font-size: clamp(22px, 2.5vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+.fork-body p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-ink-body);
+  max-width: 420px;
+}
+
+.fork-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-ink-muted);
+}
+
+.fork-cta {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.fork-build:hover .fork-cta {
+  color: var(--color-tri-blue);
+}
+
+.corridor-boundary {
+  margin-top: 32px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.corridor-boundary-text p {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--color-ink-body);
+}
+
+.corridor-boundary-link {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-tri-blue);
+  white-space: nowrap;
+}
+
+.corridor-boundary-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.corridor-index {
+  margin-top: 40px;
+}
+
+.corridor-index-head {
+  margin-bottom: 14px;
+}
+
+.index-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.index-list li a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 4px;
+  border-bottom: 1px solid var(--color-border);
+  transition: background 0.15s, padding-left 0.15s;
+}
+
+.index-list li a:hover {
+  background: var(--color-surface);
+  padding-left: 10px;
+}
+
+.index-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.index-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+
+/* =========================================================
+   ADX STANDARD PORTAL ( /adx/build ) — Third-Party First
    ========================================================= */
 .adx-hero {
   padding: 48px 0 40px;
@@ -1345,6 +1568,7 @@ body.is-dev [data-key] {
    ========================================================= */
 @media (max-width: 920px) {
   .doors-grid,
+  .fork-grid,
   .adx-hero-grid,
   .tracks-grid,
   .ux-grid,
@@ -1354,7 +1578,8 @@ body.is-dev [data-key] {
   .artwork-strip {
     grid-template-columns: repeat(3, 1fr);
   }
-  .door + .door {
+  .door + .door,
+  .fork-path + .fork-path {
     border-left: 0;
     border-top: 1px solid var(--color-border);
   }

@@ -9,6 +9,7 @@ SPDX-License-Identifier: CC-BY-4.0
 - **ステータス**: Draft（構想再検討中・実装前）
 - **対象**: `https://arle.cc`（`site/`）
 - **関連設計ドキュメント**:
+  - [00_philosophy.md](00_philosophy.md)（**理念・北極星**：迷ったときに立ち返る原則）
   - [02_information_architecture.md](02_information_architecture.md)（エントランス / 展示室 / 見学可能なラボの空間構成）
   - [03_color_system.md](03_color_system.md)（ダークモード単一 × 白黒ロゴ × Ver.Ka トリコロール）
   - [04_visual_gallery.md](04_visual_gallery.md)（キュレーションと 3 つの空間設計・既存画像棚卸し）
