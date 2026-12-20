@@ -1,0 +1,130 @@
+{
+  "probed_at": "2026-12-20T13:21:13.455Z",
+  "bridge_version": "4.1.105.0339a6cd",
+  "count": 1,
+  "results": [
+    {
+      "lcsc_id": "C2905435",
+      "found": true,
+      "name": "KH-2.54PH180-1X4P-L11.5",
+      "device_uuid": "1973024eae094c48b91129467467e6c8",
+      "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+      "footprint_name": "HDR-TH_4P-P2.54-V-M",
+      "has_3d_model": true,
+      "jlcpcb_class_easyeda": "Extended Part",
+      "sch_pins": [
+        {
+          "number": "1",
+          "name": "1",
+          "dx": -20,
+          "dy": 15
+        },
+        {
+          "number": "2",
+          "name": "2",
+          "dx": -20,
+          "dy": 5
+        },
+        {
+          "number": "3",
+          "name": "3",
+          "dx": -20,
+          "dy": -5
+        },
+        {
+          "number": "4",
+          "name": "4",
+          "dx": -20,
+          "dy": -15
+        }
+      ],
+      "pcb_pads": [
+        {
+          "number": "1",
+          "dx_mm": -3.81,
+          "dy_mm": 0,
+          "w_mm": 1.699,
+          "h_mm": 1.699,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "RECT",
+            66.9,
+            66.9,
+            0
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        },
+        {
+          "number": "2",
+          "dx_mm": -1.27,
+          "dy_mm": 0,
+          "w_mm": 1.699,
+          "h_mm": 1.699,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            66.9,
+            66.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        },
+        {
+          "number": "3",
+          "dx_mm": 1.27,
+          "dy_mm": 0,
+          "w_mm": 1.699,
+          "h_mm": 1.699,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            66.9,
+            66.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        },
+        {
+          "number": "4",
+          "dx_mm": 3.81,
+          "dy_mm": 0,
+          "w_mm": 1.699,
+          "h_mm": 1.699,
+          "rot_deg": 0,
+          "pad_type": "THT",
+          "raw_shape": [
+            "ELLIPSE",
+            66.9,
+            66.9
+          ],
+          "raw_hole": [
+            "ROUND",
+            4.3308,
+            4.3308
+          ]
+        }
+      ],
+      "pad_bbox_mm": {
+        "min_x": -4.66,
+        "max_x": 4.66,
+        "min_y": -0.85,
+        "max_y": 0.85,
+        "width": 9.319,
+        "depth": 1.699
+      }
+    }
+  ]
+}

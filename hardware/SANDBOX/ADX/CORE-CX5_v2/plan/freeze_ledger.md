@@ -6,13 +6,13 @@ SPDX-License-Identifier: CC-BY-4.0
 # ADX CORE-CX5 v2 — 一元凍結台帳（Freeze Ledger）
 
 - **最終更新**: 2026-12-20
-- **現在フェーズ**: **G0（環境構築完了・オープン論点＆部品棚整備待ち）**
+- **現在フェーズ**: **G0 凍結完了 → G1（`1_architecture/`）着手可能**
 - **不変ハッシュ規約**: 各 Gate 通過時に正本ファイルの SHA-256（先頭 16 桁以上）を記録し、下流からの鮮度検証（R9）に使用する。
 
 | Gate | ステータス | 正本 / 承認書 | SHA-256 (先頭 16 桁) | 備考 |
 | :-: | :---: | :--- | :---: | :--- |
-| **G0** | `IN_PROGRESS` | `plan/g0_preflight_report.md` / `plan/approval.md`（未作成） | — | Bridge 4/4 PASS、ディレクトリ・計画書構築済。オープン論点確定＋`parts.sqlite` 整備待ち |
-| **G1** | `LOCKED_UPSTREAM` | `1_architecture/approval.md` | — | G0 完了後着手 |
+| **G0** | `FROZEN` | [`plan/approval.md`](approval.md) / [`parts_db/parts.sqlite`](../parts_db/parts.sqlite) | `fb48765cd625337a` | Bridge 4/4 PASS、部品棚 **21 active / 22 total**（PDF＋EasyEDA 実測＋3D 完備）。全 G0 仕様確定・承認済 |
+| **G1** | `READY` | `1_architecture/approval.md` | — | 着手可能 |
 | **G2** | `LOCKED_UPSTREAM` | `2_pages/approval.md` | — | G1 完了後着手 |
 | **G3** | `LOCKED_UPSTREAM` | `3_nets/approval.md` | — | G2 完了後着手 |
 | **G4** | `LOCKED_UPSTREAM` | `4_preplace/approval.md` | — | G3 完了後着手 |
