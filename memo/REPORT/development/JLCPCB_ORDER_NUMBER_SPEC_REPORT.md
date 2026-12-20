@@ -9,7 +9,7 @@ SPDX-License-Identifier: CC-BY-4.0
 - **調査目的**: ADX エコシステム（`8858 Form Factor v0.2` / `Prototype CARD v1` / `CORE-U v4` 等）における、**特定ベンダー非依存の `FAB ID ZONE` 運用** と **JLCPCB 実発注手順** を一次情報ベースで整理・確定するため。
 - **関連レポート**: [JLCPCB_MARK_ON_PCB_REPORT.md](JLCPCB_MARK_ON_PCB_REPORT.md)（別機能：2D バーコード／連番シリアル）
 - **対象範囲**: JLCPCB 現行公式仕様（`Order Number` / `Mark on PCB` / `Remove Order Number` / `Specify a location` / パネル時挙動）および他社主要深セン系ベンダー比較。
-- **実画面観測メモ（2026-12-20）**: `Prototype CARD v1` 実発注時（[order_data.md](../../hardware/CARD/Prototype/v1/order_data.md)）の JLCPCB 発注項目一覧には **`Remove Order Number` 項目が存在せず**、`Mark on PCB: 2D barcode (Serial Number)` のみ確認された（UI 更新で廃止・統合された可能性あり。実発注ごとに確認のこと）。
+- **実画面観測メモ（2026-12-20）**: `Prototype CARD v1` 実発注時（[order_data.md](../../../hardware/CARD/Prototype/v1/order_data.md)）の JLCPCB 発注項目一覧には **`Remove Order Number` 項目が存在せず**、`Mark on PCB: 2D barcode (Serial Number)` のみ確認された（UI 更新で廃止・統合された可能性あり。実発注ごとに確認のこと）。
 
 ---
 
@@ -69,7 +69,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 > [!NOTE]
 > **`0.8 mm` と `1.0 mm` の違いについて**：  
-> JLCPCB の「`JLCJLCJLCJLC` 指定」ヘルプ記事では下限 `0.8 mm` と案内されている一方、一般的な PCB シルク製造能力（Capabilities）ページでは標準最小文字高 `1.0 mm`（`0.8 mm` は高精度扱い）と記載されている。また **ADX の [PCB タイポグラフィルール](../../docs/ja/pcb_typography_rules.md)** も絶対下限を `1.00 mm` としているため、実運用では **`H = 1.0 mm`（または `CAPTION 1.10 mm`）/ `W = 0.15 mm`** に統一するのが最も堅牢である。
+> JLCPCB の「`JLCJLCJLCJLC` 指定」ヘルプ記事では下限 `0.8 mm` と案内されている一方、一般的な PCB シルク製造能力（Capabilities）ページでは標準最小文字高 `1.0 mm`（`0.8 mm` は高精度扱い）と記載されている。また **ADX の [PCB タイポグラフィルール](../../../docs/ja/pcb_typography_rules.md)** も絶対下限を `1.00 mm` としているため、実運用では **`H = 1.0 mm`（または `CAPTION 1.10 mm`）/ `W = 0.15 mm`** に統一するのが最も堅牢である。
 
 ---
 
@@ -97,7 +97,7 @@ SPDX-License-Identifier: CC-BY-4.0
    - **パネル発注時**：`Panel by JLCPCB`（または自作パネルのエッジレール上）を活用し、製品本体から管理番号を排除する。
 
 ### 5.2 `Prototype CARD v1` での小さな気付き（要確認）
-- 現在の [Prototype CARD v1](../../hardware/CARD/Prototype/v1/data/gerber_silk_bot_final.png) では、裏面左翼下部に `14.0 × 3.5 mm` の枠を確保しているものの、**枠の中央に `"FAB ID"` という文字が入っている**。
+- 現在の [Prototype CARD v1](../../../hardware/CARD/Prototype/v1/data/gerber_silk_bot_final.png) では、裏面左翼下部に `14.0 × 3.5 mm` の枠を確保しているものの、**枠の中央に `"FAB ID"` という文字が入っている**。
 - JLCPCB へ `Specify a location` で発注するコピーを作る際は、**枠内の `"FAB ID"` 文字を消して `JLCJLCJLCJLC` のみへ置換** すること（または `"FAB ID"` ラベルを枠外へ逃がして枠内を完全空白にする）。
 - なお、そのまま **`Remove Order Number = Yes`** で発注する運用や、無改変で他社工場へ出す場合も、枠内に `"FAB ID"` が残っていると「未記入の枠」に見えるため、**次回の軽微修正時には枠内完全空白（または `DocumentLayer` 枠のみにしてシルク非表示）にする** とよりスッキリする。
 
@@ -112,5 +112,5 @@ SPDX-License-Identifier: CC-BY-4.0
 - **PCBWay Help**:
   - [Specify a location for product number (`WayWayWay`)](https://www.pcbway.com/helpcenter/)
 - **ADX 内部関連規格**:
-  - [8858 Form Factor 仕様書 `v0.2` §7.2](../../docs/ja/8858_formfactor.md#72-製造番号印字-fab-id-zone-のベンダー中立運用)
-  - [ADX PCB シルクスクリーン・タイポグラフィルール `v1.0`](../../docs/ja/pcb_typography_rules.md)
+  - [8858 Form Factor 仕様書 `v0.2` §7.2](../../../docs/ja/8858_formfactor.md#72-製造番号印字-fab-id-zone-のベンダー中立運用)
+  - [ADX PCB シルクスクリーン・タイポグラフィルール `v1.0`](../../../docs/ja/pcb_typography_rules.md)

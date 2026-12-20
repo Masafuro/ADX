@@ -240,13 +240,18 @@ ADX は特定ベンダー（JLCPCB 等）専用ではなく、**深センの標�
 
 ### 7.2 製造番号印字（`FAB ID ZONE`）のベンダー中立運用
 
-特定ベンダー固有のプレースホルダ文字列（`JLCJLCJLCJLC` 等）を公式ガーバーへ混入させないため、設計データと発注手順を 2 層に分離します：
+特定ベンダー固有のプレースホルダ文字列（`JLCJLCJLCJLC` / `WayWayWay` 等）や `Mark on PCB` 用の塗りつぶし予約図形を公式ガーバーへ混入させないため、設計データと発注手順を 2 層に分離します（一次情報調査：[JLCPCB `Remove Order Number`](../../memo/REPORT/development/JLCPCB_ORDER_NUMBER_SPEC_REPORT.md) / [JLCPCB `Mark on PCB`](../../memo/REPORT/development/JLCPCB_MARK_ON_PCB_REPORT.md)）：
 
-1. **公式リポジトリ・汎用ガーバー（Layer A）**: 特定ベンダー文字列は焼き込まず、裏面（`BottomSilkscreen`）の空き帯（目安 `14.0 × 3.0 mm`）を **`FAB ID ZONE`** として空白予約する。
+1. **公式リポジトリ・汎用ガーバー（Layer A）**: 特定ベンダー文字列および白ベタ予約図形は焼き込まず、裏面（`BottomSilkscreen`）の空き帯（目安 **`14.0 × 3.0〜3.5 mm`**）を完全空白の **`FAB ID ZONE`** として予約する（枠内に `"FAB ID"` 等の文字を入れない）。
 2. **工場発注時（Layer B）**:
-   * **一般工場（PCBWay / Seeed / EMS 等）**: そのまま汎用ガーバーを使用。
-   * **JLCPCB 試作発注**: `FAB ID ZONE` 内に `JLCJLCJLCJLC`（標準フォント `H ≥ 1.0 mm / W ≥ 0.15 mm`）を配置し、発注画面で **`Specify a location`** を選択。
-   * **頒布・量産ロット**: **`Remove Order Number`** オプションを選択し、公式ガーバーそのままのクリーンな外観で製造することを推奨。
+   * **一般工場（Elecrow / NextPCB / EMS 等）**: そのまま汎用ガーバーを使用。
+   * **第一選択（注文番号削除）**: 発注画面に **`Remove Order Number`** があり `Yes` が無料または許容費用の場合は、公式ガーバー無改変のまま完全削除を選択。
+   * **第二選択（無料位置指定）**: `FAB ID ZONE` 内に `JLCJLCJLCJLC`（JLCPCB）または `WayWayWay`（PCBWay / Seeed Fusion 系）を `H = 1.0〜1.1 mm / W ≥ 0.15 mm` で配置した発注用コピーを使い、発注画面で **`Specify a location`** を必ず選択（選択漏れによる二重印字に注意）。
+   * **パネル発注**: `Panel by JLCPCB` または自作パネル（エッジレール幅 **`≥ 5 mm`**）を利用し、製品本体への印字を回避。
+   * **任意トレーサビリティ（`Mark on PCB`）**: 工場注文番号（`Remove Order Number`）とは**別機能**の 2D バーコード／連番シリアルを使う場合のみ、JLC 専用ガーバーに予約ベタ図形（`5×5 mm` 正方形 / `2×10 mm` 長方形）を出力し、`Specify Position` ＋ `Confirm Production File`（`qrt`/`qrb` 層確認）を使用する（※`M4` 位置流用時は **`5×5 mm` `2D Barcode only` 限定**。`Both` は直下シリアルが M3 座面に衝突するため NG）。
+
+> [!NOTE]
+> **実画面観測メモ（2026-12-20）**: `Prototype CARD v1` 実発注時の JLCPCB 発注画面では `Remove Order Number` 項目が表示されず、`Mark on PCB: 2D barcode (Serial Number)` のみ確認された。発注画面の最新オプション名称・料金は実発注ごとに必ず確認すること。
 
 ---
 

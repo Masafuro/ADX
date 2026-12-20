@@ -229,11 +229,18 @@ To support `R = 4.0 mm` corners and the `+3.48 mm` rear IDC overhang with near-z
 
 ### 7.2 Vendor-Neutral Order Number Management (`FAB ID ZONE`)
 
-1. **Canonical Repository Gerbers (Layer A)**: Never embed vendor-specific strings (`JLCJLCJLCJLC`). Reserve a **`14.0 × 3.0 mm` blank `FAB ID ZONE`** on `BottomSilkscreen`.
+To keep vendor-specific placeholder strings (`JLCJLCJLCJLC` / `WayWayWay`) and `Mark on PCB` solid reservation blocks out of canonical Gerbers, design files and ordering procedures are split into two layers (references: [JLCPCB `Remove Order Number`](../../memo/REPORT/development/JLCPCB_ORDER_NUMBER_SPEC_REPORT.md) / [JLCPCB `Mark on PCB`](../../memo/REPORT/development/JLCPCB_MARK_ON_PCB_REPORT.md)):
+
+1. **Canonical Repository Gerbers (Layer A)**: Never embed vendor-specific strings or solid marker blocks. Reserve a completely blank **`14.0 × 3.0–3.5 mm` `FAB ID ZONE`** on `BottomSilkscreen` (do not put placeholder text like `"FAB ID"` inside the box).
 2. **Fab Ordering (Layer B)**:
-   * **General Fabs (PCBWay / Seeed / EMS)**: Submit canonical Gerbers directly.
-   * **JLCPCB Prototypes**: Place `JLCJLCJLCJLC` (`H ≥ 1.0 mm / W ≥ 0.15 mm`) inside `FAB ID ZONE` in a fab-specific copy and select **`Specify a location`** at checkout.
-   * **Production / Distribution Batches**: Select **`Remove Order Number`** so canonical Gerbers produce clean, unbranded boards.
+   * **General Fabs (Elecrow / NextPCB / EMS)**: Submit canonical Gerbers directly.
+   * **Primary Option (`Remove Order Number = Yes`)**: When available and free/acceptable, remove the factory order number without modifying canonical Gerbers.
+   * **Secondary Option (Free Location Override)**: On a fab-specific copy only, place `JLCJLCJLCJLC` (JLCPCB) or `WayWayWay` (PCBWay / Seeed Fusion) at `H = 1.0–1.1 mm / W ≥ 0.15 mm` inside `FAB ID ZONE`, and explicitly select **`Specify a location`** at checkout (omitting the option causes double printing).
+   * **Panel Ordering**: Use `Panel by JLCPCB` or a custom panel with **`≥ 5 mm` edge rails** so order numbers land on breakaway rails rather than product boards.
+   * **Optional Traceability (`Mark on PCB`)**: Separate from `Remove Order Number`. Only on a JLCPCB-specific copy, emit solid reservation blocks (`5×5 mm` square / `2×10 mm` rectangle), select `Specify Position`, and enable `Confirm Production File` (`qrt`/`qrb` layers). On the `M4` slot, only **`5×5 mm` `2D Barcode only`** fits (`Both` collides with the M3 keep-out below).
+
+> [!NOTE]
+> **Checkout UI Note (2026-12-20)**: During the `Prototype CARD v1` order, `Remove Order Number` was not shown in JLCPCB's UI (only `Mark on PCB: 2D barcode (Serial Number)` appeared). Always verify current checkout options and fees per order.
 
 ---
 

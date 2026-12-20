@@ -13,7 +13,7 @@ SPDX-License-Identifier: CC-BY-4.0
 - **対象ディレクトリ**: `hardware/CARD/Reference/v1/`
 - **目的**: 新世代 ADX 規格（角フィレット `R=4.0 mm` ＋ Right-Angle Eject Header 案 B ＋ シルク UX 規約 ＋ ベンダー中立 DFM）を体現する **EasyEDA Pro マスターテンプレート兼 Reference CARD v1** を構築し、`CORE-U v4` および今後の全 `CORE` / `CARD` 設計の共通ベースラインとする。
 - **参照資料**:
-  - [ADX PCB シルクスクリーン タイポグラフィルール](../../../../memo/REPORT/development/PCB_TYPOGRAPHY_RULES.md)（`H1 2.70 / H2 2.00 / Body 1.50 / Caption 1.10 mm` 適用済）
+  - [ADX PCB シルクスクリーン タイポグラフィルール (`v1.0`)](../../../../docs/ja/pcb_typography_rules.md)（`H1 2.70 / H2 2.00 / Body 1.50 / Caption 1.10 mm` 適用済）
   - [CORE-U v4 設計仕様書](../../../CORE-U/v4/spec_proposal.md)
   - [前版 Reference CARD v0 仕様書](../v0/concept.md) / [8858 検討書](../v0/8858ff_plan.md)
   - [8858 Form Factor 仕様書](../../../../docs/ja/8858_formfactor.md) / [ADX-BUS-SPEC-v5.0](../../../../docs/spec/ADX_PINOUT.md)
@@ -63,7 +63,7 @@ SPDX-License-Identifier: CC-BY-4.0
 - **ピン範囲**: `X = 32.570 〜 55.430 mm`（ピッチ `2.540 mm`）、`Y = 45.730`（奇数下列・Pin 1 左下） / `48.270 mm`（偶数上列）、ドリル `Φ1.100 mm` PTH
 - **機械エンベロープ（`C221002` 基準）**:
   - X 範囲：`21.52 〜 66.48 mm`（幅 `44.96 mm`、M3 座面まで片側 `10.52 mm` 余裕、ラッチ全開時も非干渉）
-  - Y 範囲：背面端 **`44.46 mm`** / 本体前端 **`61.48 mm` (`+3.48 mm`)** / 閉ラッチ先端 **`72.40 mm` (`+14.40 mm`)** / 高さ `~8.9 mm`
+  - Y 範囲：背面端 **`44.46 mm`** / 本体前端 **`61.48 mm` (`+3.48 mm`)** / 閉ラッチ先端 **`72.40 mm` (`+14.40 mm`)** / 本体高さ `8.3 mm`（ラッチ込 `~8.9 mm`）
   - 光学マーカー `M1 (6, 44)` / `M2 (82, 44)` との水平余裕：片側 **`12.52 mm`**（干渉ゼロ・完全継承可）
 
 ### 2.4 光学マーカー ＆ `FAB ID ZONE`
@@ -95,7 +95,7 @@ SPDX-License-Identifier: CC-BY-4.0
 3. M3 取付穴（`H1`〜`H4`：`NPTH Φ3.30 mm`）を回路図シンボルまたはメカニカルパーツとして登録し、BOM 除外（`Add into BOM = No`）設定にする。
 
 ### Phase 2：外形・ドリル・Prohibited Area・補助ガイド構築（PCB Mechanical）
-1. 原点を `(0.0, 0.0) mm` に設定し、`BoardOutlineLayer` に **`88.0 × 58.0 mm` ＋ 四隅 `R = 3.0 mm` フィレット** を描画。
+1. 原点を `(0.0, 0.0) mm` に設定し、`BoardOutlineLayer` に **`88.0 × 58.0 mm` ＋ 四隅 `R = 4.0 mm` フィレット** を描画。
 2. M3 NPTH × 4 を `(6, 6), (6, 52), (82, 6), (82, 52)` に配置してロック。
 3. §2.2 の **標準 `Prohibited Area` 8 領域** を `Multi-Layer` で配置し、ロック。
 4. **`DocumentLayer`（ガーバー非出力の設計者ガイド層）** に以下を描画してロック：
@@ -112,12 +112,12 @@ SPDX-License-Identifier: CC-BY-4.0
    - 光学マーカー `M1〜M4` の真下はビア・切れ目のない一様 GND ベタとする。
 
 ### Phase 4：シルクスクリーン UX・ワッシャ円・光学マーカー（PCB Silkscreen）
-[CORE-U v4 設計仕様書 §6](../../../CORE-U/v4/spec_proposal.md#6-シルクスクリーン-ux-設計規約課題-45) の 4 階層フォント規約を適用する（最小 `H ≥ 1.0 mm / W ≥ 0.15 mm`、パッド・開口から `≥ 0.15 mm` 離隔）。
+[ADX PCB シルクスクリーン タイポグラフィルール `v1.0`](../../../../docs/ja/pcb_typography_rules.md) の固定 4 トークン規約を適用する（`H1 2.70 / H2 2.00 / Body 1.50 / Caption 1.10 mm`、絶対下限 `H ≥ 1.00 mm / W ≥ 0.15 mm`、パッド・開口から `≥ 0.15 mm` 離隔）。
 
 1. **M3 ワッシャ円（表裏）**: 4 隅の取付穴中心に **`Φ7.0 mm`（`R = 3.5 mm`）、線幅 `0.15 mm`** の円を描画。
 2. **基板中心クロスヘア**: `(44.0, 29.0) mm` に `Φ2.0 mm` 円＋十字（Reference CARD 用。一般ボードでは削除可）。
-3. **表面 IDC 20P ピン表シルク**: `CN1001` 背面直下（`Y = 39.0〜44.0 mm`）に、Tier 2（`H = 1.2 mm / W = 0.18 mm` 目安）で `Pin 1 △`・主要ピン機能（`GND`, `VBUS`, `P01..P11`）を視認配置。
-   - Reference CARD v1 本体では、中央空きエリアにフル `ADX PINOUT v5.0` 表・`5VBUSx4 (4.5V~5.5V)` 枠・`ARLE.cc` / `ADX Reference CARD v1` ロゴ（Tier 1：`H = 2.0 mm`）を非干渉配置する。
+3. **表面 IDC 20P ピン表シルク**: `CN1001` 背面直下（`Y = 39.0〜44.0 mm`）に、`Body`（`H = 1.50 mm / W = 0.20 mm`）で `P1▲`・主要ピン機能（`GND`, `VBUS`, `P01..P11`）を視認配置。
+   - Reference CARD v1 本体では、中央空きエリアにフル `ADX PINOUT v5.0` 表・`5VBUSx4 (4.5V~5.5V)` 枠・`ARLE.cc` / `ADX Reference CARD v1` ロゴ（`H2`：`2.00 mm` / `H1`：`2.70 mm`）を非干渉配置する。
 4. **光学マーカー（`M1`〜`M4`）**:
    - `M1〜M3` ブルズアイ（`Φ4.0 mm`）＋ `M4` DataMatrix（表 `100010` / 裏 `100011`、`4.0 × 4.0 mm`）を配置（グループ化し、個別ボード設計時に任意削除／Board ID 差し替え可能にしておく）。
    - 裏面 `BottomSilkscreen` に `No protruding leads`（左右 SMD Only ゾーン注記）を継承。
@@ -127,7 +127,7 @@ EasyEDA Pro の DRC・3D ビュー確認後、ガーバー ZIP を `hardware/CAR
 
 | 検査対象 | 合格基準 |
 | :--- | :--- |
-| **外形 (`GKO`)** | `88.000 × 58.000 mm`、四隅 `R = 3.000 mm` 閉ループ、原点 `(0, 0)` |
+| **外形 (`GKO`)** | `88.000 × 58.000 mm`、四隅 `R = 4.000 mm` 閉ループ、原点 `(0, 0)` |
 | **ドリル (`DRL`)** | M3 NPTH `Φ3.30 mm × 4`（ピッチ `76.0 × 46.0 mm`）、IDC PTH `Φ1.10 mm × 20`（中心 `44.0, 47.0`） |
 | **銅箔 (`GTL / GBL`)** | `GND = {1, 3, 5, 11, 16}` 結合、`VBUS = {17, 18, 19, 20}` `2×2` ベタ島（絶縁 `≥ 0.35 mm`）、独立 11 ピン絶縁、外周 `≥ 0.5 mm`・ガイド `≥ 3.0 mm`・M3 座面 `R ≥ 5.0 mm` |
 | **シルク (`GTO / GBO`)** | 最小文字高 `≥ 1.0 mm`・最小線幅 `≥ 0.15 mm`、パッド上被り 0 件、M3 `Φ7.0 mm` ワッシャ円 × 4、ラッチ開放域との干渉 0 件、`JLCJLCJLCJLC` 未混入 |
@@ -137,7 +137,7 @@ EasyEDA Pro の DRC・3D ビュー確認後、ガーバー ZIP を `hardware/CAR
 ### Phase 6：テンプレート配布 ＆ `CORE-U v4` への展開（Release）
 1. 確定した EasyEDA Pro プロジェクト（`.epro2`）、ガーバー ZIP、3D レンダリング画像を `hardware/CARD/Reference/v1/data/` へ格納。
 2. 本テンプレートを複製して **`CORE-U v4`** のベースプロジェクトを生成し、テンプレートの使いやすさ（`DocumentLayer` ガイド、Prohibited Area、シルク階層、部品配置）を実地検証する。
-3. 実機検証（または `CORE-U v4` レイアウト完了）後、[docs/ja/8858_formfactor.md](../../../../docs/ja/8858_formfactor.md) および英語版仕様書を `v1`（角 R3・Right-Angle 案 B・PLC 奥行 90 mm 基準）へ正式改訂する。
+3. 実機検証（または `CORE-U v4` レイアウト完了）後、[docs/ja/8858_formfactor.md](../../../../docs/ja/8858_formfactor.md) および英語版仕様書を `v0.2`（角 R4・Right-Angle 案 B・PLC 奥行 90 mm 基準）へ正式改訂する（2026-12-20 改訂済）。
 
 ---
 

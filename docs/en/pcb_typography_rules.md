@@ -91,7 +91,7 @@ To emphasize critical labels (voltage warnings, polarity, Pin 1) on monochrome s
 
 ### 4.4 Mechanical Aid Silkscreen & `FAB ID ZONE` (Vendor-Neutral DFM)
 * **M3 Washer Outline Circles ([SHOULD])**: Draw **`Φ7.0 mm` (`R = 3.5 mm`, `0.15 mm` stroke)** circles on both Top and Bottom silkscreen centered on the four M3 mounting holes `(6, 6), (6, 52), (82, 6), (82, 52)` to show JIS/ISO flat washer bounds.
-* **`FAB ID ZONE` ([SHOULD])**: Never bake vendor-specific order placeholders (such as `JLCJLCJLCJLC`) into canonical repository Gerbers. Reserve a clean **`14.0 × 3.0 mm` blank rectangle** on `BottomSilkscreen` instead (see [8858 Form Factor Specification §7.2](8858_formfactor.md#72-vendor-neutral-order-number-management-fab-id-zone)).
+* **`FAB ID ZONE` ([SHOULD])**: Never bake vendor-specific order placeholders (`JLCJLCJLCJLC` / `WayWayWay`) or `Mark on PCB` solid reservation blocks into canonical repository Gerbers. Reserve a completely blank **`14.0 × 3.0–3.5 mm` rectangle** on `BottomSilkscreen` instead (see [8858 Form Factor Specification §7.2](8858_formfactor.md#72-vendor-neutral-order-number-management-fab-id-zone)).
 
 ---
 

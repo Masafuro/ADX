@@ -8,7 +8,7 @@ SPDX-License-Identifier: CC-BY-4.0
 - **文書作成日**: 2026-12-20
 - **参照公式記事**: https://jlcpcb.com/help/article/how-to-mark-on-pcb
 - **関連レポート**: [JLCPCB_ORDER_NUMBER_SPEC_REPORT.md](JLCPCB_ORDER_NUMBER_SPEC_REPORT.md)（工場内部注文番号 `JLCJLCJLCJLC` / `Remove Order Number` とは **完全に別機能**）
-- **ADX 適用検討先**: [8858 Form Factor 仕様書 `v0.2` §5（`M4`）](../../docs/ja/8858_formfactor.md) / [Prototype CARD v1](../../hardware/CARD/Prototype/v1/concept.md)
+- **ADX 適用検討先**: [8858 Form Factor 仕様書 `v0.2` §5（`M4`）](../../../docs/ja/8858_formfactor.md) / [Prototype CARD v1](../../../hardware/CARD/Prototype/v1/concept.md)
 
 ---
 
@@ -77,7 +77,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | **ベンダー中立性** | **注意（JLCPCB 固有）** | 塗りつぶし正方形を公式汎用ガーバーへそのまま置くと、他社発注時に「ただの白いベタ正方形」が印刷される。**`FAB_ID_MODE` 等のフラグで JLCPCB 発注用ガーバーだけへ出力** するのが安全。 |
 
 > [!NOTE]
-> `Mark on PCB` の 2D コードは **シリアル自動連番が圧倒的に手軽** である一方、**ベンダー固有・最小 `5×5 mm`** という制約がある。**オープンソース共通の固定 Board ID（`4.0 × 4.0 mm` DataMatrix）** は引き続き自前生成（[`gen_adx_datamatrix.py`](../../software/tools/gen_adx_datamatrix.py)）が有利であり、用途（量産トレーサビリティ vs 光学自動検査）で使い分けるのが最適。
+> `Mark on PCB` の 2D コードは **シリアル自動連番が圧倒的に手軽** である一方、**ベンダー固有・最小 `5×5 mm`** という制約がある。**オープンソース共通の固定 Board ID（`4.0 × 4.0 mm` DataMatrix）** は引き続き自前生成（[`gen_adx_datamatrix.py`](../../../software/tools/gen_adx_datamatrix.py)）が有利であり、用途（量産トレーサビリティ vs 光学自動検査）で使い分けるのが最適。
 
 ---
 
