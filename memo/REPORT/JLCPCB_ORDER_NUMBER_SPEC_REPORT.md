@@ -7,34 +7,50 @@ SPDX-License-Identifier: CC-BY-4.0
 
 - **文書作成日**: 2026-12-20
 - **調査目的**: ADX エコシステム（`8858 Form Factor v0.2` / `Prototype CARD v1` / `CORE-U v4` 等）における、**特定ベンダー非依存の `FAB ID ZONE` 運用** と **JLCPCB 実発注手順** を一次情報ベースで整理・確定するため。
+- **関連レポート**: [JLCPCB_MARK_ON_PCB_REPORT.md](JLCPCB_MARK_ON_PCB_REPORT.md)（別機能：2D バーコード／連番シリアル）
 - **対象範囲**: JLCPCB 現行公式仕様（`Order Number` / `Mark on PCB` / `Remove Order Number` / `Specify a location` / パネル時挙動）および他社主要深セン系ベンダー比較。
+- **実画面観測メモ（2026-12-20）**: `Prototype CARD v1` 実発注時（[order_data.md](../../hardware/CARD/Prototype/v1/order_data.md)）の JLCPCB 発注項目一覧には **`Remove Order Number` 項目が存在せず**、`Mark on PCB: 2D barcode (Serial Number)` のみ確認された（UI 更新で廃止・統合された可能性あり。実発注ごとに確認のこと）。
 
 ---
 
 ## 1. 要約（Executive Summary）
 
 1. **デフォルト挙動**：JLCPCB は製造トラッキングのため、未指定のまま発注すると **基板表面または裏面の空きスペースへ自動的に注文番号（英数字／バーコード等）をシルク印刷** する。
-2. **公式の制御手段は 3 択**（発注画面の `Remove Order Number` / `Mark on PCB` 設定）：
+2. **公式の制御手段は `Remove Order Number` 項目の 3 択**（※別項目の `Mark on PCB` ではないので注意！ §2.2 参照）：
    - **`No`（既定）**：工場側が任意の位置へ印刷（目立つ場所・UI シルク上に乗るリスクあり）。
-   - **`Specify a location`（無料）**：ガーバーのシルク層へ正確な文字列 **`JLCJLCJLCJLC`** を配置し、**発注画面でも明示的に `Specify a location` を選択** する。
-   - **`Yes` / `Remove Mark`（完全削除）**：注文番号印字を完全に省略する（層数・システム改定により **2 層標準で無料〜多層で約 \$1.50 前後** と変動するため、発注画面の実見積りを毎回確認する）。
+   - **`Specify a location`（無料）**：ガーバーのシルク層へ正確な文字列 **`JLCJLCJLCJLC`** を配置し、**発注画面の `Remove Order Number` で明示的に `Specify a location` を選択** する。
+   - **`Yes`（完全削除）**：注文番号印字を完全に省略する（層数・システム改定により **2 層標準で無料〜多層で約 \$1.50 前後** と変動するため、発注画面の実見積りを毎回確認する）。
 3. **パネル発注時の特則**：**`Panel by JLCPCB`** を選択した場合、通常は **捨て基板（ツールストリップ／エッジレール）** 上へ印刷され、製品基板本体には印字されない。
 4. **ADX の結論**：公式リポジトリの汎用ガーバーには `JLCJLCJLCJLC` を焼き込まず **`FAB ID ZONE`（推奨 `14.0 × 3.0〜3.5 mm` 空白枠）** を予約し、発注時オプション（`Remove Order Number` 優先、またはベンダー別の複製ガーバーへ `JLCJLCJLCJLC` / `WayWayWay` 挿入＋`Specify a location`）で吸収するのが最も安全で中立性が高い。
 
 ---
 
-## 2. JLCPCB 公式オプション一覧と料金・注意点
+## 2. JLCPCB 発注画面の 2 つの別項目（重要：`Remove Order Number` vs `Mark on PCB`）
+
+### 2.1 `Remove Order Number`（製造管理番号 `JLCJLCJLCJLC` の制御）
 
 | 発注画面オプション | 内容 | 費用目安 | 注意点 |
 | :--- | :--- | :---: | :--- |
 | **`No`** *(Default)* | 工場側が空きスペースへ自動配置 | 無料 | 表面ロゴやピンアサイン付近に印字される恐れあり。試作以外は非推奨。 |
-| **`Specify a location`** | ガーバー内の **`JLCJLCJLCJLC`** 位置へ置換印字 | **無料** | **発注画面で必ず選択すること。** 文字だけ入れて選択肢を忘れると見落とされて別位置へ印刷される。 |
-| **`Yes` / `Remove Mark`** | 基板本体から注文番号を完全除去 | 層数・改定依存<br>*(目安: 2層無料〜多層約 \$1.50/batch)* | 時期や層数（1〜2層 vs 4〜6層以上）で有料／無料の扱いが変わるため、実発注時のカート表示で要確認。 |
+| **`Specify a location`** | ガーバー内の **`JLCJLCJLCJLC`** 位置へ置換印字 | **無料** | **発注画面の `Remove Order Number` で必ず選択すること。** 文字だけ入れて選択肢を忘れると見落とされて別位置へ印刷される。 |
+| **`Yes`** *(完全削除)* | 基板本体から注文番号を完全除去 | 層数・改定依存<br>*(目安: 2層無料〜多層約 \$1.50/batch)* | 時期や層数（1〜2層 vs 4〜6層以上）で有料／無料の扱いが変わるため、実発注時のカート表示で要確認。 |
 | **`Panel by JLCPCB`** *(参考)* | JLCPCB 側で面付けし、番号をエッジレールへ配置 | — | 製品基板面を汚さない最も確実な手法の一つ（エッジレール幅 `≥ 5 mm` 推奨）。 |
+
+### 2.2 `Mark on PCB`（別機能：2D バーコード／連番シリアルの追加）
+
+> [!CAUTION]
+> **初版レポートで混同していたため訂正（2026-12-20）**：  
+> JLCPCB ヘルプの [How to mark on PCB](https://jlcpcb.com/help/article/how-to-mark-on-pcb) で解説されている **`Mark on PCB`** は、**`JLCJLCJLCJLC`（注文番号）とは完全に別の機能**（既定オフ）である。
+
+- **用途**：製品トレーサビリティ用の **2D バーコード（QR / DataMatrix）および連番シリアル番号** を追加印字するオプション。
+- **位置指定方法**：発注画面で `Specify Position` を選び、シルク層へ以下サイズの **塗りつぶし図形（Solid Filled Block）** を配置する（`JLCJLCJLCJLC` 文字列ではない）。
+  - **2D バーコード（＋シリアル併用時含む）**：`5 × 5 mm` / `8 × 8 mm` / `10 × 10 mm` の **塗りつぶし正方形**
+  - **シリアル番号のみ**：`2 × 10 mm` の **塗りつぶし長方形**
+- **確認方法**：発注時に `Confirm Production File` を選ぶと `qrt` / `qrb` 層で確認可能。
 
 > [!WARNING]
 > **もっとも頻出する失敗パターン**：  
-> ガーバーに `JLCJLCJLCJLC` を入れただけで安心し、**発注画面の `Specify a location` を選択し忘れる** と、文字列がそのまま印字された上で別の場所に本物の注文番号が印刷される（二重印字）。発注チェックリストへの明記が必須。
+> ガーバーに `JLCJLCJLCJLC` を入れただけで安心し、**発注画面の `Remove Order Number` で `Specify a location` を選択し忘れる** と、文字列がそのまま印字された上で別の場所に本物の注文番号が印刷される（二重印字）。発注チェックリストへの明記が必須。
 
 ---
 
@@ -90,7 +106,8 @@ SPDX-License-Identifier: CC-BY-4.0
 ## 6. 参考ソース（一次情報・関連ドキュメント）
 
 - **JLCPCB Help / Capabilities**:
-  - [How to specify the location of / remove the order number](https://jlcpcb.com/help)（`JLCJLCJLCJLC` / `Specify a location` / `Remove Order Number` / `Panel by JLCPCB`）
+  - [How to mark on PCB (2D Barcode / Serial Number — 別機能)](https://jlcpcb.com/help/article/how-to-mark-on-pcb)
+  - [JLCPCB Help Center（`Remove Order Number` / `JLCJLCJLCJLC` / `Specify a location`）](https://jlcpcb.com/help)
   - [JLCPCB PCB Capabilities — Silkscreen](https://jlcpcb.com/capabilities/pcb-capabilities)（標準最小文字高 `1.0 mm` / 高精度 `0.8 mm` / 線幅 `0.15 mm` / 推奨比 `1:6` / パッド離隔 `0.15 mm`）
 - **PCBWay Help**:
   - [Specify a location for product number (`WayWayWay`)](https://www.pcbway.com/helpcenter/)

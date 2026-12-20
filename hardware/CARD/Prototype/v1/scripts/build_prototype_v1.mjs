@@ -33,7 +33,7 @@ const LOGO_DIR = path.join(DATA_DIR, "logos");
 const REPO_ROOT = path.resolve(V1_DIR, "../../../..");
 const MCP_HELPER = path.join(REPO_ROOT, "agent/easyeda/ubuntu/mcp_call.mjs");
 const REF_JSON = path.join(DATA_DIR, "project_ref.json");
-const FAB_ID_MODE = (process.env.FAB_ID_MODE || "neutral").toLowerCase(); // "neutral" | "jlcpcb" | "pcbway"
+const FAB_ID_MODE = (process.env.FAB_ID_MODE || "neutral").toLowerCase(); // "neutral" | "jlcpcb" | "jlcpcb_text" | "pcbway"
 const IS_VENDOR_EXPORT = FAB_ID_MODE !== "neutral";
 const GERBER_BASENAME = FAB_ID_MODE === "jlcpcb"
   ? "Gerber_ADX_Prototype_CARD_v1_JLCPCB"
@@ -796,15 +796,33 @@ try {
     await drawToken(4, 7.0, 44.2, "REV",  "CAPTION", false, 5, 90);
     await drawToken(4, 9.3, 44.2, "DATE", "CAPTION", false, 5, 90);
 
-    // Vendor-neutral FAB ID ZONE (14.0 x 3.5 mm vertical box on left-wing bottom)
-    // - "neutral": completely blank box (ready for any fab or Remove Order Number)
-    // - "jlcpcb" : exact "JLCJLCJLCJLC" only inside box (use "Specify a location" at checkout!)
-    // - "pcbway" : exact "WayWayWay" only inside box (use "Specify a location" at checkout!)
-    await drawLine(4, [[5.25, 11.5], [8.75, 11.5], [8.75, 25.5], [5.25, 25.5], [5.25, 11.5]], 0.15);
+    // Vendor-neutral FAB ID ZONE (left-wing bottom, X_cad=4.5..9.5, Y=18.0..23.0; 7.0mm clear below for serial text!)
+    // - "neutral"     : completely blank (vendor-neutral canonical Gerber; no stray block on other fabs)
+    // - "jlcpcb"      : EXACT 5.000 x 5.000 mm solid filled square on Bottom Silkscreen for Mark on PCB -> Specify Position
+    // - "jlcpcb_text" : legacy "JLCJLCJLCJLC" text inside 3.5x14.0mm frame (for Remove Order Number -> Specify a location)
+    // - "pcbway"      : legacy "WayWayWay" text inside 3.5x14.0mm frame
     if (INPUT.fabIdMode === "jlcpcb") {
+      // Exact 5.000 x 5.000 mm solid square via 0.25mm round-cap horizontal strokes + crisp corner border:
+      // Centerline X=4.625..9.375 (+0.125 cap each end = 4.500..9.500), Y=18.125..22.875 (= 18.000..23.000)
+      const wFill = 0.25, rCap = wFill / 2;
+      const x1 = 4.5 + rCap, x2 = 9.5 - rCap;
+      const y1 = 18.0 + rCap, y2 = 23.0 - rCap;
+      for (let k = 0; k < 20; k++) {
+        const y = y1 + k * wFill;
+        await drawLine(4, [[x1, y], [x2, y]], wFill);
+      }
+      // Also vertical edge bars for perfectly square corners
+      await drawLine(4, [[x1, y1], [x1, y2]], wFill);
+      await drawLine(4, [[x2, y1], [x2, y2]], wFill);
+    } else if (INPUT.fabIdMode === "jlcpcb_text") {
+      await drawLine(4, [[5.25, 11.5], [8.75, 11.5], [8.75, 25.5], [5.25, 25.5], [5.25, 11.5]], 0.15);
       await drawToken(4, 7.0, 18.5, "JLCJLCJLCJLC", "CAPTION", false, 5, 90);
     } else if (INPUT.fabIdMode === "pcbway") {
+      await drawLine(4, [[5.25, 11.5], [8.75, 11.5], [8.75, 25.5], [5.25, 25.5], [5.25, 11.5]], 0.15);
       await drawToken(4, 7.0, 18.5, "WayWayWay", "CAPTION", false, 5, 90);
+    } else {
+      // neutral: clean open 5x5mm reservation outline omitted on silkscreen (DocumentLayer only) to avoid blank-box confusion
+      await drawLine(13, [[4.5, 18.0], [9.5, 18.0], [9.5, 23.0], [4.5, 23.0], [4.5, 18.0]], 0.12);
     }
 
     // Right-wing flat rear surface (X_cad=77..85 -> center 81.0): Minimal nameplate (Plan B)
