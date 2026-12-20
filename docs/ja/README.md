@@ -44,7 +44,7 @@ SPDX-License-Identifier: CC-BY-4.0
 **ADX は、この 3 つの層を一気通貫で Open にします：**
 
 1. **Open Board（開かれた回路 / `CERN-OHL-P-v2`）** — `ADX-BUS v5.0` 共通 20 ピンバス（底面 `VBUS 5V/2A〜3A`・GND シールド・専用 RS-485 方向制御 `UART_DE`・書込線のバス非露出）と電源保護・観測設計。
-2. **Open Enclosure（開かれた筐体 / `8858 Form Factor`）** — `88.0 × 58.0 mm` 完全矩形、四隅 M3 取付穴（`Φ10.0 mm` 座面クリアランス）、左右 `3.0 mm` カードガイド、片辺 `66.0 mm` I/O 集約、V カット 6 面付け量産対応。
+2. **Open Enclosure（開かれた筐体 / `8858 Form Factor v0.2`）** — `88.0 × 58.0 mm`（四隅 `R = 4.0 mm`）、M3 取付穴（`Φ10.0 mm` 座面クリアランス）、左右 `3.0 mm` カードガイド、片辺 `66.0 mm` I/O 集約、Right-Angle ラッチ付き IDC、およびケーブル内蔵スロットイン標準筐体（`96 × 90 × H24 mm`）。
 3. **Open Control（開かれた制御 / `MIT`）** — 専用 IDE に閉じ込めず、ベアメタル C・素の CLI・MCP（Model Context Protocol）・HTTP ブリッジなどから直接書き込み・観測・制御できるソフトウェアハンドリング。
 
 > **大切な切り分け（規格 vs. コア実装）：**  
@@ -57,9 +57,9 @@ SPDX-License-Identifier: CC-BY-4.0
 ```text
        ════════════════════════════════════════════════════════════════════
                          【 ADX オープンハードウェア規格 】
-         ・8858 フォームファクタ (88.0 × 58.0 mm / V カット 2×3 面付け対応)
+         ・8858 フォームファクタ v0.2 (88.0 × 58.0 mm / 角 R4.0 / Right-Angle IDC)
          ・四隅 M3 取付穴 (76.0 × 46.0 mm ピッチ / Φ10.0 mm 座面クリアランス)
-         ・片辺集約 I/O Edge (66.0 mm 幅)
+         ・片辺集約 I/O Edge (66.0 mm 幅) ＋ スロットイン標準筐体 (96×90×24 mm)
          ・ADX-BUS-SPEC-v5.0 (P01〜P11 3.3V 信号・UART_DE・底面 5V VBUS)
        ════════════════════════════════════════════════════════════════════
                                        │
@@ -73,9 +73,10 @@ SPDX-License-Identifier: CC-BY-4.0
        - Open Control 実証: MCP v2 + 600B オシロ + Field Bridge
 ```
 
-- **8858 フォームファクタ**: [日本語仕様書](8858_formfactor.md) | [English Specification](../en/8858_formfactor.md)
+- **8858 フォームファクタ（`v0.2`）**: [日本語仕様書](8858_formfactor.md) | [English Specification](../en/8858_formfactor.md)
 - **ADX 20 ピンバス（`v5.0`）**: [英語 SSOT](../spec/ADX_PINOUT.md) | [設計解説ガイド (日本語)](ADX_pinout.md) | [Architecture Guide (EN)](../en/ADX_pinout.md)
 - **フォームファクタ開発ガイドライン（RFC 2119）**: [日本語](adx_formfactor_guidelines.md) | [English](../en/adx_formfactor_guidelines.md)
+- **PCB シルクスクリーン・タイポグラフィルール（`v1.0`）**: [日本語](pcb_typography_rules.md) | [English](../en/pcb_typography_rules.md)
 
 ---
 

@@ -44,7 +44,7 @@ Conventional development boards open the circuit schematic, then leave mounting,
 **ADX opens all three layers together:**
 
 1. **Open Board (`CERN-OHL-P-v2`)** — Standardized `ADX-BUS v5.0` interconnect with panel-aligned bottom `VBUS` (`5V / 2A–3A`), protective `GND` shielding, dedicated RS-485 direction control (`UART_DE`), and core-side programming isolation.
-2. **Open Enclosure (`8858 Form Factor`)** — Pure `88.0 × 58.0 mm` rectangle with generous `Φ10.0 mm` M3 washer clearances, `3.0 mm` side card guides, single-edge `66.0 mm` I/O alignment, and straight V-cut `2×3` panelization.
+2. **Open Enclosure (`8858 Form Factor v0.2`)** — `88.0 × 58.0 mm` profile with `R = 4.0 mm` corner fillets, `Φ10.0 mm` M3 washer clearances, `3.0 mm` side card guides, single-edge `66.0 mm` I/O alignment, right-angle latched IDC, and a parametric cable-enclosed slot-in enclosure (`96 × 90 × H24 mm`).
 3. **Open Control (`MIT`)** — No mandatory proprietary IDE or ladder lock-in. Boards can be flashed, observed, and controlled directly via bare-metal C, plain CLI tools, or Model Context Protocol (MCP) and HTTP bridges.
 
 > **Important Distinction (Standard vs. Core Implementation):**  
@@ -57,9 +57,9 @@ Conventional development boards open the circuit schematic, then leave mounting,
 ```text
        ════════════════════════════════════════════════════════════════════
                          【 ADX OPEN HARDWARE STANDARD 】
-         ・8858 Form Factor (88.0 × 58.0 mm, straight V-cut 2×3 panelization)
+         ・8858 Form Factor v0.2 (88.0 × 58.0 mm, R=4.0 mm corners, Right-Angle IDC)
          ・Corner M3 Mounting Holes (76.0 × 46.0 mm pitch, Φ10.0 mm clearances)
-         ・Unidirectional I/O Edge (66.0 mm span on one side)
+         ・Unidirectional I/O Edge (66.0 mm) + Standard Slot-In Enclosure (96×90×24 mm)
          ・ADX-BUS-SPEC-v5.0 (P01–P11 3.3V signals, UART_DE, bottom 5V VBUS)
        ════════════════════════════════════════════════════════════════════
                                        │
@@ -73,9 +73,10 @@ Conventional development boards open the circuit schematic, then leave mounting,
        - Open Control demo: MCP v2 + 600B scope + Field Bridge
 ```
 
-- **8858 Form Factor**: [English Specification](docs/en/8858_formfactor.md) | [日本語仕様書](docs/ja/8858_formfactor.md)
+- **8858 Form Factor (`v0.2`)**: [English Specification](docs/en/8858_formfactor.md) | [日本語仕様書](docs/ja/8858_formfactor.md)
 - **ADX 20-Pin Bus (`v5.0`)**: [English SSOT](docs/spec/ADX_PINOUT.md) | [Pinout Architecture Guide (EN)](docs/en/ADX_pinout.md) | [解説ガイド (JA)](docs/ja/ADX_pinout.md)
 - **Design Guidelines (RFC 2119)**: [English](docs/en/adx_formfactor_guidelines.md) | [日本語](docs/ja/adx_formfactor_guidelines.md)
+- **PCB Silkscreen & Typography Rules (`v1.0`)**: [English](docs/en/pcb_typography_rules.md) | [日本語](docs/ja/pcb_typography_rules.md)
 
 ---
 

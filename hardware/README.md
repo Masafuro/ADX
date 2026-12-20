@@ -19,15 +19,16 @@ ADX のハードウェアは、**8858 Form Factor**（`88.0 × 58.0 mm`）およ
 
 | ボード名 | ステータス | 主な特徴 | 公式ハブ・リンク |
 | :--- | :--- | :--- | :--- |
-| **`ADX CORE-U v3`** *(Flagship)* | **実機検証 PASS 済**<br>(`5pcs` PCBA 受領・Exp 01〜07 ＆ MCP v2 PASS) | Microchip `ATtiny1616-MNR`（`3.3V / 10MHz`）＋ Dual Type-C（`USB-POW 5V/2A` ＋ `USB-COM` 独立 `CH342K`：`CH0` UPDI / `CH1` UART）＋ `TPS259470` eFuse ＋ オンボード `VBUS/IBUS` 電力計測。`ADX-BUS-SPEC-v5.0` 準拠。 | [CORE-U v3 ハブ](CORE-U/v3/README.md) / [USER_GUIDE.md](CORE-U/v3/USER_GUIDE.md) / [DEVELOPER_REFERENCE.md](CORE-U/v3/DEVELOPER_REFERENCE.md) / [実機実験ログ](CORE-U/v3/hands_on_review/experiment_log.md) |
+| **`ADX CORE-U v3`** *(Flagship / `8858 v0.1-alpha`)* | **実機検証 PASS 済**<br>(`5pcs` PCBA 受領・Exp 01〜07 ＆ MCP v2 PASS) | Microchip `ATtiny1616-MNR`（`3.3V / 10MHz`）＋ Dual Type-C（`USB-POW 5V/2A` ＋ `USB-COM` 独立 `CH342K`：`CH0` UPDI / `CH1` UART）＋ `TPS259470` eFuse ＋ オンボード `VBUS/IBUS` 電力計測。`ADX-BUS-SPEC-v5.0` 準拠。 | [CORE-U v3 ハブ](CORE-U/v3/README.md) / [USER_GUIDE.md](CORE-U/v3/USER_GUIDE.md) / [DEVELOPER_REFERENCE.md](CORE-U/v3/DEVELOPER_REFERENCE.md) / [実機実験ログ](CORE-U/v3/hands_on_review/experiment_log.md) |
+| **`ADX CORE-U v4`** *(Next Rev / `8858 v0.2`)* | **仕様確定・CAD 移行中** | `v3` の電気設計を完全継承しつつ、**`8858 v0.2`**（角 `R = 4.0 mm`・Right-Angle Eject Header `C221002`・標準スロットイン筐体・4 段階タイポグラフィ）へ刷新する次期リビジョン。 | [コンセプト](CORE-U/v4/concept.md) / [設計仕様書](CORE-U/v4/spec_proposal.md) |
 
 ### 1.2 CARD シリーズ（拡張アドオン基板）
 
 | ボード名 | ステータス | 概要 | リンク |
 | :--- | :--- | :--- | :--- |
-| **`ADX Prototype CARD`** | **Bare PCB 発注済** | `8858` 準拠・ENIG ベア PCB。2×20P ADX バス引き出し ＋ THT/SMD ユニバーサル試作エリア ＋ 片辺 I/O Edge。 | [構想書](SANDBOX/ADX/Prototype_CARD/concept.md) / [USER_GUIDE.md](SANDBOX/ADX/Prototype_CARD/USER_GUIDE.md) / [データ](CARD/Prototype/) |
+| **`ADX Reference CARD v1` & 標準筐体** | **PCB DRC `0/0` PASS・筐体 Phase 1 完了** | **`8858 v0.2`** 公式マスターテンプレート（角 `R = 4.0`・Right-Angle `C221002`・`ADX-BUS-SPEC-v5.0`・光学マーカー `M1–M4`・4 段階シルク）および **`build123d` 標準スロットイン筐体**（`96 × 90 × H24 mm`・干渉 `0.0000 mm³`・STEP/STL）。 | [テンプレート計画・実績](CARD/Reference/v1/plan.md) / [標準筐体構想書](CARD/Reference/v1/enclosure/concept.md) / [旧 v0 仕様](CARD/Reference/v0/concept.md) |
+| **`ADX Prototype CARD`** | **Bare PCB 発注済** (`v0.1-alpha`) | `8858` 準拠・ENIG ベア PCB。2×20P ADX バス引き出し ＋ THT/SMD ユニバーサル試作エリア ＋ 片辺 I/O Edge。 | [構想書](SANDBOX/ADX/Prototype_CARD/concept.md) / [USER_GUIDE.md](SANDBOX/ADX/Prototype_CARD/USER_GUIDE.md) / [データ](CARD/Prototype/) |
 | **`ADX 5V Drive I/O CARD`** | **次期有力候補（G0 凍結待ち）** | 3.3V マイコンから市販 NEMA モータードライバ（`TB6600` / `DM542T` 等）や 5V 現場負荷を電源隔離・片側端子台で確実に駆動する汎用 `4×4` 5V I/O カード。 | [コンセプト書](CARD/5V_Drive_I_O/concept.md) / [仕様案](CARD/5V_Drive_I_O/spec_proposal.md) |
-| **`ADX Reference CARD`** | **リファレンス仕様** | `8858` キープアウト・`ADX-BUS-SPEC-v5.0`・THT Eject Header・光学マーカーの公式リファレンス。 | [コンセプト書](CARD/Reference/concept.md) / [8858 検討書](CARD/Reference/8858ff_plan.md) |
 
 ### 1.3 別ライン（ADX 外）
 
@@ -40,9 +41,10 @@ ADX のハードウェアは、**8858 Form Factor**（`88.0 × 58.0 mm`）およ
 ## 2. 規格・共通ライブラリ・作業場
 
 ### 2.1 フォームファクタ ＆ バス規格（SSOT）
-- **8858 フォームファクタ仕様**: [日本語仕様書](../docs/ja/8858_formfactor.md) / [English Spec](../docs/en/8858_formfactor.md) *(旧世代: [8854](../docs/ja/8854_formfactor.md) / [8748](../docs/ja/8748_formfactor.md))*
+- **8858 フォームファクタ仕様（`v0.2`）**: [日本語仕様書](../docs/ja/8858_formfactor.md) / [English Spec](../docs/en/8858_formfactor.md) *(旧世代: [8854](../docs/ja/8854_formfactor.md) / [8748](../docs/ja/8748_formfactor.md))*
 - **ADX 20 ピンバス規格（英語 SSOT）**: [`ADX-BUS-SPEC-v5.0`](../docs/spec/ADX_PINOUT.md)
 - **ADX ピン配置解説ガイド**: [日本語](../docs/ja/ADX_pinout.md) / [English](../docs/en/ADX_pinout.md)
+- **PCB シルクスクリーン・タイポグラフィルール（`v1.0`）**: [日本語](../docs/ja/pcb_typography_rules.md) / [English](../docs/en/pcb_typography_rules.md)
 
 ### 2.2 共通 CAD ライブラリ（[`library/`](library/README.md)）
 - **ADX Reducer Pad**: EasyEDA Pro で `One Net, One Rule` を実現する標準異径接手（`.elibz`）および監査 CLI（[README](library/reducer_pad/README.md) / [仕様書](library/reducer_pad/spec/reducer_pad_spec.md)）

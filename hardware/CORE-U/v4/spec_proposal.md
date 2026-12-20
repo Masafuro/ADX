@@ -9,7 +9,7 @@ SPDX-License-Identifier: CC-BY-4.0
 - **策定日**: 2026-12-20
 - **起点メモ**: [concept.md](concept.md)
 - **ベース設計**: [CORE-U v3](../v3/README.md)（Exp 01–07 Hardware Bring-Up & MCP v2 ALL PASS）
-- **フォームファクタ参照**: [8858 Form Factor 仕様書](../../../docs/ja/8858_formfactor.md) / [検討書](../../CARD/Reference/8858ff_plan.md)
+- **フォームファクタ参照**: [8858 Form Factor 仕様書 (`v0.2`)](../../../docs/ja/8858_formfactor.md) / [Reference CARD v1 テンプレート](../../CARD/Reference/v1/plan.md) / [旧 8858 検討書](../../CARD/Reference/v0/8858ff_plan.md)
 
 ---
 
@@ -50,7 +50,7 @@ SPDX-License-Identifier: CC-BY-4.0
 ## 3. 20P IDC コネクタ仕様（Right-Angle Eject Header・案 B）
 
 ### 3.1 対象部品とフットプリント基準
-幾何試算の基準部品として、過去実績（[ProPrj_ADX_CORE-S_2026-09-19.epro2](../archive/CORE-S/review/rev3/data/ProPrj_ADX_CORE-S_2026-09-19.epro2)）より抽出した実測フットプリントを使用する。
+幾何試算の基準部品として、過去実績（[ProPrj_ADX_CORE-S_2026-09-19.epro2](../../archive/CORE-S/review/rev3/data/ProPrj_ADX_CORE-S_2026-09-19.epro2)）より抽出した実測フットプリントを使用する。
 
 * **基準候補部品**: **Nextron `Z-230011020209`**（LCSC **`C221002`** / 2.54 mm 2×10P Right-Angle Eject Header / THT）
 * **フットプリント**: `IDC-TH_20P-P2.54_Z-230011020209`

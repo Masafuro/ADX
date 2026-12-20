@@ -8,8 +8,8 @@ SPDX-License-Identifier: CC-BY-4.0
 [ **English** | [日本語 (../ja/8854_formfactor.md)](../ja/8854_formfactor.md) ]
 
 > [!NOTE]
-> **Evolution to Next-Generation Standard (2026-11-23)**:
-> The `8854` profile (`88.0 × 54.0 mm`) has been superseded by the **[8858 Form Factor Specification (88.0 × 58.0 mm / Official Alpha)](8858_formfactor.md)**, which adds near-square 4-side-rail panelization (`186 × 184 mm`), expanded CM0/Pi Zero/rear-CM4 headroom, W=70 / PLC vertical-rack rear IDC cable clearance, and integrated chiral optical alignment markers (`76 × 30 mm` pitch). All new designs are strongly encouraged to adopt **8858 Form Factor (Official Alpha)**.
+> **Evolution to Current Standard (Updated 2026-12-20)**:
+> The `8854` profile (`88.0 × 54.0 mm`) has been superseded by the **[8858 Form Factor Specification (`v0.2` / `88.0 × 58.0 mm`)](8858_formfactor.md)**, featuring `R = 4.0 mm` corner fillets, Right-Angle Eject Header at `(44.0, 47.0) mm`, cable-enclosed `96 × 90 × H24 mm` slot-in standard enclosure support, vendor-neutral `2×3` back-to-back panelization, and integrated chiral optical markers (`76 × 30 mm` pitch). All new designs should adopt **8858 Form Factor `v0.2`**.
 
 ![ADX Reference CARD v0](../blog/images/reference_card_v0_20261109.png)
 

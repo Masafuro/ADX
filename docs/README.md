@@ -27,8 +27,9 @@ To prevent confusion between authoritative engineering specifications, storytell
 - **Repository Home (日本語)**: [ja/README.md](ja/README.md)
 - **20-Pin Expansion Bus (SSOT)**: [spec/ADX_PINOUT.md](spec/ADX_PINOUT.md) (`ADX-BUS-SPEC-v5.0`)
 - **MCU Pin Mappings (SSOT)**: [spec/mcu_mapping/attiny1616.md](spec/mcu_mapping/attiny1616.md) | [spec/mcu_mapping/ch32x035.md](spec/mcu_mapping/ch32x035.md)
-- **8858 Form Factor**: [en/8858_formfactor.md](en/8858_formfactor.md) | [ja/8858_formfactor.md](ja/8858_formfactor.md)
+- **8858 Form Factor (`v0.2`)**: [en/8858_formfactor.md](en/8858_formfactor.md) | [ja/8858_formfactor.md](ja/8858_formfactor.md)
 - **Design Guidelines (RFC 2119)**: [en/adx_formfactor_guidelines.md](en/adx_formfactor_guidelines.md) | [ja/adx_formfactor_guidelines.md](ja/adx_formfactor_guidelines.md)
+- **PCB Silkscreen & Typography Rules (`v1.0`)**: [en/pcb_typography_rules.md](en/pcb_typography_rules.md) | [ja/pcb_typography_rules.md](ja/pcb_typography_rules.md)
 - **Hardware Naming & Grade Rules**: [en/hardware_naming_rules.md](en/hardware_naming_rules.md) | [ja/hardware_naming_rules.md](ja/hardware_naming_rules.md)
 
 ---

@@ -3,151 +3,140 @@ Copyright (c) 2026 ADX Project Contributors
 SPDX-License-Identifier: CC-BY-4.0
 -->
 
-# ADX Hardware & Form Factor Design Guidelines
+# ADX Hardware & FormFactor Design Guidelines
 
 [ **English** | [日本語](../ja/adx_formfactor_guidelines.md) ]
+
+- **Applicable Standards**: [8858 Form Factor `v0.2`](8858_formfactor.md) | [`ADX-BUS-SPEC-v5.0` (SSOT)](../spec/ADX_PINOUT.md) | [PCB Typography Rules `v1.0`](pcb_typography_rules.md)
+- **Last Updated**: 2026-12-20
 
 ---
 
 ## 1. Overview & Philosophy
 
-This guideline defines the standard design rules for engineers developing Core boards (e.g., **ADX CORE-U**) and expansion cards (**CARD Series**) in the ADX ecosystem.
+These guidelines define standard engineering practices for designing Core boards (such as the flagship **ADX CORE-U**) and expansion cards (**CARD series**) within the ADX ecosystem.
 
-This specification balances two essential principles:
-1. **Open-Source Freedom & Low Barrier to Entry:**
-   - Enabling hobbyists, researchers, and DIY developers to easily create custom add-on cards at low cost with creative freedom.
-2. **Equipment Safety & Robustness:**
-   - Designing interfaces to actively prevent catastrophic accidents (fire, battery rupture, host PC burnout, power shorts) regardless of which expansion cards are attached.
+The architecture balances two core values:
+1. **Open-Source Accessibility**: Hobbyists, researchers, and makers can build custom expansion cards affordably and freely.
+2. **Equipment-Grade Safety**: Regardless of which expansion card is attached, severe hazards (fire, battery rupture, PC USB port damage, power shorts) are prevented by design.
 
-To achieve this balance, this guideline defines three requirement tiers based on **RFC 2119**.
+Requirements are classified using **RFC 2119** levels.
 
 ---
 
-## 2. Requirement Levels (RFC 2119)
+## 2. Requirement Levels
 
 | Level | Keyword | Definition & Scope |
-| :---: | :---: | :--- |
-| **Level 1** | **[MUST] Mandatory**<br>*(Shall / Required)* | **Mandatory constraints required to prevent electrical fires, physical destruction, or danger to human life.**<br>Must be strictly obeyed by all ADX hardware without exception (Official, third-party, and DIY). |
-| **Level 2** | **[SHOULD] Official Standard**<br>*(Recommended)* | **Industrial-grade quality and reliability standards met by official ADX products.**<br>Designed for demanding environments and long-term reliability. DIY and specialized cards may deviate. |
-| **Level 3** | **[MAY] Developer Freedom**<br>*(Optional)* | **Areas left entirely to the developer's creativity, cost targets, and design requirements.** |
+| :--- | :---: | :--- |
+| **Level 1** | **[MUST]**<br>*(Shall / Mandatory)* | **Safety and physical-protection constraints.** Every ADX board—official, third-party, or DIY—must comply without exception. |
+| **Level 2** | **[SHOULD]**<br>*(Recommended)* | **Official ADX product reliability standard.** DIY or specialized cards may deviate when appropriate. |
+| **Level 3** | **[MAY]**<br>*(Optional)* | **Free design choice** based on application, cost, and creativity. |
 
 ---
 
 ## 3. Power & Electrical Safety Rules
 
-### 3.1 Common 5V Power Trunk (`VBUS`) Baseline
-- **Bus Operating Voltage Tolerance (All Core & CARD Modules) [MUST]:** **`4.5V – 5.5V DC` (Nominal `5.0V ±10%`)**. Covers both USB Type-C `vSafe5V` sources (up to `5.50V`) and 2A cable/connector IR drops (down to `4.5V`). Every Core board and expansion CARD MUST operate safely and reliably across this entire window without damage, malfunction, or false protection tripping.
-- **Power Sourcing Output Window (Core Boards & Power CARDs):**
-  - **Permitted Output Range [MUST]:** `4.5V – 5.5V DC` (upstream OVLO MUST NOT nuisance-trip during steady-state `5.5V` operation while reliably isolating abnormal over-voltages).
-  - **Recommended Output Accuracy [SHOULD]:** Regulated sourcing modules (e.g., isolated 24V/48V-to-5V Power CARDs) SHOULD target **`4.75V – 5.25V DC` (`5.0V ±5%`)** to preserve headroom against light-load float and heavy-load drop. Direct USB Type-C pass-through supplies (up to `5.50V`) remain fully compliant.
-- **Narrow-Range 5V Components [MUST]:** If a CARD uses 5V-powered ICs or isolated modules rated strictly for `4.75V – 5.25V` (unable to survive the full `4.5V – 5.5V` range), designers MUST NOT tie them directly to `VBUS`; condition power locally (buck-boost/regulation) or select wide-input parts (e.g., `3.15V – 5.5V`).
-- **Current Rating:** **Up to 2.0A–3.0A continuous** (Delivered via Pins 17–20 $2 \times 2$ bottom power cluster)
-- **Bidirectionality:** Power may flow either from Core board (USB Type-C) to CARDs, or from a Power CARD to the Core board.
-- **Point of Load (PoL) Rule & Regulator Voltage Margin:**
-  - 3.3V logic power is NOT distributed across the 20-pin bus. Cards requiring 3.3V must regulate locally from `VBUS` via an onboard LDO or DC-DC converter.
-  - **[SHOULD] High-$V_{IN}$ Regulator Selection:** To survive hot-plug LC ringing and load-step transients above `5.5V`, avoid `6.0V` absolute-maximum LDOs and select regulators rated for **`≥ 10V` operating input (recommended `12V – 30V` class)**. Because LDO heat increases by ~29% at `5.5V` vs. `5.0V`, high-current 3.3V CARDs (`> 150–200mA`) should use a step-down buck DC-DC converter.
+### 3.1 Shared `VBUS` Power Trunk
+- **Mandatory Operating Voltage Range (All Core / CARD Boards) [MUST]**: **`4.5 V – 5.5 V DC`** (nominal `5.0 V ±10%`), covering both USB Type-C `vSafe5V` (`5.50 V`) and voltage drop at `2 A` (`~4.5 V`). Every Core and CARD must operate safely across this entire range without damage or false protection trips.
+- **Sourcing Output Range (Core / Power CARD)**:
+  - **Permitted Output [MUST]**: `4.5 V – 5.5 V DC` (OVLO must not nuisance-trip at steady `5.5 V` while reliably blocking abnormal overvoltage).
+  - **Recommended Sourcing Accuracy [SHOULD]**: Dedicated Power CARDs (e.g., isolated 24V/48V→5V) should target **`4.75 V – 5.25 V DC` (`5.0 V ±5%`)**; USB-C pass-through up to `5.50 V` remains within spec.
+- **No Direct Connection of Narrow-Range 5V Parts [MUST]**: If a 5V IC or isolated module cannot tolerate the full `4.5–5.5 V` range, regulate it locally on the CARD rather than connecting it directly to `VBUS`.
+- **Current Rating**: **Up to `2.0 A – 3.0 A`** continuous via the `2×2` pin cluster (Pins 17–20).
+- **Bidirectional Power & Point-of-Load (PoL) 3.3V**: `3.3 V` logic power is not carried on the 20P bus; each CARD regulates `3.3 V` locally from `VBUS`. **[SHOULD]** Select regulators with operating input ratings **`≥ 10 V`** (recommended `12–30 V`) to survive hot-plug ringing; prefer buck DC-DC converters above `150–200 mA`.
 
-### 3.2 Power CARD Design Rules (Separation of Responsibilities)
+### 3.2 Power CARD Rules (Dual Check-Valve Architecture)
 
 ```text
-                 [ Double Check-Valve Architecture ]
+                [ Dual Check-Valve Isolation Architecture ]
 
-   [ Core Board (USB Type-C / External Supply) ]
-          │
-     [ ⛔ Protection & Reverse Blocking (eFuse / Ideal Diode) ⛔ ] ──► (Blocks back-feed into host)
-          │
-          ▼
-   ┌────────────────────────────────────────────────────────┐
-   │  Common 5V VBUS Trunk (Pins 17–20 / 2×2 Bottom Grid)   │
-   └────────────────────────────────────────────────────────┘
-          ▲
-          │
-     [ ⛔ Reverse Blocking (Diode/FET) ⛔ ] ──► [MUST] Mandatory for Power CARDs!
-          │                                   (Blocks VBUS from entering external battery)
-   [ ⚡ Protection / Surge / Regulators ⚡ ]
-          │
-   [ External Power (Dry Batteries / Factory 24V / Telecom -48V) ]
+  [ Core Board (USB Type-C / External Input) ]
+         │
+    [ Reverse-Current & Overcurrent Protection (eFuse / Ideal Diode) ] ──► Protects Host PC
+         │
+         ▼
+  ┌────────────────────────────────────────────────────────┐
+  │  Shared 5V VBUS Trunk (Pins 17–20 / 2×2 Cluster)       │
+  └────────────────────────────────────────────────────────┘
+         ▲
+         │
+    [ Reverse-Current Blocking (Diode / FET) ] ──► [MUST] Mandatory on every Power CARD!
+         │                                         (Blocks 5V backfeed into external PSU/batteries)
+  [ Input Protection, Surge Suppression & Regulation ]
+         │
+  [ External Power (Batteries / Adapter / Industrial 24V DC) ]
 ```
 
-1. **[MUST] Reverse-Current Blocking for Power CARDs (Mandatory):**
-   - Any CARD injecting power into the 20-pin bus (Pins 17–20: `VBUS`) **MUST provide reverse-current blocking and over-current / short-circuit protection at its output** (Schottky diode, ideal diode, eFuse, or synchronous DCDC with reverse-blocking capability).
-   - *(Reason: When a core board such as CORE-U is externally powered on the workbench, 5.0V must be prevented from back-feeding into external batteries or regulators, mitigating **battery rupture and electrolyte leakage risks**).*
-2. **[MUST] Protective Barrier (`Pin 16: GND`) & RS-485 `P03 (UART_DE)` Pull-Down:**
-   - **Pin 16 (`GND`)** directly flanks the `VBUS` power cluster (Pins 17–20) as a short-circuit protective wall and MUST be solidly bonded to the PCB ground plane along with shield grounds (Pins 1, 3, 5, 11).
-   - Every RS-485 expansion Card using **`P03` (Pin 6: `UART_DE`)** **MUST populate a $10\,\text{k}\Omega \sim 100\,\text{k}\Omega$ pull-down resistor to GND on `P03`** so the transceiver defaults to Receive mode (`DE = LOW`) during MCU reset or unprogrammed states.
-3. **[SHOULD] Transformer Isolation for High-Voltage Inputs (DC 12V/24V/48V):**
-   - **Official ADX Grade:** To suppress common-mode noise, ground differentials, and lightning surges in factory panels, use a **transformer-isolated DC-DC converter (isolated 5V output)**.
-   - **DIY / Hobby Grade [MAY]:** In controlled single-ground indoor environments, low-cost non-isolated buck converters are acceptable. Battery cards may also be non-isolated.
-4. **[SHOULD] Input Port Protection:**
-   - External power inputs (24V/48V or battery packs) should feature surge suppression (TVS/varistors), overcurrent protection (resettable PTC/fuse), and reverse-polarity protection (P-MOSFET).
+1. **[MUST] Mandatory Reverse-Current Blocking on Power CARDs**: Any CARD injecting power onto `VBUS` (Pins 17–20) must implement output reverse-current blocking (Schottky diode, ideal diode, or reverse-blocking synchronous buck) plus overcurrent/short-circuit protection to prevent USB `5 V` from back-charging batteries or damaging DC-DC output stages.
+2. **[MUST] Pin 16 (`GND`) Firewall & RS-485 `P03 (UART_DE)` Pull-Down**:
+   - Connect Pin 16 (`GND`) directly above `VBUS` and all shield GNDs (Pins 1, 3, 5, 11) solidly to the GND plane.
+   - Any RS-485 CARD using `P03` (Pin 6: `UART_DE`) must include a **`10 kΩ – 100 kΩ` pull-down resistor to GND** so the bus defaults safely to receive mode (`DE = LOW`) during MCU reset.
+3. **[SHOULD] Transformer Isolation for High-Voltage Power (`12V / 24V / 48V`)**: Official ADX industrial Power CARDs should use isolated DC-DC converters; non-isolated bucks are permitted **[MAY]** for bench/hobby use.
+4. **[SHOULD] External Input Protection**: Provide TVS/varistor surge suppression, fuse/PTC short protection, and reverse-polarity protection on external power inputs.
 
 ---
 
-## 4. Mechanical & Connector Rules
+## 4. Connector, Mechanical & Silkscreen Rules
 
-### 4.1 20-Pin Expansion Connector (`ADX-BUS-SPEC-v5.0`)
-- **[MUST] Electrical Pinout Adherence:**
-  - All boards must strictly adhere to the [ADX 20-Pin Bus Specification (SSOT: v5.0)](../spec/ADX_PINOUT.md) and [Architecture Guide](ADX_pinout.md).
-  - *(Note: `v5.0` omits legacy `S00` and swaps signal/GND pins on Pins 3–6 relative to `v4.2`; `v4.x` prototypes and `v5.0` hardware are electrically incompatible. Print `ADX-BUS v5.0` clearly on PCB silkscreens.)*
-- **Core-Side Programming Separation:**
-  - Because programming/debug lines (`UPDI`/`SWD`) are omitted from the 20-pin header in `v5.0`, legacy `S00` N.C. restrictions and `P02` $0\,\Omega$ DNP isolation resistors are no longer required; all 11 pins (`P01`–`P11`) are unrestricted expansion signals.
-- **Connector Type Selection:**
-  - **Official Standard [SHOULD]:** To prevent dislodging under heavy vibration and avoid misaligned blind insertion in tight spaces, use **MIL-DTL-83503 compliant Latched Eject Headers** or shrouded box headers.
-  - **DIY / General Add-ons [MAY]:** Standard boxed shrouded headers or simple pin headers may be used where low profile or minimal cost is prioritized.
+### 4.1 20-Pin Expansion Bus (`ADX-BUS-SPEC-v5.0`)
+- **[MUST] Electrical Compliance**: All cards must strictly follow [ADX 20-Pin Bus Specification (`ADX-BUS-SPEC-v5.0`)](../spec/ADX_PINOUT.md) and [Pinout Architecture Guide](ADX_pinout.md). Print `ADX-BUS v5.0` on silkscreen to prevent mixing with legacy `v4.x` boards.
+- **[MUST] Right-Angle Connector 3D Polarity Verification**: Right-angle IDC pin numbering can invert depending on key-notch orientation. Always verify on the 3D model and datasheet that **Top View bottom-left `(32.570, 45.730) mm` = Pin 1 (`GND`)** matches the red stripe of a standard 20P ribbon cable.
+- **Self-Contained Core Programming**: Because `v5.0` keeps UPDI/SWD off the 20P bus, all 11 user signals (`P01`–`P11`) are unrestricted.
+- **Connector Selection**:
+  - **Official Standard [SHOULD]**: **MIL-DTL-83503 right-angle latched Eject Header** (reference part `C221002`) for vibration resistance, low profile, and straight rear cable routing.
+  - **DIY / General [MAY]**: Vertical eject headers, standard box headers, or pin headers may be used when `v0.1-alpha` compatibility or lowest cost is prioritized.
 
-### 4.2 Board Dimensions & Stacking
-- **Official Standard [SHOULD]: 8858 Form Factor (Official Alpha / Current Standard):**
-  - Board Outline: **`88.0 mm × 58.0 mm`**
-  - Mounting Holes: **4× M3 clearance holes (Φ3.30 mm NPTH)**
-  - Hole Pitch: **`76.0 mm × 46.0 mm`** (`6.0 mm` margin from board edges, $\Phi 10.0\,\text{mm}$ washer keep-out)
-  - 20P Vertical IDC Center: **`(44.0, 51.0) mm`** (centered on long edge, `7.0 mm` from top edge)
-  - Corner Treatment: **C0 (Right angles, continuous straight V-cut ready)**
-  - Underside Structure: **SMD-only zone outside 66.0 mm I/O Edge (`36.0 × 8.0 mm × 2`)** (enables bottom slide-in rails, snap-fits, and optional optical markers)
-  - Optical Alignment Markers [MAY / Official SHOULD]: Corner `M1–M4` zones (pitch **`76.0 × 30.0 mm`**, X-aligned with M3 mounting holes)
-  - *(Refer to [8858 Form Factor Specification](8858_formfactor.md) for full CAD details; legacy: [8854 Form Factor](8854_formfactor.md) / [8748 Form Factor](8748_formfactor.md)).*
-- **Third-Party / Custom Shapes [MAY]:**
-  - Custom outline shapes (compact daughterboards, full-size carrier shields, L-shapes) are fully permitted as long as the 20-pin IDC interface aligns electrically.
+### 4.2 Mechanical Outline & Enclosure Fit (`8858 Form Factor v0.2`)
+- **Official Standard [SHOULD]: 8858 Form Factor `v0.2` (Current Standard)**:
+  - Board Outline: **`88.0 mm × 58.0 mm`** (`1.6 mm` thickness)
+  - Corner Treatment: **`R = 4.0 mm` fillets** on all four corners (`80.0 × 50.0 mm` straight edges)
+  - Mounting Holes: 4× M3 (`Φ3.30 mm` NPTH) at **`76.0 mm × 46.0 mm`** pitch (`6.0 mm` inset, `Φ10.0 mm` keep-out, **`Φ7.0 mm`** Top/Bottom washer silkscreen circles)
+  - 20P Right-Angle IDC Center: **`(44.0, 47.0) mm`**, `180°` (`+Y` rear opening; `+3.48 mm` shroud overhang, `+14.40 mm` closed latches)
+  - Front I/O Edge (`66.0 mm`) Protrusion: Front connectors such as USB Type-C should protrude **`+1.0 to +1.5 mm`** past `Y = 0` to mate cleanly through the standard `96.0 × 90.0 × H24.0 mm` slot-in enclosure
+  - Card Guides & Bottom Zone: **`3.0 mm` side card guides** + bottom SMD-only zones (`36.0 × 8.0 mm × 2`)
+  - Optical Markers **[MAY / Official SHOULD]**: `M1–M4` chiral markers at **`76.0 × 30.0 mm`** pitch
+  - *(See [8858 Form Factor Specification](8858_formfactor.md); legacy specs: [8854](8854_formfactor.md) / [8748](8748_formfactor.md))*
+- **Third-Party / Custom Outlines [MAY]**: Any custom outline is allowed provided the 20P electrical pinout matches.
+
+### 4.3 Silkscreen Typography & Vendor-Neutral DFM
+- **[SHOULD] 4-Token Typography Standard**: Follow the [ADX PCB Silkscreen & Typography Rules](pcb_typography_rules.md) (`H1 2.70 / H2 2.00 / Body 1.50 / Caption 1.10 mm`, min stroke **`0.15 mm`**; never below `1.00 mm` height). Include a `90°` vertical `Body (1.50 mm)` pinout strip (or legend table) and `P1▲` below the IDC header.
+- **[SHOULD] Vendor-Neutral DFM & `FAB ID ZONE`**: Do not bake vendor-specific order placeholders (`JLCJLCJLCJLC`) into published Gerbers. Reserve a `14.0 × 3.0 mm` blank `FAB ID ZONE` on `BottomSilkscreen` so any standard PCB factory can fabricate the board directly.
 
 ---
 
 ## 5. Thermal & Environmental Rules
 
-1. **[MUST] Heat Source Separation (Core Board Protection):**
-   - Major thermal generators (high-voltage step-down regulators, relay coils, high-power switches) must reside on the CARD, isolated from the core board via PCB thermal relief slots and ground-plane partitioning.
-2. **Temperature Rating Selection:**
-   - **High-Reliability Standard [SHOULD]: Industrial Grade (-40°C to +105°C):**
-     - Official high-reliability CARDs should use X7R capacitors, thick-film resistors, and industrial-rated ICs rated for -40°C to +105°C.
-   - **DIY / General Add-ons [MAY]: Commercial Grade (0°C to 70°C / -20°C to 85°C):**
-     - Common consumer components are fully acceptable for indoor experiments, hobby prototypes, and education.
+1. **[MUST] Heat Source Isolation**: Place high-dissipation power stages (HV DC-DC, relays, power switching) on the CARD with thermal relief/slots to protect the Core board.
+2. **Temperature Grade**:
+   - **High-Reliability Official Standard [SHOULD]**: Industrial Grade (`-40 °C to +105 °C`, X7R MLCCs, industrial-rated ICs).
+   - **DIY / Prototyping [MAY]**: Commercial Grade (`0 °C to 70 °C` / `-20 °C to 85 °C`).
 
 ---
 
-## 6. Optional Features & Signal Routing [MAY]
+## 6. Optional Signal Usage ([MAY])
 
-The following signals may be utilized flexibly depending on application requirements using MCU-independent Logical Pin IDs (`P01`–`P11` / code macros `ADX_P01`–`ADX_P11`):
-
-1. **Battery Level / Bus Voltage Telemetry:**
-   - External raw battery voltage can be divided down (within 0–3.3V) and routed to **`P01` (IDC Pin 2 / `AIN`)** for analog voltage monitoring by the MCU.
-2. **General-Purpose GPIO & Power Control Repurposing:**
-   - When SPI, UART, or I2C is unused on a Card, those pins (e.g., **`P08` [IDC Pin 12 / `SPI_CS`]**) may be freely repurposed as 3.3V digital GPIOs—such as driving LEDs, reading switches, or controlling an on-card DC-DC Enable (EN) pin for low-power sleep.
+Use logical pin IDs (`P01`–`P11` / firmware macros `ADX_P01`–`ADX_P11`):
+1. **Battery / Supply Sensing**: Divide external voltage to `≤ 3.3 V` into **`P01` (Pin 2 / `AIN`)**.
+2. **General-Purpose GPIO / Enable**: Unused bus pins (e.g., **`P08` / `SPI_CS`**) may be repurposed as `3.3 V` GPIO or DC-DC enable signals.
 
 ---
 
-## 7. Developer Pre-Production Checklist
+## 7. Developer Self-Checklist
 
-Before releasing or sending a PCB for fabrication (JLCPCB PCBA):
+Before releasing Gerbers for fabrication:
 
-- [ ] **[MUST]** Did you place reverse-current blocking and autonomous short-circuit/over-current protection on any Power CARD injecting into `VBUS`?
-- [ ] **[MUST]** Does the board safely tolerate the full **`4.5V – 5.5V` (`5.0V ±10%`)** `VBUS` window (no narrow-range 5V parts tied directly to `VBUS`, and adequate input voltage / transient margin on `VBUS`-connected LDOs and protection devices)?
-- [ ] **[MUST]** Are Pins 17–20 (`VBUS`) bonded into a $2 \times 2$ solid copper pour, and are Pin 16 (`GND` barrier wall) plus Pins 1, 3, 5, 11 tied solidly to the ground plane?
-- [ ] **[MUST]** If the Card is an RS-485 transceiver using **`P03` (Pin 6: `UART_DE`)**, did you place a $10\,\text{k}\Omega \sim 100\,\text{k}\Omega$ pull-down resistor to GND on `P03` for fail-safe Receive default?
-- [ ] **[MUST]** Does the 20-pin IDC connector pin assignment (`P01`–`P11`, `GND`, `VBUS`) strictly match **`ADX-BUS-SPEC-v5.0`** ([`docs/spec/ADX_PINOUT.md`](../spec/ADX_PINOUT.md)), with `ADX-BUS v5.0` printed on silkscreen to avoid mating with legacy `v4.x` boards?
-- [ ] **[SHOULD]** Did you use a transformer-isolated DC-DC converter for industrial 24V/48V inputs?
-- [ ] **[SHOULD]** Did you select a latched Eject Header if intended for high-vibration applications?
-- [ ] **[SHOULD]** Does the board outline match the 8858 pitch (`76.0 mm × 46.0 mm`) (or legacy 8854 `76.0 × 42.0 mm` / 8748 `77.0 × 38.0 mm`) for enclosure compatibility?
+- [ ] **[MUST]** Does every sourcing Power CARD implement output reverse-current blocking and overcurrent/short-circuit protection?
+- [ ] **[MUST]** Is the entire board rated for the full **`4.5 V – 5.5 V` (`5.0 V ±10%`)** `VBUS` window (no narrow-range 5V parts directly on `VBUS`; adequate regulator input headroom)?
+- [ ] **[MUST]** Are `VBUS` (Pins 17–20) joined as a `2×2` copper cluster, with Pin 16 (`GND`) firewall and shield GNDs (Pins 1, 3, 5, 11) tied solidly to GND?
+- [ ] **[MUST]** If using `P03` (Pin 6: `UART_DE`) for RS-485, is a `10 kΩ – 100 kΩ` pull-down resistor fitted?
+- [ ] **[MUST]** Does the 20P pinout match **`ADX-BUS-SPEC-v5.0`**, have you verified right-angle Pin 1 (bottom-left) and key orientation in 3D, and is `ADX-BUS v5.0` printed on silkscreen?
+- [ ] **[SHOULD]** Is transformer isolation used for industrial `24 V / 48 V` supplies?
+- [ ] **[SHOULD]** For vibration/enclosure compatibility, does the board use a right-angle latched eject header at `(44.0, 47.0) mm` and `R = 4.0 mm` corner fillets?
+- [ ] **[SHOULD]** Does the board satisfy `8858 v0.2` enclosure geometry (`76.0 × 46.0 mm` M3 pitch, `Φ7.0 mm` washer silk, `3.0 mm` card guides, `+1.0–+1.5 mm` front I/O protrusion)?
+- [ ] **[SHOULD]** Does silkscreen follow [PCB Typography Rules](pcb_typography_rules.md) (`H ≥ 1.10 mm / W ≥ 0.15 mm`), with no vendor order placeholder (`JLCJLCJLCJLC`) baked into canonical Gerbers?
 
 ---
 
 ## 8. License
 
-This guideline is published under the [Creative Commons Attribution 4.0 International License (CC-BY-4.0)](../../LICENSES/CC-BY-4.0.txt). Compatible hardware may be freely designed, fabricated, and commercially sold.
+These guidelines are published under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)**.

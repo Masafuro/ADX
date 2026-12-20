@@ -8,8 +8,8 @@ SPDX-License-Identifier: CC-BY-4.0
 [ **English** | [日本語 (../ja/8748_formfactor.md)](../ja/8748_formfactor.md) ]
 
 > [!NOTE]
-> **Evolution to Next-Generation Standard**:
-> The legacy `8748` standard (`87.0 × 48.0 mm`) evolved via the interim [8854 Form Factor (`88.0 × 54.0 mm`)](8854_formfactor.md) into the current **[8858 Form Factor Specification (`88.0 × 58.0 mm` / Official Alpha)](8858_formfactor.md)**, featuring straight V-scoring panelization (`186 × 184 mm`), vertical IDC integration, PLC vertical slide-in support, and chiral optical inspection markers. All new designs are strongly encouraged to adopt **8858 Form Factor (Official Alpha)**.
+> **Evolution to Current Standard (Updated 2026-12-20)**:
+> The legacy `8748` standard (`87.0 × 48.0 mm`) evolved via the interim [8854 Form Factor (`88.0 × 54.0 mm`)](8854_formfactor.md) into the current **[8858 Form Factor Specification (`v0.2` / `88.0 × 58.0 mm`)](8858_formfactor.md)**, featuring `R = 4.0 mm` corner fillets, Right-Angle Eject Header at `(44.0, 47.0) mm`, cable-enclosed `96 × 90 × H24 mm` slot-in enclosure support, and chiral optical inspection markers. All new designs should adopt **8858 Form Factor `v0.2`**.
 
 ## Overview
 The "8748 Form Factor" is a compact board standard designed to optimize dimensional alignment between PCB CAD (mil-based) and mechanical enclosure CAD (mm-based).

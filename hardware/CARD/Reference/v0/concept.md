@@ -3,15 +3,19 @@ Copyright (c) 2026 ADX Project Contributors
 SPDX-License-Identifier: CC-BY-4.0
 -->
 
-# ADX Reference CARD v1 仕様書
+> [!IMPORTANT]
+> **現行 `8858 Form Factor v0.2` 版への移行案内 (2026-12-20)**:  
+> 本資料は旧 **`8858 v0.1-alpha`（`C0` 直角・垂直 IDC `C9039`）** 世代の検討仕様書です。現行 `8858 v0.2`（角 `R = 4.0 mm`・Right-Angle Eject Header `C221002`・4 段階タイポグラフィ・`build123d` 標準筐体）の実証済マスターテンプレートは **[`v1/plan.md`](../v1/plan.md)** および **[`v1/enclosure/concept.md`](../v1/enclosure/concept.md)** を参照してください。
+
+# ADX Reference CARD v1 仕様書（旧 `v0.1-alpha` 検討版）
 
 - **文書バージョン**: **v1.0**（8858 Official Alpha ＋ `ADX-BUS-SPEC-v5.0` ＋ THT Eject Header 標準化）
 - **更新日**: 2026-11-28
 - **ステータス**: **`v1` 改訂仕様確定（EasyEDA Pro CAD・ガーバー更新待ち）**
 - **前版ベースライン（`v0` 未製造・機械/マーカー検証済データ）**: [`data/Gerber_PCB1_2026-11-23.zip`](data/Gerber_PCB1_2026-11-23.zip) / [`adx_reference_card_v0_2026-11-23.png`](adx_reference_card_v0_2026-11-23.png)
 - **準拠規格**:
-  - フォームファクタ: [8858 Form Factor 仕様書](../../../docs/ja/8858_formfactor.md) / [設計検討書](8858ff_plan.md)
-  - 共通拡張バス（SSOT）: [`ADX-BUS-SPEC-v5.0`](../../../docs/spec/ADX_PINOUT.md)（`VBUS 4.5V〜5.5V` MUST 統合済）
+  - フォームファクタ: [8858 Form Factor 仕様書](../../../../docs/ja/8858_formfactor.md) / [設計検討書](8858ff_plan.md)
+  - 共通拡張バス（SSOT）: [`ADX-BUS-SPEC-v5.0`](../../../../docs/spec/ADX_PINOUT.md)（`VBUS 4.5V〜5.5V` MUST 統合済）
 
 > [!NOTE]
 > **`v0` からの一本化について**:  
@@ -111,7 +115,7 @@ SPDX-License-Identifier: CC-BY-4.0
   - **`H1_2, H1_4, H1_6, H1_7, H1_8, H1_9, H1_10, H1_12, H1_13, H1_14, H1_15`** は各々独立未接続とし、`GND` / `VBUS` 銅箔から `≥ 0.35 mm` 絶縁する。
 
 ### 4.3 電源仕様 ＆ シルク枠表記（`5VBUSx4 SUPPLY`）
-- **規格仕様（[ADX_PINOUT.md](../../../docs/spec/ADX_PINOUT.md) `v5.0` 準拠）**:
+- **規格仕様（[ADX_PINOUT.md](../../../../docs/spec/ADX_PINOUT.md) `v5.0` 準拠）**:
   - バス許容動作電圧（全 Core / CARD 耐性【MUST】）: **`4.5 V 〜 5.5 V DC`（`5.0 V ±10%`）**
   - 電源供給側の推奨精度【SHOULD】: `4.75 V 〜 5.25 V DC`（`5.0 V ±5%`、上限 `5.5 V` 厳守）
   - 供給側必須保護回路【MUST】: 過電流保護（`~2A`）・短絡保護・逆流防止（および `5.5V` 定常で誤遮断しない OVLO）
@@ -177,7 +181,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ## 6. 光学アライメント＆ボード ID マーカー規格（`v0` 資産完全継承）
 
-[8858 Form Factor 仕様書（第 5 章）](../../../docs/ja/8858_formfactor.md#5-光学アライメントボード-id-マーカー規格-optional-marker-zone) に統合された、PCBA 製造後のオープンソース自動検査向けキラル光学マーカー規格を実装します。`v0` は未製造のため、**Board ID（表 `100010` / 裏 `100011`）および既存生成ファイル（[`data/adx_dm_100010_4.0mm.svg`](data/adx_dm_100010_4.0mm.svg), [`data/adx_dm_100011_4.0mm.svg`](data/adx_dm_100011_4.0mm.svg)）をそのまま `v1` へ継承**します。
+[8858 Form Factor 仕様書（第 5 章）](../../../../docs/ja/8858_formfactor.md#5-光学アライメントボード-id-マーカー規格-optional-marker-zone) に統合された、PCBA 製造後のオープンソース自動検査向けキラル光学マーカー規格を実装します。`v0` は未製造のため、**Board ID（表 `100010` / 裏 `100011`）および既存生成ファイル（[`data/adx_dm_100010_4.0mm.svg`](data/adx_dm_100010_4.0mm.svg), [`data/adx_dm_100011_4.0mm.svg`](data/adx_dm_100011_4.0mm.svg)）をそのまま `v1` へ継承**します。
 
 ### 6.1 設計前提と制約条件
 1. **目的は「PCBA 製造後の検査自動化」**（SMT マウンタ用ではない）：V カット個片化後も残るボード内固定座標に基準を持つことで、全 CORE / CARD 共通の検査プログラム・治具を再利用可能にする。
@@ -205,7 +209,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 #### Layer 2: Official Optical Profile（`【SHOULD】`）
 1. **ブルズアイ（`M1`〜`M3`、`Φ4.0 mm` 本体）**：中心白ドット `Φ1.20 mm`、空白リング幅 `0.90 mm`、外周白リング外径 `Φ4.00 mm` / 内径 `Φ3.00 mm`（CAD 中心径 `Φ3.50 mm`・線幅 `0.50 mm`、白:暗面積比 `52.8% : 47.2%`）。
-2. **DataMatrix ECC200（`M4`、`4.0 × 4.0 mm` 本体）**：`10 × 10` セル（`0.40 mm/cell`）、数字専用圧縮 6 桁 Board ID、暗色レジスト上白シルク反転極性、L 字実線ファインダを左辺・下辺に統一。生成は [`software/tools/gen_adx_datamatrix.py`](../../../software/tools/gen_adx_datamatrix.py) を使用。
+2. **DataMatrix ECC200（`M4`、`4.0 × 4.0 mm` 本体）**：`10 × 10` セル（`0.40 mm/cell`）、数字専用圧縮 6 桁 Board ID、暗色レジスト上白シルク反転極性、L 字実線ファインダを左辺・下辺に統一。生成は [`software/tools/gen_adx_datamatrix.py`](../../../../software/tools/gen_adx_datamatrix.py) を使用。
 3. **キラル表裏自動判別（両面配置ルール）**：
    - Bottom 面は **CAD 透過視で表と同一の物理座標（`M1`〜`M3` ブルズアイ、`M4` DataMatrix）へ `BottomSilkscreen` 層で通常配置**（手動鏡像反転禁止）。
    - 実物を裏返してカメラ正視すると DataMatrix が **左下** に現れ、ブルズアイ 3 点の向きが **表：CW / 裏：CCW** と反転するため、表裏・回転・アフィン変換が 100% 一意確定する。

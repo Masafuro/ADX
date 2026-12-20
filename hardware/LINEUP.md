@@ -5,12 +5,13 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # ADX ハードウェア・ラインナップ計画書 (Hardware Lineup & Roadmap)
 
-- **文書バージョン**: `v1.1`（`CORE-U v3` 実機 Bring-Up・MCP v2 PASS 反映 / `Andon CARD` アーカイブ / `5V Drive I/O CARD` 候補追加）
-- **最終更新**: 2026-12-17
-- **ステータス**: 現行ロードマップ（Wave 1 実機検証・発信フェーズ）
+- **文書バージョン**: `v1.2`（`8858 Form Factor v0.2`・`Reference CARD v1`＋標準筐体 Phase 1 完了・`CORE-U v4` 移行方針反映）
+- **最終更新**: 2026-12-20
+- **ステータス**: 現行ロードマップ（Wave 1 実機検証・`8858 v0.2` 筐体基盤整備フェーズ）
 - **関連規格（SSOT）**:
-  - 外形・機構: [8858 Form Factor 仕様書](../docs/ja/8858_formfactor.md)
+  - 外形・機構: [8858 Form Factor 仕様書 (`v0.2`)](../docs/ja/8858_formfactor.md)
   - 共通拡張バス: [`ADX-BUS-SPEC-v5.0`](../docs/spec/ADX_PINOUT.md)
+  - シルク・タイポグラフィ: [PCB タイポグラフィルール (`v1.0`)](../docs/ja/pcb_typography_rules.md)
   - 命名・グレード分類: [ハードウェア命名規則・グレード分類基準](../docs/ja/hardware_naming_rules.md)
 
 ---
@@ -42,8 +43,15 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | # | 製品名 | 役割 | ステータス | 仕様・公式ハブ |
 | :-: | :--- | :--- | :--- | :--- |
-| **1** | **`ADX CORE-U v3`** | **旗艦コア**：ATtiny1616 / 3 Mode 運用 / `5V 2A (10W)` eFuse / オンボード `VBUS・IBUS` 計測 / 独立 Dual Type-C（`CH342K`：`CH0` UPDI ＋ `CH1` UART 物理分離） | **5pcs PCBA 受領済・Exp 01〜07 ＆ MCP v2 PASS 済** | [CORE-U v3 ハブ](CORE-U/v3/README.md) / [USER_GUIDE.md](CORE-U/v3/USER_GUIDE.md) / [price.md](CORE-U/v3/price.md) |
-| **2** | **`ADX Prototype CARD`** | **汎用試作・治具（白紙）**：`8858` ENIG ベア PCB / Smart Zone (DNP) / THT+SMD ユニバーサル / 2.54・5.08mm 兼用 I/O Edge | **Bare PCB 発注済** (`2026-12-03`) | [concept.md](SANDBOX/ADX/Prototype_CARD/concept.md) / [USER_GUIDE.md](SANDBOX/ADX/Prototype_CARD/USER_GUIDE.md) |
+| **1** | **`ADX CORE-U v3`** *(現行実機)* | **旗艦コア**：ATtiny1616 / 3 Mode 運用 / `5V 2A (10W)` eFuse / オンボード `VBUS・IBUS` 計測 / 独立 Dual Type-C（`CH342K`：`CH0` UPDI ＋ `CH1` UART 物理分離） | **5pcs PCBA 受領済・Exp 01〜07 ＆ MCP v2 PASS 済** (`8858 v0.1-alpha`) | [CORE-U v3 ハブ](CORE-U/v3/README.md) / [USER_GUIDE.md](CORE-U/v3/USER_GUIDE.md) / [price.md](CORE-U/v3/price.md) |
+| **2** | **`ADX Prototype CARD`** | **汎用試作・治具（白紙）**：`8858` ENIG ベア PCB / Smart Zone (DNP) / THT+SMD ユニバーサル / 2.54・5.08mm 兼用 I/O Edge | **Bare PCB 発注済** (`2026-12-03`, `8858 v0.1-alpha`) | [concept.md](SANDBOX/ADX/Prototype_CARD/concept.md) / [USER_GUIDE.md](SANDBOX/ADX/Prototype_CARD/USER_GUIDE.md) |
+
+### 共通リファレンス基盤 ＆ 次期ハードウェア改訂（`8858 Form Factor v0.2`）
+
+| 項目 | 役割 | ステータス | リンク |
+| :--- | :--- | :--- | :--- |
+| **`ADX Reference CARD v1` & 標準筐体** | `8858 v0.2`（角 `R=4.0`・Right-Angle `C221002`・4 段階タイポグラフィ）の EasyEDA Pro マスターテンプレートおよび `build123d` スロットイン標準筐体（`96 × 90 × H24 mm`）。 | **DRC `0/0` PASS・筐体 Phase 1 干渉ゼロ完了** | [テンプレート計画・実績](CARD/Reference/v1/plan.md) / [標準筐体構想書](CARD/Reference/v1/enclosure/concept.md) |
+| **`ADX CORE-U v4`** | `CORE-U v3` の電気設計をそのまま継承し、`8858 v0.2` 筐体・Right-Angle IDC・前面 USB-C 基準・新シルク規約へ移行する次期リビジョン。 | **仕様確定・CAD 移行中** | [コンセプト](CORE-U/v4/concept.md) / [設計仕様書](CORE-U/v4/spec_proposal.md) |
 
 ### 次の有力候補（G0 凍結待ち・実戦需要確認枠）
 
