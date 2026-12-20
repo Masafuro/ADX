@@ -157,8 +157,9 @@ SPDX-License-Identifier: CC-BY-4.0
    - 外形 (`GKO`): **`88.000 × 58.000 mm`**（四隅 `R = 4.0 mm` 閉ループ）。
    - `Drill_PTH_Through.DRL`: **`0.910 mm × 338`**, **`1.100 mm × 20`**, **`1.250 mm × 52`**（全 `410` 穴めっき確認済）。
    - `Drill_NPTH_Through.DRL`: **`2.800 mm × 2`**（`C221002` ボス）, **`3.300 mm × 4`**（M3）。
-   - ベンダー中立確認: **`JLCJLCJLCJLC` 混入なし（`0` 件）**。
-   - SHA-256: `05109b6c067d`（[drc_report.json](data/drc_report.json) 記録済）。
-   - 実パッド開口反映のガーバーレンダリング目視確認 PASS（[表面](data/gerber_silk_top_final.png) / [裏面](data/gerber_silk_bot_final.png)）：`CN1001` 干渉ゼロ、新 `ADX` ロゴ（表：`adx_v5_logo_3.png`）＆ 控えめ `ARLE` ロゴ＋2 行銘板（裏・案 B：`arle-black-transparent.png` `3.0 × 6.95 mm`）反映済。
+   - ベンダー中立＋JLCPCB 発注用ガーバーの 2 本立て出力（`FAB_ID_MODE` 切替・[build_prototype_v1.mjs](scripts/build_prototype_v1.mjs)）：
+     - 汎用・公式（枠内完全空白）：[Gerber_ADX_Prototype_CARD_v1.zip](data/Gerber_ADX_Prototype_CARD_v1.zip)（SHA-256: `73b17d9d50ff` / [裏面確認 PNG](data/gerber_silk_bot_final.png)）
+     - **JLCPCB `Specify a location` 発注用**（枠内に **`JLCJLCJLCJLC`** のみ配置）：[Gerber_ADX_Prototype_CARD_v1_JLCPCB.zip](data/Gerber_ADX_Prototype_CARD_v1_JLCPCB.zip)（SHA-256: `c8e0c44cb5c0` / [裏面確認 PNG](data/gerber_silk_bot_jlcpcb.png)）
+   - 実パッド開口反映のガーバーレンダリング目視確認 PASS（[表面](data/gerber_silk_top_final.png) / [裏面・汎用](data/gerber_silk_bot_final.png) / [裏面・JLCPCB](data/gerber_silk_bot_jlcpcb.png)）：`CN1001` 干渉ゼロ、新 `ADX` ロゴ（表：`adx_v5_logo_3.png`）＆ 控えめ `ARLE` ロゴ＋2 行銘板（裏・案 B：`arle-black-transparent.png` `3.0 × 6.95 mm`）反映済。
 3. **残タスク（任意）**:
    - A4 用紙 `1:1`（`88 × 58 mm`）テストプリントでの目視確認、および [hardware/README.md](../../../README.md)・[hardware/LINEUP.md](../../../LINEUP.md) の最新化（反映済）。

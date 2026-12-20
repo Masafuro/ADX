@@ -33,9 +33,17 @@ const LOGO_DIR = path.join(DATA_DIR, "logos");
 const REPO_ROOT = path.resolve(V1_DIR, "../../../..");
 const MCP_HELPER = path.join(REPO_ROOT, "agent/easyeda/ubuntu/mcp_call.mjs");
 const REF_JSON = path.join(DATA_DIR, "project_ref.json");
-const DRC_JSON = path.join(DATA_DIR, "drc_report.json");
-const PREVIEW_TOP_PNG = path.join(DATA_DIR, "adx_prototype_card_v1_preview.png");
-const GERBER_ZIP = path.join(DATA_DIR, "Gerber_ADX_Prototype_CARD_v1.zip");
+const FAB_ID_MODE = (process.env.FAB_ID_MODE || "neutral").toLowerCase(); // "neutral" | "jlcpcb" | "pcbway"
+const IS_VENDOR_EXPORT = FAB_ID_MODE !== "neutral";
+const GERBER_BASENAME = FAB_ID_MODE === "jlcpcb"
+  ? "Gerber_ADX_Prototype_CARD_v1_JLCPCB"
+  : FAB_ID_MODE === "pcbway"
+    ? "Gerber_ADX_Prototype_CARD_v1_PCBWay"
+    : "Gerber_ADX_Prototype_CARD_v1";
+const PREVIEW_TOP_PNG = path.join(DATA_DIR, IS_VENDOR_EXPORT ? `adx_prototype_card_v1_${FAB_ID_MODE}_preview.png` : "adx_prototype_card_v1_preview.png");
+const GERBER_ZIP = path.join(DATA_DIR, `${GERBER_BASENAME}.zip`);
+const DRC_JSON = path.join(DATA_DIR, IS_VENDOR_EXPORT ? `drc_report_${FAB_ID_MODE}.json` : "drc_report.json");
+console.log(`[CFG] FAB_ID_MODE=${FAB_ID_MODE} -> ${path.basename(GERBER_ZIP)}`);
 
 const LOGO_ADX_TOP_B64 = fs.readFileSync(path.join(LOGO_DIR, "adx_v5_3_bw.png")).toString("base64");
 const LOGO_ARLE_BOT_B64 = fs.readFileSync(path.join(LOGO_DIR, "arle_new_bw_rot90.png")).toString("base64");
@@ -788,9 +796,16 @@ try {
     await drawToken(4, 7.0, 44.2, "REV",  "CAPTION", false, 5, 90);
     await drawToken(4, 9.3, 44.2, "DATE", "CAPTION", false, 5, 90);
 
-    // Vendor-neutral FAB ID ZONE (14.0 x 3.5 mm vertical blank box on left-wing bottom)
+    // Vendor-neutral FAB ID ZONE (14.0 x 3.5 mm vertical box on left-wing bottom)
+    // - "neutral": completely blank box (ready for any fab or Remove Order Number)
+    // - "jlcpcb" : exact "JLCJLCJLCJLC" only inside box (use "Specify a location" at checkout!)
+    // - "pcbway" : exact "WayWayWay" only inside box (use "Specify a location" at checkout!)
     await drawLine(4, [[5.25, 11.5], [8.75, 11.5], [8.75, 25.5], [5.25, 25.5], [5.25, 11.5]], 0.15);
-    await drawToken(4, 7.0, 18.5, "FAB ID", "CAPTION", false, 5, 90);
+    if (INPUT.fabIdMode === "jlcpcb") {
+      await drawToken(4, 7.0, 18.5, "JLCJLCJLCJLC", "CAPTION", false, 5, 90);
+    } else if (INPUT.fabIdMode === "pcbway") {
+      await drawToken(4, 7.0, 18.5, "WayWayWay", "CAPTION", false, 5, 90);
+    }
 
     // Right-wing flat rear surface (X_cad=77..85 -> center 81.0): Minimal nameplate (Plan B)
     //   Upper: 2-line CAPTION spec plate | Lower: restrained ARLE logo (3.0 x 6.95 mm, rotated 90 deg)
@@ -835,6 +850,7 @@ try {
   `, {
     logoAdxTop: LOGO_ADX_TOP_B64,
     logoArleBot: LOGO_ARLE_BOT_B64,
+    fabIdMode: FAB_ID_MODE,
   }, 120000);
   console.log("[4] Silkscreen done:", JSON.stringify(silkRes));
 
@@ -886,12 +902,12 @@ try {
 
     let gerber = null;
     try {
-      const g = await eda.pcb_ManufactureData.getGerberFile("Gerber_ADX_Prototype_CARD_v1");
+      const g = await eda.pcb_ManufactureData.getGerberFile(INPUT.gerberBasename);
       if (g) gerber = { name: g.name, size: g.size, b64: await toB64(g) };
     } catch (e) { gerber = { error: String(e?.message || e) }; }
 
     return { drcStrictPass, connErrors, nonConnErrors, pcbPng, gerber };
-  `, {}, 180000);
+  `, { gerberBasename: GERBER_BASENAME }, 180000);
 
   if (expRes.pcbPng?.b64) {
     fs.writeFileSync(PREVIEW_TOP_PNG, Buffer.from(expRes.pcbPng.b64, "base64"));
