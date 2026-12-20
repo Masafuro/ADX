@@ -1,0 +1,1326 @@
+/* ARLE.cc v1 Prototype — Ver.Ka Industrial Tricolor (DARK DEFAULT)
+ * Tuned for long reading sessions: matte charcoal canvas, soft off-white ink,
+ * and low-glare industrial tricolor markings.
+ */
+
+:root {
+  /* Neutral Base — Matte Gunmetal / Charcoal (82% + 12% = 94%) */
+  --color-bg: #111419;
+  --color-surface: #171b22;
+  --color-surface-alt: #1e242d;
+  --color-border: #28303d;
+  --color-border-strong: #3d4859;
+  --color-ink-muted: #8792a3;
+  --color-ink-body: #bfc7d4;
+  --color-ink: #e8ecf1;
+  --color-dark-surface: #0c0f13;
+
+  /* Tricolor Accents — Low-Glare Industrial Matte on Dark */
+  --color-tri-blue: #4a8fe7;
+  --color-tri-blue-fill: #2159a8;
+  --color-tri-blue-hover: #2d6bc2;
+  --color-tri-blue-tint: #152133;
+  --color-tri-blue-border: #284b7a;
+
+  --color-tri-red: #df5853;
+  --color-tri-red-deep: #f07671;
+  --color-tri-red-tint: #291819;
+  --color-tri-red-border: #5a2727;
+
+  --color-tri-yellow: #e6b800;
+  --color-tri-yellow-soft: #26210f;
+
+  /* Shape & Type */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Hiragino Sans',
+    'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --container: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.66;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Monochrome logo inversion for black transparent PNGs on dark ground */
+.logo-invert {
+  filter: brightness(0) invert(0.93);
+}
+
+/* =========================================================
+   Ver.Ka Top Tricolor Marker Bar (Ultra-thin 3px segment)
+   ========================================================= */
+.tri-bar {
+  display: grid;
+  grid-template-columns: 1fr 84px 44px 16px;
+  height: 3px;
+  width: 100%;
+  background: var(--color-border-strong);
+}
+.tri-bar .seg-base {
+  background: var(--color-border-strong);
+}
+.tri-bar .seg-blue {
+  background: var(--color-tri-blue);
+}
+.tri-bar .seg-red {
+  background: var(--color-tri-red);
+}
+.tri-bar .seg-yellow {
+  background: var(--color-tri-yellow);
+}
+
+/* More restrained bar inside ADX Standard Portal */
+.space-adx .tri-bar {
+  grid-template-columns: 1fr 128px 18px 8px;
+}
+.space-adx .tri-bar .seg-base {
+  background: var(--color-border);
+}
+
+/* =========================================================
+   Header (Separated between ARLE.cc and ADX spaces)
+   ========================================================= */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(17, 20, 25, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header-inner {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.brand-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo-arle {
+  height: 20px;
+  width: auto;
+  display: block;
+}
+
+.brand-logo-adx {
+  height: 24px;
+  width: auto;
+  display: block;
+}
+
+.brand-divider {
+  width: 1px;
+  height: 18px;
+  background: var(--color-border-strong);
+}
+
+.brand-sub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+
+.brand-back {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-ink-body);
+  padding: 2px 7px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  transition: border-color 0.15s, color 0.15s;
+}
+.brand-back:hover {
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-ink-body);
+}
+
+.header-nav a {
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+
+.header-nav a:hover,
+.header-nav a.active {
+  color: var(--color-tri-blue);
+  border-bottom-color: var(--color-tri-blue);
+}
+
+/* Header Language Switcher (ONLY EN / JA — dev is in Footer!) */
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-left: 6px;
+}
+.lang-switch button {
+  background: var(--color-surface);
+  color: var(--color-ink-muted);
+  border: 0;
+  padding: 4px 9px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  transition: background 0.15s, color 0.15s;
+}
+.lang-switch button + button {
+  border-left: 1px solid var(--color-border);
+}
+.lang-switch button.active {
+  background: var(--color-ink);
+  color: var(--color-bg);
+}
+
+/* Prototype Banner (subtle micro strip) */
+.proto-strip {
+  background: var(--color-dark-surface);
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-ink-muted);
+}
+.proto-strip-inner {
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.proto-dot-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.caution-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 6px;
+  background: var(--color-tri-yellow);
+  color: #111419;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: var(--radius-sm);
+}
+
+/* =========================================================
+   Shared UI Primitives (Ver.Ka Industrial Detail)
+   ========================================================= */
+.micro-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+.micro-tick {
+  display: inline-block;
+  width: 14px;
+  height: 2px;
+  background: var(--color-tri-blue);
+}
+.micro-tick.red {
+  background: var(--color-tri-red);
+}
+.micro-tick.yellow {
+  background: var(--color-tri-yellow);
+}
+.micro-tick.ink {
+  background: var(--color-ink-body);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface-alt);
+  color: var(--color-ink-body);
+  white-space: nowrap;
+}
+.badge-blue {
+  background: var(--color-tri-blue-tint);
+  border-color: var(--color-tri-blue-border);
+  color: var(--color-tri-blue);
+}
+.badge-red {
+  background: var(--color-tri-red-tint);
+  border-color: var(--color-tri-red-border);
+  color: var(--color-tri-red-deep);
+}
+.badge-yellow {
+  background: var(--color-tri-yellow-soft);
+  border-color: var(--color-tri-yellow);
+  color: var(--color-tri-yellow);
+}
+.badge-solid-ink {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-bg);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid transparent;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--color-tri-blue-fill);
+  border-color: var(--color-tri-blue);
+  color: #f4f7fb;
+}
+.btn-primary:hover {
+  background: var(--color-tri-blue-hover);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--color-ink);
+  border-color: var(--color-border-strong);
+}
+.btn-outline:hover {
+  background: var(--color-surface-alt);
+  border-color: var(--color-ink);
+}
+.btn-subtle {
+  background: var(--color-surface);
+  color: var(--color-ink-body);
+  border-color: var(--color-border);
+}
+.btn-subtle:hover {
+  border-color: var(--color-tri-blue);
+  color: var(--color-tri-blue);
+}
+
+/* Corner Mark Box (Ver.Ka subtle L-brackets) */
+.corner-frame {
+  position: relative;
+}
+.corner-frame::before,
+.corner-frame::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+}
+.corner-frame::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--color-ink-body);
+  border-left: 2px solid var(--color-ink-body);
+}
+.corner-frame::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--color-ink-body);
+  border-right: 2px solid var(--color-ink-body);
+}
+
+.tech-grid-bg {
+  background-color: var(--color-bg);
+  background-image:
+    linear-gradient(rgba(232, 236, 241, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(232, 236, 241, 0.032) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* =========================================================
+   ARLE.cc ENTRANCE ( / ) — Quiet Museum Foyer
+   Generous stillness, monochrome mark, two calm doors.
+   ========================================================= */
+.entrance-main {
+  min-height: calc(100vh - 150px);
+  display: flex;
+  align-items: center;
+}
+
+.entrance-hero {
+  width: 100%;
+  padding: clamp(56px, 9vh, 108px) 0 clamp(48px, 7vh, 88px);
+}
+
+.entrance-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.entrance-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--color-ink-muted);
+  margin-bottom: 24px;
+}
+
+.entrance-mark {
+  display: inline-flex;
+  gap: 3px;
+}
+.entrance-mark i {
+  display: inline-block;
+  width: 10px;
+  height: 2px;
+}
+.entrance-mark .m-blue {
+  background: var(--color-tri-blue);
+}
+.entrance-mark .m-red {
+  background: var(--color-tri-red);
+}
+.entrance-mark .m-yellow {
+  background: var(--color-tri-yellow);
+}
+
+.entrance-logo img {
+  height: clamp(52px, 8vw, 84px);
+  width: auto;
+  display: block;
+}
+
+.entrance-lead {
+  margin: 22px 0 clamp(32px, 5vh, 48px);
+  font-size: clamp(15px, 1.8vw, 17px);
+  line-height: 1.75;
+  color: var(--color-ink-body);
+  max-width: 560px;
+}
+
+/* Framed single artwork on the foyer wall */
+.foyer-artwork {
+  width: 100%;
+  margin: 0 0 clamp(40px, 6vh, 64px);
+}
+
+.artwork-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 520px;
+  background: #0d1014;
+  border: 1px solid var(--color-border-strong);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.artwork-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.artwork-frame-empty {
+  max-height: 140px;
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--color-border);
+}
+
+.artwork-plaque {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 14px 0 0;
+}
+
+.artwork-plaque-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12.5px;
+}
+
+.artwork-plaque-text strong {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+}
+
+.artwork-plaque-text span {
+  color: var(--color-ink-muted);
+}
+
+.artwork-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.artwork-switcher-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--color-ink-muted);
+  margin-right: 6px;
+}
+
+.artwork-switcher button {
+  min-width: 28px;
+  height: 26px;
+  padding: 0 7px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-ink-muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.artwork-switcher button:hover {
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+.artwork-switcher button.active {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-bg);
+}
+
+.artwork-strip {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.artwork-thumb {
+  position: relative;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  background: #0d1014;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  opacity: 0.58;
+  transition: opacity 0.16s, border-color 0.16s;
+}
+
+.artwork-thumb:hover {
+  opacity: 0.92;
+  border-color: var(--color-border-strong);
+}
+
+.artwork-thumb.active {
+  opacity: 1;
+  border-color: var(--color-ink);
+}
+
+.artwork-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.artwork-thumb span {
+  position: absolute;
+  bottom: 5px;
+  right: 6px;
+  padding: 1px 5px;
+  background: rgba(17, 20, 25, 0.82);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.doors-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid var(--color-border-strong);
+  border-bottom: 1px solid var(--color-border-strong);
+}
+
+.door {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(260px, 34vh, 330px);
+  padding: clamp(28px, 3.6vw, 44px);
+  background: transparent;
+  transition: background 0.2s ease;
+  position: relative;
+}
+
+.door + .door {
+  border-left: 1px solid var(--color-border);
+}
+
+.door::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 56px;
+  height: 2px;
+  background: var(--color-ink-muted);
+  transition: width 0.24s ease;
+}
+
+.door-lab::before {
+  background: var(--color-tri-blue);
+}
+
+.door-exhibition::before {
+  background: var(--color-ink-body);
+}
+
+.door:hover {
+  background: var(--color-surface);
+}
+
+.door:hover::before {
+  width: 100%;
+}
+
+.door-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.door-code {
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.door-role {
+  color: var(--color-ink-muted);
+}
+
+.door-center {
+  padding: 28px 0 24px;
+}
+
+.door-adx-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.door-title {
+  margin: 0 0 18px;
+  font-size: clamp(26px, 3.2vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--color-ink);
+}
+
+.door-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.72;
+  color: var(--color-ink-body);
+  max-width: 400px;
+}
+
+.door-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.door-path {
+  color: var(--color-ink-muted);
+}
+
+.door-cta {
+  font-weight: 600;
+  color: var(--color-ink);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+
+.door-lab:hover .door-cta {
+  color: var(--color-tri-blue);
+  transform: translateX(3px);
+}
+
+.door-exhibition:hover .door-cta {
+  transform: translateX(3px);
+}
+
+.entrance-caption {
+  margin: 28px 0 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-muted);
+}
+
+/* =========================================================
+   OTHER PROJECTS PAGE ( /projects )
+   ========================================================= */
+.page-head {
+  padding: 44px 0 32px;
+  border-bottom: 1px solid var(--color-border);
+}
+.page-head h1 {
+  margin: 12px 0 10px;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--color-ink);
+}
+.page-head p {
+  margin: 0;
+  color: var(--color-ink-body);
+  max-width: 640px;
+  font-size: 15px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  padding: 36px 0 64px;
+}
+.project-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 22px;
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.project-card:hover {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-alt);
+}
+.project-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.project-card h3 {
+  margin: 2px 0 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.project-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--color-ink-body);
+  flex: 1;
+}
+.project-card-foot {
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-tri-blue);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* =========================================================
+   ADX STANDARD PORTAL ( /adx ) — Third-Party First
+   ========================================================= */
+.adx-hero {
+  padding: 48px 0 40px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.adx-hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.adx-hero h1 {
+  margin: 14px 0 12px;
+  font-size: clamp(28px, 3.8vw, 42px);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.028em;
+  color: var(--color-ink);
+}
+
+.adx-hero-lead {
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: var(--color-ink-body);
+  max-width: 580px;
+}
+
+.adx-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Hero Spec Panel */
+.spec-panel {
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  border-radius: var(--radius-sm);
+}
+.spec-panel-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-alt);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.spec-panel-body {
+  padding: 16px;
+}
+.spec-kv-list {
+  display: grid;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+}
+.spec-kv {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--color-border);
+}
+.spec-kv:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.spec-kv span:first-child {
+  color: var(--color-ink-muted);
+}
+.spec-kv strong {
+  color: var(--color-ink);
+  text-align: right;
+}
+.spec-kv strong.accent-red {
+  color: var(--color-tri-red-deep);
+}
+.spec-kv strong.accent-blue {
+  color: var(--color-tri-blue);
+}
+
+.section {
+  padding: 48px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.section-surface {
+  background: var(--color-surface);
+}
+.section-head {
+  margin-bottom: 24px;
+  max-width: 720px;
+}
+.section-head h2 {
+  margin: 8px 0 8px;
+  font-size: clamp(22px, 2.6vw, 28px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+.section-head p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--color-ink-body);
+}
+
+/* Horizontal Separation Diagram */
+.eco-diagram {
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  padding: 20px;
+  border-radius: var(--radius-sm);
+}
+.eco-players {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.eco-box {
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  padding: 14px;
+  border-radius: var(--radius-sm);
+}
+.eco-box-k {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-ink-muted);
+  margin-bottom: 4px;
+}
+.eco-box-t {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 4px;
+}
+.eco-box-d {
+  font-size: 12px;
+  color: var(--color-ink-body);
+  margin: 0;
+  line-height: 1.48;
+}
+.eco-boundary {
+  margin-top: 14px;
+  border: 1px solid var(--color-tri-blue-border);
+  background: var(--color-tri-blue-tint);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.eco-boundary-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-tri-blue);
+}
+.eco-boundary-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* 3 Build Tracks */
+.tracks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.track-card {
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.track-card.t-board {
+  border-top: 3px solid var(--color-tri-blue);
+}
+.track-card.t-enclosure {
+  border-top: 3px solid var(--color-ink-body);
+}
+.track-card.t-control {
+  border-top: 3px solid var(--color-tri-red);
+}
+.track-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-ink-muted);
+}
+.track-card h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.track-card p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--color-ink-body);
+  flex: 1;
+}
+.track-links {
+  margin: 6px 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--color-tri-blue);
+}
+
+/* Compliance / Licensing Table */
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  border-radius: var(--radius-sm);
+}
+table.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+table.spec-table th,
+table.spec-table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}
+table.spec-table th {
+  background: var(--color-surface-alt);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+  text-transform: uppercase;
+}
+table.spec-table td {
+  color: var(--color-ink-body);
+}
+table.spec-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.callout-red {
+  margin-top: 14px;
+  padding: 12px 16px;
+  border: 1px solid var(--color-tri-red-border);
+  border-left: 3px solid var(--color-tri-red);
+  background: var(--color-tri-red-tint);
+  font-size: 13px;
+  color: var(--color-ink);
+}
+.callout-yellow {
+  margin-top: 14px;
+  padding: 12px 16px;
+  border: 1px solid rgba(230, 184, 0, 0.35);
+  border-left: 3px solid var(--color-tri-yellow);
+  background: var(--color-tri-yellow-soft);
+  font-size: 13px;
+  color: var(--color-ink);
+}
+
+/* 3-Layer UX */
+.ux-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.ux-step {
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  padding: 18px;
+  border-radius: var(--radius-sm);
+}
+.ux-step-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-tri-blue);
+  margin-bottom: 6px;
+}
+.ux-step h4 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.ux-step p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-ink-body);
+}
+
+/* =========================================================
+   Footer (Dev Mode toggle lives HERE, separate from EN/JA)
+   ========================================================= */
+.site-footer {
+  background: var(--color-dark-surface);
+  border-top: 1px solid var(--color-border-strong);
+  padding: 28px 0 32px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.footer-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.footer-fk-logo {
+  height: 20px;
+  width: auto;
+  display: block;
+}
+.footer-copy {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--color-ink-muted);
+}
+.footer-license {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-ink-muted);
+}
+
+/* Dedicated DEV MODE switch in Footer */
+.dev-switch-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+}
+.dev-switch-meta {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-ink-muted);
+  line-height: 1.3;
+}
+.dev-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.dev-switch-btn:hover {
+  border-color: var(--color-tri-blue);
+  color: var(--color-tri-blue);
+}
+body.is-dev .dev-switch-btn {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-bg);
+}
+
+/* =========================================================
+   DEV MODE — Text-only Key Substitution (preserve design)
+   Colors, borders, fonts, and layout remain unchanged.
+   ========================================================= */
+body.is-dev [data-key] {
+  cursor: copy;
+}
+
+.dev-toast {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%) translateY(16px);
+  opacity: 0;
+  pointer-events: none;
+  background: var(--color-surface-alt);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  padding: 7px 14px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--color-tri-blue);
+  transition: opacity 0.16s, transform 0.16s;
+  z-index: 100;
+}
+.dev-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 920px) {
+  .doors-grid,
+  .adx-hero-grid,
+  .tracks-grid,
+  .ux-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .artwork-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .door + .door {
+    border-left: 0;
+    border-top: 1px solid var(--color-border);
+  }
+  .eco-players {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .header-nav {
+    gap: 10px;
+    font-size: 12px;
+  }
+  .brand-sub {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .eco-players {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================================
+   Print Optimization (Light monochrome for specs & PDF)
+   ========================================================= */
+@media print {
+  :root {
+    --color-bg: #ffffff;
+    --color-surface: #ffffff;
+    --color-surface-alt: #f4f5f7;
+    --color-dark-surface: #ffffff;
+    --color-border: #cccccc;
+    --color-border-strong: #666666;
+    --color-ink: #111111;
+    --color-ink-body: #222222;
+    --color-ink-muted: #555555;
+  }
+  html,
+  body {
+    color-scheme: light;
+  }
+  .site-header {
+    position: static;
+    background: #ffffff;
+  }
+  .brand-logo-arle,
+  .logo-invert {
+    filter: brightness(0);
+  }
+  .lang-switch,
+  .dev-switch-box,
+  .proto-strip,
+  .dev-toast {
+    display: none !important;
+  }
+}
