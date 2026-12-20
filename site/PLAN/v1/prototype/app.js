@@ -29,6 +29,7 @@
     const clean = (hash || '#/').replace(/^#/, '');
     if (clean.startsWith('/adx')) return '/adx';
     if (clean.startsWith('/projects')) return '/projects';
+    if (clean.startsWith('/about')) return '/about';
     return '/';
   }
 
@@ -70,7 +71,7 @@
                 <img src="./assets/adx_v5_logo_3.png" alt="ADX" class="brand-logo-adx logo-invert" />
               </a>
               <span class="brand-divider"></span>
-              <span class="brand-sub">STANDARD PORTAL</span>
+              <span class="brand-sub" ${k('common.nav.adx.sub')}>${t('common.nav.adx.sub')}</span>
               <a href="#/" class="brand-back" ${k('common.nav.adx.back')}>${t('common.nav.adx.back')}</a>
             </div>
             <nav class="header-nav" aria-label="ADX Navigation">
@@ -97,13 +98,11 @@
             <a href="#/" class="brand-logo-link" aria-label="ARLE.cc Home">
               <img src="./assets/arle-white-transparent.png" alt="ARLE.cc" class="brand-logo-arle" />
             </a>
-            <span class="brand-divider"></span>
-            <span class="brand-sub">OPEN HARDWARE LABEL</span>
           </div>
           <nav class="header-nav" aria-label="ARLE Navigation">
-            <a href="#/" class="${state.route === '/' ? 'active' : ''}" ${k('common.nav.arle.home')}>${t('common.nav.arle.home')}</a>
             <a href="#/adx" ${k('common.nav.arle.adx')}>${t('common.nav.arle.adx')}</a>
             <a href="#/projects" class="${state.route === '/projects' ? 'active' : ''}" ${k('common.nav.arle.projects')}>${t('common.nav.arle.projects')}</a>
+            <a href="#/about" class="${state.route === '/about' ? 'active' : ''}" ${k('common.nav.arle.about')}>${t('common.nav.arle.about')}</a>
             <div class="lang-switch" role="group" aria-label="Language">
               <button type="button" data-set-lang="en" class="${state.lang === 'en' ? 'active' : ''}">EN</button>
               <button type="button" data-set-lang="ja" class="${state.lang === 'ja' ? 'active' : ''}">JA</button>
@@ -194,6 +193,57 @@
             </div>
 
             <p class="entrance-caption" ${k('arle.home.caption')}>${t('arle.home.caption')}</p>
+          </div>
+        </section>
+      </main>
+    `;
+  }
+
+  function renderAbout() {
+    return `
+      <main>
+        <section class="page-head" data-section="arle.about.head">
+          <div class="container about-container">
+            <div class="micro-label">
+              <span class="micro-tick ink"></span>
+              <span ${k('arle.about.eyebrow')}>${t('arle.about.eyebrow')}</span>
+            </div>
+            <h1 ${k('arle.about.title')}>${t('arle.about.title')}</h1>
+            <p ${k('arle.about.lead')}>${t('arle.about.lead')}</p>
+          </div>
+        </section>
+
+        <section class="about-body" data-section="arle.about.body">
+          <div class="container about-container">
+            <div class="about-row">
+              <div class="about-k" ${k('arle.about.s1.k')}>${t('arle.about.s1.k')}</div>
+              <div class="about-v">
+                <h2 ${k('arle.about.s1.t')}>${t('arle.about.s1.t')}</h2>
+                <p ${k('arle.about.s1.d')}>${t('arle.about.s1.d')}</p>
+              </div>
+            </div>
+
+            <div class="about-row">
+              <div class="about-k" ${k('arle.about.s2.k')}>${t('arle.about.s2.k')}</div>
+              <div class="about-v">
+                <h2 ${k('arle.about.s2.t')}>${t('arle.about.s2.t')}</h2>
+                <p ${k('arle.about.s2.d')}>${t('arle.about.s2.d')}</p>
+              </div>
+            </div>
+
+            <div class="about-row">
+              <div class="about-k" ${k('arle.about.s3.k')}>${t('arle.about.s3.k')}</div>
+              <div class="about-v">
+                <h2 ${k('arle.about.s3.t')}>${t('arle.about.s3.t')}</h2>
+                <p ${k('arle.about.s3.d')}>${t('arle.about.s3.d')}</p>
+                <div class="about-links">
+                  <a href="https://furukawakikaku.jp" target="_blank" rel="noopener" ${k('arle.about.link.fk')}>${t('arle.about.link.fk')}</a>
+                  <a href="https://github.com/Masafuro/ADX" target="_blank" rel="noopener" ${k('arle.about.link.gh')}>${t('arle.about.link.gh')}</a>
+                  <a href="https://hackaday.io/project/205547-adx-enclosure-native-modular-hardware-standard" target="_blank" rel="noopener" ${k('arle.about.link.hd')}>${t('arle.about.link.hd')}</a>
+                  <a href="https://www.youtube.com/watch?v=Kft6qNpibCk" target="_blank" rel="noopener" ${k('arle.about.link.yt')}>${t('arle.about.link.yt')}</a>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </main>
@@ -420,8 +470,20 @@
         <div class="container footer-inner">
           <div class="footer-left">
             <div class="footer-brand-row">
-              <img src="./assets/furukawakikaku_logo.png" alt="Furukawa Kikaku" class="footer-fk-logo logo-invert" />
-              <p class="footer-copy" ${k(copyKey)}>${t(copyKey)}</p>
+              <a
+                href="https://furukawakikaku.jp"
+                target="_blank"
+                rel="noopener"
+                class="footer-fk-link"
+                aria-label="Furukawa Kikaku"
+              >
+                <img src="./assets/furukawakikaku_logo.png" alt="Furukawa Kikaku" class="footer-fk-logo logo-invert" />
+              </a>
+              ${
+                isAdx
+                  ? `<p class="footer-copy" ${k(copyKey)}>${t(copyKey)}</p>`
+                  : `<a href="https://furukawakikaku.jp" target="_blank" rel="noopener" class="footer-copy footer-copy-link" ${k(copyKey)}>${t(copyKey)}</a>`
+              }
             </div>
             <p class="footer-license" ${k('common.footer.license')}>${t('common.footer.license')}</p>
           </div>
@@ -449,7 +511,9 @@
         ? renderAdxHome()
         : state.route === '/projects'
           ? renderProjects()
-          : renderArleHome();
+          : state.route === '/about'
+            ? renderAbout()
+            : renderArleHome();
 
     app.innerHTML = `${renderHeader(isAdx)}${state.route === '/' ? '' : renderProtoStrip()}${main}${renderFooter(isAdx)}`;
 
