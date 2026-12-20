@@ -52,6 +52,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | :--- | :--- | :--- | :--- |
 | **`ADX Reference CARD v1` & 標準筐体** | `8858 v0.2`（角 `R=4.0`・Right-Angle `C221002`・4 段階タイポグラフィ）の EasyEDA Pro マスターテンプレートおよび `build123d` スロットイン標準筐体（`96 × 90 × H24 mm`）。 | **DRC `0/0` PASS・筐体 Phase 1 干渉ゼロ完了** | [テンプレート計画・実績](CARD/Reference/v1/plan.md) / [標準筐体構想書](CARD/Reference/v1/enclosure/concept.md) |
 | **`ADX CORE-U v4`** | `CORE-U v3` の電気設計をそのまま継承し、`8858 v0.2` 筐体・Right-Angle IDC・前面 USB-C 基準・新シルク規約へ移行する次期リビジョン。 | **仕様確定・CAD 移行中** | [コンセプト](CORE-U/v4/concept.md) / [設計仕様書](CORE-U/v4/spec_proposal.md) |
+| **`ADX Prototype CARD v1`** | `8858 v0.2` 純ユニバーサル試作カード（Smart Zone 全廃・上下 2 列 `1×20P` 直結・`r=5` で `14 mm` 端子台回避・SMD 翼 `260 パッド`・ENIG ベア PCB）。 | **DRC `0/0` PASS・ガーバー検証済** | [コンセプト・検証](CARD/Prototype/v1/concept.md) / [Gerber](CARD/Prototype/v1/data/Gerber_ADX_Prototype_CARD_v1.zip) |
 
 ### 次の有力候補（G0 凍結待ち・実戦需要確認枠）
 

@@ -27,7 +27,8 @@ ADX のハードウェアは、**8858 Form Factor**（`88.0 × 58.0 mm`）およ
 | ボード名 | ステータス | 概要 | リンク |
 | :--- | :--- | :--- | :--- |
 | **`ADX Reference CARD v1` & 標準筐体** | **PCB DRC `0/0` PASS・筐体 Phase 1 完了** | **`8858 v0.2`** 公式マスターテンプレート（角 `R = 4.0`・Right-Angle `C221002`・`ADX-BUS-SPEC-v5.0`・光学マーカー `M1–M4`・4 段階シルク）および **`build123d` 標準スロットイン筐体**（`96 × 90 × H24 mm`・干渉 `0.0000 mm³`・STEP/STL）。 | [テンプレート計画・実績](CARD/Reference/v1/plan.md) / [標準筐体構想書](CARD/Reference/v1/enclosure/concept.md) / [旧 v0 仕様](CARD/Reference/v0/concept.md) |
-| **`ADX Prototype CARD`** | **Bare PCB 発注済** (`v0.1-alpha`) | `8858` 準拠・ENIG ベア PCB。2×20P ADX バス引き出し ＋ THT/SMD ユニバーサル試作エリア ＋ 片辺 I/O Edge。 | [構想書](SANDBOX/ADX/Prototype_CARD/concept.md) / [USER_GUIDE.md](SANDBOX/ADX/Prototype_CARD/USER_GUIDE.md) / [データ](CARD/Prototype/) |
+| **`ADX Prototype CARD v1`** *(New / `8858 v0.2`)* | **PCB DRC `0/0` PASS・ガーバー検証済** | Smart Zone 全廃の純ユニバーサル ENIG ベア PCB。上下 2 列（`r=14 / r=5`）`1×20P` 完全直結＋大径 I/O Edge（`52 穴`）＋左右 `1.27 mm` SMD 翼（`260 パッド`）＋ `C221002` 1 点参考 BOM。 | [コンセプト・検証](CARD/Prototype/v1/concept.md) / [Gerber](CARD/Prototype/v1/data/Gerber_ADX_Prototype_CARD_v1.zip) / [旧 v0](SANDBOX/ADX/Prototype_CARD/USER_GUIDE.md) |
+| **`ADX Prototype CARD v0`** *(Legacy)* | **Bare PCB 発注済** (`v0.1-alpha`) | 旧 `v0.1-alpha`（Smart Zone 付き・垂直 IDC）。 | [構想書](SANDBOX/ADX/Prototype_CARD/concept.md) / [USER_GUIDE.md](SANDBOX/ADX/Prototype_CARD/USER_GUIDE.md) / [データ](CARD/Prototype/v0/) |
 | **`ADX 5V Drive I/O CARD`** | **次期有力候補（G0 凍結待ち）** | 3.3V マイコンから市販 NEMA モータードライバ（`TB6600` / `DM542T` 等）や 5V 現場負荷を電源隔離・片側端子台で確実に駆動する汎用 `4×4` 5V I/O カード。 | [コンセプト書](CARD/5V_Drive_I_O/concept.md) / [仕様案](CARD/5V_Drive_I_O/spec_proposal.md) |
 
 ### 1.3 別ライン（ADX 外）
