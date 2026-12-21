@@ -3,154 +3,106 @@ Copyright (c) 2026 ADX Project Contributors
 SPDX-License-Identifier: CC-BY-4.0
 -->
 
-# JLCPCB × EasyEDA Pro × Antigravity 開発講座企画（状況と検討）
+# JLCPCB × EasyEDA Pro × Antigravity 開発講座企画（状況と交渉メモ）
 
-- **作成日**: 2026-12-21
-- **ステータス**: 交渉前・方針検討中（3月公開目標）
-- **関連資料**:
-  - [AI PCB Design Tutorial 2027 コンセプト](AI_PCB_Design_Tutorial_2027/concept.md)
-  - [ハードウェア・ラインナップ計画書](../../hardware/LINEUP.md)
-  - [CORE-U v3 ハブ](../../hardware/CORE-U/v3/README.md)
-  - [CORE-U v4 コンセプト](../../hardware/CORE-U/v4/concept.md)
-  - [ADX Andon CARD 旧仕様案](../../hardware/CARD/archive/Andon/spec_proposal.md)
+- **作成日**: 2026-12-21（同日：即返信受領に伴うピボット反映）
+- **ステータス**: JLCPCB より「進めてほしい」旨の即返信あり → **早期着手へピボット**
+- **番組コンセプト（正本）**: [AI PCB Design Tutorial 2027 — concept.md](AI_PCB_Design_Tutorial_2027/concept.md)
+- **#4 思想と哲学 メモ**: [04_philosophy.md](AI_PCB_Design_Tutorial_2027/04_philosophy.md)
+- **流用元の検証済み回路**: [CORE-U v3 README](../../hardware/CORE-U/v3/README.md)
 
 ---
 
-## 1. 状況・経緯
+## 1. 経緯とピボット判断（2026-12-21）
 
-- JLCPCB から「クーポンを提供するので、SNS にポストしてほしい」との打診メールを受領。
-- これに対し、**「Antigravity と EasyEDA の開発講座コーナーなら動画を作ってもいい」** という趣旨で返答済み。
-- 提供・企画の枠はおそらく **1回限り（単発のタイアップ枠）** になる見込み。先方には **全 4 話のミニシリーズ** として説明する方針。
-- 開始時期は後ろに調整できそうな感触がある。
+### 経緯
+1. JLCPCB から「クーポンを提供するので、SNS にポストしてほしい」との打診を受領。
+2. こちらから「Antigravity × EasyEDA の開発講座コーナーなら動画を作ってもいい」と返答。
+3. 当初は「年末年始（日本）＋春節（中国：`2027-02-06`）を挟み、3 月開始で `CORE-U v4` × `Andon CARD` を揃える」案を想定していた。
+4. **ところが即座に「進めてほしい」旨の返信が到着。** 熱量の高さ・スピード感から、3 月まで引っ張るのは得策ではないと判断。
 
----
-
-## 2. 裏の目的（本当の狙い）
-
-- クーポン金額そのものを目的にするのではなく、**英語圏の JLCPCB 公式 Twitter（X）アカウントから `ADX` を紹介（リポスト・引用等）してもらうチャンスを作ること**が最大の狙い。
-- 1本勝負でレバレッジを効かせるため、**英語圏のエンジニアが見て一撃で「面白い・欲しい・本物だ」と感じるクオリティと受け皿**を整えてから公開する。
-- **エンディング導線（CTA）**: 本編終了後のラストで **工業技術センターのシーン**（画の本物感・説得力）を差し込み、**`ARLE.cc` → メーリングリスト登録** へ繋いで、単発の流入を継続的な見込み客・初期コミュニティのリストへ変換する。
-
----
-
-## 3. 番組構成案（全 4 話ミニシリーズ）
-
-思想・哲学を冒頭に置くと視聴者が構えて離脱しやすく、執筆側も抽象論で重くなるため、**結果と実演を先に置き、最後に思想を種明かしする 4 話構成**とする（JLCPCB には 4 話のミニシリーズとして説明）。
-
-- **`#1` 結果と実演・必要な開発環境・環境構築**: 完成品（`CORE-U v4` × `Andon CARD` × `8858` 筐体）をいきなり見せ、2027 年の環境とセットアップを紹介（公式 X 紹介の看板）。
-- **`#2` 実践（PCBA までのファイル生成まで）**: 部品棚・設計・AI のつまずきと介入・Gerber / BOM / CPL 出力まで。
-- **`#3` 試験とレビュー**: 実基板 Bring-Up・試験・レビュー。ラスト：**工業技術センターのシーン → `ARLE.cc` → メーリングリスト登録（αテスター募集）**。
-- **`#4` 思想と哲学**: `#1〜#3` の実例をもとに、**ANDON 開発（自働化・ANDON・KAIZEN）** と **AI 時代の暗黙知と伝承** を総括（[ANDON_DEVELOPMENT_FOUNDATION.md](../REPORT/development/ANDON_DEVELOPMENT_FOUNDATION.md) / [ANDON_DEVELOPMENT_PCB_APPLICATION.md](../REPORT/development/ANDON_DEVELOPMENT_PCB_APPLICATION.md)）。
+### ピボット後の結論
+- **`ADX` 本体（`CORE-U v4` × `Andon CARD` × 工業技術センター）は今回は切り離し、将来の第 2 弾候補へ温存する。**
+- 今回は純粋なチュートリアルに特化し、**`AT16 UNO`（AI-Ready Arduino UNO-Compatible：`ATtiny1616` + `CH342K` + `CORE-U v3` の保護/計測回路 + ミニ試作エリア）** を作例とする。
+- **JLCPCB には全 4 話のミニシリーズとして説明**し、番組コンセプト・言語戦略・制作フォーマットは [concept.md](AI_PCB_Design_Tutorial_2027/concept.md) を正本とする。
+- 裏の目的（**英語圏の JLCPCB 公式 X からの紹介チャンス → 最後に軽く `ARLE.cc` / `ADX` へ導線を置く**）は維持する。
 
 ---
 
-## 4. 主要な論点と検討結果
+## 2. JLCPCB への確認必須事項（認識ズレ防止）
 
-### 4.1 ノウハウは開示すべきか？
-- プロンプト、ツール連携、エージェントの回し方といった「秘伝のタレ」は、モデルや公式ツールの進化が速く **半年程度で陳腐化しやすい**。
-- 抱え込んで腐らせるよりも、**鮮度が高いうちに全部出して信頼・反応・フィードバック・実績に変える**方が合理的。
-- 守るべきなのは技術ノウハウではなく、顧客データ・NDA 案件・API キー類など「腐らない／出してはいけないもの」のみ。
-
-### 4.2 AI エージェント時代の「暗黙知・再現の難しさ」問題
-- **問題意識**: 「AI 時代に、AI の利用方法そのものが暗黙知化するのでは？」
-- **課題**: 「AI の利用方法をどうやって伝承できるのか？」
-- **講座としてのアプローチ**:
-  - 従来の「ボタン A→B→C で誰でも同じ結果になる手順チュートリアル」は非決定性・環境依存で成立しにくい。
-  - **操作手順の完全再現ではなく、「思考・違和感・判断・軌道修正の軌跡（実況）」を見せる**。
-  - 成功レシピより **失敗パターン（アンチパターン）** と **制約・検収基準（ルール／ガードレール）** に焦点を当てる。
-  - 「今のやり方は半年後には古くなるかもしれないが、現時点のリアルな現場と向き合い方を丸ごと見せる」スタンスにする。
-
-### 4.3 動画専用リポジトリの切り出し
-- 本家 `ADX` リポジトリは内部メモ（`memo/`）・履歴・複数ラインが混在しており、そのまま画面に出すとノイズが多く映り込み事故のリスクもある。
-- 既存のルールに AI が引っ張られてしまうと「なぜできたか」が外から見えなくなるため、**動画専用にクリーンなリポジトリを立て直す**。
-- 公開後は「2027年時点の一次資料・環境スナップショット」としてそのまま残せる。
-
-### 4.4 英語・日本語問題（英語ベースに一本化・JP 窓口とは要相談）
-- 日本語と英語は単なる「翻訳」ではなく**必要なトーンが異なる**（日本語は余白・謙遜／英語は事実・主張・検証結果をクリアに言い切る）。両方を別々に制作すると二重負荷・トーン迷子の原因になる。
-- **基本方針（こちらの希望）**: **公開物（動画・リポジトリ）は英語版をベース（マスター）に一本化**し、日本語版の別撮りはオミットする。日本語対応が必要な場合は **日本語字幕／音声トラックの差し込み** で対応する（思考メモや壁打ちは日本語のままでOK）。
-- **JLCPCB との調整**: 担当が JP 圏から来ている可能性もあるため、こちらからは **「まず英語でいきたい」と打ち出しつつ、返答を待って先方が希望する言語を最終採用する**（要相談）。
-
-### 4.5 作例選定：`ADX Andon CARD` と `CORE-U v4` の依存関係
-- **`ADX Andon CARD` の強み**:
-  - 2 段フルカラー LED（視覚）＋ブザー（聴覚）で **一撃で何の基板か伝わり、タイムラインで指が止まる**。
-  - 「Antigravity × EasyEDA Pro で作った基板が、Antigravity 自身の承認待ち・完了・エラーを物理的に知らせる」というメタ構造が強い。
-  - `LINEUP.md` ではアーカイブ済みのため、公式 SKU 爆発を避けつつショーケース作例として切り出せる。
-- **トレードオフ（未決）**:
-  - **案A：フル版（`W5500` 有線 LAN ＋ 絶縁 BMC 出力入り）** — エンジニアリングの迫力・英語圏や JLCPCB 公式でのインパクト最強。複雑さも「AI のミスをどう見抜くか」のネタになる。
-  - **案B：`Lite` 版（有線 LAN 抜き・`ADX-BUS` 直結）** — 講座として追体験しやすく失敗しにくいが、プロっぽいインパクトは薄まる。
-- **前提条件**:
-  - 電気的には手元の `CORE-U v3` で動かせるが、**`CORE-U v4`（`8858 v0.2`）が出来上がっていないと、見た目・標準筐体の統一感も、紹介されて飛んできた人の受け皿も弱い**。
-  - したがって、`CORE-U v4` を先に仕上げた上で `Andon CARD` とセットで出すのがベスト。
+1. **ゴールラインの合意**
+   - **製造前（Gerber / BOM / CPL 生成 ＋ 発注画面確認）まで**で公開 OK か？
+   - それとも **発注した実基板の到着・動作確認まで** 必要か？
+     - *※実基板まで必要な場合は、**2027-02-06 の春節** に被る前（1 月上旬〜中旬）に `AT16 UNO` を発注する。*
+2. **想定言語**
+   - こちらからは **英語ベース（日本語は字幕・音声トラック差し込み）** を希望として打ち出しつつ、JP 担当の意向を踏まえて最終確定する。
+3. **クーポンの内容と有効期限**（適用条件・PCBA 送料含むか・発行タイミング）
+4. **投稿条件・レギュレーション**
+   - 4 話ミニシリーズでの扱い（どの回を SNS 投稿・提出対象とするか）
+   - PR 表記（日本の景品表示法／ステマ規制対応：`#PR`、YouTube「プロモーションを含みます」設定等）
+   - 指定ハッシュタグ・トラッキングリンク・事前レビュー（チェック）の有無
 
 ---
 
-## 5. スケジュール方針（春節を軸にした交渉）
+## 3. 返信ドラフト（確認用）
 
-- **2027 年の春節（旧正月）は `2027-02-06（土）`**。年末年始（日本）＋春節（中国）を連続して挟むため、実質的な本格稼働は3月からとするのが自然かつ合理的。
-- JLCPCB には **「春節明け（2月中旬〜下旬）発注 → 3月公開」** のスケジュールで交渉する。
-- クリティカルパスは **`CORE-U v4` の春節前発注**。OBS テストやリポジトリ切り出しは製造待ち・春節期間に吸収する。
+### 英語返信ドラフト（英語ベースを打ち出す場合）
+> Thanks for the quick reply! I’m excited to move forward.
+>
+> To make this clean, practical, and fast to deliver, I plan to run it as a **4-part mini-series (`AI PCB Design Tutorial 2027`)** where we design an **AI-ready Arduino UNO-compatible board (`AT16 UNO`: ATtiny1616 + CH342K separated UPDI/UART + eFuse & current sensing + prototyping area)** using Antigravity IDE and EasyEDA Pro MCP:
+> 1. Final result & demo / Dev environment setup
+> 2. Hands-on design to PCBA manufacturing files (Gerber / BOM / CPL)
+> 3. Testing & review
+> 4. Behind-the-scenes philosophy (ANDON development & working with AI)
+>
+> Before I kick off, could you confirm a few details?
+> 1. **Deliverable scope**: Is covering up to **PCBA file generation & ordering** enough for the initial release, or do you also want **received hardware photos / bring-up demo** included? (If hardware delivery is required, I’ll order before Chinese New Year in early Feb.)
+> 2. **Language**: I’d prefer **English as the primary language** (with Japanese subtitles/audio added as needed), but let me know if your team prefers Japanese.
+> 3. **Coupon & guidelines**: Coupon value/expiration, required hashtags/links, PR disclosure wording, and whether you need a preview before posting.
+>
+> Looking forward to getting started!
 
-| 時期 | トラック | 目標・マイルストーン |
+### 日本語返信ドラフト（JP 担当窓口向け）
+> 早速のご返信ありがとうございます！ぜひ進めさせてください。
+>
+> 今回はスピードと分かりやすさを優先し、**全 4 話のミニシリーズ（`AI PCB Design Tutorial 2027`）**として、Antigravity IDE × EasyEDA Pro MCP で **`AT16 UNO`（ATtiny1616 + CH342K による UPDI/UART 分離・eFuse 保護・電流計測・ミニ試作エリアを備えた AI 向け Arduino UNO 互換ボード）**を作る構成で進めたいと考えています。
+>
+> 1. 結果と実演・必要な開発環境・環境構築
+> 2. 実践（PCBA 発注ファイル：Gerber / BOM / CPL 生成まで）
+> 3. 試験とレビュー
+> 4. 思想と哲学（ANDON 開発・AI 時代の開発プロセス）
+>
+> 着手前に、以下 3 点だけ認識を合わせさせてください。
+> 1. **納品・公開範囲**: まずは **製造前（Gerber / BOM / CPL 生成〜発注画面）まで** で進めて問題ないでしょうか？ それとも **届いた実基板の動作確認まで** 含めるのがご希望でしょうか？（実基板まで必要な場合は、2 月初旬の春節前に発注するスケジュールを組みます）
+> 2. **言語**: こちらとしては **英語ベース（必要に応じて日本語字幕・音声を差し込み）** で制作したいと考えていますが、御社側のご希望は英語／日本語のどちらでしょうか？
+> 3. **クーポン・レギュレーション**: クーポンの内容と有効期限、指定ハッシュタグ・リンク・PR 表記、事前確認の要否など。
+>
+> ご確認よろしくお願いいたします！
+
+---
+
+## 4. 実行ロードマップ（スピード優先）
+
+| フェーズ | タスク | 備考 |
 | :--- | :--- | :--- |
-| **今週（12月下旬）** | 交渉 | JLCPCB へ「春節明け発注・3月公開」の打診返信（クーポン期限と条件確認） |
-| **〜1月中旬（最優先）** | ハード | **`CORE-U v4` の設計完了・春節前発注** → 受領・動作確認 |
-| **1月中旬〜2月上旬**<br>*(製造待ち＆春節期間)* | 撮影環境 | **GPU マシンでの OBS テスト録画**（1分テストで文字可読性・レイアウト・音質を確認） |
-| **1月中旬〜2月上旬**<br>*(製造待ち＆春節期間)* | リポジトリ | **動画専用リポジトリ切出し・再現試験**（ANDON 開発フロー検証・日本語で1回通して暗黙知メモ抽出） |
-| **2月中旬〜下旬（春節明け）** | ハード | **`Andon CARD` 発注（JLCPCB クーポン適用）** → 受領・実機検証 |
-| **3月** | 公開 | **`CORE-U v4` ＋ `Andon CARD` ＋ `8858` 標準筐体** で撮影・編集 → 英語リポジトリ＆英語動画＆X 投稿を公開 |
+| **Step 1（今すぐ）** | JLCPCB へ上記 3 点の確認返信 | ゴールライン（製造前 vs 実基板到着）と言語を確定 |
+| **Step 2（並行）** | `AT16 UNO` の最小仕様確定 & 動画専用リポジトリ作成 | `CORE-U v3` の検証済み回路を流用し、最小構成で立ち上げ |
+| **Step 3（並行）** | GPU マシンで OBS 1 分テスト & ミニ練習 | スライド＋ゆっくり英語＋画面操作の「間」と可読性を確認 |
+| **Step 4** | `AT16 UNO` 設計 → Gerber / BOM / CPL 生成（録画） | そのまま `#2` のメイン素材になる |
+| **Step 5（条件次第）** | JLCPCB 発注（クーポン適用）→ 実基板 Bring-Up | 実基板が要件なら春節（`2027-02-06`）前に発注 |
+| **Step 6** | `#1`〜`#4` 編集・公開（X 投稿・リポジトリ公開） | ラストで軽く `ARLE.cc` / `ADX` へ導線 |
 
 ---
 
-## 6. JLCPCB への確認事項・返信ドラフト
+## 5. チェックリスト
 
-### 確認必須事項
-1. **クーポンの内容と有効期限**（2月中旬〜下旬の発注に適用できるか／発行時期を合わせてもらえるか）
-2. **投稿条件・レギュレーション**（動画＋X 投稿の形式、PR 表記［日本のステマ規制対応：#PR / プロモーション設定等］、指定ハッシュタグ・リンク、事前確認の要否）
-3. **想定言語**（こちらとしては英語ベース＋日本語字幕/音声差し込みを希望するが、JP 担当の意向を踏まえて要相談）
-
-### 英語返信ドラフト
-> Thanks for getting back to me! I’d love to make a solid hands-on video/course featuring EasyEDA Pro + Antigravity and ordering/building a real board via JLCPCB.
->
-> Since Chinese New Year is in early February (Feb 6) and production/shipping tend to get busy around then, would it be okay to target **ordering after the holiday (mid-to-late February) and publishing in March**? That will give me enough time to properly test the hardware, film the real demo, and prepare a clean open-source repo to share alongside the post.
->
-> If that timeline works on your end, could you also let me know:
-> 1. Coupon details & expiration (so it covers a mid/late-February order, or we can issue it closer to then)
-> 2. Required deliverables & guidelines (e.g., X post + video link, PR disclosure wording, hashtags/tracking link, and whether you need a preview before posting)
->
-> Looking forward to working together!
-
-### 日本語返信ドラフト
-> ご返信ありがとうございます！EasyEDA Pro と Antigravity を使った実践的な開発講座・デモ動画として、実基板の発注から動作確認までしっかりお見せできる形で作れればと思っています。
->
-> 2月初旬（2/6頃）が春節で製造・発送が混み合う時期になると思いますので、**春節明け（2月中旬〜下旬）に発注し、3月公開**というスケジュール感で進めるのはいかがでしょうか？ 実機検証や動画・公開用リポジトリの準備まで丁寧に仕上げられます。
->
-> もし問題なければ、以下の2点も教えていただけると助かります。
-> 1. クーポンの内容と有効期限（2月中旬〜下旬の発注で使える形か、時期を合わせて発行いただけるか）
-> 2. 投稿条件・レギュレーション（動画とX投稿の形式、PR表記や指定ハッシュタグ・リンクの有無、事前確認の要否など）
->
-> どうぞよろしくお願いいたします！
-
----
-
-## 7. 事前準備タスク（チェックリスト）
-
-- [ ] JLCPCB への返信送信（春節明け発注・3月公開＋条件確認）
-- [ ] `CORE-U v4`（`8858 v0.2`）の設計完了・春節前発注
-- [ ] `CORE-U v4` 受領・基本動作確認
-- [ ] `Andon CARD` のスコープ決定（フル版 `W5500`＋BMC か、`Lite` 版か）
-- [ ] ANDON 開発の動画専用リポジトリ切出し（最小ルール・テンプレート・EasyEDA MCP・英語ドキュメント入口）
-- [ ] 動画専用リポジトリでの再現試験（日本語で1回通して暗黙知・失敗ポイントをメモ）
-- [ ] GPU マシン側での OBS 撮影テスト（EasyEDA＋エディタの文字サイズ、ビットレート、音声）
-- [ ] `Andon CARD` 発注（JLCPCB クーポン適用）→ 受領・`CORE-U v4` 連携デモ検証
-- [ ] 工業技術センターでの撮影・公開許可の確認（映り込み NG 要素含む）
-- [ ] `ARLE.cc` のメーリングリスト登録導線の整備・動作確認
-- [ ] 英語版の本番動画制作・編集・字幕作成（ラスト：工業技術センター → `ARLE.cc` → メーリングリスト登録 CTA）→ 公開（X 投稿・リポジトリ公開）
-
----
-
-## 8. 未決事項（今後詰めること）
-
-- `Andon CARD` をフル版（`W5500`＋絶縁 BMC）でいくか `Lite` 版でいくか
-- 動画の尺・フォーマット（YouTube 長尺＋X ショート切り抜き等）
-- 英語ナレーション方式（自分の声でスクリプト読み / AI ボイス / 字幕主体）
-- 公開時の `ADX` 側受け皿（`ARLE.cc` のメーリングリスト登録導線 / Hackaday.io / GitHub リンク配置）
+- [ ] JLCPCB へ確認返信を送信（ゴールライン／言語／クーポン・レギュレーション）
+- [ ] JLCPCB 返答を受けて、言語（英語ベース vs 日本語）と実基板要否を確定
+- [ ] `AT16 UNO` 仕様確定（`CORE-U v3` からの流用範囲・ポート構成・試作エリア・シルク図）
+- [ ] `AT16 UNO` 動画専用リポジトリのクリーン切出し
+- [ ] GPU マシンでの OBS 1 分テスト（文字サイズ・マイク・英語の「間」）
+- [ ] 2〜3 分のミニ動画 1 本で制作パイプラインを 1 周練習
+- [ ] `AT16 UNO` 設計〜PCBA ファイル生成の収録（`#2` 素材）
+- [ ] *(必要時)* JLCPCB クーポン適用で発注 → 受領・実機 Bring-Up（`#3` 素材）
+- [ ] `#1`〜`#4` 制作・字幕・公開（PR 表記・`ARLE.cc` 導線）
