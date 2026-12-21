@@ -23,7 +23,7 @@ const PROBE_TIMEOUT_MS = Number(process.env.EASYEDA_MCP_PROBE_TIMEOUT_MS || 2000
 
 const FALLBACK_TOOLS = [
   {
-    name: "easyeda-pro.help",
+    name: "easyeda-pro_help",
     description:
       "ALWAYS call this FIRST when interacting with a CLI capability. Returns available subcommands, their purpose, input schemas, and usage examples. After understanding via mcli.help, use mcli.discover to find specific commands or mcli.call to execute them.",
     inputSchema: {
@@ -38,7 +38,7 @@ const FALLBACK_TOOLS = [
     },
   },
   {
-    name: "easyeda-pro.discover",
+    name: "easyeda-pro_discover",
     description:
       "Search for commands by keyword AFTER using mcli.help to understand the tool. Returns matching command paths and summaries.",
     inputSchema: {
@@ -51,7 +51,7 @@ const FALLBACK_TOOLS = [
     },
   },
   {
-    name: "easyeda-pro.call",
+    name: "easyeda-pro_call",
     description:
       "Execute a registered EasyEDA Pro CLI command (e.g. doctor, open, session.list, invoke, doc.api). Call help first for schemas.",
     inputSchema: {
@@ -71,6 +71,35 @@ const FALLBACK_TOOLS = [
     },
   },
 ];
+
+const sanitizedToOriginalTool = new Map([
+  ["easyeda-pro_help", "easyeda-pro.help"],
+  ["easyeda-pro_discover", "easyeda-pro.discover"],
+  ["easyeda-pro_call", "easyeda-pro.call"],
+]);
+const originalToSanitizedTool = new Map(
+  Array.from(sanitizedToOriginalTool.entries(), ([sanitized, original]) => [original, sanitized]),
+);
+
+function sanitizeToolName(originalName) {
+  if (typeof originalName !== "string" || !originalName) return originalName;
+  if (originalToSanitizedTool.has(originalName)) {
+    return originalToSanitizedTool.get(originalName);
+  }
+  const base = originalName.replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 48);
+  let candidate = base || "tool";
+  let suffix = 2;
+  while (
+    sanitizedToOriginalTool.has(candidate) &&
+    sanitizedToOriginalTool.get(candidate) !== originalName
+  ) {
+    const tag = `_${suffix++}`;
+    candidate = `${base.slice(0, 48 - tag.length)}${tag}`;
+  }
+  sanitizedToOriginalTool.set(candidate, originalName);
+  originalToSanitizedTool.set(originalName, candidate);
+  return candidate;
+}
 
 function readToken() {
   const envTok = process.env.EASYEDA_MCP_TOKEN || process.env.MCP_TOKEN;
@@ -185,7 +214,17 @@ async function handleMessage(msg) {
   if (method === "tools/list") {
     const up = await forwardHttp(msg, PROBE_TIMEOUT_MS);
     if (up.ok && up.data) {
-      send({ ...up.data, id });
+      const tools = Array.isArray(up.data?.result?.tools)
+        ? up.data.result.tools.map((tool) => ({
+            ...tool,
+            name: sanitizeToolName(tool.name),
+          }))
+        : up.data?.result?.tools;
+      send({
+        ...up.data,
+        id,
+        result: tools ? { ...up.data.result, tools } : up.data.result,
+      });
       return;
     }
     send({
@@ -197,7 +236,13 @@ async function handleMessage(msg) {
   }
 
   if (method === "tools/call") {
-    const up = await forwardHttp(msg, CALL_TIMEOUT_MS);
+    const requestedName = msg.params?.name;
+    const upstreamName = sanitizedToOriginalTool.get(requestedName) || requestedName;
+    const forwardedMsg =
+      upstreamName !== requestedName
+        ? { ...msg, params: { ...msg.params, name: upstreamName } }
+        : msg;
+    const up = await forwardHttp(forwardedMsg, CALL_TIMEOUT_MS);
     if (up.ok && up.data) {
       send({ ...up.data, id });
       return;
