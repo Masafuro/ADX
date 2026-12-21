@@ -149,6 +149,12 @@ flowchart LR
 | **G9** | `9_release/` | 製造バイナリ（Gerber/Drill/BOM/CPL） | 製造データ一括出力・`verify_reducer_pads.py`・定量製造ゲート・**独立 Read-Only バイナリ/DFM 監査** → `release_jlcpcb/` 確定 | 銅箔ハッシュ不一致、`NT*` 未橋接/マスク開口/CPL 混入、Gerber 視覚異常、監査 `FAIL` | 発注パッケージ＋`.epro`＋`SHA256SUMS.txt`＋Waiver 記録 `approval.md` | **有（バイナリ/DFM）** |
 | **G10** | `10_bringup/` *(製造後)* | 実機ハードウェア・実測値 | 受入外観検査・通電確認・機能/熱/通信実測・現場 UX 振り返り | 実測と設計計算の乖離、実装/組立上の違和感 | 実機検証レポート・次版/標準フィードバック | — |
 
+> [!NOTE]
+> **製造ベンダー固有の印字・マーキング仕様（注文番号・2D バーコード等）は本標準には固定埋め込みしない。**  
+> 本標準では「G8 までの汎用シルクはクリーンに保ち、必要な平坦予約エリアだけを空けておく／ベンダー固有印字は G9 の発注先別出力で吸収する」という原則のみに留め、各工場の最新仕様・UI 変更は都度、個別調査レポートを参照する：
+> - [JLCPCB 製造管理番号（`Remove Order Number` / `JLCJLCJLCJLC`）](JLCPCB_ORDER_NUMBER_SPEC_REPORT.md)
+> - [JLCPCB `Mark on PCB`（2D バーコード／連番シリアル）](JLCPCB_MARK_ON_PCB_REPORT.md)
+
 ### 3.2 `CORE-U_v3`・`Prototype_CARD`・`VERSO-4` からの 6 つの構造改善ポイント
 
 1. **電気的フィニッシュ（G6）と物理・熱・EMC トータル銅箔フィニッシュ（G7）の 2 段階分離（v0.4 新設）**
