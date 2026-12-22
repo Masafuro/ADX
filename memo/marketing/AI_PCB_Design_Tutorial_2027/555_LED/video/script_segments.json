@@ -1,0 +1,100 @@
+[
+  {
+    "id": "S0",
+    "title": "ARLE.cc Opening Splash",
+    "type": "splash",
+    "image": "build/assets/splash_open.png",
+    "duration": 3.0,
+    "fade_in": 0.45,
+    "fade_out": 0.45,
+    "text": ""
+  },
+  {
+    "id": "S1",
+    "title": "Hook",
+    "type": "still_bg",
+    "source_image": "../preview/pcb_3d_top.png",
+    "pause_before": 0.35,
+    "pause_after": 0.55,
+    "text": "I want to try something simple today. I'm going to build a classic 555 timer LED blinker PCB — without opening EasyEDA once. This is a test run for my tutorial series, so let's see how far Gemini can take it."
+  },
+  {
+    "id": "S2",
+    "title": "Plan",
+    "type": "video_overlay",
+    "src_start": 75.0,
+    "src_end": 120.0,
+    "pause_before": 0.25,
+    "pause_after": 0.55,
+    "text": "I didn't want to jump straight into layout, so I asked Gemini to propose a plan first. Gemini suggested a through-hole NE555P, a five-volt two-pin header, and a blink rate of about one hertz on a 40 by 25 millimeter board. The math looked solid, so I gave it the go-ahead to build the schematic."
+  },
+  {
+    "id": "S3",
+    "title": "Bridge Tip",
+    "type": "video_overlay",
+    "src_start": 182.0,
+    "src_end": 225.0,
+    "pause_before": 0.25,
+    "pause_after": 0.55,
+    "text": "Small hiccup right away. I forgot to start the EasyEDA bridge on Windows, so Gemini hit a connection error. I started the bridge, told Gemini to retry, and it picked right back up."
+  },
+  {
+    "id": "S4",
+    "title": "Schematic & ERC",
+    "type": "video_overlay",
+    "src_start": 270.0,
+    "src_end": 695.0,
+    "pause_before": 0.25,
+    "pause_after": 0.55,
+    "text": "I watched Gemini build the schematic using official LCSC through-hole parts. During the check, a duplicate net label warning popped up. Gemini recreated that wire cleanly on its own and ran strict ERC again. About six minutes in, it finished with zero errors and zero warnings."
+  },
+  {
+    "id": "S5",
+    "title": "PCB Layout & DRC",
+    "type": "video_overlay",
+    "src_start": 755.0,
+    "src_end": 1335.0,
+    "pause_before": 0.25,
+    "pause_after": 0.55,
+    "text": "For the PCB, I decided not to look at the EasyEDA UI at all. So I asked Gemini to lay out the two-layer board, add mounting holes and a ground pour, and export preview images for me to review. Nine minutes later, Gemini came back with a clean 40 by 25 millimeter layout — no vias needed, and strict DRC passed with zero violations."
+  },
+  {
+    "id": "S6",
+    "title": "Image Review & Self-Fixes",
+    "type": "video_overlay",
+    "src_start": 1425.0,
+    "src_end": 1565.0,
+    "pause_before": 0.25,
+    "pause_after": 0.55,
+    "text": "I wanted to catch any layout mistakes from the images alone. In fact, while inspecting the previews, Gemini already spotted a few issues itself. It rotated capacitor C1 so the polarity matched the timing node, fixed overlapping top silkscreen labels, and corrected a double-mirrored logo on the bottom layer. Looking at the final renders myself, everything reads clearly and the board looks genuinely clean."
+  },
+  {
+    "id": "S7",
+    "title": "Output Files & JLCPCB Sample Ad",
+    "type": "video_overlay",
+    "src_start": 1548.0,
+    "src_end": 1605.0,
+    "pause_before": 0.25,
+    "pause_after": 0.55,
+    "text": "Next, I asked Gemini to export the full manufacturing package. It saved the Gerber zip, BOM, pick-and-place CPL, review PDFs, and a 9.4 megabyte 3D STEP file. Next step would be uploading these files to JLCPCB for fabrication. Just a note for this test video: this is a sample sponsor slot to preview how we'll integrate PR mentions in the series."
+  },
+  {
+    "id": "S8",
+    "title": "Outro",
+    "type": "still_bg",
+    "source_image": "../preview/pcb_3d_top.png",
+    "pause_before": 0.25,
+    "pause_after": 0.70,
+    "text": "So that was the whole experiment. From my first prompt to verified manufacturing files took about twenty-six minutes — and I never opened EasyEDA once. The workflow actually works surprisingly well. Next time, I'll push this setup further with a real microcontroller board. Thanks for watching."
+  },
+  {
+    "id": "S9",
+    "title": "ARLE.cc Closing Splash",
+    "type": "splash",
+    "image": "build/assets/splash_close.png",
+    "duration": 3.8,
+    "fade_in": 0.45,
+    "fade_out": 0.70,
+    "text": ""
+  }
+]

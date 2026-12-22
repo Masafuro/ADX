@@ -1,0 +1,79 @@
+1
+00:00:02,960 --> 00:00:10,529
+This is an experiment in AI-driven PCB design, using Google Antigravity IDE and EasyEDA Pro Desktop connected over MCP.
+
+2
+00:00:11,039 --> 00:00:21,290
+I built a simple 555 timer LED blinker. The board finished in twenty-six minutes — yet the real lessons are in what happened between the prompts.
+
+3
+00:00:21,806 --> 00:00:30,964
+This video shows excerpts and my field notes. The full verbatim prompt and response transcript is linked on GitHub Gist in the description.
+
+4
+00:00:31,468 --> 00:00:37,395
+First, I asked Gemini to propose a plan — deliberately keeping the early specification loose.
+
+5
+00:00:37,905 --> 00:00:50,455
+Giving detailed specs right away feels controllable. In practice, it often introduces hidden contradictions halfway through the project — letting the AI breathe early works better.
+
+6
+00:00:53,765 --> 00:00:59,098
+Gemini came back with a sensible plan — honestly, a little too detailed for step one.
+
+7
+00:00:59,608 --> 00:01:15,772
+Before picking resistor values, I actually wanted to review what this board is for and its user experience. Current Gemini is fast — not just in execution speed, but in how quickly it skips shared context and jumps straight to detailed design.
+
+8
+00:01:16,282 --> 00:01:30,907
+Once Gemini pictures the details, changing course is surprisingly hard. Ideally, you invest in shared context before that first draft. For this test, I gave the go-ahead anyway, pausing between phases to limit rework.
+
+9
+00:01:34,417 --> 00:01:43,181
+Quick detour: I forgot to launch the EasyEDA bridge script on Windows. That one was on me. I started it, asked Gemini to retry, and we resumed.
+
+10
+00:01:47,891 --> 00:01:54,342
+Six minutes later, the schematic was wired and passed strict ERC with zero errors and zero warnings.
+
+11
+00:01:54,852 --> 00:02:11,133
+I could have asked Gemini to tidy up the schematic layout, but vague cosmetic requests hurt its context. Instructions should be principles, not personal taste. If you can't clearly explain the reason, it's cleaner to nudge it directly in EasyEDA.
+
+12
+00:02:14,243 --> 00:02:23,803
+Next, I explicitly confirmed the fix looked good — and asked Gemini to finish the PCB without me opening EasyEDA, exporting preview images instead.
+
+13
+00:02:24,313 --> 00:02:39,294
+I'm still unsure whether praising an AI helps in general. What I have noticed is that during deep reasoning, Gemini can spiral wondering if its own work is wrong. Saying explicitly 'what you did is correct' keeps it anchored.
+
+14
+00:02:39,804 --> 00:02:44,839
+Nine minutes later, the layout, routing, DRC, and five preview images came back.
+
+15
+00:02:45,349 --> 00:02:51,990
+Forty by twenty-five millimeters, zero vias, solid bottom ground pour, and a mirror-fixed bottom logo.
+
+16
+00:02:52,500 --> 00:03:10,741
+As a project grows toward real products, non-verbal assumptions like usability and marketing pile up fast. Gemini makes reruns feel cheap, yet it's safer to treat the whole flow as a hyper-speed waterfall model. Anything left unspoken early often becomes unfixable later.
+
+17
+00:03:14,651 --> 00:03:21,931
+With one final prompt, Gemini exported and verified Gerber, BOM, CPL, PDFs, and a 9.4 megabyte 3D STEP file.
+
+18
+00:03:22,441 --> 00:03:30,975
+Look closely at the list of fixes Gemini made along the way — rotating C1 for polarity, and correcting a double-mirrored bottom logo.
+
+19
+00:03:31,485 --> 00:03:46,824
+Having Gemini catch and fix warnings automatically is genuinely helpful. Still, for a real project, it's also a warning sign. Ask why a polarity reversal happened at all — it usually points back to weak upstream reviews or structure.
+
+20
+00:03:50,334 --> 00:04:04,047
+Even with every caveat, finishing this fast is honestly astonishing. From here, how well we wield this speed comes down to our own engineering craft. Full verbatim logs are in the repo. Thanks for watching.

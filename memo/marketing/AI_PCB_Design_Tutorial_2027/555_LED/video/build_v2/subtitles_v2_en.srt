@@ -1,0 +1,71 @@
+1
+00:00:02,940 --> 00:00:11,768
+[DEV] Can Gemini design a 555 LED blinker PCB without me opening EasyEDA? I'll summarize our exchange here — full prompt logs are in the repo.
+
+2
+00:00:12,108 --> 00:00:15,254
+[DEV] First, propose a simple plan before building anything.
+
+3
+00:00:15,594 --> 00:00:17,595
+[Gemini] Got it. Putting together a minimal plan.
+
+4
+00:00:19,535 --> 00:00:24,678
+[Gemini] Through-hole NE555P, five-volt header, one hertz blink, 40 by 25 millimeters.
+
+5
+00:00:25,168 --> 00:00:27,729
+[DEV] Math checks out. Let's build the schematic.
+
+6
+00:00:28,219 --> 00:00:30,144
+[Gemini] Hold on. I can't reach the EasyEDA bridge.
+
+7
+00:00:30,634 --> 00:00:33,874
+[DEV] Oops, forgot to launch it. Running now — please retry.
+
+8
+00:00:34,214 --> 00:00:36,284
+[Gemini] Connected. Building the schematic now.
+
+9
+00:00:38,924 --> 00:00:43,941
+[Gemini] Done with official LCSC parts. I caught a duplicate net label, fixed it, and strict ERC passed.
+
+10
+00:00:44,431 --> 00:00:49,802
+[DEV] Nice catch. Now build the two-layer PCB — and export preview images so I never open the UI.
+
+11
+00:00:50,292 --> 00:00:53,301
+[Gemini] On it. Routing the board, ground pour, and preview renders.
+
+12
+00:00:56,141 --> 00:01:01,860
+[Gemini] Zero vias, strict DRC passed. I also rotated C1 for polarity and fixed a double-mirrored bottom logo.
+
+13
+00:01:02,350 --> 00:01:06,936
+[DEV] Everything reads clearly — genuinely clean, all without opening EasyEDA.
+
+14
+00:01:07,276 --> 00:01:09,709
+[DEV] Export the full manufacturing package.
+
+15
+00:01:10,049 --> 00:01:12,510
+[Gemini] Exporting Gerber, BOM, CPL, PDF, and 3D STEP.
+
+16
+00:01:14,450 --> 00:01:17,638
+[Gemini] All verified — including a 9.4 megabyte 3D STEP file.
+
+17
+00:01:18,128 --> 00:01:23,858
+[DEV] Ready for fabrication on JLCPCB. Note: this is a sample sponsor slot for our upcoming series.
+
+18
+00:01:24,348 --> 00:01:33,073
+[DEV] Twenty-six minutes from prompt to verified manufacturing files. Full verbatim logs are in the repo. Next time, a real microcontroller board.

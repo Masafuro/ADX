@@ -1,0 +1,83 @@
+1
+00:00:02,980 --> 00:00:16,438
+[DEV · THINK] Today I'm testing a simple workflow: designing a 555 timer LED blinker PCB with Gemini, without opening EasyEDA once. I'll show my thinking, what I posted, and what came back — full verbatim logs are in the repo.
+
+2
+00:00:17,038 --> 00:00:24,615
+[DEV · THINK] If I ask for a finished PCB right away, it's hard to review mistakes. So first, I want to check the circuit plan and basic specs.
+
+3
+00:00:25,295 --> 00:00:31,467
+[DEV · POST] Propose a simple 555 blinker plan first: power input, key parts, blink rate, and board size.
+
+4
+00:00:31,927 --> 00:00:34,021
+[Gemini] Got it. Putting together a minimal plan.
+
+5
+00:00:36,281 --> 00:00:43,596
+[Gemini] I propose a through-hole NE555P, a five-volt header, a one-hertz blink rate, and a 40 by 25 millimeter two-layer board.
+
+6
+00:00:47,596 --> 00:00:55,358
+[DEV · THINK] The math checks out — around 0.99 hertz. Next, let's build only the schematic and pass ERC before moving to PCB layout.
+
+7
+00:00:56,038 --> 00:01:01,290
+[DEV · POST] Plan approved. Create the schematic first, run strict ERC, and pause before PCB layout.
+
+8
+00:01:01,750 --> 00:01:05,266
+[Gemini] Hold on. I can't reach the EasyEDA Pro bridge on port 3030.
+
+9
+00:01:05,866 --> 00:01:11,332
+[DEV · THINK] Oh, I forgot to launch the bridge script on Windows. Let me start it and ask Gemini to retry.
+
+10
+00:01:12,012 --> 00:01:17,031
+[DEV · POST] Bridge is running and EasyEDA is connected. Please resume the schematic and run ERC.
+
+11
+00:01:17,491 --> 00:01:19,514
+[Gemini] Connected. Building the schematic now.
+
+12
+00:01:22,374 --> 00:01:29,879
+[Gemini] Done with official LCSC parts. One duplicate net label warning appeared, so I recreated the wire and strict ERC passed with zero errors.
+
+13
+00:01:34,079 --> 00:01:43,041
+[DEV · THINK] The schematic and netlist look clean. For the PCB, I want to test finishing it without ever looking at EasyEDA — so I'll ask for preview images too.
+
+14
+00:01:43,721 --> 00:01:52,817
+[DEV · POST] Build the 40 by 25 millimeter PCB with ground pour and mounting holes. Export preview images so I don't open EasyEDA, and pause after DRC.
+
+15
+00:01:53,277 --> 00:01:57,046
+[Gemini] On it. Routing the board, running DRC, and exporting five preview images.
+
+16
+00:02:00,106 --> 00:02:09,544
+[Gemini] Complete with zero vias and strict DRC passing. While checking the renders, I rotated C1 for polarity, cleaned overlapping labels, and fixed a double-mirrored bottom logo.
+
+17
+00:02:18,544 --> 00:02:26,478
+[DEV · THINK] Checking all five preview images, the silkscreen and polarity look right. Time to export the complete fabrication package.
+
+18
+00:02:27,158 --> 00:02:32,590
+[DEV · POST] Export Gerber, BOM, CPL, PDF, and 3D STEP. Verify all files and give me a final summary.
+
+19
+00:02:33,050 --> 00:02:36,315
+[Gemini] Exporting and verifying the full manufacturing package now.
+
+20
+00:02:38,575 --> 00:02:45,542
+[Gemini] All files exported and verified — including Gerber zip, UTF-8 BOM and CPL, review PDFs, and a 9.4 megabyte 3D STEP file.
+
+21
+00:02:52,742 --> 00:03:06,219
+[DEV · SUMMARY] That's the whole six-step loop: think, post, acknowledge, work, result, and review the artifact. Twenty-six minutes total, without opening EasyEDA once. Full logs are in the repo. Next time, a real microcontroller board.

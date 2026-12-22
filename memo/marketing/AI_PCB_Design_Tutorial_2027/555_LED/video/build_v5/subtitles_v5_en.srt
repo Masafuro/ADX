@@ -1,0 +1,95 @@
+1
+00:00:02,940 --> 00:00:08,570
+[MINA] Welcome back to ARLE.cc. Today, Hank and I are reviewing a 26-minute match between DEV and Gemini.
+
+2
+00:00:09,050 --> 00:00:13,733
+[HANK] A classic 555 LED blinker PCB — and the twist is, DEV never opened the EasyEDA UI once.
+
+3
+00:00:14,213 --> 00:00:17,896
+[MINA] Here's the final 3D render. Let's rewind and look at the key moves.
+
+4
+00:00:18,516 --> 00:00:21,472
+[DEV] Propose a simple 555 blinker plan first.
+
+5
+00:00:21,862 --> 00:00:24,887
+[MINA] Hold on — DEV didn't ask for the finished PCB right away?
+
+6
+00:00:25,367 --> 00:00:29,879
+[HANK] That's a strong opening move. Skip the plan, and you end up debugging a messy layout later.
+
+7
+00:00:30,359 --> 00:00:37,260
+[HANK] Gemini came back with NE555P, a five-volt header, and about one hertz on 40 by 25 millimeters. Solid textbook math.
+
+8
+00:00:37,880 --> 00:00:40,216
+[Gemini] Hold on — I can't reach the EasyEDA Pro bridge.
+
+9
+00:00:40,606 --> 00:00:42,852
+[MINA] Whoa — red screen already! Is that a mistake?
+
+10
+00:00:43,332 --> 00:00:48,282
+[HANK] Classic question-mark move. Forgot to launch the bridge script on Windows. Happens to everyone.
+
+11
+00:00:48,762 --> 00:00:53,778
+[MINA] Once connected, Gemini runs six minutes straight placing official LCSC parts and wiring.
+
+12
+00:00:54,168 --> 00:00:59,543
+[HANK] It hit a duplicate net label warning, rebuilt the wire on its own, and cleared strict ERC with zero errors.
+
+13
+00:01:00,163 --> 00:01:04,437
+[DEV] Build the PCB and export preview images — I don't want to open EasyEDA.
+
+14
+00:01:04,827 --> 00:01:07,841
+[MINA] No CAD window at all? How can you even trust the board?
+
+15
+00:01:08,321 --> 00:01:11,483
+[HANK] By forcing visual checkpoints. You're about to see why that paid off.
+
+16
+00:01:11,963 --> 00:01:16,419
+[MINA] Nine minutes on the clock — routing, ground pour, and rendering five review images.
+
+17
+00:01:16,809 --> 00:01:23,297
+[HANK] Double-exclamation catch. Inspecting the render revealed a double-mirrored bottom logo, and it fixed it before fabrication.
+
+18
+00:01:23,777 --> 00:01:27,982
+[MINA] Wait — it literally caught backward silkscreen text by looking at its own image?
+
+19
+00:01:28,462 --> 00:01:33,619
+[HANK] Yep — rotated C1 for polarity too. Zero vias, strict DRC clean. That's the real value of review loops.
+
+20
+00:01:34,099 --> 00:01:40,098
+[MINA] Two minutes later, the full package is exported: Gerber, BOM, CPL, PDFs, and a 9.4 megabyte STEP file.
+
+21
+00:01:40,578 --> 00:01:44,509
+[MINA] And this is where a sponsor slot like JLCPCB would sit in the real series.
+
+22
+00:01:44,989 --> 00:01:51,176
+[HANK] Twenty-six minutes, zero EasyEDA UI. For a simple 555, it almost makes you wonder what humans still need to check.
+
+23
+00:01:51,656 --> 00:01:57,438
+[MINA] Next episode: a real microcontroller board, where physical hardware puts this workflow to the test.
+
+24
+00:01:57,918 --> 00:02:00,734
+[MINA] Full prompt logs are in the repo. Thanks for watching!

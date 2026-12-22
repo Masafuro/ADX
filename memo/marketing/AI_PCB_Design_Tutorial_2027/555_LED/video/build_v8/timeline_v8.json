@@ -1,0 +1,135 @@
+{
+  "total_duration": 41.797,
+  "beats": [
+    {
+      "id": "S0",
+      "type": "splash",
+      "image": "build/assets/splash_open.png",
+      "duration": 2.4,
+      "start": 0.0,
+      "end": 2.4,
+      "wav": null
+    },
+    {
+      "id": "D1_open",
+      "type": "shot",
+      "doc": "dev_letter",
+      "highlight": null,
+      "zoom": false,
+      "speaker": "MINA",
+      "tag": "EXHIBIT 01  ·  08:24 JST  ·  FROM: DEV",
+      "caption": "Let's read the actual message DEV sent to Gemini at 8:24.",
+      "text": "Let's read the actual message DEV sent to Gemini at 8:24.",
+      "start": 2.4,
+      "end": 6.612,
+      "duration": 4.212,
+      "wav": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/555_LED/video/build_v8/audio/D1_open.wav"
+    },
+    {
+      "id": "D1_hl",
+      "type": "shot",
+      "doc": "dev_letter",
+      "highlight": [
+        1,
+        2
+      ],
+      "zoom": false,
+      "speaker": "MINA",
+      "tag": "EXHIBIT 01  ·  HIGHLIGHT",
+      "caption": "Look at line two right here — why add that rule to the prompt?",
+      "text": "Look at line two right here — why add that rule to the prompt?",
+      "start": 6.612,
+      "end": 10.193,
+      "duration": 3.581,
+      "wav": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/555_LED/video/build_v8/audio/D1_hl.wav"
+    },
+    {
+      "id": "D1_zoom",
+      "type": "shot",
+      "doc": "dev_letter",
+      "highlight": [
+        1,
+        2
+      ],
+      "zoom": true,
+      "speaker": "HANK",
+      "tag": "EXHIBIT 01  ·  CLOSER LOOK",
+      "caption": "It forces a blind handoff. If you won't open EasyEDA, the AI has to prove the board works with rendered images.",
+      "text": "It forces a blind handoff. If you won't open EasyEDA, the AI has to prove the board works with rendered images.",
+      "start": 10.193,
+      "end": 16.285,
+      "duration": 6.092,
+      "wav": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/555_LED/video/build_v8/audio/D1_zoom.wav"
+    },
+    {
+      "id": "D2_open",
+      "type": "shot",
+      "doc": "gemini_reply",
+      "highlight": null,
+      "zoom": false,
+      "speaker": "MINA",
+      "tag": "EXHIBIT 02  ·  08:33 JST  (+9 MIN)  ·  FROM: GEMINI",
+      "caption": "Nine minutes later, this reply arrives on the desk.",
+      "text": "Nine minutes later, this reply arrives on the desk.",
+      "start": 16.285,
+      "end": 19.631,
+      "duration": 3.346,
+      "wav": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/555_LED/video/build_v8/audio/D2_open.wav"
+    },
+    {
+      "id": "D2_hl",
+      "type": "shot",
+      "doc": "gemini_reply",
+      "highlight": [
+        10,
+        11
+      ],
+      "zoom": true,
+      "speaker": "HANK",
+      "tag": "EXHIBIT 02  ·  BETWEEN THE LINES",
+      "caption": "Most people stop at 'DRC passed.' Read the bottom note — it actually inspected the rendered pixels for forward-reading text.",
+      "text": "Most people stop at DRC passed. Read the bottom note — it actually inspected the rendered pixels for forward-reading text.",
+      "start": 19.631,
+      "end": 26.443,
+      "duration": 6.812,
+      "wav": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/555_LED/video/build_v8/audio/D2_hl.wav"
+    },
+    {
+      "id": "D3_full",
+      "type": "shot",
+      "doc": "exhibit_bot",
+      "zoom": false,
+      "speaker": "MINA",
+      "tag": "ATTACHMENT  ·  pcb_bottom.png",
+      "caption": "And here's the actual rendered bottom layer attached to that reply.",
+      "text": "And here's the actual rendered bottom layer attached to that reply.",
+      "start": 26.443,
+      "end": 30.66,
+      "duration": 4.217,
+      "wav": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/555_LED/video/build_v8/audio/D3_full.wav"
+    },
+    {
+      "id": "D3_zoom",
+      "type": "shot",
+      "doc": "exhibit_bot",
+      "zoom": true,
+      "speaker": "HANK",
+      "tag": "ATTACHMENT  ·  ZOOM: SILKSCREEN CHECK",
+      "caption": "Right there — '555 LED BLINKER v1.0' reads forward from the bottom. Earlier it was double-mirrored. One look caught it before fab.",
+      "text": "Right there — 555 LED Blinker version 1.0 reads forward from the bottom. Earlier it was double-mirrored. One look caught it before fab.",
+      "start": 30.66,
+      "end": 38.797,
+      "duration": 8.137,
+      "wav": "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/555_LED/video/build_v8/audio/D3_zoom.wav"
+    },
+    {
+      "id": "S9",
+      "type": "splash",
+      "image": "build/assets/splash_close.png",
+      "duration": 3.0,
+      "start": 38.797,
+      "end": 41.797,
+      "wav": null
+    }
+  ]
+}

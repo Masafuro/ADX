@@ -1,0 +1,609 @@
+{
+  "omnivoice_url": "http://192.168.68.5:8000",
+  "voices": {
+    "DEV": "DEV",
+    "ECHO": "ECHO"
+  },
+  "normalization": "fixed_gain_alimiter",
+  "target_mean_db": -19.5,
+  "total_duration": 96.923,
+  "qa_warnings": [],
+  "beats": [
+    {
+      "id": "S0",
+      "chapter": "INTRO",
+      "loop_step": 0,
+      "time_label": "TEST RUN",
+      "type": "splash",
+      "image": "build/assets/splash_open.png",
+      "duration": 2.8,
+      "start": 0.0,
+      "end": 2.8,
+      "wav": null
+    },
+    {
+      "id": "S1_dev",
+      "chapter": "INTRO",
+      "loop_step": 1,
+      "time_label": "08:11  ·  SETUP",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "hook",
+      "pip": [
+        5.0,
+        25.0
+      ],
+      "caption": "Build a 555 LED blinker PCB without opening EasyEDA. Summarized exchange — full logs in repo.",
+      "text": "Can Gemini design a 555 LED blinker PCB without me opening EasyEDA? I'll summarize our exchange here — full prompt logs are in the repo.",
+      "start": 2.8,
+      "end": 11.968,
+      "duration": 9.168,
+      "wav": "build_v2/audio/S1_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.1,
+        "raw_max_db": -5.3,
+        "gain_db": 6.5,
+        "final_mean_db": -19.7,
+        "final_max_db": -1.7,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L1_1_dev",
+      "chapter": "L1 · PLAN",
+      "loop_step": 1,
+      "time_label": "08:12 → 08:13  (1m)",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "plan_prompt",
+      "pip": [
+        45.0,
+        75.0
+      ],
+      "caption": "Propose a simple 555 blinker plan first.",
+      "text": "First, propose a simple plan before building anything.",
+      "start": 11.968,
+      "end": 15.454,
+      "duration": 3.486,
+      "wav": "build_v2/audio/L1_1_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.0,
+        "raw_max_db": -5.7,
+        "gain_db": 6.1,
+        "final_mean_db": -20.0,
+        "final_max_db": -2.6,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L1_2_echo",
+      "chapter": "L1 · PLAN",
+      "loop_step": 2,
+      "time_label": "08:12 → 08:13  (1m)",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "plan_prompt",
+      "pip": [
+        65.0,
+        82.0
+      ],
+      "caption": "Got it. Putting together a minimal plan.",
+      "text": "Got it. Putting together a minimal plan.",
+      "start": 15.454,
+      "end": 17.795,
+      "duration": 2.341,
+      "wav": "build_v2/audio/L1_2_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -27.0,
+        "raw_max_db": -9.5,
+        "gain_db": 10.0,
+        "final_mean_db": -20.2,
+        "final_max_db": -2.4,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L1_3_work",
+      "chapter": "L1 · PLAN",
+      "loop_step": 3,
+      "time_label": "08:12 → 08:13  (1m)",
+      "type": "work",
+      "duration": 1.6,
+      "pip": [
+        70.0,
+        96.0
+      ],
+      "work_title": "Proposing specs & component list",
+      "work_sub": "Checking blink rate math and power input...",
+      "start": 17.795,
+      "end": 19.395,
+      "wav": "build_v2/audio/L1_3_work.wav"
+    },
+    {
+      "id": "L1_4_echo",
+      "chapter": "L1 · PLAN",
+      "loop_step": 4,
+      "time_label": "08:13  ·  PLAN READY",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "plan_spec",
+      "pip": [
+        90.0,
+        118.0
+      ],
+      "caption": "NE555P, 5V header, ~1 Hz blink, 40 × 25 mm board.",
+      "text": "Through-hole NE555P, five-volt header, one hertz blink, 40 by 25 millimeters.",
+      "start": 19.395,
+      "end": 25.028,
+      "duration": 5.632,
+      "wav": "build_v2/audio/L1_4_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -27.2,
+        "raw_max_db": -9.7,
+        "gain_db": 10.3,
+        "final_mean_db": -19.9,
+        "final_max_db": -2.4,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L1_5_dev",
+      "chapter": "L1 · PLAN",
+      "loop_step": 6,
+      "time_label": "08:14  ·  APPROVED",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "plan_spec",
+      "pip": [
+        125.0,
+        150.0
+      ],
+      "caption": "Math checks out. Build the schematic.",
+      "text": "Math checks out. Let's build the schematic.",
+      "start": 25.028,
+      "end": 28.079,
+      "duration": 3.051,
+      "wav": "build_v2/audio/L1_5_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.2,
+        "raw_max_db": -5.2,
+        "gain_db": 6.3,
+        "final_mean_db": -20.3,
+        "final_max_db": -1.8,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L2_1_echo",
+      "chapter": "L2 · ERROR",
+      "loop_step": 4,
+      "time_label": "08:15  ·  HICCUP",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "bridge_err",
+      "pip": [
+        182.0,
+        200.0
+      ],
+      "caption": "Hold on — I can't reach the EasyEDA bridge.",
+      "text": "Hold on. I can't reach the EasyEDA bridge.",
+      "start": 28.079,
+      "end": 30.494,
+      "duration": 2.416,
+      "wav": "build_v2/audio/L2_1_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -29.3,
+        "raw_max_db": -11.7,
+        "gain_db": 12.0,
+        "final_mean_db": -20.5,
+        "final_max_db": -2.7,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L2_2_dev",
+      "chapter": "L2 · ERROR",
+      "loop_step": 1,
+      "time_label": "08:16  ·  FIXED",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "bridge_fix",
+      "pip": [
+        200.0,
+        230.0
+      ],
+      "caption": "Forgot to start it. Running now — retry.",
+      "text": "Oops, forgot to launch it. Running now — please retry.",
+      "start": 30.494,
+      "end": 34.074,
+      "duration": 3.579,
+      "wav": "build_v2/audio/L2_2_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -24.3,
+        "raw_max_db": -4.8,
+        "gain_db": 7.5,
+        "final_mean_db": -20.0,
+        "final_max_db": -1.5,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L2_3_echo",
+      "chapter": "L2 · ERROR",
+      "loop_step": 2,
+      "time_label": "08:16  ·  CONNECTED",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "bridge_fix",
+      "pip": [
+        265.0,
+        285.0
+      ],
+      "caption": "Connected. Building the schematic now.",
+      "text": "Connected. Building the schematic now.",
+      "start": 34.074,
+      "end": 36.484,
+      "duration": 2.41,
+      "wav": "build_v2/audio/L2_3_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -28.3,
+        "raw_max_db": -11.9,
+        "gain_db": 11.3,
+        "final_mean_db": -20.2,
+        "final_max_db": -3.5,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L3_1_work",
+      "chapter": "L3 · SCHEMATIC",
+      "loop_step": 3,
+      "time_label": "08:16 → 08:22  (6m)",
+      "type": "work",
+      "duration": 2.3,
+      "pip": [
+        275.0,
+        625.0
+      ],
+      "work_title": "Placing LCSC parts, wiring & running ERC",
+      "work_sub": "Fast-forwarding ~6 minutes of live MCP calls...",
+      "start": 36.484,
+      "end": 38.784,
+      "wav": "build_v2/audio/L3_1_work.wav"
+    },
+    {
+      "id": "L3_2_echo",
+      "chapter": "L3 · SCHEMATIC",
+      "loop_step": 4,
+      "time_label": "08:22  ·  ERC PASS",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "schematic",
+      "pip": [
+        620.0,
+        690.0
+      ],
+      "caption": "Done with LCSC parts. Fixed a duplicate label — ERC 0/0.",
+      "text": "Done with official LCSC parts. I caught a duplicate net label, fixed it, and strict ERC passed.",
+      "start": 38.784,
+      "end": 44.291,
+      "duration": 5.507,
+      "wav": "build_v2/audio/L3_2_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -29.2,
+        "raw_max_db": -10.9,
+        "gain_db": 12.5,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L3_3_dev",
+      "chapter": "L3 · SCHEMATIC",
+      "loop_step": 6,
+      "time_label": "08:24  ·  NEXT",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "schematic",
+      "pip": [
+        690.0,
+        745.0
+      ],
+      "caption": "Nice. Build the PCB — export preview images, no UI.",
+      "text": "Nice catch. Now build the two-layer PCB — and export preview images so I never open the UI.",
+      "start": 44.291,
+      "end": 50.152,
+      "duration": 5.861,
+      "wav": "build_v2/audio/L3_3_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.8,
+        "raw_max_db": -5.0,
+        "gain_db": 7.1,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L4_1_echo",
+      "chapter": "L4 · PCB & IMAGES",
+      "loop_step": 2,
+      "time_label": "08:24  ·  STARTED",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "pcb_prompt",
+      "pip": [
+        748.0,
+        775.0
+      ],
+      "caption": "On it. Routing PCB, ground pour & 5 preview renders.",
+      "text": "On it. Routing the board, ground pour, and preview renders.",
+      "start": 50.152,
+      "end": 53.501,
+      "duration": 3.349,
+      "wav": "build_v2/audio/L4_1_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -27.6,
+        "raw_max_db": -10.8,
+        "gain_db": 10.7,
+        "final_mean_db": -20.0,
+        "final_max_db": -3.1,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L4_2_work",
+      "chapter": "L4 · PCB & IMAGES",
+      "loop_step": 3,
+      "time_label": "08:24 → 08:33  (9m)",
+      "type": "work",
+      "duration": 2.5,
+      "pip": [
+        765.0,
+        1320.0
+      ],
+      "work_title": "Laying out 2-layer PCB & rendering 5 previews",
+      "work_sub": "Fast-forwarding ~9 minutes of routing, DRC & checks...",
+      "start": 53.501,
+      "end": 56.001,
+      "wav": "build_v2/audio/L4_2_work.wav"
+    },
+    {
+      "id": "L4_3_echo",
+      "chapter": "L4 · PCB & IMAGES",
+      "loop_step": 4,
+      "time_label": "08:33  ·  DRC PASS",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "pcb_top",
+      "pip": [
+        1320.0,
+        1370.0
+      ],
+      "caption": "0 vias, DRC PASS. Fixed C1 polarity & double-mirrored logo.",
+      "text": "Zero vias, strict DRC passed. I also rotated C1 for polarity and fixed a double-mirrored bottom logo.",
+      "start": 56.001,
+      "end": 62.21,
+      "duration": 6.209,
+      "wav": "build_v2/audio/L4_3_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -27.8,
+        "raw_max_db": -10.3,
+        "gain_db": 11.1,
+        "final_mean_db": -19.9,
+        "final_max_db": -2.2,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L4_4_dev",
+      "chapter": "L4 · PCB & IMAGES",
+      "loop_step": 5,
+      "time_label": "08:34  ·  REVIEW",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "pcb_3d",
+      "pip": [
+        1425.0,
+        1555.0
+      ],
+      "caption": "All 5 renders look clean — without opening EasyEDA.",
+      "text": "Everything reads clearly — genuinely clean, all without opening EasyEDA.",
+      "start": 62.21,
+      "end": 67.136,
+      "duration": 4.926,
+      "wav": "build_v2/audio/L4_4_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -22.9,
+        "raw_max_db": -5.2,
+        "gain_db": 6.2,
+        "final_mean_db": -19.8,
+        "final_max_db": -2.0,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L5_1_dev",
+      "chapter": "L5 · EXPORT",
+      "loop_step": 1,
+      "time_label": "08:35  ·  REQUEST",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "export_prompt",
+      "pip": [
+        1540.0,
+        1560.0
+      ],
+      "caption": "Export the full manufacturing package.",
+      "text": "Export the full manufacturing package.",
+      "start": 67.136,
+      "end": 69.909,
+      "duration": 2.773,
+      "wav": "build_v2/audio/L5_1_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -24.9,
+        "raw_max_db": -6.7,
+        "gain_db": 8.0,
+        "final_mean_db": -20.1,
+        "final_max_db": -1.5,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L5_2_echo",
+      "chapter": "L5 · EXPORT",
+      "loop_step": 2,
+      "time_label": "08:35  ·  STARTED",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "export_prompt",
+      "pip": [
+        1555.0,
+        1572.0
+      ],
+      "caption": "Exporting Gerber, BOM, CPL, PDF, and 3D STEP.",
+      "text": "Exporting Gerber, BOM, CPL, PDF, and 3D STEP.",
+      "start": 69.909,
+      "end": 72.71,
+      "duration": 2.802,
+      "wav": "build_v2/audio/L5_2_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -28.6,
+        "raw_max_db": -12.2,
+        "gain_db": 11.7,
+        "final_mean_db": -20.1,
+        "final_max_db": -3.4,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L5_3_work",
+      "chapter": "L5 · EXPORT",
+      "loop_step": 3,
+      "time_label": "08:35 → 08:37  (2m)",
+      "type": "work",
+      "duration": 1.6,
+      "pip": [
+        1565.0,
+        1605.0
+      ],
+      "work_title": "Packaging & verifying manufacturing files",
+      "work_sub": "Decoding UTF-16 CSVs & chunking 9.4 MB STEP...",
+      "start": 72.71,
+      "end": 74.31,
+      "wav": "build_v2/audio/L5_3_work.wav"
+    },
+    {
+      "id": "L5_4_echo",
+      "chapter": "L5 · EXPORT",
+      "loop_step": 4,
+      "time_label": "08:37  ·  DONE",
+      "type": "talk",
+      "speaker": "ECHO",
+      "stage": "export_files",
+      "pip": [
+        1590.0,
+        1615.0
+      ],
+      "caption": "All verified — including a 9.4 MB 3D STEP file.",
+      "text": "All verified — including a 9.4 megabyte 3D STEP file.",
+      "start": 74.31,
+      "end": 77.988,
+      "duration": 3.677,
+      "wav": "build_v2/audio/L5_4_echo.wav",
+      "audio_qa": {
+        "raw_mean_db": -26.9,
+        "raw_max_db": -9.1,
+        "gain_db": 10.0,
+        "final_mean_db": -20.2,
+        "final_max_db": -2.1,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "L5_5_dev",
+      "chapter": "L5 · EXPORT",
+      "loop_step": 6,
+      "time_label": "08:37  ·  #PR SAMPLE",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "export_jlc",
+      "pip": [
+        1590.0,
+        1615.0
+      ],
+      "caption": "Ready for JLCPCB. (Sample sponsor slot for this series.)",
+      "text": "Ready for fabrication on JLCPCB. Note: this is a sample sponsor slot for our upcoming series.",
+      "start": 77.988,
+      "end": 84.208,
+      "duration": 6.22,
+      "wav": "build_v2/audio/L5_5_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.4,
+        "raw_max_db": -3.7,
+        "gain_db": 6.8,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "S8_dev",
+      "chapter": "SUMMARY",
+      "loop_step": 6,
+      "time_label": "26 MIN TOTAL",
+      "type": "talk",
+      "speaker": "DEV",
+      "stage": "summary",
+      "pip": [
+        1650.0,
+        1662.0
+      ],
+      "caption": "26 min, 0 EasyEDA UI. Full logs in repo. Next: AT16 UNO.",
+      "text": "Twenty-six minutes from prompt to verified manufacturing files. Full verbatim logs are in the repo. Next time, a real microcontroller board.",
+      "start": 84.208,
+      "end": 93.423,
+      "duration": 9.215,
+      "wav": "build_v2/audio/S8_dev.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.8,
+        "raw_max_db": -5.4,
+        "gain_db": 7.1,
+        "final_mean_db": -19.8,
+        "final_max_db": -1.5,
+        "retries": 0,
+        "ok": true
+      }
+    },
+    {
+      "id": "S9",
+      "chapter": "OUTRO",
+      "loop_step": 0,
+      "time_label": "ARLE.cc",
+      "type": "splash",
+      "image": "build/assets/splash_close.png",
+      "duration": 3.5,
+      "start": 93.423,
+      "end": 96.923,
+      "wav": null
+    }
+  ]
+}

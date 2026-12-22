@@ -1,0 +1,463 @@
+{
+  "voice": "DEV",
+  "omnivoice_url": "http://192.168.68.5:8000",
+  "total_duration": 227.217,
+  "qa_warnings": [],
+  "beats": [
+    {
+      "id": "S0",
+      "plate": "splash",
+      "image": "build/assets/splash_open.png",
+      "duration": 2.8,
+      "tag": "FIELD NOTES",
+      "start": 0.0,
+      "end": 2.8,
+      "wav": null
+    },
+    {
+      "id": "INTRO_1",
+      "plate": "exhibit_3d",
+      "tag": "FIELD NOTES  ·  AI PCB EXPERIMENT  ·  08:11–08:39 JST",
+      "badge": "TEST RUN  ·  555 LED BLINKER",
+      "caption": "This is an experiment in AI-driven PCB design using Google Antigravity IDE and EasyEDA Pro Desktop over MCP.",
+      "text": "This is an experiment in AI-driven PCB design, using Google Antigravity IDE and EasyEDA Pro Desktop connected over MCP.",
+      "start": 2.8,
+      "end": 10.879,
+      "duration": 8.079,
+      "wav": "build_v9/audio/INTRO_1.wav",
+      "audio_qa": {
+        "raw_mean_db": -24.6,
+        "raw_max_db": -5.5,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "INTRO_2",
+      "plate": "note",
+      "num": "PROLOGUE",
+      "title": "Twenty-six minutes to Gerber.\nBut that isn't the lesson.",
+      "sub": "A simple 555 timer LED blinker — and seven field notes from the session.",
+      "tag": "FIELD NOTES  ·  PROLOGUE",
+      "caption": "I built a simple 555 timer LED blinker. The board finished in twenty-six minutes — yet the real lessons are in the notes.",
+      "text": "I built a simple 555 timer LED blinker. The board finished in twenty-six minutes — yet the real lessons are in what happened between the prompts.",
+      "start": 10.879,
+      "end": 21.64,
+      "duration": 10.761,
+      "wav": "build_v9/audio/INTRO_2.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.2,
+        "raw_max_db": -4.9,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N1_doc",
+      "plate": "letter_dev1",
+      "highlight": [
+        1
+      ],
+      "tag": "00:14  ·  08:12 JST  ·  FROM: DEV",
+      "caption": "First, I ask Gemini to propose a plan — without giving detailed specs up front.",
+      "text": "First, I asked Gemini to propose a plan — deliberately keeping the early specification loose.",
+      "start": 21.64,
+      "end": 28.077,
+      "duration": 6.437,
+      "wav": "build_v9/audio/N1_doc.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.0,
+        "raw_max_db": -4.7,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N1_note",
+      "plate": "note",
+      "num": "NOTE 01",
+      "title": "Start loose.\nOver-specifying early creates contradictions.",
+      "sub": "Tight constraints look controllable, but often break mid-project.",
+      "tag": "NOTE 01  ·  PLANNING",
+      "caption": "Detailed specs early on feel controllable, but in practice they often introduce hidden contradictions mid-project.",
+      "text": "Giving detailed specs right away feels controllable. In practice, it often introduces hidden contradictions halfway through the project — letting the AI breathe early works better.",
+      "start": 28.077,
+      "end": 41.137,
+      "duration": 13.06,
+      "wav": "build_v9/audio/N1_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.7,
+        "raw_max_db": -3.2,
+        "final_mean_db": -20.0,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N2_doc",
+      "plate": "letter_gem1",
+      "highlight": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tag": "01:35  ·  08:13 JST  ·  FROM: GEMINI",
+      "caption": "Gemini came back with a sensible plan — maybe too detailed, too soon.",
+      "text": "Gemini came back with a sensible plan — honestly, a little too detailed for step one.",
+      "start": 41.137,
+      "end": 46.98,
+      "duration": 5.843,
+      "wav": "build_v9/audio/N2_doc.wav",
+      "audio_qa": {
+        "raw_mean_db": -25.1,
+        "raw_max_db": -5.6,
+        "final_mean_db": -20.0,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N2_note",
+      "plate": "note",
+      "num": "NOTE 02",
+      "title": "AI's real \"speed\" isn't execution.\nIt's skipping context to jump into details.",
+      "sub": "Once Gemini imagines a detailed design, steering it back is hard.",
+      "tag": "NOTE 02  ·  CONTEXT FIRST",
+      "caption": "Before picking resistor values, I wanted to review what this board is for and its UX. Current Gemini moves fast not just in typing speed, but by jumping straight into detailed design before sharing the premise.",
+      "text": "Before picking resistor values, I actually wanted to review what this board is for and its user experience. Current Gemini is fast — not just in execution speed, but in how quickly it skips shared context and jumps straight to detailed design.",
+      "start": 46.98,
+      "end": 63.654,
+      "duration": 16.674,
+      "wav": "build_v9/audio/N2_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.4,
+        "raw_max_db": -3.8,
+        "final_mean_db": -19.8,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N2_note2",
+      "plate": "note",
+      "num": "NOTE 02  ·  TAKEAWAY",
+      "title": "Front-load shared context\nbefore asking for a plan.",
+      "sub": "For this test run, I gave the go-ahead anyway — and paused between phases.",
+      "tag": "NOTE 02  ·  CONTEXT FIRST",
+      "caption": "Once Gemini pictures the details, changing course is surprisingly hard. Ideally, you feed it clear context before that first draft. Today, I let it run — stopping at clear checkpoints.",
+      "text": "Once Gemini pictures the details, changing course is surprisingly hard. Ideally, you invest in shared context before that first draft. For this test, I gave the go-ahead anyway, pausing between phases to limit rework.",
+      "start": 63.654,
+      "end": 78.789,
+      "duration": 15.135,
+      "wav": "build_v9/audio/N2_note2.wav",
+      "audio_qa": {
+        "raw_mean_db": -24.5,
+        "raw_max_db": -5.5,
+        "final_mean_db": -19.8,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "ERR_doc",
+      "plate": "letter_err",
+      "highlight": [
+        1
+      ],
+      "tag": "03:21  ·  08:15 JST  ·  BRIDGE ERROR",
+      "caption": "Quick detour: I forgot to start the local EasyEDA bridge script. That one's on me — started it, and we resumed.",
+      "text": "Quick detour: I forgot to launch the EasyEDA bridge script on Windows. That one was on me. I started it, asked Gemini to retry, and we resumed.",
+      "start": 78.789,
+      "end": 88.063,
+      "duration": 9.274,
+      "wav": "build_v9/audio/ERR_doc.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.8,
+        "raw_max_db": -2.9,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "SCH_img",
+      "plate": "exhibit_sch",
+      "tag": "10:27  ·  08:22 JST  ·  SCHEMATIC REVIEW",
+      "caption": "Six minutes later, the schematic is wired and passes strict ERC with zero errors and zero warnings.",
+      "text": "Six minutes later, the schematic was wired and passed strict ERC with zero errors and zero warnings.",
+      "start": 88.063,
+      "end": 95.024,
+      "duration": 6.961,
+      "wav": "build_v9/audio/SCH_img.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.7,
+        "raw_max_db": -5.8,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.7,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N3_note",
+      "plate": "note",
+      "num": "NOTE 03",
+      "title": "Give principles, not personal taste.",
+      "sub": "If you can't explain why a tweak matters, fix it yourself in EasyEDA.",
+      "tag": "NOTE 03  ·  PRINCIPLES",
+      "caption": "I could have asked Gemini to tidy the schematic layout — but vague aesthetic edits pollute its context. Instructions should be principles, not personal taste.",
+      "text": "I could have asked Gemini to tidy up the schematic layout, but vague cosmetic requests hurt its context. Instructions should be principles, not personal taste. If you can't clearly explain the reason, it's cleaner to nudge it directly in EasyEDA.",
+      "start": 95.024,
+      "end": 111.816,
+      "duration": 16.791,
+      "wav": "build_v9/audio/N3_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -24.1,
+        "raw_max_db": -4.4,
+        "final_mean_db": -20.0,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N4_doc",
+      "plate": "letter_dev3",
+      "highlight": [
+        0,
+        1,
+        2
+      ],
+      "tag": "12:37  ·  08:24 JST  ·  FROM: DEV",
+      "caption": "Next, I praise the schematic fix — and ask Gemini to finish the PCB without me opening EasyEDA, using preview images instead.",
+      "text": "Next, I explicitly confirmed the fix looked good — and asked Gemini to finish the PCB without me opening EasyEDA, exporting preview images instead.",
+      "start": 111.816,
+      "end": 121.886,
+      "duration": 10.07,
+      "wav": "build_v9/audio/N4_doc.wav",
+      "audio_qa": {
+        "raw_mean_db": -24.0,
+        "raw_max_db": -4.4,
+        "final_mean_db": -19.8,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N4_note",
+      "plate": "note",
+      "num": "NOTE 04",
+      "title": "Explicitly confirm what is right.",
+      "sub": "Reassuring the model keeps deep reasoning out of self-doubt loops.",
+      "tag": "NOTE 04  ·  DIRECTION",
+      "caption": "I'm still not sure whether praising AI helps in general. Yet during deep tasks, Gemini tends to spiral asking if it made a mistake — so stating clearly 'this part is correct' keeps it moving.",
+      "text": "I'm still unsure whether praising an AI helps in general. What I have noticed is that during deep reasoning, Gemini can spiral wondering if its own work is wrong. Saying explicitly 'what you did is correct' keeps it anchored.",
+      "start": 121.886,
+      "end": 137.377,
+      "duration": 15.491,
+      "wav": "build_v9/audio/N4_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -22.7,
+        "raw_max_db": -5.0,
+        "final_mean_db": -19.7,
+        "final_max_db": -1.8,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "PCB_work",
+      "plate": "obs_clip",
+      "pip": [
+        765.0,
+        1320.0
+      ],
+      "duration": 5.545,
+      "tag": "12:37 → 22:07  ·  9 MIN LIVE CAPTURE",
+      "caption": "Nine minutes of live MCP execution — layout, routing, DRC, and five rendered previews.",
+      "text": "Nine minutes later, the layout, routing, DRC, and five preview images came back.",
+      "start": 137.377,
+      "end": 142.922,
+      "wav": "build_v9/audio/PCB_work.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.2,
+        "raw_max_db": -4.6,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "PCB_2d",
+      "plate": "exhibit_2d",
+      "tag": "22:07  ·  08:33 JST  ·  PCB PREVIEW",
+      "caption": "Forty by twenty-five millimeters, zero vias, solid ground pour, and a mirror-fixed bottom logo.",
+      "text": "Forty by twenty-five millimeters, zero vias, solid bottom ground pour, and a mirror-fixed bottom logo.",
+      "start": 142.922,
+      "end": 150.074,
+      "duration": 7.151,
+      "wav": "build_v9/audio/PCB_2d.wav",
+      "audio_qa": {
+        "raw_mean_db": -22.5,
+        "raw_max_db": -3.5,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N5_note",
+      "plate": "note",
+      "num": "NOTE 05",
+      "title": "AI hardware work is a\nhyper-speed waterfall.",
+      "sub": "Unspoken requirements early on often become unfixable later.",
+      "tag": "NOTE 05  ·  PROCESS",
+      "caption": "As a project grows toward real UX and marketing, unspoken assumptions pile up fast. Even though AI feels easy to rerun, treat it as a hyper-speed waterfall model.",
+      "text": "As a project grows toward real products, non-verbal assumptions like usability and marketing pile up fast. Gemini makes reruns feel cheap, yet it's safer to treat the whole flow as a hyper-speed waterfall model. Anything left unspoken early often becomes unfixable later.",
+      "start": 150.074,
+      "end": 168.825,
+      "duration": 18.751,
+      "wav": "build_v9/audio/N5_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.7,
+        "raw_max_db": -5.4,
+        "final_mean_db": -19.7,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "OUT_files",
+      "plate": "exhibit_files",
+      "tag": "25:56  ·  08:37 JST  ·  MANUFACTURING PACKAGE",
+      "caption": "Gerber, BOM, CPL, PDFs, and a 9.4 MB 3D STEP — exported and verified.",
+      "text": "With one final prompt, Gemini exported and verified Gerber, BOM, CPL, PDFs, and a 9.4 megabyte 3D STEP file.",
+      "start": 168.825,
+      "end": 176.615,
+      "duration": 7.79,
+      "wav": "build_v9/audio/OUT_files.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.0,
+        "raw_max_db": -2.7,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N6_doc",
+      "plate": "letter_fixes",
+      "highlight": [
+        0,
+        3,
+        4
+      ],
+      "tag": "25:56  ·  08:37 JST  ·  SELF-CHECKS & FIXES",
+      "caption": "Look closely at the self-checks list. Gemini caught polarity rotation and a double-mirrored logo on its own.",
+      "text": "Look closely at the list of fixes Gemini made along the way — rotating C1 for polarity, and correcting a double-mirrored bottom logo.",
+      "start": 176.615,
+      "end": 185.659,
+      "duration": 9.044,
+      "wav": "build_v9/audio/N6_doc.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.2,
+        "raw_max_db": -3.9,
+        "final_mean_db": -19.8,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N6_note",
+      "plate": "note",
+      "num": "NOTE 06",
+      "title": "Self-fixed warnings are\na warning sign — not just magic.",
+      "sub": "Ask why a polarity reversal happened in the first place.",
+      "tag": "NOTE 06  ·  ROOT CAUSE",
+      "caption": "Having the AI fix warnings automatically is helpful — yet it's also a caution flag. Why did a polarity reversal happen at all? It points back to missing upstream reviews.",
+      "text": "Having Gemini catch and fix warnings automatically is genuinely helpful. Still, for a real project, it's also a warning sign. Ask why a polarity reversal happened at all — it usually points back to weak upstream reviews or structure.",
+      "start": 185.659,
+      "end": 201.508,
+      "duration": 15.849,
+      "wav": "build_v9/audio/N6_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.1,
+        "raw_max_db": -4.1,
+        "final_mean_db": -19.8,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "JLC_note",
+      "plate": "exhibit_jlc",
+      "tag": "SERIES NOTE  ·  #PR SAMPLE SLOT",
+      "caption": "Note for this test video: this placeholder shows where a sponsor mention like JLCPCB would sit in the real series.",
+      "text": "Just a quick note for this test video: this card shows where a sponsor mention like JLCPCB would sit in the real series.",
+      "start": 201.508,
+      "end": 209.595,
+      "duration": 8.086,
+      "wav": "build_v9/audio/JLC_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -24.2,
+        "raw_max_db": -4.9,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "N7_note",
+      "plate": "note_final",
+      "num": "NOTE 07",
+      "title": "The speed is undeniable.\nNow the craft is ours.",
+      "sub": "Prompting is just the start — upstream clarity and physical verification are the skill.",
+      "tag": "27:42  ·  08:39 JST  ·  CLOSING",
+      "caption": "Even with every caveat, reaching verified manufacturing files this fast is astonishing. From here, how well we wield it is completely up to our craft. Full verbatim logs are in the repo.",
+      "text": "Even with every caveat, finishing this fast is honestly astonishing. From here, how well we wield this speed comes down to our own engineering craft. Full verbatim logs are in the repo. Thanks for watching.",
+      "start": 209.595,
+      "end": 223.817,
+      "duration": 14.223,
+      "wav": "build_v9/audio/N7_note.wav",
+      "audio_qa": {
+        "raw_mean_db": -23.7,
+        "raw_max_db": -3.7,
+        "final_mean_db": -19.9,
+        "final_max_db": -1.5,
+        "retries": 1,
+        "ok": true
+      }
+    },
+    {
+      "id": "S9",
+      "plate": "splash",
+      "image": "build/assets/splash_close.png",
+      "duration": 3.4,
+      "tag": "ARLE.cc",
+      "start": 223.817,
+      "end": 227.217,
+      "wav": null
+    }
+  ]
+}

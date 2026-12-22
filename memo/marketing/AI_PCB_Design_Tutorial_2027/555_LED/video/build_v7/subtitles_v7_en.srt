@@ -1,0 +1,135 @@
+1
+00:00:02,920 --> 00:00:09,291
+[MINA] Welcome to ARLE.cc. Today we're watching a 26-minute match between DEV and Gemini — with no EasyEDA UI opened.
+
+2
+00:00:09,631 --> 00:00:15,177
+[HANK] A classic 555 LED blinker board. Watch closely how each instruction shapes the final Gerber files.
+
+3
+00:00:15,657 --> 00:00:21,713
+[DEV] Propose a simple 555 blinker plan first: power input, key parts, blink rate, and board size.
+
+4
+00:00:22,053 --> 00:00:24,440
+[Gemini] Understood. Putting together a minimal plan.
+
+5
+00:00:24,780 --> 00:00:28,094
+[MINA] Why ask for a plan first instead of going straight to the PCB?
+
+6
+00:00:28,434 --> 00:00:34,335
+[HANK] In real PCB design, reviewing a spec list takes seconds — fixing a bad layout takes hours. That's a solid safety gate.
+
+7
+00:00:36,595 --> 00:00:43,508
+[Gemini] Plan ready: through-hole NE555P, five-volt header, roughly one hertz blink, on a 40 by 25 millimeter board.
+
+8
+00:00:43,968 --> 00:00:45,962
+[MINA] How should we evaluate this proposal?
+
+9
+00:00:46,302 --> 00:00:52,892
+[HANK] The RC math hits 0.99 hertz, decoupling caps are included, and through-hole parts keep assembly simple. Safe to proceed.
+
+10
+00:00:53,492 --> 00:00:58,703
+[DEV] Plan approved. Build the schematic first, run strict ERC, and pause before PCB layout.
+
+11
+00:00:59,183 --> 00:01:02,697
+[Gemini] Error: cannot reach the EasyEDA Pro bridge on port 3030.
+
+12
+00:01:03,037 --> 00:01:05,051
+[MINA] Whoa — red screen! What happened here?
+
+13
+00:01:05,391 --> 00:01:11,987
+[HANK] Classic setup mistake: the local bridge script wasn't started on Windows. Always verify port 3030 before a session.
+
+14
+00:01:12,587 --> 00:01:17,222
+[DEV] Bridge is running and EasyEDA is connected. Resume the schematic and run ERC.
+
+15
+00:01:17,562 --> 00:01:19,605
+[Gemini] Connected. Creating the schematic now.
+
+16
+00:01:22,345 --> 00:01:27,734
+[Gemini] Schematic complete. I fixed a duplicate net label warning, and strict ERC passed with zero errors.
+
+17
+00:01:28,194 --> 00:01:32,223
+[MINA] Zero errors sounds great — anything we should still inspect manually?
+
+18
+00:01:32,563 --> 00:01:39,111
+[HANK] Check polarity and readability. Functionally it's solid, though one connector label overlaps slightly — fine for a prototype.
+
+19
+00:01:39,711 --> 00:01:45,382
+[DEV] Build the 40 by 25 millimeter PCB, run DRC, and export preview images — no EasyEDA UI.
+
+20
+00:01:45,722 --> 00:01:49,387
+[Gemini] Acknowledged. Routing the board and generating five preview images.
+
+21
+00:01:49,727 --> 00:01:53,190
+[MINA] Why ask for five preview images instead of trusting the DRC pass?
+
+22
+00:01:53,530 --> 00:01:59,503
+[HANK] DRC checks copper clearances, not human readability. It won't tell you if silkscreen text is upside down or mirrored.
+
+23
+00:02:02,563 --> 00:02:08,924
+[Gemini] PCB complete: zero vias and strict DRC passing. I rotated C1 for polarity and fixed a double-mirrored bottom logo.
+
+24
+00:02:09,384 --> 00:02:13,358
+[MINA] That bottom logo fix sounds huge — how should we read these two renders?
+
+25
+00:02:13,698 --> 00:02:20,401
+[HANK] Brilliant catch. Verify text reads forward on the mirrored bottom view, and match the capacitor stripe away from plus. Both pass.
+
+26
+00:02:21,001 --> 00:02:24,660
+[DEV] Export Gerber, BOM, CPL, PDF, and 3D STEP. Verify all files.
+
+27
+00:02:25,000 --> 00:02:27,970
+[Gemini] Exporting and verifying the manufacturing package now.
+
+28
+00:02:28,310 --> 00:02:31,267
+[MINA] Why specifically ask it to verify the exported files?
+
+29
+00:02:31,607 --> 00:02:38,480
+[HANK] Exports often fail silently — wrong text encoding, missing drill layers, or truncated STEP files. Verification saves a wasted order.
+
+30
+00:02:40,740 --> 00:02:46,303
+[Gemini] All files verified: Gerber zip, UTF-8 BOM and CPL, review PDFs, and a 9.4 megabyte 3D STEP file.
+
+31
+00:02:46,763 --> 00:02:50,108
+[MINA] So we're ready to upload to a fab like JLCPCB — what's the caveat?
+
+32
+00:02:50,448 --> 00:02:56,798
+[HANK] Double-check CSV delimiters before ordering. And note: this banner is a sample sponsor slot for our 2027 series.
+
+33
+00:02:57,258 --> 00:03:01,816
+[MINA] Twenty-six minutes and zero EasyEDA UI. What's the big takeaway from this match?
+
+34
+00:03:02,156 --> 00:03:08,530
+[HANK] Prompting isn't magic — checkpoints and reviews are. Full prompt logs are in the repo. Next up: a real microcontroller board.
