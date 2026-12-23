@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12.0 -6.0 88.0 65.34" width="1600" height="1188">
+  <rect x="-12.0" y="-6.0" width="88.0" height="65.34" fill="#FFFFFF"/>
+  <!-- Arduino UNO-shaped PCB silhouette -->
+  <g id="uno-silhouette">
+    <polygon points="0.00,0.00 66.04,0.00 66.04,12.95 68.58,15.49 68.58,48.26 66.04,50.80 66.04,53.34 0.00,53.34" fill="#12151C"/>
+    <rect x="-6.35" y="9.50" width="16.40" height="12.10" rx="0.8" fill="#12151C"/>
+    <rect x="-1.90" y="40.20" width="14.50" height="9.00" rx="0.8" fill="#12151C"/>
+    <!-- Subtle connector seam lines -->
+    <line x1="0.0" y1="10.30" x2="0.0" y2="20.80" stroke="#FFFFFF" stroke-width="0.35" opacity="0.28"/>
+    <line x1="0.0" y1="41.00" x2="0.0" y2="48.40" stroke="#FFFFFF" stroke-width="0.35" opacity="0.28"/>
+    <!-- Mounting holes (M3 / 3.2 mm) -->
+    <circle cx="13.97" cy="50.80" r="1.60" fill="#FFFFFF"/>
+    <circle cx="15.24" cy="2.54" r="1.60" fill="#FFFFFF"/>
+    <circle cx="66.04" cy="45.72" r="1.60" fill="#FFFFFF"/>
+    <circle cx="66.04" cy="17.78" r="1.60" fill="#FFFFFF"/>
+    <!-- Pin header silhouette dots -->
+    <circle cx="18.80" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="21.34" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="23.88" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="26.42" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="28.96" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="31.50" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="34.04" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="36.58" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="39.12" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="41.66" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="45.60" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="48.14" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="50.68" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="53.22" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="55.76" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="58.30" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="60.84" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="63.38" cy="2.54" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="28.00" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="30.54" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="33.08" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="35.62" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="38.16" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="40.70" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="43.24" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="45.78" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="50.80" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="53.34" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="55.88" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="58.42" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="60.96" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="63.50" cy="50.80" r="0.62" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="60.96" cy="25.40" r="0.58" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="63.50" cy="25.40" r="0.58" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="60.96" cy="27.94" r="0.58" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="63.50" cy="27.94" r="0.58" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="60.96" cy="30.48" r="0.58" fill="#FFFFFF" opacity="0.45"/>
+    <circle cx="63.50" cy="30.48" r="0.58" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="19.5" y="12.0" width="35.0" height="29.34" rx="2.0" fill="none" stroke="#F2E700" stroke-width="0.55" stroke-dasharray="2.2,1.8" opacity="0.55"/>
+    <text x="37.0" y="34.2" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="24.5" fill="#F2E700">?</text>
+  </g>
+</svg>
