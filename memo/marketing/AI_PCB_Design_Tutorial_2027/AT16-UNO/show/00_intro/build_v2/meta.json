@@ -1,0 +1,223 @@
+{
+  "id": "00_intro",
+  "version": "v2",
+  "pattern": "DEV 1-voice x (THINK -> POST -> WORK -> RESULT -> ARTIFACT)",
+  "source_video": "2026-12-23 18-15-25.mkv",
+  "duration_sec": 213.751,
+  "segments": 26,
+  "mix_audio": {
+    "mean_db": -21.2,
+    "max_db": -1.5
+  },
+  "voice_qa": [
+    {
+      "id": "L1_THINK",
+      "card": "think",
+      "duration": 8.4684,
+      "raw_mean_db": -22.8,
+      "raw_max_db": -2.5,
+      "final_mean_db": -21.6,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L1_POST",
+      "card": "post",
+      "duration": 5.2775,
+      "raw_mean_db": -24.3,
+      "raw_max_db": -6.1,
+      "final_mean_db": -19.9,
+      "final_max_db": -1.6,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L1_RESULT",
+      "card": "result",
+      "duration": 9.7645,
+      "raw_mean_db": -23.3,
+      "raw_max_db": -4.2,
+      "final_mean_db": -20.2,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L2_THINK",
+      "card": "think",
+      "duration": 6.7433,
+      "raw_mean_db": -23.1,
+      "raw_max_db": -4.8,
+      "final_mean_db": -19.9,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L2_POST",
+      "card": "post",
+      "duration": 3.3412,
+      "raw_mean_db": -23.6,
+      "raw_max_db": -4.2,
+      "final_mean_db": -20.9,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L2_RESULT",
+      "card": "result",
+      "duration": 7.3039,
+      "raw_mean_db": -24.0,
+      "raw_max_db": -4.6,
+      "final_mean_db": -20.6,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L3_THINK",
+      "card": "think",
+      "duration": 12.8719,
+      "raw_mean_db": -23.7,
+      "raw_max_db": -2.5,
+      "final_mean_db": -22.3,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L3_POST",
+      "card": "post",
+      "duration": 7.8722,
+      "raw_mean_db": -23.9,
+      "raw_max_db": -3.3,
+      "final_mean_db": -21.9,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L3_RESULT",
+      "card": "result",
+      "duration": 15.258,
+      "raw_mean_db": -24.2,
+      "raw_max_db": -5.1,
+      "final_mean_db": -20.2,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L4_THINK",
+      "card": "think",
+      "duration": 16.8132,
+      "raw_mean_db": -23.3,
+      "raw_max_db": -2.9,
+      "final_mean_db": -21.5,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L4_POST",
+      "card": "post",
+      "duration": 11.6037,
+      "raw_mean_db": -23.1,
+      "raw_max_db": -4.3,
+      "final_mean_db": -20.0,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L4_RESULT",
+      "card": "result",
+      "duration": 13.4476,
+      "raw_mean_db": -23.5,
+      "raw_max_db": -5.3,
+      "final_mean_db": -19.6,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L5_THINK",
+      "card": "think",
+      "duration": 10.9727,
+      "raw_mean_db": -23.7,
+      "raw_max_db": -2.8,
+      "final_mean_db": -22.1,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L5_POST",
+      "card": "post",
+      "duration": 9.7198,
+      "raw_mean_db": -23.5,
+      "raw_max_db": -2.5,
+      "final_mean_db": -22.1,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L5_RESULT",
+      "card": "result",
+      "duration": 11.6551,
+      "raw_mean_db": -23.6,
+      "raw_max_db": -5.2,
+      "final_mean_db": -19.7,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L6_THINK",
+      "card": "think",
+      "duration": 9.3043,
+      "raw_mean_db": -23.3,
+      "raw_max_db": -3.4,
+      "final_mean_db": -21.2,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L6_POST",
+      "card": "post",
+      "duration": 4.8124,
+      "raw_mean_db": -22.4,
+      "raw_max_db": -3.3,
+      "final_mean_db": -20.5,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "L6_RESULT",
+      "card": "result",
+      "duration": 10.3027,
+      "raw_mean_db": -24.6,
+      "raw_max_db": -6.0,
+      "final_mean_db": -19.8,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "CLOSING_THINK",
+      "card": "think_final",
+      "duration": 16.2808,
+      "raw_mean_db": -23.1,
+      "raw_max_db": -3.9,
+      "final_mean_db": -20.6,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    }
+  ]
+}

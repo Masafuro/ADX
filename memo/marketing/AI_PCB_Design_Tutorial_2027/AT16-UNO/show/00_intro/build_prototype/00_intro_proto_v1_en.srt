@@ -1,0 +1,23 @@
+1
+00:00:03,160 --> 00:00:13,157
+We start G0 by handing the agent our ANDON cheat sheet from GitHub Gist — one gate at a time, stop and call me on anything awkward instead of brute-forcing.
+
+2
+00:00:17,167 --> 00:00:27,760
+Next, a quick connectivity check to EasyEDA Pro over MCP. The bridge is healthy and the version matches — so we're ready to talk concept before opening any schematic.
+
+3
+00:00:31,770 --> 00:00:50,542
+Instead of jumping straight into a design, I asked what feels wrong with putting an ATtiny1616 in an UNO footprint. It immediately caught the pin deficit, the PA0 UPDI trade-off, and even conflicting web snippets — flagging the official datasheet check before drawing anything.
+
+4
+00:00:56,552 --> 00:01:10,555
+I proposed CH342K for simultaneous UPDI and serial over USB-C, plus fixed 5-volt power and PCBA assembly. It confirmed the fit — and warned not to put LEDs on the UPDI channel, since leakage breaks signaling.
+
+5
+00:01:16,065 --> 00:01:29,936
+I wasn't sure whether Rev1 or Rev2 mattered for the header layout, so I just said so honestly. It explained the mechanical layouts are identical — only the old USB bridge changed — and drafted our G0 concept file.
+
+6
+00:01:34,946 --> 00:01:50,203
+Rather than dragging G0 out with tiny choices like VIN, AREF, or exact N.C. pins, we parked them in discussion.md to decide alongside the official datasheets. That closes concept drafting cleanly — ready for datasheets and the parts shelf.

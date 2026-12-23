@@ -1,0 +1,75 @@
+1
+00:00:00,140 --> 00:00:08,168
+First, I want to give Gemini our workflow guidelines from GitHub Gist, and have it review the rules before we touch anything.
+
+2
+00:00:08,608 --> 00:00:13,445
+I shared the Gist link and asked it to download and read the English cheat sheet.
+
+3
+00:00:16,485 --> 00:00:25,812
+Gemini downloaded the sheet, summarized the Golden Rules — including stopping instead of brute-forcing — and offered to check EasyEDA Pro MCP next.
+
+4
+00:00:26,252 --> 00:00:32,555
+Before getting into the board idea, let's make sure the EasyEDA Pro MCP bridge is actually alive.
+
+5
+00:00:32,995 --> 00:00:35,896
+I asked it to run a quick connectivity check.
+
+6
+00:00:38,936 --> 00:00:45,800
+Gemini reported the bridge is connected and healthy, with matching versions and an active session ready to go.
+
+7
+00:00:46,240 --> 00:00:58,672
+AIs like Gemini naturally try to follow us — which easily turns them into yes-men. Right at the start, I deliberately ask for pushback. It's a simple habit that prevents real trouble down the road.
+
+8
+00:00:59,112 --> 00:01:06,544
+I pitched an ATtiny1616-MNR UNO-compatible board — and asked first for any concerns or awkward points.
+
+9
+00:01:09,784 --> 00:01:24,602
+Gemini came back with a sharp list: a pin deficit of 17 usable GPIOs versus 22 UNO signals, the PA0 UPDI-versus-RESET trade-off, and even an Andon flag to verify conflicting web snippets against the official datasheet.
+
+10
+00:01:25,042 --> 00:01:41,415
+Here is where philosophy and personal taste come in — this is where originality lives. From past builds, I simply like the ATtiny1616 and CH342K combo, so I'm keeping the whole board simple around it. Honestly, that's pure personal taste.
+
+11
+00:01:41,855 --> 00:01:53,019
+I answered with our direction: original UNO form factor at 5 volts, CH342K over one USB-C port, and JLCPCB PCBA — and asked if CH342K solves the PA0 issue.
+
+12
+00:01:57,659 --> 00:02:10,667
+Gemini confirmed CH342K solves simultaneous UPDI and serial without Optiboot — but noted PA0 still can't act as hardware RESET, and warned not to put LEDs on UART1 because leakage breaks UPDI.
+
+13
+00:02:11,107 --> 00:02:21,640
+I knew R3 added extra pins, but honestly I didn't know whether Rev1 or Rev2 was better. Rather than guessing, I just admitted I didn't know and asked for advice.
+
+14
+00:02:22,080 --> 00:02:31,374
+I locked RESET as N.C., kept the 3.3-volt rail, approved the LEDs, asked for advice on Rev1 versus Rev2, and asked it to draft the concept doc.
+
+15
+00:02:35,814 --> 00:02:47,029
+Gemini explained Rev1 and Rev2 are mechanically identical with the same 6-6-8-8 headers — only the old USB bridge changed — and saved our draft concept document.
+
+16
+00:02:47,469 --> 00:02:56,333
+The big shape is solid now. Rather than dragging G0 out on small picks like VIN or AREF, I wanted to park them separately and keep moving.
+
+17
+00:02:56,773 --> 00:03:01,145
+I asked Gemini to park the remaining open choices in discussion.md.
+
+18
+00:03:05,085 --> 00:03:14,948
+Gemini moved every open choice and datasheet check into discussion.md and linked it from the concept doc — ready for datasheets and the parts shelf next.
+
+19
+00:03:17,588 --> 00:03:33,429
+So far, Gemini isn't holding back on pointing out what I haven't thought through — that's a really good sign. On the flip side, the moment an AI starts saying 'yes, yes' to everything, it's probably time to reset the context. Luckily, we're not there yet.

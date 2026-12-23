@@ -8,11 +8,12 @@ Google Antigravity IDE × EasyEDA Pro（MCP 連携）で進める PCB 設計チ�
 
 ---
 
-## ドキュメント（2 本柱）
+## ドキュメント（3 本柱）
 
 | ファイル | 役割 |
 | :--- | :--- |
 | [show_bible.md](./show_bible.md) | **番組バイブル** — コンセプト・フォーマットの鉄則・トーン・アンチパターン・公開基準（「何を作るか」） |
+| [script_template.md](./script_template.md) | **台本作りの型** — `DEV` 1 声独白 × `THINK → POST → WORK → RESULT → ARTIFACT`（`FROM: DEV/GEMINI` 原文抜粋） |
 | [production_manual.md](./production_manual.md) | **制作マニュアル** — 標準 9 ステップ・OmniVoice 自動音量 QA・セキュリティ・チェックリスト（「どう作るか」） |
 
 ---

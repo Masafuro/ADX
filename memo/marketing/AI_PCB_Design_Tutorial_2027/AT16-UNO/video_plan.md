@@ -10,7 +10,7 @@
   - [production_manual.md](../production_manual.md)（標準 9 ステップ・OmniVoice 音声 QA 規定）
   - **ANDON 開発チートシート（Public Gist・EN / JA）**: https://gist.github.com/Masafuro/6642a8a8c2622ace4edcfb3324fbb6be（ローカル原本: [EN](../ANDON_PCB_CHEATSHEET_EN.md) / [JA](../ANDON_PCB_CHEATSHEET_JA.md)）
 
-> **公開衛生ルール**: 本ファイルは Git 管理対象のため、未承認のスポンサー固有情報・専用リンク・条件・メール原文は記載しない。個別スポンサー枠はローカル `_private/` 管理の差し替えチャンクとして、マニフェスト経由でのみ合成する。
+> **公開衛生ルール**: 本ファイルは Git 管理対象のため、先方メール原文・専用リンク・クーポン条件等の個別契約情報は `_private/` 側で管理する。**JLCPCB スポンサーシップ自体は認可済み**（`01_credit` 枠および発注パートをマニフェスト経由で合成する）。
 
 ---
 
@@ -56,7 +56,7 @@
 | # | チャンク ID | 対応 Gate | 区分 / 主ツール | 尺目安 | 見どころ・ねらい | 状態 |
 | :---: | :--- | :---: | :--- | :---: | :--- | :---: |
 | `00` | `splash_open` | — | 共通資産（黒） | `2.80s` | `ARLE.cc` オープニング（シリーズ汎用） | ✅ 作成済 |
-| `01` | `sponsor_credit` | — | 任意／`_private/` 差替枠 | 可変 | 提供クレジット枠（承認時のみマニフェスト合成） | 枠定義済 |
+| `01` | `sponsor_credit` | — | JLCPCB 認可済み／`_private/` 差替枠（`01_credit_v2_en.mp4`） | `7.36s` | 提供クレジット枠（白背景・`ECHO` 英語 2 文・マニフェスト合成） | ✅ 作成済 |
 | `02` | `intro_gist` | — | EP 固有（最後に B-roll 本組み） | `~71.6s` | `video_concept.md` の前提＋ **抜粋＆Public Gist 案内** | 🟡 音声済・映像後日 |
 | `03` | `g0_g1_design` | `G0–G1` | Antigravity | 本編 | 仕様の揺らぎ整理・意思決定・部品棚・頁分割・記名規約 | ⬜ 未収録 |
 | `04` | `g2_schematic` | `G2` | Antigravity → **EasyEDA Pro** | 本編 | **EasyEDA 見せ場①**：PBP 回路図作成・原本レビュー | ⬜ 未収録 |

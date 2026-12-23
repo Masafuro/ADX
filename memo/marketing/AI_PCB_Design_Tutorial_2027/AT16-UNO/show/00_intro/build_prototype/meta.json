@@ -1,0 +1,81 @@
+{
+  "id": "00_intro_proto",
+  "version": "v1",
+  "source_video": "2026-12-23 18-15-25.mkv",
+  "source_duration_sec": 1812.67,
+  "duration_sec": 113.075,
+  "segments": 13,
+  "mix_audio": {
+    "mean_db": -22.4,
+    "max_db": -1.5
+  },
+  "voice_qa": [
+    {
+      "id": "B1_GIST",
+      "duration": 10.507,
+      "raw_mean_db": -24.2,
+      "raw_max_db": -3.2,
+      "final_mean_db": -22.2,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "B2_MCP",
+      "duration": 11.1028,
+      "raw_mean_db": -23.8,
+      "raw_max_db": -5.1,
+      "final_mean_db": -19.9,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "B3_CONCERNS",
+      "duration": 19.2817,
+      "raw_mean_db": -23.6,
+      "raw_max_db": -2.6,
+      "final_mean_db": -22.5,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "B4_CH342K",
+      "duration": 14.5133,
+      "raw_mean_db": -24.2,
+      "raw_max_db": -5.3,
+      "final_mean_db": -20.0,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "B5_HONEST",
+      "duration": 14.3805,
+      "raw_mean_db": -23.2,
+      "raw_max_db": -3.0,
+      "final_mean_db": -21.4,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    },
+    {
+      "id": "B6_PARK",
+      "duration": 15.7591,
+      "raw_mean_db": -23.3,
+      "raw_max_db": -3.3,
+      "final_mean_db": -21.2,
+      "final_max_db": -1.5,
+      "tries": 1,
+      "ok": true
+    }
+  ],
+  "privacy_blur_box": [
+    355,
+    115,
+    650,
+    120
+  ],
+  "privacy_blur_from_sec": 1340.0
+}
