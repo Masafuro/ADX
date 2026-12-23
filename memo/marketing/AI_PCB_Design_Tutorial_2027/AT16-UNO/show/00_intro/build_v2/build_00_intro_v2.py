@@ -41,10 +41,10 @@ FRAMES_DIR = HERE / "frames"
 CARDS_DIR = HERE / "cards"
 SEGS_DIR = HERE / "segments"
 
-OUT_MP4 = HERE / "00_intro_v3_en.mp4"
+OUT_MP4 = HERE / "00_intro_v4_en.mp4"
 OUT_SRT_EN = HERE / "00_intro_v2_en.srt"
 OUT_SRT_JA = HERE / "00_intro_v2_ja.srt"
-META_JSON = HERE / "meta.json"
+META_JSON = HERE / "meta_v4.json"
 
 OMNIVOICE_URL = "http://192.168.68.5:8000"
 VOICE_ZIP = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/Omnivoice/DEV.omnicast-voice.zip")
@@ -75,6 +75,7 @@ F_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 F_MONO_B = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 F_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
+F_LORA_IT = str(HERE.parents[3] / "assets" / "fonts" / "lora" / "Lora-Italic.ttf")
 
 PRIVACY_BLUR_BOX = (355, 115, 650, 120)
 TOTAL_SRC = 1812.67
@@ -344,9 +345,12 @@ def synthesize_all() -> list[dict]:
     return qa
 
 
-def fnt(path: str, size: int):
+def fnt(path: str, size: int, weight: int | None = None):
     from PIL import ImageFont
-    return ImageFont.truetype(path, size)
+    font = ImageFont.truetype(path, size)
+    if weight is not None:
+        font.set_variation_by_axes([weight])
+    return font
 
 
 def draw_badge(d, x: int, y: int, text: str, bg: tuple, fg: tuple, size: int = 17, pad_x: int = 13, pad_y: int = 5) -> int:
@@ -453,15 +457,22 @@ def build_card(freeze_png: Path, st: dict, progress: float, out_png: Path) -> No
         bx_end = draw_badge(d, cx0 + 36, cy0 + 22, badge_txt, badge_bg, badge_fg, size=18, pad_x=16, pad_y=4)
         d.text((bx_end + 22, cy0 + 27), st["tag"], font=fnt(F_MONO_B, 21), fill=header_fg + (255,))
 
-        # Bold single thesis headline + clean subline (true v9 NOTE style!)
-        f_title = fnt(F_BOLD, 56)
-        wrapped_t = textwrap.wrap(st["title"], width=30)
-        ty = cy0 + 204 if len(wrapped_t) == 1 else cy0 + 168
+        # Editorial quote style: subtle oversized opening mark + Lora SemiBold Italic thesis + upright sans subline
+        q_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        qd = ImageDraw.Draw(q_layer)
+        f_quote = fnt(F_LORA_IT, 230, weight=700)
+        qd.text((cx0 + 50, cy0 + 82), "\u201c", font=f_quote, fill=header_bg + (44,))
+        canvas = Image.alpha_composite(canvas, q_layer)
+        d = ImageDraw.Draw(canvas)
+
+        f_title = fnt(F_LORA_IT, 62, weight=600)
+        wrapped_t = textwrap.wrap(st["title"], width=34)
+        ty = cy0 + 216 if len(wrapped_t) == 1 else cy0 + 180
         for ln in wrapped_t:
-            d.text((cx0 + 82, ty), ln, font=f_title, fill=INK + (255,))
-            ty += 76
-        d.line([(cx0 + 82, ty + 18), (cx0 + 420, ty + 18)], fill=header_bg + (255,), width=6)
-        d.text((cx0 + 82, ty + 52), st["sub"], font=fnt(F_REG, 32), fill=INK_SEC + (255,))
+            d.text((cx0 + 108, ty), ln, font=f_title, fill=INK + (255,))
+            ty += 82
+        d.line([(cx0 + 108, ty + 20), (cx0 + 448, ty + 20)], fill=header_bg + (255,), width=5)
+        d.text((cx0 + 108, ty + 54), st["sub"], font=fnt(F_REG, 31), fill=INK_SEC + (255,))
     else:
         is_post = card_type == "post"
         header_bg = YELLOW if is_post else BLUE
@@ -592,7 +603,7 @@ def main() -> None:
             card = CARDS_DIR / f"{sid}.png"
             build_card(fr, st, st["ts"] / TOTAL_SRC, card)
             if sid in PREVIEW_IDS:
-                (HERE / f"preview_v3_{sid}.png").write_bytes(card.read_bytes())
+                (HERE / f"preview_v4_{sid}.png").write_bytes(card.read_bytes())
             print(f"[{i+1:02d}/{len(STEPS)}] {st['card'].upper():<11} {sid:<14} @ {mmss(st['ts'])} ({dur:.2f}s)")
             seg = render_pause_segment(i, sid, card, wav, dur)
             segs.append(seg)

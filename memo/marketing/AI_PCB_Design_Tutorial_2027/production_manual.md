@@ -1,10 +1,12 @@
 # AI PCB Design Tutorial 2027 — 動画制作マニュアル（標準の「型」・v12 確定版）
 
-- **作成日**: 2026-12-22
+- **更新日**: 2026-12-23（`AT16-UNO No.1` `sample_v6` 確定仕様を反映）
 - **番組バイブル（思想・フォーマット・NG 集）**: [show_bible.md](./show_bible.md)
-- **対象**: `555_LED` パイロットおよび本番シリーズ（`AT16 UNO` 等）
-- **確立した標準の「型」（v12）**:
-  **ノーカット撮影 → 開発者本人のレビュー（`#### 解説`） → 原本を Public Gist 公開 → 冒頭で Gist 案内 → `DEV` フィールドノート動画（ノーカット連続テープ） → 日英タイトル・概要欄・字幕（SRT）をそれぞれ用意 → YouTube 公開**
+- **台本テンプレート**: [script_template.md](./script_template.md)
+- **第 2 話以降の実行ランブック**: [EPISODE_RUNBOOK.md](./EPISODE_RUNBOOK.md)
+- **対象**: `555_LED` パイロットおよび本番シリーズ（`AT16-UNO` 等）
+- **確立した標準の「型」（`sample_v6`）**:
+  **ノーカット撮影 → `show.md` / 開発者本人の `(THINK)` → 原本を Public Gist 公開 → `DEV` 1 声台本（3 色ヘッダー・`Lora` 斜体 `THINK`） → 7 チャンク無劣化 `-c copy` 連結 → サムネイル＋日英投稿パック → 限定公開レビュー → YouTube 公開**
 
 ---
 
@@ -42,13 +44,22 @@
 - `DEV.omnicast-voice.zip` を一時領域（scratch 等）に展開し、OmniVoice サーバーを直接呼ぶ。
 - **`raw.wav` 自動音量 QA＋最大 3 回リトライ → 固定ゲイン正規化＋`alimiter` → 最終 QA ゲート** を必須にする（短尺への単パス `loudnorm` は禁止）。
 
-### Step 7｜ノーカット連続テープ合成（`ARLE.cc` デザイン準拠）
+### Step 7｜統一チャンク仕様 & 7 チャンク無劣化連結（`ARLE.cc` デザイン準拠）
 - ベース動画を **一切カットせず**、以下の 2 状態を時系列どおり交互に並べる：
   - **`>> FAST-FORWARD ×N`（`MM:SS → MM:SS`）**: 実際の作業映像をくっきり早送り。
-  - **`II PAUSED · MM:SS`**: その瞬間の実フレームを **ぼかさず暗め（Option A）** にして止め、`ARLE.cc` 白紙カード（`NOTE`・原文抜粋＋`#F2E700` 蛍光マーカー・プレビュー画像・Gist 案内）を浮かせる。
+  - **`II PAUSED · MM:SS`**: その瞬間の実フレームを **ぼかさず暗め（Option A）** にして止め、3 色ヘッダー白紙カード（`THINK` 緑・`Lora SemiBold Italic` ＋ `“` / `POST` 黄・等幅 / `RESULT` 青・等幅）を浮かせる。
+- **全チャンク統一仕様（`-c copy` 無劣化結合の必須条件）**:
+  - Video: `h264 High` / `1920×1080` / `yuv420p` / `30/1 fps` / `-video_track_timescale 15360`
+  - Audio: `aac LC` / `48000 Hz` / `stereo` / `192k`
+  - Container: `-movflags +faststart`
+- **標準 7 チャンク連結順**（`assets/splash/common/assemble_episode.py` で自動結合＋SRT/チャプター生成）：
+  `00_splash_open` → `（承認済みスポンサー枠・_private/）` → `01_series_title`（共通前提 3 点） → `title_epXX`（`No.X`・読み上げ） → `main` → `next_epYY`（`No.Y`・読み上げ） → `07_splash_close`
+- **Python 環境の使い分け（必須）**:
+  - **TTS 合成（`gradio_client`）**: `/home/ubuntu/AgentWorkspace/Dev/github/OmniCast/.venv/bin/python`（`--tts-only`）
+  - **映像描画（`numpy` / `PIL`）**: システム `python3`（`--rerender-only`）
+- **回次表記 & TTS ルール**: 画面・タイトル・SRT は **`No.1` / `No.2`**、TTS 入力文字列は **`"Number one"` / `"Number two"`**。
 - カラー・ロゴは [ARLE_VISUAL_TONE_AND_MANNER.md](../../ARLE_VISUAL_TONE_AND_MANNER.md) 準拠（`#FFFFFF` 紙 / `#F4F5F7` 台紙 / `#12151C` 銘板 / `#F2E700` 警告黄）。
-- 前後に `ARLE.cc` スプラッシュ（`splash_open.png` / `splash_close.png`）を挿入し、`+faststart` を付与。
-- 差し替え・追記が発生した場合は **既存セグメントを `-c copy` で連結**し、再エンコード劣化を避ける。
+- 事前承認済みスポンサー枠のみ `_private/` 配下（`.gitignore` 除外）から挿入し、未承認案件は絶対に入れない。
 
 ### Step 8｜日英それぞれの公開パッケージ作成（YouTube 多言語対応）
 英語メイン＋日本語の視聴者・多言語メタデータ用に、**必ず日英セットで用意する**：
@@ -120,7 +131,8 @@ done
 - **`ECHO` / `HANK` / `MINA`**: 実験用プロフィール（`ECHO`・`HANK` は `lang: Japanese` のため、英語動画で使う場合は `lang="English"` を明示上書き）。
 - **公開リポジトリ・Gist 衛生チェック**:
   - `memo/Omnivoice/*.omnicast-voice.zip` および展開した `ref_audio.wav` は **公開リポジトリ（`Masafuro/AI-PCB-Design-Tutorial-2027`）に絶対にコミットしない**（一時 scratch ディレクトリへ展開して使用する）。
-  - Gist に公開する `prompt_transcript_en.md` は **ローカル絶対パス・クライアント名・未承認スポンサー・トークン** が含まれていないことを必ず確認してから公開する。
+  - 承認済みスポンサー情報・専用リンク・クーポン条件・書き出し済みサンプル動画・投稿パックは **`_private/` 配下（`.gitignore` 除外）** に閉じ込める。
+  - Gist に公開する `transcript_en_sanitized.md` は **ローカル絶対パス・クライアント名・MCP セッション ID・未承認／非公開スポンサー・トークン** が含まれていないことを必ず確認してから公開する。
 
 ---
 
@@ -135,16 +147,20 @@ done
 - **v9（`DEV` フィールドノート・エッセイ）**: ユーザー自身の `#### 解説`（全 7 原則）をそのまま英訳し、`DEV` 1 声＋`NOTE 01〜07` カード構成にしたことで一気に芯が通った。
 - **v10（ノーカット連続テープ）**: ベース動画を一切カットせず `>> FAST-FORWARD ×N` と `II PAUSED · MM:SS` で制御。くっきり暗め（ぼかしなし）の実フレーム上に白紙カードを浮かせることで、改ざんゼロの実在感と読みやすさを両立。
 - **v11（スポンサー削除＋EN/JA SRT）**: 未承認のスポンサー枠を削除し、YouTube 用の EN/JA 同期 SRT（19 キュー）を整備（`3:58`）。
-- **v12（最終完成・標準の「型」確立）**: 原本を Public Gist に公開し、**冒頭に Gist 案内カードを挿入**（既存 27 セグメント無劣化 `-c copy`）＋**日英それぞれのタイトル・概要欄・字幕**を完備して、今後の本番シリーズ（`AT16 UNO`）にそのまま使える型が完成。
+- **v12（最終完成・標準の「型」確立）**: 原本を Public Gist に公開し、**冒頭に Gist 案内カードを挿入**（既存 27 セグメント無劣化 `-c copy`）＋**日英それぞれのタイトル・概要欄・字幕**を完備して、今後の本番シリーズ（`AT16-UNO`）にそのまま使える型が完成。
+- **`AT16-UNO No.1`（`sample_v6`）**: 7 チャンク構成（共通 `01_series_title` 前提カード＋音声付き `No.1`/`No.2` カード）＋ 3 色ヘッダー（緑・黄・青）＋ `THINK` / `TAKEAWAY` への `Lora SemiBold Italic` 引用デザイン適用を完了し、シリーズ量産テンプレートを確定。
 
 ---
 
-## 5. 次回以降（`AT16 UNO` 等）の運用チェックリスト
+## 5. 次回以降（`AT16-UNO No.2〜`）の運用チェックリスト
+
+具体的な実行コマンドは [EPISODE_RUNBOOK.md](./EPISODE_RUNBOOK.md) を参照。
 
 - [ ] `start_easyeda_bridge.bat` 起動済み・OBS ノーカット収録（時計は上辺）
-- [ ] `review.md` に全原文と **開発者本人の `#### 解説`** を執筆
-- [ ] サニタイズ済み `prompt_transcript_en.md` を **Public Gist** 公開（機密・パス・未承認 PR 0 件）
-- [ ] 動画冒頭に Gist 案内カードを挿入
-- [ ] OmniVoice 音声の全行 QA 合格（`mean -23.5..-16.0 dB` / `max -8.0..-0.5 dB`）
-- [ ] 英語・日本語それぞれの **タイトル / 概要欄（チャプター・Gist URL 同期） / SRT 字幕** を準備
-- [ ] 限定公開（Unlisted）でスマホ実機・字幕重なりを確認 → 公開
+- [ ] `show.md` に全原文と **開発者本人の `(THINK)` / `#### 解説`** を執筆（`[[NEED_THINK]]` 0 件）
+- [ ] サニタイズ済み `transcript_en_sanitized.md` を **Public Gist** 公開（機密・パス・セッション ID 0 件）
+- [ ] `title_epXX` / `next_epYY` を `No.X` 表記・`"Number X"` TTS で生成し、`DEV` 音声全行 QA 合格（`mean -23.5..-16.0 dB` / `max -8.0..-0.5 dB`）
+- [ ] `assets/splash/common/assemble_episode.py` で 7 チャンク無劣化 `-c copy` 結合（SRT・チャプター自動生成）
+- [ ] サムネイル（`1280×720`）＋英語・日本語それぞれの **タイトル / 概要欄 / SRT 字幕** を `_private/samples/` に準備
+- [ ] 承認済みスポンサー案件がある場合のみ YouTube の「有料プロモーションを含む」を ON
+- [ ] 限定公開（Unlisted）でスマホ実機・字幕重なりを確認 →（必要に応じスポンサー確認）→ 公開

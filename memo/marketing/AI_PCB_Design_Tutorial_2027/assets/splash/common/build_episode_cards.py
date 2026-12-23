@@ -144,29 +144,43 @@ def render_card(kind: str, eyebrow: str, series: str, subtitle: str, ep_num: str
     bb = d.textbbox((0, 0), eyebrow, font=f_badge)
     bw, bh = bb[2] - bb[0] + 40, bb[3] - bb[1] + 18
     bx = (W - bw) // 2
-    by = 232 if kind == "title" else 285
+    by = 232 if (kind == "title" and series) else 285
     d.rectangle([bx, by, bx + bw, by + bh], fill=YELLOW + (255,))
     d.text((bx + 20, by + 7), eyebrow, font=f_badge, fill=INK + (255,))
 
     if kind == "title":
-        f_ser = ImageFont.truetype(F_BOLD, 56)
-        f_sub = ImageFont.truetype(F_REG, 30)
-        f_ep = ImageFont.truetype(F_BOLD, 48)
-        draw_tracked(d, series, f_ser, W / 2, 336, WHITE + (255,), tracking=1.6)
-        draw_tracked(d, subtitle, f_sub, W / 2, 418, (186, 200, 220, 235), tracking=1.2)
-        d.line([(W / 2 - 220, 514), (W / 2 + 220, 514)], fill=YELLOW + (255,), width=4)
+        if series:
+            f_ser = ImageFont.truetype(F_BOLD, 56)
+            f_sub = ImageFont.truetype(F_REG, 30)
+            f_ep = ImageFont.truetype(F_BOLD, 48)
+            draw_tracked(d, series, f_ser, W / 2, 336, WHITE + (255,), tracking=1.6)
+            draw_tracked(d, subtitle, f_sub, W / 2, 418, (186, 200, 220, 235), tracking=1.2)
+            d.line([(W / 2 - 220, 514), (W / 2 + 220, 514)], fill=YELLOW + (255,), width=4)
+            f_num = ImageFont.truetype(F_MONO_B, 42)
+            sy = 580
+            pill_h = 64
+            num_y = sy + 9
+            ep_y = sy + 4
+        else:
+            # Slimmed episode-only title card (Card 2 of 2)
+            f_num = ImageFont.truetype(F_MONO_B, 52)
+            f_ep = ImageFont.truetype(F_BOLD, 58)
+            sy = 434
+            pill_h = 78
+            num_y = sy + 11
+            ep_y = sy + 6
 
         # Episode pill + title on one crisp centered row
-        f_num = ImageFont.truetype(F_MONO_B, 42)
         nw = d.textbbox((0, 0), ep_num, font=f_num)[2]
         tw = d.textbbox((0, 0), ep_title, font=f_ep)[2]
-        gap = 28
-        total_w = nw + 34 + gap + tw
+        gap = 30 if not series else 28
+        total_w = nw + 38 + gap + tw
         sx = (W - total_w) / 2
-        sy = 580
-        d.rectangle([sx, sy, sx + nw + 34, sy + 64], outline=YELLOW + (255,), width=3)
-        d.text((sx + 17, sy + 9), ep_num, font=f_num, fill=YELLOW + (255,))
-        d.text((sx + nw + 34 + gap, sy + 4), ep_title, font=f_ep, fill=WHITE + (255,))
+        d.rectangle([sx, sy, sx + nw + 38, sy + pill_h], outline=YELLOW + (255,), width=3)
+        d.text((sx + 19, num_y), ep_num, font=f_num, fill=YELLOW + (255,))
+        d.text((sx + nw + 38 + gap, ep_y), ep_title, font=f_ep, fill=WHITE + (255,))
+        if not series:
+            d.line([(W / 2 - 240, 558), (W / 2 + 240, 558)], fill=YELLOW + (255,), width=4)
     else:
         f_ep = ImageFont.truetype(F_BOLD, 64)
         f_num = ImageFont.truetype(F_MONO_B, 40)
