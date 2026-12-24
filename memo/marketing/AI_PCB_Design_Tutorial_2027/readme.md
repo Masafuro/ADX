@@ -16,6 +16,7 @@ Google Antigravity IDE × EasyEDA Pro（MCP 連携）で進める PCB 設計チ�
 | [script_template.md](./script_template.md) | **台本作りの型** — `DEV` 1 声独白 × `THINK → POST → WORK → RESULT → ARTIFACT`（`Lora` 斜体／等幅・3 色ヘッダー） |
 | [production_manual.md](./production_manual.md) | **制作マニュアル** — 標準ワークフロー・チャンク統一仕様・Python 環境分離・OmniVoice 自動音量 QA（「どう作るか」） |
 | [EPISODE_RUNBOOK.md](./EPISODE_RUNBOOK.md) | **実行ランブック** — `No.2` 以降をそのままコピペして作るための手順・コマンド集・チェックリスト（「今すぐ回す手順」） |
+| [playlist.md](./playlist.md) | **YouTube 再生リスト設計** — 番組全体の EN/JA 再生リストタイトル・概要欄・シリーズ統一タイトルの型 |
 
 ---
 
