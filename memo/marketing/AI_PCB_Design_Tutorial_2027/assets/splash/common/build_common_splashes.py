@@ -13,17 +13,19 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import subprocess
 import wave
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[5]
 LOGO_WHITE = REPO_ROOT / "logo" / "arle-cc-white-transparent.png"
 LOGO_BLACK = REPO_ROOT / "logo" / "arle-cc-black-transparent.png"
+BANNER_BG = REPO_ROOT / "brand" / "arle-cc" / "youtube-banner-draft" / "background_lowangle_pcb_raw.jpg"
 
 W, H = 1920, 1080
 FPS = 30
@@ -70,7 +72,71 @@ def draw_tracked_text(
     return total_w
 
 
+def draw_d3_mark(mark_h: int, color: tuple = (248, 250, 252, 255)) -> Image.Image:
+    """Render the D3 monoline corner mark matching brand/arle-cc/youtube-mark-draft."""
+    ms = mark_h * 4
+    img = Image.new("RGBA", (ms, ms), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    u = ms / 13.71
+
+    def px(x: float, y: float) -> tuple[float, float]:
+        return ((x + 6.01) * u, (y + 6.21) * u)
+
+    ox0, oy0 = -4.9, -5.1
+    R, t, arm = 4.0, 1.22, 12.1
+    hw = t / 2.0
+
+    band = [px(ox0 - hw, oy0 + arm), px(ox0 - hw, oy0 + R)]
+    for i in range(81):
+        a = math.radians(180.0 + 90.0 * i / 80.0)
+        band.append(px(ox0 + R + (R + hw) * math.cos(a), oy0 + R + (R + hw) * math.sin(a)))
+    band.extend([px(ox0 + arm, oy0 - hw), px(ox0 + arm, oy0 + hw)])
+    for i in range(80, -1, -1):
+        a = math.radians(180.0 + 90.0 * i / 80.0)
+        band.append(px(ox0 + R + (R - hw) * math.cos(a), oy0 + R + (R - hw) * math.sin(a)))
+    band.extend([px(ox0 + hw, oy0 + R), px(ox0 + hw, oy0 + arm)])
+    d.polygon(band, fill=color)
+
+    cx, cy = px(1.1, 0.9)
+    ro, ri = (3.0 + hw) * u, (3.0 - hw) * u
+    d.ellipse([cx - ro, cy - ro, cx + ro, cy + ro], fill=color)
+    d.ellipse([cx - ri, cy - ri, cx + ri, cy + ri], fill=(0, 0, 0, 0))
+    return img.resize((mark_h, mark_h), Image.Resampling.LANCZOS)
+
+
+def tint_rgba(im: Image.Image, rgb: tuple[int, int, int]) -> Image.Image:
+    solid = Image.new("RGBA", im.size, rgb + (255,))
+    solid.putalpha(im.split()[3])
+    return solid
+
+
+def load_banner_lockup(wm_h: int = 122, gap: int = 38) -> Image.Image:
+    fg = (248, 250, 252)
+    raw = Image.open(LOGO_WHITE).convert("RGBA")
+    wm_w = int(round(raw.width * (wm_h / raw.height)))
+    wm = tint_rgba(raw.resize((wm_w, wm_h), Image.Resampling.LANCZOS), fg)
+    mark = draw_d3_mark(int(round(wm_h * 1.05)), fg + (255,))
+    lh = max(mark.height, wm.height)
+    lockup = Image.new("RGBA", (mark.width + gap + wm.width, lh), (0, 0, 0, 0))
+    lockup.paste(mark, (0, (lh - mark.height) // 2), mark)
+    lockup.paste(wm, (mark.width + gap, (lh - wm.height) // 2), wm)
+    return lockup
+
+
 def build_background(theme: str) -> Image.Image:
+    if theme == "banner":
+        bg = Image.open(BANNER_BG).convert("RGB").resize((W, H), Image.Resampling.LANCZOS)
+        bg = ImageEnhance.Brightness(bg).enhance(0.84)
+        bg = ImageEnhance.Contrast(bg).enhance(1.08)
+        base = Image.alpha_composite(bg.convert("RGBA"), Image.new("RGBA", (W, H), (10, 13, 18, 56)))
+        # Subtle radial edge darkening to keep center lockup razor sharp
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        nx = (xx - W * 0.5) / (W * 0.62)
+        ny = (yy - H * 0.48) / (H * 0.68)
+        edge = np.clip((nx * nx + ny * ny) * 0.35, 0.0, 0.35)
+        arr = np.array(base.convert("RGB"), dtype=np.float32) * (1.0 - edge[:, :, None])
+        return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), mode="RGB").convert("RGBA")
+
     is_dark = theme == "dark"
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     nx = (xx - W * 0.5) / (W * 0.65)
@@ -186,7 +252,8 @@ def make_audio(kind: str, duration: float, out_wav: Path) -> None:
 
 def render_splash(kind: str, theme: str, duration: float, out_dir: Path) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
-    is_dark = theme == "dark"
+    is_banner = theme == "banner"
+    is_dark = theme in ("dark", "banner")
     out_mp4 = out_dir / "chunk.mp4"
     preview_png = out_dir / "preview.png"
     meta_json = out_dir / "meta.json"
@@ -194,38 +261,47 @@ def render_splash(kind: str, theme: str, duration: float, out_dir: Path) -> None
 
     make_audio(kind, duration, wav_tmp)
     bg_rgba = build_background(theme)
-    logo = load_logo(theme, target_w=610)
-    lw, lh = logo.size
-    logo_x = (W - lw) // 2
-    logo_y = int(H * 0.435) - lh // 2
+    if is_banner:
+        logo = load_banner_lockup(wm_h=118, gap=36)
+        lw, lh = logo.size
+        # Lift open splash slightly so the wider subtitle clears the caliper & PCB cleanly
+        logo_y = int(H * (0.37 if kind == "open" else 0.455)) - lh // 2
+    else:
+        logo = load_logo(theme, target_w=610)
+        lw, lh = logo.size
+        logo_y = int(H * 0.435) - lh // 2
 
-    # Soft subtle logo backlight on dark theme
+    # Soft subtle logo backlight on dark/banner themes
     logo_glow = None
     if is_dark:
         pad = 90
         gs = Image.new("RGBA", (lw + pad * 2, lh + pad * 2), (0, 0, 0, 0))
-        wf = Image.new("RGBA", (lw, lh), (255, 255, 255, 72))
+        wf = Image.new("RGBA", (lw, lh), (0, 0, 0, 120) if is_banner else (255, 255, 255, 72))
         gs.paste(wf, (pad, pad), logo.getchannel("A"))
         logo_glow = gs.filter(ImageFilter.GaussianBlur(radius=28))
 
     # Text layers
-    f_title = ImageFont.truetype(F_BOLD, 38)
-    f_url = ImageFont.truetype(F_MONO_B, 34)
-    f_foot = ImageFont.truetype(F_MONO, 20)
+    f_title = ImageFont.truetype(F_BOLD, 28 if is_banner else 38)
+    f_url = ImageFont.truetype(F_MONO_B, 32 if is_banner else 34)
+    f_foot = ImageFont.truetype(F_MONO, 19 if is_banner else 20)
 
-    fg_main = (245, 247, 250, 255) if is_dark else INK + (255,)
-    fg_muted = (158, 170, 188, 225) if is_dark else (75, 85, 102, 230)
-    accent_url = YELLOW + (255,) if is_dark else INK + (255,)
+    fg_main = (248, 250, 252, 255) if is_dark else INK + (255,)
+    fg_muted = (203, 213, 225, 235) if is_banner else ((158, 170, 188, 225) if is_dark else (75, 85, 102, 230))
+    accent_url = (248, 250, 252, 255) if is_banner else (YELLOW + (255,) if is_dark else INK + (255,))
+    rule_col = (248, 250, 252, 190) if is_banner else YELLOW + (255,)
 
     txt_layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     dt = ImageDraw.Draw(txt_layer)
 
     if kind == "open":
-        draw_tracked_text(dt, "AI PCB DESIGN TUTORIAL 2027", f_title, W / 2, logo_y + lh + 76, fg_main, tracking=4.5)
-        draw_tracked_text(dt, "FIELD NOTES  ·  OPEN HARDWARE", f_foot, W / 2, H - 96, fg_muted, tracking=4.0)
+        y_sub = logo_y + lh + (52 if is_banner else 76)
+        draw_tracked_text(dt, "AI PCB DESIGN TUTORIAL 2027", f_title, W / 2, y_sub, fg_main, tracking=3.2 if is_banner else 4.5)
+        foot_txt = "OPEN BOARD.  OPEN ENCLOSURE.  OPEN CONTROL." if is_banner else "FIELD NOTES  ·  OPEN HARDWARE"
+        draw_tracked_text(dt, foot_txt, f_foot, W / 2, H - 90, fg_muted, tracking=3.8)
     else:
-        draw_tracked_text(dt, "https://arle.cc", f_url, W / 2, logo_y + lh + 76, accent_url, tracking=3.5)
-        draw_tracked_text(dt, "AI PCB DESIGN TUTORIAL 2027  ·  FURUKAWA KIKAKU", f_foot, W / 2, H - 96, fg_muted, tracking=3.4)
+        y_sub = logo_y + lh + (58 if is_banner else 76)
+        draw_tracked_text(dt, "https://arle.cc", f_url, W / 2, y_sub, accent_url, tracking=3.5)
+        draw_tracked_text(dt, "AI PCB DESIGN TUTORIAL 2027  ·  FURUKAWA KIKAKU", f_foot, W / 2, H - 90, fg_muted, tracking=3.2)
 
     n_frames = int(round(duration * FPS))
     fade_target = 0.0 if is_dark else 255.0
@@ -256,37 +332,39 @@ def render_splash(kind: str, theme: str, duration: float, out_dir: Path) -> None
         rev_line = ease_out_cubic((t - 0.18) / 0.65)
         rev_txt = ease_out_cubic((t - 0.28) / 0.58)
 
-        # Small JIS yellow square marker above logo
-        sq = 14
-        sq_y = logo_y - 54
-        if rev_logo > 0.02:
-            sd = ImageDraw.Draw(frame)
-            a_sq = int(255 * rev_logo)
-            sd.rectangle([W // 2 - sq // 2, sq_y, W // 2 + sq // 2, sq_y + sq], fill=YELLOW + (a_sq,))
+        # Small JIS yellow square marker above logo (legacy dark/white themes only)
+        if not is_banner:
+            sq = 14
+            sq_y = logo_y - 54
+            if rev_logo > 0.02:
+                sd = ImageDraw.Draw(frame)
+                a_sq = int(255 * rev_logo)
+                sd.rectangle([W // 2 - sq // 2, sq_y, W // 2 + sq // 2, sq_y + sq], fill=YELLOW + (a_sq,))
 
         # Logo subtle scale settle (1.03 -> 1.00)
         scale = 1.0 + 0.028 * (1.0 - rev_logo)
         sw = int(round(lw * scale))
         sh = int(round(lh * scale))
         lx = (W - sw) // 2
-        ly = int(H * 0.435) - sh // 2
+        ly = (int(H * (0.37 if kind == "open" else 0.455)) if is_banner else int(H * 0.435)) - sh // 2
 
         if logo_glow is not None:
             pad = 90
             gw_s = int(round(logo_glow.width * scale))
             gh_s = int(round(logo_glow.height * scale))
             lg = logo_glow.resize((gw_s, gh_s), Image.Resampling.BILINEAR)
-            frame.alpha_composite(apply_alpha(lg, rev_logo * 0.65), (lx - int(round(pad * scale)), ly - int(round(pad * scale))))
+            glow_a = 0.85 if is_banner else 0.65
+            frame.alpha_composite(apply_alpha(lg, rev_logo * glow_a), (lx - int(round(pad * scale)), ly - int(round(pad * scale))))
 
         l_cur = logo.resize((sw, sh), Image.Resampling.LANCZOS) if abs(scale - 1.0) > 1e-3 else logo
         frame.alpha_composite(apply_alpha(l_cur, rev_logo), (lx, ly))
 
-        # Expanding yellow rule below logo
-        half_r = 128 * rev_line
+        # Expanding hairline rule below logo
+        half_r = (180 if is_banner else 128) * rev_line
         if half_r > 2:
             rd = ImageDraw.Draw(frame)
-            ry = logo_y + lh + 38
-            rd.line([(W / 2 - half_r, ry), (W / 2 + half_r, ry)], fill=YELLOW + (255,), width=4)
+            ry = logo_y + lh + (28 if is_banner else 38)
+            rd.line([(W / 2 - half_r, ry), (W / 2 + half_r, ry)], fill=rule_col, width=2 if is_banner else 4)
 
         # Text fade + tiny upward settle
         dy = int(round((1.0 - rev_txt) * 10))
@@ -339,7 +417,7 @@ def render_splash(kind: str, theme: str, duration: float, out_dir: Path) -> None
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--theme", choices=["dark", "white"], default="dark")
+    parser.add_argument("--theme", choices=["banner", "dark", "white"], default="banner")
     args = parser.parse_args()
     render_splash("open", args.theme, 2.80, HERE / "00_splash_open")
     render_splash("close", args.theme, 3.40, HERE / "07_splash_close")
