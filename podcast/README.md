@@ -19,12 +19,15 @@ Note: Narration is AI-generated via OmniVoice. Episodes are dramatized fiction b
 ```text
 podcast/
 ├── README.md                 # 本ドキュメント（区画案内）
+├── scripts/
+│   └── build_episode_audio.py  # Stage 4: episodes/*.md → OmniVoice + QA → MP3 ビルド
 └── contents/
-    ├── show_bible.md         # 【採用版: v5】2段階制作パイプライン設計書（v1対話抽出 → v4演説変換）
+    ├── show_bible.md         # 【採用版: v5】制作パイプライン設計書（Stage 1〜4）
     ├── memo/                 # ネタ出し・着想メモ（0001_... など）
     ├── drafts/               # Stage 1: v1対話によるネタ出し・反論・比喩抽出ドラフト
     ├── episodes/             # Stage 2: v4形式（"I"-to-"You" @DEV:）の本番台本
-    ├── description/          # 各エピソードのタイトル・概要欄メタデータ
+    ├── description/          # Stage 3: 各エピソードのタイトル・概要欄メタデータ
+    ├── mp3/                  # Stage 4: 生成済み MP3 出力先（.gitignore で除外）
     └── archive/              # 検討過程のアーカイブ（v1〜v4）
         ├── v1/               # 2人掛け合い型（DEV vs ECHO）
         ├── v2/               # ECHO独白型
@@ -35,3 +38,12 @@ podcast/
 ## 現行ワークフロー（v5採用）
 1. **Stage 1 (`drafts/`)**: 開発トピックを `DEV vs ECHO` の対話で揉み、禁忌フック・反論・耳でわかる比喩・数値オチを抽出する。
 2. **Stage 2 (`episodes/`)**: 5つの変換ルールに沿って `ECHO` を聴き手（`"You"`）へ溶かし込み、`@DEV:` の演説的モノローグ台本へ仕上げる。
+3. **Stage 3 (`description/`)**: Spotify / Podcast SEO を意識したタイトル・短縮概要欄（600文字以内）・拡張概要欄・必須注記を整える。
+4. **Stage 4 (`mp3/`)**: `podcast/scripts/build_episode_audio.py` で OmniVoice 音声合成＋自動 QA＋固定ゲイン正規化を行い、MP3（48 kHz / stereo / 192 kbps）を `podcast/contents/mp3/` に出力する（`.gitignore` の `*.mp3` で Git 除外）。
+
+### 音声生成コマンド（Stage 4）
+```bash
+/home/ubuntu/AgentWorkspace/Dev/github/OmniCast/.venv/bin/python \
+  podcast/scripts/build_episode_audio.py \
+  podcast/contents/episodes/epXX_<slug>.md
+```

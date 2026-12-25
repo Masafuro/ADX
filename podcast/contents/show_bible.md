@@ -15,7 +15,7 @@ v1〜v4の検証で判明した以下の2つの事実を統合します：
 
 ---
 
-## 1. v5 制作パイプライン（Stage 1 → Stage 2 → Stage 3）
+## 1. v5 制作パイプライン（Stage 1 → Stage 2 → Stage 3 → Stage 4）
 
 ```text
   [ Git Commit / 開発メモ / memo/ の着想メモ ]
@@ -41,6 +41,13 @@ v1〜v4の検証で判明した以下の2つの事実を統合します：
 │  Stage 3: Publishing Metadata（公開用タイトル・概要欄）  │
 │  ・Podcast（600字以内）/ YouTube 向けのタイトル・概要を作成 │
 │  ・出力先: description/epXX_<slug>.md                    │
+└──────────────────────────────────────────────────────────┘
+                    │
+                    ▼
+┌──────────────────────────────────────────────────────────┐
+│  Stage 4: OmniVoice Audio Build（MP3生成・自動QA）       │
+│  ・build_episode_audio.py で合成・QA・固定ゲイン正規化    │
+│  ・出力先: mp3/epXX_<slug>.mp3（.gitignore で除外）      │
 └──────────────────────────────────────────────────────────┘
 ```
 
@@ -74,13 +81,17 @@ Stage 1 の対話（`@DEV` / `@ECHO`）を、Stage 2 の一人称演説（`@DEV`
 ## 4. ディレクトリ運用と各フォルダの使い方
 
 ```text
-podcast/contents/
-├── show_bible.md     # 本ドキュメント（番組設計・2段階制作フレームワーク）
-├── memo/             # 雑記・ネタ帳（例: 0001_箱に入れるとはどういうことか？）
-├── drafts/           # Stage 1: DEV vs ECHO 対話ドラフト（ネタ出し・論点抽出用）
-├── episodes/         # Stage 2: v4形式の本番台本（@DEV: + # （日本語対訳））
-├── description/      # Stage 3: 各話の公開タイトル・概要欄メタデータ
-└── archive/          # 旧バージョンの検討アーカイブ（v1〜v4）
+podcast/
+├── scripts/
+│   └── build_episode_audio.py  # Stage 4: episodes/*.md → OmniVoice MP3 生成
+└── contents/
+    ├── show_bible.md     # 本ドキュメント（番組設計・制作フレームワーク）
+    ├── memo/             # 雑記・ネタ帳（例: 0001_箱に入れるとはどういうことか？）
+    ├── drafts/           # Stage 1: DEV vs ECHO 対話ドラフト（ネタ出し・論点抽出用）
+    ├── episodes/         # Stage 2: v4形式の本番台本（@DEV: + # （日本語対訳））
+    ├── description/      # Stage 3: 各話の公開タイトル・概要欄メタデータ
+    ├── mp3/              # Stage 4: 生成済み MP3（.gitignore 対象）
+    └── archive/          # 旧バージョンの検討アーカイブ（v1〜v4）
 ```
 
 ### 各フォルダの役割・命名・運用ルール
@@ -96,7 +107,8 @@ podcast/contents/
    * **記述ルール**:
      * 話者タグは `@DEV:` のみ（1〜3文単位で区切る）。
      * 直下行に `# （日本語対訳）` を置き、`# [PAUSE 0.5s]` / `# [VISUAL: ...]` 等の演出メモも `#` コメント行として記載する。
-     * 目安尺は **3〜5分（英語 450〜700語程度）**。
+     * 目安尺は **3〜5分**（直近実績 `ep11`〜`ep15`: **英語 758〜773語 ≒ 約 5 分**。キレ重視で **450〜780語程度**）。
+     * **トーン原則（ネガティブ・弱気にしない）**: 失敗・迷い・勘違いを扱う回でも反省会や愚痴で終わらせず、**(1) 先に笑い飛ばす → (2) 現実（実機・カート・データシート）との対話として描く → (3) 持ち帰れる1行の設計原則・発見で前向きに締める**。
      * **製品名の表記ルール（OmniVoice 読み上げ対策）**: `@DEV:` の英語読み上げ行では、ADX 製品名に**必ず `ADX` を付け、ハイフン無し・半角スペース区切り**で記述する（例：`CORE-U` → `ADX CORE U`、`CORE-A` → `ADX CORE A`）。これは OmniVoice の音声合成でハイフン結合や単独略称が不自然に読まれるのを防ぐための台本専用処置とする（`description/` 等のテキスト概要欄や技術ドキュメント本体の正式表記とは独立）。
 
 3. **`description/`（Stage 3：公開タイトル・概要欄置き場）**
@@ -111,6 +123,22 @@ podcast/contents/
        1. **OmniVoice による AI 生成音声**であることの開示
        2. 開発ログに基づく**フィクション（脚色・不正確な点・旧仕様を含み得る）**であり、データシートではないこと
        3. 検証済みの最新仕様リンク（`https://github.com/Masafuro/ADX`）
+
+4. **`mp3/`（Stage 4：OmniVoice 生成 MP3 置き場）**
+   * **役割**: `episodes/epXX_<slug>.md` から `podcast/scripts/build_episode_audio.py` で生成した配信用 MP3 の出力先。
+   * **Git 管理方針**: ルート `.gitignore` の `*.mp3` / `*.wav` により自動除外する（台本とスクリプトのみ Git 管理）。
+   * **実行コマンド**（`OmniCast/.venv/bin/python` 使用）:
+     ```bash
+     /home/ubuntu/AgentWorkspace/Dev/github/OmniCast/.venv/bin/python \
+       podcast/scripts/build_episode_audio.py \
+       podcast/contents/episodes/epXX_<slug>.md
+     ```
+   * **音声仕様 & 必須 QA ルール**:
+     * **入力**: `@DEV:` 行と `# [PAUSE X.Xs]` コメントを自動抽出（デフォルト声データ: `memo/Omnivoice/DEV.omnicast-voice.zip`、サーバー: `http://192.168.68.5:8000`）。
+     * **出力形式**: `48000 Hz` / `stereo` / `MP3 192 kbps`（`title` / `artist` / `album` の ID3 タグ自動付与）。
+     * **生成時 QA**: `raw.wav` の音量（`mean >= -30.0 dB`, `max >= -14.0 dB`）と発話速度（`0.03〜0.14 s/文字`）を検査し、NG 時は最大 3 回リトライする。
+     * **音量正規化**: 短尺クリップが `-17 dB` 落ちる罠を避けるため、**単パス `loudnorm` は禁止**。実測 `mean_volume` に基づく固定ゲイン正規化（target `-19.5 dB`）＋ `alimiter=limit=-1.5dB:attack=5:release=50:level=disabled` を使い、最終ゲート（`mean: -23.5〜-16.0 dB` / `max: -8.0〜-0.5 dB`）を通過させる。
+     * **中間ファイル**: デフォルトは一時ディレクトリ内で処理し、出力先 `podcast/contents/mp3/` には最終 `.mp3` のみを置く（再試行・調査時のみ `--work-dir` を指定）。
 
 ### タイトル設計ルール（Spotify / Podcast SEO 最適化）
 
