@@ -16,6 +16,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | :--- | :--- | :--- |
 | [youtube-mark-draft/](youtube-mark-draft/README.md) | ドラフト（ブレスト済・差し替え前） | `8858 v0.2` コーナーフィレット＋M3 マウントホールをモチーフにしたシンボルマーク **`D3`** の SVG / PNG と比較検討シート一式 |
 | [youtube-banner-draft/](youtube-banner-draft/README.md) | 採用案整理済 | YouTube チャンネルバナー（`2560 × 1440 px`・案 **`B`**：アルミ筐体＆ノギス × `D3 + ARLE.cc` × 黒基板）の PNG・元背景・再生成スクリプト・比較シート一式 |
+| [logo-lockup-draft/](logo-lockup-draft/README.md) | ドラフト（作成済） | **`D3` シンボル＋`ARLE`（`.cc` なし）** の横並びロックアップ（白・黒／SVG・透過PNG `1500×451`） |
 
 ---
 
