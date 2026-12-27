@@ -408,7 +408,8 @@ def build_drawing() -> SvgBuilder:
         "4× Φ3.3 (M3)", sublabel="推奨座金 Φ7.0 / 座面禁止 Φ10", size=2.15,
     )
 
-    svg.text(CX, 189.0, "※ 左・右端から 3.0 mm はカードガイド領域 / 前面 I/O 突き出し目安 +1.0〜+1.5 mm", size=2.0, fill=SUB)
+    svg.text(CX, 188.5, "※ 左右端 3.0 × 50.0 mm: ガイド帯（標準筐体溝: 高 2.0 / 掛かり 2.5 / 底間 89.0）・前面 I/O 突出 +1.0〜+1.5 mm", size=1.68, fill=SUB)
+    svg.text(CX, 194.2, "※ ボード間ピッチ目安（任意・設計自在）:  スリム 18 mm  /  標準 20 mm  /  ワイド 40 mm（2 Slot）", size=1.80, fill=INK, weight="bold")
 
     # -----------------------------------------------------------------------
     # RIGHT TOP: SIDE VIEW (側面図, 1:1 scale)

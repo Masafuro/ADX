@@ -90,6 +90,17 @@ Absolute metric dimensions for mechanical designers (3D CAD, PLC vertical slide-
 > [!TIP]
 > **Rear Depth Budget (`86.0 mm` internal)**: `1.0 mm` front gap + `58.0 mm` PCB + `14.4 mm` closed latch overhang (`Y = 72.4`) + `12.6 mm` ribbon bend duct (`Y = 83.5` cable envelope → `+1.5 mm` margin to rear cover inner face at `Y = 85.0`). Underneath the PCB, `5.0 mm` vertical clearance leaves `2.0 mm` safety margin below `3.0 mm` THT solder leads.
 
+#### Board-to-Board Pitch Guidelines (Flexible / Non-Binding)
+Because switching to a Right-Angle IDC removes strict vertical height constraints, **actual board-to-board pitch is completely flexible** and can be chosen freely for each enclosure or stack. The three tiers below serve only as practical reference guidelines (same-orientation stacking: mated top IDC `~10.0 mm` + bottom THT leads `≤ 3.0 mm` + PCB `1.6 mm`; 2D reference drawing & DXF: [`hardware/CARD/Reference/v1/drawing/`](../../hardware/CARD/Reference/v1/drawing/README.md)):
+
+| Tier | Guide Pitch `P` | Clearance (`P - 1.6`) | Typical Use |
+| :--- | :---: | :---: | :--- |
+| **Slim** | **`18 mm`** | `16.4 mm` | Low-profile MCUs and slim expansion cards (physical floor is roughly `16 mm`) |
+| **Standard** | **`20 mm`** | `18.4 mm` | Matches the Phase 1 single-enclosure inner height (`5.0 + 1.6 + 13.4 = 20.0 mm`); comfortable room for terminal blocks and airflow |
+| **Wide** | **`40 mm`** *(2 Slot)* | `38.4 mm` | Tall relays, heatsinks, or CM4/CM5 assemblies (2× Standard pitch for clean rack alignment) |
+
+> These tiers are guidelines rather than hard restrictions—adjust freely to match component heights, thermal needs, or standard M3 standoff lengths.
+
 ---
 
 ## 3. Electrical & CAD Specification
