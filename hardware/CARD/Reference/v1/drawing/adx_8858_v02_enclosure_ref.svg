@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297.0mm" height="210.0mm" viewBox="0 0 297.0 210.0">
+<defs>
+  <marker id="arr-e" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="6.4" markerHeight="3.8" orient="auto">
+    <path d="M0,0 L10,3 L0,6 z" fill="#111827" />
+  </marker>
+  <marker id="arr-s" viewBox="0 0 10 6" refX="0" refY="3" markerWidth="6.4" markerHeight="3.8" orient="auto">
+    <path d="M10,0 L0,3 L10,6 z" fill="#111827" />
+  </marker>
+  <pattern id="hatch-idc" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="2.8" stroke="#99f6e4" stroke-width="0.45" />
+  </pattern>
+  <pattern id="hatch-pcb" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="1.6" stroke="#334155" stroke-width="0.22" />
+  </pattern>
+</defs>
+<rect x="0" y="0" width="297.0" height="210.0" fill="#ffffff" />
+  <rect x="8.000" y="8.000" width="281.000" height="194.000" fill="none" stroke="#111827" stroke-width="0.500" />
+  <text x="14.000" y="15.800" font-family="Noto Sans CJK JP, sans-serif" font-size="4.10" font-weight="bold" fill="#111827" text-anchor="start" dominant-baseline="central">ADX 8858 Form Factor v0.2 — 筐体設計 基本寸法図</text>
+  <text x="283.000" y="15.800" font-family="Noto Sans CJK JP, sans-serif" font-size="2.30" font-weight="normal" fill="#4b5563" text-anchor="end" dominant-baseline="central">Scale 1:1  /  A4 横  /  Unit: mm</text>
+  <line x1="8.000" y1="22.000" x2="289.000" y2="22.000" stroke="#111827" stroke-width="0.300" fill="none" stroke-linecap="round" />
+  <line x1="166.000" y1="22.000" x2="166.000" y2="202.000" stroke="#d1d5db" stroke-width="0.250" fill="none" stroke-linecap="round" />
+  <text x="86.000" y="30.500" font-family="Noto Sans CJK JP, sans-serif" font-size="3.00" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central">平面図 / TOP VIEW  (1:1)</text>
+  <rect x="63.520" y="68.500" width="44.960" height="25.500" fill="url(#hatch-idc)" stroke="#0f766e" stroke-width="0.320" stroke-dasharray="2.0,1.0" />
+  <line x1="63.520" y1="79.600" x2="108.480" y2="79.600" stroke="#0f766e" stroke-width="0.180" fill="none" stroke-linecap="round" stroke-dasharray="1.2,1.0" />
+  <line x1="63.520" y1="90.520" x2="108.480" y2="90.520" stroke="#0f766e" stroke-width="0.180" fill="none" stroke-linecap="round" stroke-dasharray="1.2,1.0" />
+  <rect x="42.000" y="94.000" width="88.000" height="58.000" fill="#f9fafb" stroke="#111827" stroke-width="0.600" rx="4.000" ry="4.000" />
+  <rect x="63.520" y="90.520" width="44.960" height="17.020" fill="#e2e8f0" stroke="#475569" stroke-width="0.250" stroke-dasharray="1.4,0.8" />
+  <line x1="86.000" y1="64.500" x2="86.000" y2="158.000" stroke="#dc2626" stroke-width="0.180" fill="none" stroke-linecap="round" stroke-dasharray="4.0,1.2,0.6,1.2" opacity="0.72" />
+  <line x1="36.000" y1="123.000" x2="136.000" y2="123.000" stroke="#dc2626" stroke-width="0.180" fill="none" stroke-linecap="round" stroke-dasharray="4.0,1.2,0.6,1.2" opacity="0.72" />
+  <rect x="75.387" y="72.550" width="21.226" height="3.300" fill="#f0fdfa" stroke="none" />
+  <text x="86.000" y="74.200" font-family="Noto Sans CJK JP, sans-serif" font-size="2.30" font-weight="bold" fill="#0f766e" text-anchor="middle" dominant-baseline="central">IDC 逃がしゾーン</text>
+  <rect x="72.586" y="83.425" width="26.828" height="2.750" fill="#f0fdfa" stroke="none" />
+  <text x="86.000" y="84.800" font-family="Noto Sans CJK JP, sans-serif" font-size="1.75" font-weight="normal" fill="#0f766e" text-anchor="middle" dominant-baseline="central">(ラッチ +14.4 / 本体 +3.5)</text>
+  <rect x="74.280" y="97.530" width="23.440" height="3.000" fill="#e2e8f0" stroke="none" />
+  <text x="86.000" y="99.030" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="normal" fill="#334155" text-anchor="middle" dominant-baseline="central">20P Right-Angle IDC</text>
+  <circle cx="86.000" cy="123.000" r="1.200" fill="#ffffff" stroke="#dc2626" stroke-width="0.300" />
+  <rect x="88.400" y="124.550" width="13.104" height="2.900" fill="#f9fafb" stroke="none" />
+  <text x="88.400" y="126.000" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#dc2626" text-anchor="start" dominant-baseline="central">中心 (0, 0)</text>
+  <circle cx="48.000" cy="146.000" r="5.000" fill="#ffffff" stroke="#9ca3af" stroke-width="0.200" stroke-dasharray="1.2,0.8" />
+  <circle cx="48.000" cy="146.000" r="3.500" fill="none" stroke="#4b5563" stroke-width="0.220" stroke-dasharray="0.7,0.5" />
+  <circle cx="48.000" cy="146.000" r="1.650" fill="#ffffff" stroke="#111827" stroke-width="0.400" />
+  <line x1="45.200" y1="146.000" x2="50.800" y2="146.000" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <line x1="48.000" y1="148.800" x2="48.000" y2="143.200" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <circle cx="48.000" cy="100.000" r="5.000" fill="#ffffff" stroke="#9ca3af" stroke-width="0.200" stroke-dasharray="1.2,0.8" />
+  <circle cx="48.000" cy="100.000" r="3.500" fill="none" stroke="#4b5563" stroke-width="0.220" stroke-dasharray="0.7,0.5" />
+  <circle cx="48.000" cy="100.000" r="1.650" fill="#ffffff" stroke="#111827" stroke-width="0.400" />
+  <line x1="45.200" y1="100.000" x2="50.800" y2="100.000" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <line x1="48.000" y1="102.800" x2="48.000" y2="97.200" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <circle cx="124.000" cy="146.000" r="5.000" fill="#ffffff" stroke="#9ca3af" stroke-width="0.200" stroke-dasharray="1.2,0.8" />
+  <circle cx="124.000" cy="146.000" r="3.500" fill="none" stroke="#4b5563" stroke-width="0.220" stroke-dasharray="0.7,0.5" />
+  <circle cx="124.000" cy="146.000" r="1.650" fill="#ffffff" stroke="#111827" stroke-width="0.400" />
+  <line x1="121.200" y1="146.000" x2="126.800" y2="146.000" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <line x1="124.000" y1="148.800" x2="124.000" y2="143.200" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <circle cx="124.000" cy="100.000" r="5.000" fill="#ffffff" stroke="#9ca3af" stroke-width="0.200" stroke-dasharray="1.2,0.8" />
+  <circle cx="124.000" cy="100.000" r="3.500" fill="none" stroke="#4b5563" stroke-width="0.220" stroke-dasharray="0.7,0.5" />
+  <circle cx="124.000" cy="100.000" r="1.650" fill="#ffffff" stroke="#111827" stroke-width="0.400" />
+  <line x1="121.200" y1="100.000" x2="126.800" y2="100.000" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <line x1="124.000" y1="102.800" x2="124.000" y2="97.200" stroke="#dc2626" stroke-width="0.140" fill="none" stroke-linecap="round" />
+  <rect x="79.552" y="147.350" width="12.895" height="2.900" fill="#f9fafb" stroke="none" />
+  <text x="86.000" y="148.800" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#6b7280" text-anchor="middle" dominant-baseline="central">前面 I/O 側</text>
+  <line x1="42.000" y1="97.200" x2="42.000" y2="40.400" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="130.000" y1="97.200" x2="130.000" y2="40.400" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="42.000" y1="42.000" x2="130.000" y2="42.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="73.686" y="37.650" width="24.629" height="3.900" fill="#ffffff" stroke="none" />
+  <text x="86.000" y="39.600" font-family="Noto Sans CJK JP, sans-serif" font-size="2.90" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central">88.0  (±44.0)</text>
+  <line x1="63.520" y1="67.700" x2="63.520" y2="51.400" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="108.480" y1="67.700" x2="108.480" y2="51.400" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="63.520" y1="53.000" x2="108.480" y2="53.000" stroke="#0f766e" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="76.088" y="49.350" width="19.823" height="3.300" fill="#ffffff" stroke="none" />
+  <text x="86.000" y="51.000" font-family="Noto Sans CJK JP, sans-serif" font-size="2.30" font-weight="normal" fill="#0f766e" text-anchor="middle" dominant-baseline="central">45.0  (IDC 幅)</text>
+  <line x1="48.000" y1="146.800" x2="48.000" y2="166.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="124.000" y1="146.800" x2="124.000" y2="166.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="48.000" y1="165.000" x2="124.000" y2="165.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="65.536" y="160.950" width="40.928" height="3.700" fill="#ffffff" stroke="none" />
+  <text x="86.000" y="162.800" font-family="Noto Sans CJK JP, sans-serif" font-size="2.70" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central">76.0  (M3 ピッチ / ±38.0)</text>
+  <line x1="42.000" y1="148.800" x2="42.000" y2="175.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="48.000" y1="146.800" x2="48.000" y2="175.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="37.500" y1="174.000" x2="42.000" y2="174.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="52.500" y1="174.000" x2="48.000" y2="174.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="42.000" y1="174.000" x2="48.000" y2="174.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" />
+  <rect x="42.560" y="170.500" width="4.880" height="3.000" fill="#ffffff" stroke="none" />
+  <text x="45.000" y="172.000" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="normal" fill="#111827" text-anchor="middle" dominant-baseline="central">6.0</text>
+  <line x1="124.000" y1="146.800" x2="124.000" y2="175.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="130.000" y1="148.800" x2="130.000" y2="175.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="119.500" y1="174.000" x2="124.000" y2="174.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="134.500" y1="174.000" x2="130.000" y2="174.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="124.000" y1="174.000" x2="130.000" y2="174.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" />
+  <rect x="124.560" y="170.500" width="4.880" height="3.000" fill="#ffffff" stroke="none" />
+  <text x="127.000" y="172.000" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="normal" fill="#111827" text-anchor="middle" dominant-baseline="central">6.0</text>
+  <line x1="45.200" y1="94.000" x2="20.400" y2="94.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="45.200" y1="152.000" x2="20.400" y2="152.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="22.000" y1="94.000" x2="22.000" y2="152.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="7.286" y="121.050" width="24.629" height="3.900" fill="#ffffff" stroke="none" transform="rotate(-90.00 19.600 123.000)" />
+  <text x="19.600" y="123.000" font-family="Noto Sans CJK JP, sans-serif" font-size="2.90" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.00 19.600 123.000)">58.0  (±29.0)</text>
+  <line x1="47.200" y1="100.000" x2="30.400" y2="100.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="47.200" y1="146.000" x2="30.400" y2="146.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="32.000" y1="100.000" x2="32.000" y2="146.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="15.463" y="121.250" width="28.675" height="3.500" fill="#ffffff" stroke="none" transform="rotate(-90.00 29.800 123.000)" />
+  <text x="29.800" y="123.000" font-family="Noto Sans CJK JP, sans-serif" font-size="2.50" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.00 29.800 123.000)">46.0  (M3 / ±23.0)</text>
+  <line x1="47.200" y1="146.000" x2="30.400" y2="146.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="45.200" y1="152.000" x2="30.400" y2="152.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="32.000" y1="141.800" x2="32.000" y2="146.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="32.000" y1="156.200" x2="32.000" y2="152.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="32.000" y1="146.000" x2="32.000" y2="152.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" />
+  <rect x="27.647" y="147.550" width="4.706" height="2.900" fill="#ffffff" stroke="none" transform="rotate(-90.00 30.000 149.000)" />
+  <text x="30.000" y="149.000" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#111827" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.00 30.000 149.000)">6.0</text>
+  <line x1="109.280" y1="68.500" x2="142.100" y2="68.500" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="126.800" y1="94.000" x2="142.100" y2="94.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="140.500" y1="68.500" x2="140.500" y2="94.000" stroke="#0f766e" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="138.740" y="79.350" width="9.520" height="3.800" fill="#ffffff" stroke="none" transform="rotate(-90.00 143.500 81.250)" />
+  <text x="143.500" y="81.250" font-family="Noto Sans CJK JP, sans-serif" font-size="2.80" font-weight="bold" fill="#0f766e" text-anchor="middle" dominant-baseline="central" transform="rotate(-90.00 143.500 81.250)">+25.5</text>
+  <line x1="43.172" y1="95.172" x2="37.000" y2="87.500" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" />
+  <line x1="37.000" y1="87.500" x2="22.000" y2="87.500" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" />
+  <text x="21.000" y="87.500" font-family="Noto Sans CJK JP, sans-serif" font-size="2.30" font-weight="normal" fill="#111827" text-anchor="end" dominant-baseline="central">4× R4.0</text>
+  <line x1="125.495" y1="146.697" x2="134.000" y2="152.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" />
+  <line x1="134.000" y1="152.000" x2="136.500" y2="152.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" />
+  <text x="137.500" y="150.700" font-family="Noto Sans CJK JP, sans-serif" font-size="2.15" font-weight="normal" fill="#111827" text-anchor="start" dominant-baseline="central">4× Φ3.3 (M3)</text>
+  <text x="137.500" y="153.800" font-family="Noto Sans CJK JP, sans-serif" font-size="1.80" font-weight="normal" fill="#4b5563" text-anchor="start" dominant-baseline="central">推奨座金 Φ7.0 / 座面禁止 Φ10</text>
+  <text x="86.000" y="189.000" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central">※ 左・右端から 3.0 mm はカードガイド領域 / 前面 I/O 突き出し目安 +1.0〜+1.5 mm</text>
+  <text x="227.500" y="30.500" font-family="Noto Sans CJK JP, sans-serif" font-size="3.00" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central">側面図 / SIDE VIEW  (1:1)</text>
+  <text x="227.500" y="35.500" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central">左: 前面 I/O 側  →  右: 背面 IDC / ケーブル側</text>
+  <rect x="230.460" y="50.400" width="39.040" height="10.000" fill="url(#hatch-idc)" stroke="#0f766e" stroke-width="0.280" stroke-dasharray="1.8,1.0" />
+  <rect x="230.460" y="52.100" width="17.020" height="8.300" fill="#e2e8f0" stroke="#334155" stroke-width="0.350" />
+  <text x="239.000" y="56.250" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="bold" fill="#334155" text-anchor="middle" dominant-baseline="central">IDC</text>
+  <rect x="230.500" y="62.000" width="5.000" height="3.000" fill="#e2e8f0" stroke="#475569" stroke-width="0.200" stroke-dasharray="1.0,0.6" />
+  <rect x="186.000" y="60.400" width="58.000" height="1.600" fill="url(#hatch-pcb)" stroke="#111827" stroke-width="0.500" />
+  <line x1="185.200" y1="60.400" x2="176.900" y2="60.400" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="185.200" y1="62.000" x2="176.900" y2="62.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="178.500" y1="56.200" x2="178.500" y2="60.400" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="178.500" y1="66.200" x2="178.500" y2="62.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="178.500" y1="60.400" x2="178.500" y2="62.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" />
+  <rect x="170.010" y="59.600" width="7.780" height="3.200" fill="#ffffff" stroke="none" transform="rotate(0.00 173.900 61.200)" />
+  <text x="173.900" y="61.200" font-family="Noto Sans CJK JP, sans-serif" font-size="2.20" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central" transform="rotate(0.00 173.900 61.200)">t=1.6</text>
+  <line x1="270.300" y1="50.400" x2="277.100" y2="50.400" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="270.300" y1="60.400" x2="277.100" y2="60.400" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="275.500" y1="50.400" x2="275.500" y2="60.400" stroke="#4b5563" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="276.100" y="53.900" width="7.200" height="3.000" fill="#ffffff" stroke="none" transform="rotate(0.00 279.700 55.400)" />
+  <text x="279.700" y="55.400" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central" transform="rotate(0.00 279.700 55.400)">~10.0</text>
+  <line x1="236.300" y1="62.000" x2="256.600" y2="62.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="236.300" y1="65.000" x2="256.600" y2="65.000" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="255.000" y1="57.800" x2="255.000" y2="62.000" stroke="#4b5563" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="255.000" y1="69.200" x2="255.000" y2="65.000" stroke="#4b5563" stroke-width="0.200" fill="none" stroke-linecap="round" marker-end="url(#arr-e)" />
+  <line x1="255.000" y1="62.000" x2="255.000" y2="65.000" stroke="#4b5563" stroke-width="0.200" fill="none" stroke-linecap="round" />
+  <rect x="255.649" y="62.050" width="6.701" height="2.900" fill="#ffffff" stroke="none" transform="rotate(0.00 259.000 63.500)" />
+  <text x="259.000" y="63.500" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central" transform="rotate(0.00 259.000 63.500)">≤3.0</text>
+  <line x1="186.000" y1="62.800" x2="186.000" y2="75.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="244.000" y1="62.800" x2="244.000" y2="75.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="186.000" y1="74.000" x2="244.000" y2="74.000" stroke="#111827" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="211.516" y="70.400" width="6.968" height="3.400" fill="#ffffff" stroke="none" />
+  <text x="215.000" y="72.100" font-family="Noto Sans CJK JP, sans-serif" font-size="2.40" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central">58.0</text>
+  <line x1="244.000" y1="62.800" x2="244.000" y2="75.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="269.500" y1="61.200" x2="269.500" y2="75.600" stroke="#64748b" stroke-width="0.160" fill="none" stroke-linecap="round" />
+  <line x1="244.000" y1="74.000" x2="269.500" y2="74.000" stroke="#0f766e" stroke-width="0.200" fill="none" stroke-linecap="round" marker-start="url(#arr-s)" marker-end="url(#arr-e)" />
+  <rect x="252.425" y="70.350" width="8.650" height="3.500" fill="#ffffff" stroke="none" />
+  <text x="256.750" y="72.100" font-family="Noto Sans CJK JP, sans-serif" font-size="2.50" font-weight="bold" fill="#0f766e" text-anchor="middle" dominant-baseline="central">+25.5</text>
+  <line x1="166.000" y1="85.000" x2="289.000" y2="85.000" stroke="#d1d5db" stroke-width="0.250" fill="none" stroke-linecap="round" />
+  <text x="175.000" y="93.000" font-family="Noto Sans CJK JP, sans-serif" font-size="3.00" font-weight="bold" fill="#111827" text-anchor="start" dominant-baseline="central">筐体設計の 4 大基本寸法</text>
+  <rect x="175.000" y="98.500" width="105.000" height="13.500" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.250" rx="1.200" ry="1.200" />
+  <circle cx="181.000" cy="105.250" r="3.200" fill="#111827" stroke="none" stroke-width="0.250" />
+  <text x="181.000" y="105.250" font-family="Noto Sans CJK JP, sans-serif" font-size="2.40" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="187.200" y="103.300" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="bold" fill="#4b5563" text-anchor="start" dominant-baseline="central">外形</text>
+  <text x="209.000" y="103.300" font-family="Noto Sans CJK JP, sans-serif" font-size="2.70" font-weight="bold" fill="#111827" text-anchor="start" dominant-baseline="central">88.0 × 58.0 mm</text>
+  <text x="187.200" y="108.400" font-family="Noto Sans CJK JP, sans-serif" font-size="1.75" font-weight="normal" fill="#6b7280" text-anchor="start" dominant-baseline="central">四隅 R4.0（直線辺 80 × 50 / 中心から ±44 × ±29）</text>
+  <rect x="175.000" y="114.800" width="105.000" height="13.500" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.250" rx="1.200" ry="1.200" />
+  <circle cx="181.000" cy="121.550" r="3.200" fill="#111827" stroke="none" stroke-width="0.250" />
+  <text x="181.000" y="121.550" font-family="Noto Sans CJK JP, sans-serif" font-size="2.40" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="187.200" y="119.600" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="bold" fill="#4b5563" text-anchor="start" dominant-baseline="central">ネジ穴</text>
+  <text x="209.000" y="119.600" font-family="Noto Sans CJK JP, sans-serif" font-size="2.70" font-weight="bold" fill="#111827" text-anchor="start" dominant-baseline="central">76.0 × 46.0 mm  /  M3</text>
+  <text x="187.200" y="124.700" font-family="Noto Sans CJK JP, sans-serif" font-size="1.75" font-weight="normal" fill="#6b7280" text-anchor="start" dominant-baseline="central">Φ3.30 NPTH（±38 × ±23 / 推奨座金 Φ7.0・禁止 Φ10）</text>
+  <rect x="175.000" y="131.100" width="105.000" height="13.500" fill="#f0fdfa" stroke="#0f766e" stroke-width="0.250" rx="1.200" ry="1.200" />
+  <circle cx="181.000" cy="137.850" r="3.200" fill="#0f766e" stroke="none" stroke-width="0.250" />
+  <text x="181.000" y="137.850" font-family="Noto Sans CJK JP, sans-serif" font-size="2.40" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="187.200" y="135.900" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="bold" fill="#4b5563" text-anchor="start" dominant-baseline="central">IDC 逃がし</text>
+  <text x="209.000" y="135.900" font-family="Noto Sans CJK JP, sans-serif" font-size="2.70" font-weight="bold" fill="#0f766e" text-anchor="start" dominant-baseline="central">上辺から +25.5 mm</text>
+  <text x="187.200" y="141.000" font-family="Noto Sans CJK JP, sans-serif" font-size="1.75" font-weight="normal" fill="#6b7280" text-anchor="start" dominant-baseline="central">幅 45.0 mm（本体 +3.5 / ラッチ +14.4 / 推奨 +27）</text>
+  <rect x="175.000" y="147.400" width="105.000" height="13.500" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.250" rx="1.200" ry="1.200" />
+  <circle cx="181.000" cy="154.150" r="3.200" fill="#111827" stroke="none" stroke-width="0.250" />
+  <text x="181.000" y="154.150" font-family="Noto Sans CJK JP, sans-serif" font-size="2.40" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="187.200" y="152.200" font-family="Noto Sans CJK JP, sans-serif" font-size="2.00" font-weight="bold" fill="#4b5563" text-anchor="start" dominant-baseline="central">基板厚み</text>
+  <text x="209.000" y="152.200" font-family="Noto Sans CJK JP, sans-serif" font-size="2.70" font-weight="bold" fill="#111827" text-anchor="start" dominant-baseline="central">t = 1.6 mm</text>
+  <text x="187.200" y="157.300" font-family="Noto Sans CJK JP, sans-serif" font-size="1.75" font-weight="normal" fill="#6b7280" text-anchor="start" dominant-baseline="central">参考高さ: 上面 ~10.0 mm（嵌合） / 下面 ≤ 3.0 mm</text>
+  <text x="175.000" y="165.000" font-family="Noto Sans CJK JP, sans-serif" font-size="1.85" font-weight="bold" fill="#4b5563" text-anchor="start" dominant-baseline="central">1:1 印刷確認スケール (50 mm)</text>
+  <rect x="175.000" y="167.200" width="10.000" height="2.500" fill="#111827" stroke="#111827" stroke-width="0.220" />
+  <text x="175.000" y="172.200" font-family="Noto Sans CJK JP, sans-serif" font-size="1.65" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central">0</text>
+  <rect x="185.000" y="167.200" width="10.000" height="2.500" fill="#ffffff" stroke="#111827" stroke-width="0.220" />
+  <text x="185.000" y="172.200" font-family="Noto Sans CJK JP, sans-serif" font-size="1.65" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central">10</text>
+  <rect x="195.000" y="167.200" width="10.000" height="2.500" fill="#111827" stroke="#111827" stroke-width="0.220" />
+  <text x="195.000" y="172.200" font-family="Noto Sans CJK JP, sans-serif" font-size="1.65" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central">20</text>
+  <rect x="205.000" y="167.200" width="10.000" height="2.500" fill="#ffffff" stroke="#111827" stroke-width="0.220" />
+  <text x="205.000" y="172.200" font-family="Noto Sans CJK JP, sans-serif" font-size="1.65" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central">30</text>
+  <rect x="215.000" y="167.200" width="10.000" height="2.500" fill="#111827" stroke="#111827" stroke-width="0.220" />
+  <text x="215.000" y="172.200" font-family="Noto Sans CJK JP, sans-serif" font-size="1.65" font-weight="normal" fill="#4b5563" text-anchor="middle" dominant-baseline="central">40</text>
+  <text x="225.000" y="172.200" font-family="Noto Sans CJK JP, sans-serif" font-size="1.65" font-weight="bold" fill="#111827" text-anchor="middle" dominant-baseline="central">50 mm</text>
+  <rect x="166.000" y="177.000" width="123.000" height="25.000" fill="#f8fafc" stroke="#111827" stroke-width="0.350" />
+  <line x1="207.000" y1="177.000" x2="207.000" y2="202.000" stroke="#d1d5db" stroke-width="0.220" fill="none" stroke-linecap="round" />
+  <line x1="248.000" y1="177.000" x2="248.000" y2="202.000" stroke="#d1d5db" stroke-width="0.220" fill="none" stroke-linecap="round" />
+  <line x1="166.000" y1="185.500" x2="289.000" y2="185.500" stroke="#d1d5db" stroke-width="0.220" fill="none" stroke-linecap="round" />
+  <text x="168.500" y="181.300" font-family="Noto Sans CJK JP, sans-serif" font-size="2.10" font-weight="bold" fill="#111827" text-anchor="start" dominant-baseline="central">規格: 8858 v0.2</text>
+  <text x="209.500" y="181.300" font-family="Noto Sans CJK JP, sans-serif" font-size="2.10" font-weight="bold" fill="#0f766e" text-anchor="start" dominant-baseline="central">状態: 現行標準</text>
+  <text x="250.500" y="181.300" font-family="Noto Sans CJK JP, sans-serif" font-size="2.10" font-weight="bold" fill="#111827" text-anchor="start" dominant-baseline="central">尺度: 1:1 (mm)</text>
+  <text x="168.500" y="189.800" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#4b5563" text-anchor="start" dominant-baseline="central">2026-12-27</text>
+  <text x="209.500" y="189.800" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#4b5563" text-anchor="start" dominant-baseline="central">公差: 外形 ±0.2 mm</text>
+  <text x="250.500" y="189.800" font-family="Noto Sans CJK JP, sans-serif" font-size="1.90" font-weight="normal" fill="#4b5563" text-anchor="start" dominant-baseline="central">CC-BY-4.0</text>
+</svg>

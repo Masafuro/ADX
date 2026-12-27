@@ -2,7 +2,7 @@
 
 - 2026/12/20 17:17
 - masafuro
-
+- 2026/12/27 到着
 
 
 ## Product Detail
