@@ -38,15 +38,15 @@ flowchart LR
 | Gate | `AT16-UNO` での実体（Light 版） | 主ツール | 動画での扱い（EP01 / EP02） | 確保する EasyEDA / 証跡画面 |
 | :---: | :--- | :--- | :--- | :--- |
 | **G0** | コンセプト対話・仕様の揺らぎ整理・部品棚（`ATtiny1616-MNR` / `CH342K` 等＋一次 PDF） | Antigravity | **Take 1**（対話のハイライト・意思決定） | `board_concept.md` / 部品棚 |
-| **G1** | アーキテクチャ・親頁分割・記名規約（`N_` 等）・電気/端子/作図基準策定 | Antigravity | **Take 1**（要点のみ抜粋） | 頁マニフェスト・基準メモ |
+| **G1** | アーキテクチャ・親頁分割・記名規約（`N_` 等）・`Reducer Pad`（`easyeda-reducer-pad`）導入契約・電気/端子/作図基準策定 | Antigravity | **Take 1**（要点のみ抜粋） | 頁マニフェスト・基準メモ |
 | **G2** | PBP 回路図作成（`Schematic Ranking`）→ **原本レビュー**（問題があれば差し戻し） | **Antigravity → EasyEDA Pro** | **EasyEDA 見せ場①** | **回路図全体／ブロック別レビュー画面** |
-| **G3** | 配線幅・クリアランス・パッド幅確認（`Reducer Pad` は不使用、必要時のみ `0 Ω` 抵抗）・電気的 Priority Tier・BOM 凍結 | Antigravity | `II PAUSED` 要点カード（軽く通過） | `net_rules.json` / BOM |
+| **G3** | 配線幅・クリアランス・パッド幅確認（`One Net, One Rule` / `Reducer Pad` 境界検証）・電気的 Priority Tier・BOM 凍結 | Antigravity | `II PAUSED` 要点カード（軽く通過） | `net_rules.json` / BOM |
 | **G4** | **Pre-Place**：外形（初代 UNO）・M3 穴・コネクタ・**LED 位置** 仮置 ⇄ 人間 GUI `Lock` | **Antigravity ⇄ EasyEDA Pro** | **★EasyEDA 見せ場②**（揺らぎの物理化） | **配置確定（Hard Lock）2D 画面** |
 | **G5** | **Signal Route**：厳密 `Net Ranking` 順の小バッチ協働配線 ⇄ GUI 微調整 | **Antigravity ⇄ EasyEDA Pro** | **★EasyEDA 見せ場③** | **配線完了 2D 画面**（＋高コントラスト PNG） |
 | **G6** | **Electrical Finish**：Bottom 基準 GND ベタ・専用ビア・Total DRC `0` | Antigravity → EasyEDA Pro | 透視確認カット（短め） | **Top ベタなし透視画面・DRC `0/0/0`** |
 | **G7** | **Total Copper Finish**：Top GND ベタ・貫通ビア・銅箔不変ハッシュロック | Antigravity → EasyEDA Pro | 軽く通過（or G6 と連続） | **最終銅箔 2D 画面** |
 | **G8** | **UX & Silk**：銅箔ロック不変のもと **シルク線画＋LED 演出・ピン表記・開発シルク**・3D 確認 | **EasyEDA Pro**（＋AI） | **★EasyEDA 見せ場④**（主役カット） | **シルク 2D・3D ビュー回転（B-roll 保険 10s）** |
-| **G9** | ガーバー / BOM / CPL 出力 → 製造サイトで発注（プレビュー・仕様・見積・カート） | **EasyEDA Pro → ブラウザ** | **発注 Take**（ゆっくり `33s+`） | **ガーバー出力 → 発注 4 ステップ画面** |
+| **G9** | ガーバー / BOM / CPL 出力・`Reducer Pad` 橋接/マスク/CPL 除外監査（`verify_reducer_pads.py`）→ 製造サイトで発注 | **EasyEDA Pro → ブラウザ** | **発注 Take**（ゆっくり `33s+`） | **監査結果 → ガーバー出力 → 発注 4 ステップ画面** |
 | **G10** | 実機受入・発色／シルク線画確認・実装・通電・動作確認 | 実写俯瞰 | **EP02 本編** | 実物マクロ・点灯動画 |
 
 ---

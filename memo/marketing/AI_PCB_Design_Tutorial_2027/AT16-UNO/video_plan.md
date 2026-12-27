@@ -58,9 +58,9 @@
 | `00` | `splash_open` | — | 共通資産（黒） | `2.80s` | `ARLE.cc` オープニング（シリーズ汎用） | ✅ 作成済 |
 | `01` | `sponsor_credit` | — | JLCPCB 認可済み／`_private/` 差替枠（`01_credit_v2_en.mp4`） | `7.36s` | 提供クレジット枠（白背景・`ECHO` 英語 2 文・マニフェスト合成） | ✅ 作成済 |
 | `02` | `intro_gist` | — | EP 固有（最後に B-roll 本組み） | `~71.6s` | `video_concept.md` の前提＋ **抜粋＆Public Gist 案内** | 🟡 音声済・映像後日 |
-| `03` | `g0_g1_design` | `G0–G1` | Antigravity | 本編 | 仕様の揺らぎ整理・意思決定・部品棚・頁分割・記名規約 | ⬜ 未収録 |
+| `03` | `g0_g1_design` | `G0–G1` | Antigravity | 本編 | 仕様の揺らぎ整理・意思決定・部品棚・頁分割・記名規約・`Reducer Pad`（`easyeda-reducer-pad`）導入契約 | ⬜ 未収録 |
 | `04` | `g2_schematic` | `G2` | Antigravity → **EasyEDA Pro** | 本編 | **EasyEDA 見せ場①**：PBP 回路図作成・原本レビュー | ⬜ 未収録 |
-| `05` | `g3_rules_bom` | `G3` | Antigravity | 短め | 配線幅・クリアランス・Tier・BOM 凍結（`Reducer Pad` 不使用・要点カード） | ⬜ 未収録 |
+| `05` | `g3_rules_bom` | `G3` | Antigravity | 短め | 配線幅・クリアランス・Tier・BOM 凍結（`Reducer Pad` / `One Net, One Rule` 検証・要点カード） | ⬜ 未収録 |
 | `06` | `g4_preplace` | `G4` | Antigravity ⇄ **EasyEDA Pro** | 本編 | **EasyEDA 見せ場②**：外形・M3 穴・LED 位置 仮置⇄`Lock` | ⬜ 未収録 |
 | `07` | `g5_route` | `G5` | Antigravity ⇄ **EasyEDA Pro** | 本編 | **EasyEDA 見せ場③**：小バッチ協働配線 | ⬜ 未収録 |
 | `08` | `g6_g7_copper` | `G6–G7` | Antigravity → **EasyEDA Pro** | 短め | 透視 GND・Total DRC `0`・Top ベタ・銅箔ハッシュロック | ⬜ 未収録 |
