@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { COPY, LINKS, type Lang } from '../data/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const h = COPY[lang].home;
+const base = lang === 'ja' ? '/ja' : '';
+---
+
+<BaseLayout lang={lang} title={h.metaTitle} description={h.metaDesc} routePath="/">
+  <main class="entrance-main">
+    <section class="entrance-hero">
+      <div class="container entrance-inner">
+        <div class="entrance-eyebrow">
+          <span class="entrance-mark" aria-hidden="true">
+            <i class="m-blue"></i><i class="m-red"></i><i class="m-yellow"></i>
+          </span>
+          <span>{h.eyebrow}</span>
+        </div>
+
+        <div class="entrance-logo">
+          <img src="/assets/arle_d3_cc_lockup_white.svg" alt="ARLE.cc" />
+        </div>
+
+        <p class="entrance-lead">{h.lead}</p>
+
+        <figure class="foyer-artwork">
+          <div class="artwork-frame">
+            <img src="/assets/paintings/painting_i_workbench_pcb.jpg" alt={h.artworkTitle} />
+          </div>
+          <figcaption class="artwork-plaque">
+            <div class="artwork-plaque-text">
+              <strong>{h.artworkTitle}</strong>
+              <span>{h.artworkNote}</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <div class="doors-grid">
+          <a href={LINKS.adxGithub} target="_blank" rel="noopener" class="door door-lab">
+            <div class="door-top">
+              <span class="door-code">{h.door1Code}</span>
+              <span class="door-role">{h.door1Role}</span>
+            </div>
+            <div class="door-center">
+              <img src="/assets/adx_v5_logo_3.png" alt="ADX" class="door-adx-logo logo-invert" />
+              <p class="door-desc">{h.door1Desc}</p>
+            </div>
+            <div class="door-bottom">
+              <span class="door-path">github.com/Masafuro/ADX</span>
+              <span class="door-cta">{h.door1Cta}</span>
+            </div>
+          </a>
+
+          <a href={`${base}/gallery/`} class="door door-exhibition">
+            <div class="door-top">
+              <span class="door-code">{h.door2Code}</span>
+            </div>
+            <div class="door-center">
+              <h2 class="door-title">{h.door2Title}</h2>
+              <p class="door-desc">{h.door2Desc}</p>
+            </div>
+            <div class="door-bottom">
+              <span class="door-path">{base}/gallery/</span>
+              <span class="door-cta">{h.door2Cta}</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="entrance-caption">{h.caption}</p>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

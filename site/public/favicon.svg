@@ -1,15 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10.000 -10.000 20.000 20.000" width="800" height="800" role="img" aria-label="ARLE.cc C7 monoline corner mark">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#0369A1"/>
-    </linearGradient>
+    <clipPath id="c"><circle cx="0" cy="0" r="10.000"/></clipPath>
   </defs>
-  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
-  <rect x="4" y="4" width="56" height="56" rx="10" stroke="#E0F2FE" stroke-opacity="0.45" stroke-width="1.5"/>
-  <circle cx="13" cy="13" r="2.75" fill="#7DD3FC"/>
-  <circle cx="51" cy="13" r="2.75" fill="#7DD3FC"/>
-  <circle cx="13" cy="51" r="2.75" fill="#7DD3FC"/>
-  <circle cx="51" cy="51" r="2.75" fill="#7DD3FC"/>
-  <path d="M20 44L32 19L44 44M24.5 36H39.5" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#c)">
+    <rect x="-10.000" y="-10.000" width="20.000" height="20.000" fill="#0F1218"/>
+    <g transform="translate(1.100 0.900)">
+      <g transform="translate(-6.000 -6.000)">
+      <path d="M 0 40 L 0 4.000 A 4.000 4.000 0 0 1 4.000 0 L 40 0 L 40 40 Z" fill="#1D222B"/>
+        <path d="M 0 40 L 0 4.000 A 4.000 4.000 0 0 1 4.000 0 L 40 0" fill="none" stroke="#F1F5F9" stroke-width="1.220"/>
+      </g>
+      <circle cx="0" cy="0" r="2.390" fill="#0F1218"/>
+      <circle cx="0" cy="0" r="3.000" fill="none" stroke="#F1F5F9" stroke-width="1.220"/>
+    </g>
+  </g>
 </svg>

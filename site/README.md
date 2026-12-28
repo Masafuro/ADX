@@ -3,53 +3,67 @@ Copyright (c) 2026 ADX Project Contributors
 SPDX-License-Identifier: CC-BY-4.0
 -->
 
-# ARLE.cc Website & ADX Documentation Portal
+# ARLE.cc Official Website
 
-Official website and documentation portal for **[ARLE.cc](https://arle.cc)** and the **ADX** open-hardware ecosystem, built with **Astro + Starlight** and deployed on **Cloudflare Pages**.
+Official website for **[ARLE.cc](https://arle.cc)** — an applied hardware lab backed by Furukawa Kikaku (Sasebo, Nagasaki, Japan). Built with **Astro 5** and deployed on **Cloudflare Pages**.
 
 ## 1. Local Development
 
-Requires **Node.js `>= 20.3.0`** (tested on Node 20 LTS).
+Requires **Node.js `>= 20.3.0`**.
 
 ```bash
 cd site
 npm install
 npm run dev      # Start local dev server (http://localhost:4321)
-npm run build    # Build static site + Pagefind search index into dist/
+npm run build    # Build static site into dist/
 npm run preview  # Preview the production dist/ build locally
 ```
 
-## 2. Structure & Localization
+## 2. Routes (English Default / Japanese `/ja/`)
 
-- **Default Locale (English)**: `/` and `/adx/...` (`src/content/docs/`)
-- **Japanese Locale**: `/ja/` and `/ja/adx/...` (`src/content/docs/ja/`)
-- **Untranslated Fallback**: English-only SSOT pages (e.g. `/adx/standards/`) automatically fall back cleanly under `/ja/` without returning 404.
+| Route | Description |
+| :--- | :--- |
+| `/` (`/ja/`) | Entrance foyer (`D3 + ARLE.cc`, link to `ADX` on GitHub, link to `/gallery/`) |
+| `/gallery/` (`/ja/gallery/`) | External links: `VERSO` (GitHub), `YouTube (@arle_dot_cc)`, `Off the Breadboard` (Spotify) |
+| `/about/` (`/ja/about/`) | Practice, open philosophy, operator (`Furukawa Kikaku`), external links |
+| `/contact/` (`/ja/contact/`) | Inquiry form protected by Cloudflare Turnstile + honeypot (`POST /api/contact`) |
+
+## 3. Structure
 
 ```text
 site/
-├── astro.config.mjs          # Astro + Starlight configuration (i18n, sidebar, logo)
-├── package.json              # Scripts & dependencies (Astro 5 + Starlight 0.37)
+├── astro.config.mjs          # Astro 5 static config (EN default / JA /ja/)
+├── .env.example              # Cloudflare Pages Turnstile & GAS env template
+├── functions/api/contact.ts  # Cloudflare Pages Function (Turnstile + GAS relay)
 ├── public/
-│   ├── favicon.svg           # ARLE.cc SVG favicon
-│   └── assets/logos/         # Public static brand logos
+│   ├── favicon.svg           # D3 corner mark SVG favicon
+│   └── assets/               # D3 + ARLE.cc SVG lockups, ADX/Furukawa logos, foyer artwork
 └── src/
-    ├── assets/logos/         # Brand logos processed by Astro
-    ├── content.config.ts     # Starlight Content Layer collection definition
-    ├── styles/custom.css     # ARLE.cc industrial dark/light theme overrides
-    └── content/docs/         # EN (root) & JA (ja/) documentation pages
+    ├── data/site.ts          # EN/JA copy and external links (SSOT)
+    ├── layouts/BaseLayout.astro
+    ├── components/           # HomePage, GalleryPage, AboutPage, ContactPage
+    ├── pages/                # EN (/) & JA (/ja/) route entrypoints
+    └── styles/site.css       # Matte gunmetal + Ver.Ka tricolor theme
 ```
 
-## 3. Cloudflare Pages Deployment
+## 4. Cloudflare Pages Deployment
 
-Configure the `arle.cc` Cloudflare Pages project (**Settings → Build**) as follows:
+Configure the `arle.cc` Cloudflare Pages project (**Settings → Build**):
 
 | Setting | Value |
 | :--- | :--- |
 | **Root directory** | `site` |
 | **Build command** | `npm run build` |
 | **Build output directory** | `dist` |
-| **Environment variable** | `NODE_VERSION = 22` *(ローカルは Node 20 以上で動作)* |
-| **Build watch paths (Include)** | `site/*`, `docs/*` |
+| **Environment variable** | `NODE_VERSION = 22` |
 
-- Including `docs/*` ensures future SSOT specification updates in `docs/` automatically trigger a rebuild while ignoring unrelated `memo/`, `hardware/`, `firmware/`, and `media/` commits.
-- Architecture & milestone roadmap: [`memo/PLAN/ARLE_STARLIGHT_SITE_ARCHITECTURE_PLAN.md`](../memo/PLAN/ARLE_STARLIGHT_SITE_ARCHITECTURE_PLAN.md)
+### Contact Form Variables (Settings → Variables and Secrets)
+
+| Variable | Scope | Notes |
+| :--- | :--- | :--- |
+| `PUBLIC_TURNSTILE_SITE_KEY` | Build (Plaintext) | Cloudflare Turnstile Site Key (`arle.cc` allowed) |
+| `TURNSTILE_SECRET_KEY` | Secret | Cloudflare Turnstile Secret Key |
+| `GAS_WEBHOOK_URL` | Secret | Existing Furukawa Kikaku GAS webhook URL |
+| `GAS_WEBHOOK_SECRET` | Secret | Shared secret matching the GAS webhook |
+
+Inquiries submitted via `/contact/` are prefixed with `[ARLE.cc]` in the email subject so they can be distinguished without modifying the existing GAS script.

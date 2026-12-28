@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { COPY, LINKS, type Lang } from '../data/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const a = COPY[lang].about;
+const base = lang === 'ja' ? '/ja' : '';
+---
+
+<BaseLayout lang={lang} title={a.metaTitle} description={a.metaDesc} routePath="/about/">
+  <main>
+    <section class="page-head">
+      <div class="container narrow-container">
+        <div class="micro-label">
+          <span class="micro-tick ink"></span>
+          <span>{a.eyebrow}</span>
+        </div>
+        <h1>{a.title}</h1>
+        <p>{a.lead}</p>
+      </div>
+    </section>
+
+    <section class="about-body">
+      <div class="container narrow-container">
+        <div class="about-row">
+          <div class="about-k">{a.s1k}</div>
+          <div class="about-v">
+            <h2>{a.s1t}</h2>
+            <p>{a.s1d}</p>
+          </div>
+        </div>
+
+        <div class="about-row">
+          <div class="about-k">{a.s2k}</div>
+          <div class="about-v">
+            <h2>{a.s2t}</h2>
+            <p>{a.s2d}</p>
+          </div>
+        </div>
+
+        <div class="about-row">
+          <div class="about-k">{a.s3k}</div>
+          <div class="about-v">
+            <h2>{a.s3t}</h2>
+            <p>{a.s3d}</p>
+            <div class="about-links">
+              <a href={`${base}/contact/`}>{a.linkContact}</a>
+              <a href={LINKS.furukawa} target="_blank" rel="noopener">{a.linkFk}</a>
+              <a href={LINKS.adxGithub} target="_blank" rel="noopener">{a.linkGh}</a>
+              <a href={LINKS.hackaday} target="_blank" rel="noopener">{a.linkHd}</a>
+              <a href={LINKS.youtube} target="_blank" rel="noopener">{a.linkYt}</a>
+              <a href={LINKS.spotify} target="_blank" rel="noopener">{a.linkSp}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

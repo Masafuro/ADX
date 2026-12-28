@@ -1,0 +1,96 @@
+---
+import '../styles/site.css';
+import { COPY, LINKS, type Lang } from '../data/site';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Route path without locale prefix, starting and ending with '/' (e.g. '/', '/projects/') */
+  routePath: string;
+}
+
+const { lang, title, description, routePath } = Astro.props;
+const c = COPY[lang];
+const base = lang === 'ja' ? '/ja' : '';
+const enHref = routePath;
+const jaHref = `/ja${routePath}`;
+const canonical = new URL(lang === 'ja' ? jaHref : enHref, Astro.site ?? 'https://arle.cc').href;
+const ogImage = new URL('/assets/paintings/painting_i_workbench_pcb.jpg', Astro.site ?? 'https://arle.cc').href;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={new URL(enHref, Astro.site ?? 'https://arle.cc').href} />
+    <link rel="alternate" hreflang="ja" href={new URL(jaHref, Astro.site ?? 'https://arle.cc').href} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="tri-bar" aria-hidden="true">
+        <span class="seg-base"></span>
+        <span class="seg-blue"></span>
+        <span class="seg-red"></span>
+        <span class="seg-yellow"></span>
+      </div>
+      <div class="container header-inner">
+        <div class="brand-group">
+          <a href={`${base}/`} class="brand-logo-link" aria-label="ARLE.cc Home">
+            <img src="/assets/arle_d3_cc_lockup_white.svg" alt="ARLE.cc" class="brand-logo-arle" />
+          </a>
+        </div>
+        <nav class="header-nav" aria-label="ARLE Navigation">
+          <a href={LINKS.adxGithub} target="_blank" rel="noopener">{c.nav.adx}</a>
+          <a href={`${base}/gallery/`} class={routePath === '/gallery/' ? 'active' : ''}>{c.nav.gallery}</a>
+          <a href={`${base}/about/`} class={routePath === '/about/' ? 'active' : ''}>{c.nav.about}</a>
+          <a href={`${base}/contact/`} class={routePath === '/contact/' ? 'active' : ''}>{c.nav.contact}</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <a href={enHref} class={lang === 'en' ? 'active' : ''} hreflang="en">EN</a>
+            <a href={jaHref} class={lang === 'ja' ? 'active' : ''} hreflang="ja">JA</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <slot />
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-brand-row">
+            <a
+              href={LINKS.furukawa}
+              target="_blank"
+              rel="noopener"
+              class="footer-fk-link"
+              aria-label="Furukawa Kikaku"
+            >
+              <img src="/assets/furukawakikaku_logo.png" alt="Furukawa Kikaku" class="footer-fk-logo logo-invert" />
+            </a>
+            <a href={LINKS.furukawa} target="_blank" rel="noopener" class="footer-copy footer-copy-link">
+              {c.footer.copy}
+            </a>
+          </div>
+          <p class="footer-license">{c.footer.license}</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

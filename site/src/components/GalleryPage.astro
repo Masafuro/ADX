@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { COPY, GALLERY_ITEMS, type Lang } from '../data/site';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const g = COPY[lang].gallery;
+---
+
+<BaseLayout lang={lang} title={g.metaTitle} description={g.metaDesc} routePath="/gallery/">
+  <main>
+    <section class="page-head tech-grid-bg">
+      <div class="container">
+        <div class="micro-label">
+          <span class="micro-tick ink"></span>
+          <span>{g.eyebrow}</span>
+        </div>
+        <h1>{g.title}</h1>
+        <p>{g.lead}</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="projects-grid">
+          {
+            GALLERY_ITEMS.map((item, idx) => {
+              const info = g.items[item.id];
+              return (
+                <a href={item.href} target="_blank" rel="noopener" class="project-card">
+                  <div class="project-card-top">
+                    <span class="micro-label">{info.cat}</span>
+                    <span class={`badge ${item.badgeClass}`}>{info.badge}</span>
+                  </div>
+                  <h3>{info.title}</h3>
+                  <p>{info.desc}</p>
+                  <div class="project-card-foot">
+                    <span>0{idx + 1}</span>
+                    <span>{info.cta}</span>
+                  </div>
+                </a>
+              );
+            })
+          }
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
