@@ -112,4 +112,4 @@ Wave 1 / Wave 2 で蓄積した **CARD 資産・`8858` 筐体・ソフトウェ�
 
 ## 5. 別ライン（ADX エコシステム外）
 
-- **`VERSO-2`**（[VERSO-2/concept.md](VERSO-2/concept.md)）：`RP2354A` 搭載・2 端子絶縁 Android OTG スマートマルチメーター。Phase 1 ソフトウェア疎通 PASS 済、実基板到着待ちのため現在は ADX 本体ラインとは独立して保留中。
+- **`VERSO-2` / `VERSO-4`**：2026-12-28 に独立パブリックリポジトリ **[Masafuro/VERSO](https://github.com/Masafuro/VERSO)** へ完全移管済。

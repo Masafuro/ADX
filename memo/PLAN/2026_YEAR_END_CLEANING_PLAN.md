@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # ADX リポジトリ 2026 年末大掃除計画書 (`2026_YEAR_END_CLEANING_PLAN`)
 
 - **作成日**: 2026-12-28
-- **ステータス**: 実行中（Phase 1 完了・Phase 2 確定分完了／**§4 Decision Queue 待ちで停止**）
+- **ステータス**: 実行中（Phase 1・Phase 2 確定分・`3-1 VERSO 移管` 完了／**残りの §4 Decision Queue 待ち**）
 - **対象**: `ADX` リポジトリ全体（ワークツリー・`.gitignore`・ディレクトリ構造・玄関ドキュメント）
 - **きっかけ**: [2026-12-28 年末カフェメモ](../99_Cafe/2026-12-28_year_end_coffee_3slot_1_7gb_memo_and_ghosts.md)（および「動画はメモじゃねぇよ（笑）」の気づき）
 - **関連文書**:
@@ -141,7 +141,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | # | 作業内容 | 対象 | 判断ポイント |
 | :-: | :--- | :--- | :--- |
 | 3-0 | **まず [ANDON_MANTRA.md](../REPORT/development/ANDON_MANTRA.md) を読む**（`Small box. Stop on doubt. Never push through.`） | `memo/REPORT/development/ANDON_MANTRA.md` | マントラを確認して着手 |
-| 3-1 | `ADX` エコシステム外ライン（`VERSO-2` / `VERSO-4`：追跡 `276.4 MB` ＋ `hardware/VERSO-2/data/` `1.8 GB`）の分離検討 | `hardware/VERSO-2/`, `hardware/SANDBOX/SPECIAL/` | 別リポジトリへ切り出すか、ADX 内に置いておくか |
+| 3-1 | `ADX` エコシステム外ライン（`VERSO-2` / `VERSO-4`：追跡 `276.4 MB` ＋ `hardware/VERSO-2/data/` `1.8 GB`）の分離検討 | `hardware/VERSO-2/`, `hardware/SANDBOX/SPECIAL/` | **完了（2026-12-28）**：`https://github.com/Masafuro/VERSO`（public）へ移管し ADX から削除済 |
 | 3-2 | 役目終了案件の棚卸し（`Andon_Card` `93.6 MB`, `CORE-CX5_v2` `45.6 MB`, 旧 `CORE-U`〜`v2`） | `hardware/SANDBOX/ADX/` | そのまま保全するか、PDF/PNG を間引いた軽量アーカイブ化にするか |
 | 3-3 | `datasheets/` 等の `.pdf` 重複チェック（現在 `SANDBOX` だけで **`374.2 MB` / 240 ファイル**） | `hardware/SANDBOX/**/*.pdf` | SHA-256 重複リストを出して共通化または ignore 方針を検討 |
 | 3-4 | `docs/blog/raw_assets/` 等の未追跡ファイル整理状況確認 | `git status --ignored` | 必要なもの／外へ逃がすものの仕分け |

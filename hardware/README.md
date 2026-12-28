@@ -35,7 +35,7 @@ ADX のハードウェアは、**8858 Form Factor**（`88.0 × 58.0 mm`）およ
 
 | 製品名 | ステータス | 概要 | リンク |
 | :--- | :--- | :--- | :--- |
-| **`VERSO-2`** | **Phase 1 ソフト PASS・実機到着待ち** | `RP2354A` 搭載・2 端子絶縁 Android OTG スマートマルチメーター。 | [コンセプト書](VERSO-2/concept.md) / [仕様書](VERSO-2/spec.md) / [Phase 1 レポート](VERSO-2/report/phase1_sw_otg_bringup_report.md) |
+| **`VERSO-2` / `VERSO-4`** | **独立リポジトリへ移管済** (`2026-12-28`) | `RP2354A` 搭載・2 端子絶縁 Android OTG スマートマルチメーター一式。 | [github.com/Masafuro/VERSO](https://github.com/Masafuro/VERSO) |
 
 ---
 
@@ -73,5 +73,5 @@ ADX [FAMILY]-[TYPE] [GRADE]
 
 ## 4. ライセンス
 
-本ディレクトリ内のすべてのハードウェア設計データは、**CERN-OHL-P-v2（CERN Open Hardware Licence Version 2 - Strongly Reciprocal）** のもとで公開されています。
+本ディレクトリ内のすべてのハードウェア設計データは、**CERN-OHL-P-v2（CERN Open Hardware Licence Version 2 - Permissive）** のもとで公開されています。
 詳細は [LICENSE.md](../LICENSE.md) および [LICENSES/CERN-OHL-P-2.0.txt](../LICENSES/CERN-OHL-P-2.0.txt) を参照してください。
