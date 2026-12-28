@@ -29,7 +29,7 @@ HERE = Path(__file__).resolve().parent
 EP_DIR = HERE.parent
 SRC_VIDEO = EP_DIR / "2026-12-25 15-15-44.mkv"
 REPO_ROOT = HERE.parents[6]
-LOGO_WHITE = REPO_ROOT / "logo" / "arle-cc-white-transparent.png"
+LOGO_WHITE = REPO_ROOT / "brand" / "arle-cc" / "logo" / "arle-cc-white-transparent.png"
 
 AUDIO_DIR = HERE / "audio"
 FRAMES_DIR = HERE / "frames"

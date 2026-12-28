@@ -23,8 +23,8 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 HERE = Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[5]
-LOGO_WHITE = REPO_ROOT / "logo" / "arle-cc-white-transparent.png"
-LOGO_BLACK = REPO_ROOT / "logo" / "arle-cc-black-transparent.png"
+LOGO_WHITE = REPO_ROOT / "brand" / "arle-cc" / "logo" / "arle-cc-white-transparent.png"
+LOGO_BLACK = REPO_ROOT / "brand" / "arle-cc" / "logo" / "arle-cc-black-transparent.png"
 BANNER_BG = REPO_ROOT / "brand" / "arle-cc" / "youtube-banner-draft" / "background_lowangle_pcb_raw.jpg"
 
 W, H = 1920, 1080
