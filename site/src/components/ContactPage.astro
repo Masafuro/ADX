@@ -8,7 +8,6 @@ interface Props {
 
 const { lang } = Astro.props;
 const c = COPY[lang].contact;
-const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
 ---
 
 <BaseLayout lang={lang} title={c.metaTitle} description={c.metaDesc} routePath="/contact/">
@@ -28,143 +27,31 @@ const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
       <div class="container narrow-container">
         <div class="contact-stack">
           <div class="spec-card spec-card--framed">
-            <div class="form-top-meta">
-              <p class="form-meta-label">{c.formHead}</p>
-              <p class="form-sales-notice">{c.salesNotice}</p>
+            <div class="micro-label" style="margin-bottom: 16px;">
+              <span class="micro-tick"></span>
+              <span>{c.handoffLabel}</span>
             </div>
 
-            <form
-              id="contact-form"
-              class="contact-form"
-              action="/api/contact"
-              method="POST"
-              novalidate
-              data-lang={lang}
-              data-sending={c.sending}
-              data-submit={c.submit}
-              data-ok={c.okMsg}
-              data-err-fallback={c.errFallback}
-              data-err-network={c.errNetwork}
+            <div class="handoff-brand">
+              <img
+                src="/assets/furukawakikaku_logo.png"
+                alt="Furukawa Kikaku"
+                class="handoff-fk-logo logo-invert"
+              />
+            </div>
+
+            <h2 class="handoff-title">{c.handoffTitle}</h2>
+            <p class="handoff-desc">{c.handoffDesc}</p>
+            <p class="handoff-note">{c.handoffNote}</p>
+
+            <a
+              href={LINKS.furukawaContact}
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary handoff-cta"
             >
-              <!-- Honeypot -->
-              <div class="hp-field" aria-hidden="true">
-                <label for="company_website">Leave this blank</label>
-                <input type="text" id="company_website" name="company_website" tabindex="-1" autocomplete="off" />
-              </div>
-              <input type="hidden" name="lang" value={lang} />
-
-              <div class="form-group">
-                <label class="form-label" for="subject">
-                  {c.subjectLabel} <span class="req">{c.req}</span>
-                </label>
-                <input
-                  class="form-input"
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  placeholder={c.subjectPlaceholder}
-                  required
-                />
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="name">
-                  {c.nameLabel} <span class="req">{c.req}</span>
-                </label>
-                <input
-                  class="form-input"
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder={c.namePlaceholder}
-                  required
-                />
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="organization">{c.orgLabel}</label>
-                <input
-                  class="form-input"
-                  type="text"
-                  id="organization"
-                  name="organization"
-                  placeholder={c.orgPlaceholder}
-                />
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="email">
-                  {c.emailLabel} <span class="req">{c.req}</span>
-                </label>
-                <input
-                  class="form-input"
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder={c.emailPlaceholder}
-                  required
-                />
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="reference_url">{c.refLabel}</label>
-                <input
-                  class="form-input"
-                  type="url"
-                  id="reference_url"
-                  name="reference_url"
-                  placeholder={c.refPlaceholder}
-                />
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="message">
-                  {c.messageLabel} <span class="req">{c.req}</span>
-                </label>
-                <textarea
-                  class="form-input form-textarea"
-                  id="message"
-                  name="message"
-                  rows="6"
-                  placeholder={c.messagePlaceholder}
-                  required
-                ></textarea>
-              </div>
-
-              <div class="form-checks">
-                <label class="consent-label">
-                  <input type="checkbox" id="no_sales" name="no_sales" required />
-                  <span>{c.noSales}</span>
-                </label>
-
-                <label class="consent-label">
-                  <input type="checkbox" id="privacy" name="privacy" required />
-                  <span>
-                    {c.privacyPrefix}
-                    <a href={LINKS.furukawaPrivacy} target="_blank" rel="noopener" class="text-link">
-                      {c.privacyLink}
-                    </a>
-                    {c.privacySuffix}
-                  </span>
-                </label>
-              </div>
-
-              <div class="turnstile-box">
-                {
-                  turnstileSiteKey ? (
-                    <div class="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="dark"></div>
-                  ) : (
-                    <div class="turnstile-placeholder">{c.turnstilePlaceholder}</div>
-                  )
-                }
-              </div>
-
-              <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
-
-              <button id="submit-btn" type="submit" class="btn btn-primary" style="width: 100%;">
-                {c.submit}
-              </button>
-            </form>
+              {c.handoffCta}
+            </a>
           </div>
 
           <div class="spec-card">
@@ -188,73 +75,4 @@ const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '';
       </div>
     </section>
   </main>
-
-  {
-    turnstileSiteKey && (
-      <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-    )
-  }
-
-  <script>
-    const params = new URLSearchParams(window.location.search);
-    const subjectParam = params.get('subject');
-    const subjectInput = document.getElementById('subject') as HTMLInputElement | null;
-    if (subjectParam && subjectInput && !subjectInput.value) {
-      subjectInput.value = subjectParam;
-    }
-
-    const form = document.getElementById('contact-form') as HTMLFormElement | null;
-    const statusEl = document.getElementById('form-status');
-    const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement | null;
-
-    form?.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      if (!form.reportValidity()) return;
-
-      const sendingLabel = form.dataset.sending ?? 'Sending...';
-      const submitLabel = form.dataset.submit ?? 'Send Message →';
-      const okMsg = form.dataset.ok ?? 'Thank you. Your message has been received.';
-      const errFallback = form.dataset.errFallback ?? 'Failed to send your message.';
-      const errNetwork = form.dataset.errNetwork ?? 'Unable to reach the contact endpoint.';
-
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = sendingLabel;
-      }
-      if (statusEl) {
-        statusEl.hidden = true;
-        statusEl.className = 'form-status';
-      }
-
-      try {
-        const res = await fetch('/api/contact', {
-          method: 'POST',
-          body: new FormData(form),
-        });
-        const data = await res.json().catch(() => ({}));
-
-        if (res.ok && data.ok) {
-          form.reset();
-          if (statusEl) {
-            statusEl.hidden = false;
-            statusEl.classList.add('form-status--ok');
-            statusEl.textContent = okMsg;
-          }
-        } else {
-          throw new Error(data.error || errFallback);
-        }
-      } catch (err) {
-        if (statusEl) {
-          statusEl.hidden = false;
-          statusEl.classList.add('form-status--err');
-          statusEl.textContent = err instanceof Error ? err.message : errNetwork;
-        }
-      } finally {
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.textContent = submitLabel;
-        }
-      }
-    });
-  </script>
 </BaseLayout>
