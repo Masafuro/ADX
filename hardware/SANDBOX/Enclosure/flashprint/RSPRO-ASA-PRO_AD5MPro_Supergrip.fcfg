@@ -1,7 +1,7 @@
 [Custom]
 machineId=34
 nozzleSize=@Variant(\0\0\0\x87>\xcc\xcc\xcd)
-profileName=RSPRO-ASA-PRO_AD5MPro
+profileName=RSPRO-ASA-PRO_AD5MPro_Supergrip
 materialName0=RSPRO-ASA-PRO
 materialName1=
 materialDensity0=@Variant(\0\0\0\x87?\x8e\x14{)
@@ -140,7 +140,7 @@ raftTopSpeed=@Variant(\0\0\0\x87\x42\x82\0\0)
 raftTopAngleBetweenModel=@Variant(\0\0\0\x87\x42\xb4\0\0)
 preExtrudeEnable=true
 preExtrudeMargin=@Variant(\0\0\0\x87\x41 \0\0)
-preExtrudeLen=@Variant(\0\0\0\x87\x42\xc8\0\0)
+preExtrudeLen=@Variant(\0\0\0\x87\x42H\0\0)
 preExtrudeSpeed=@Variant(\0\0\0\x87\x41\xa0\0\0)
 wallEnable=false
 wallShellCnt=@Variant(\0\0\0\x87@\0\0\0)
@@ -180,7 +180,7 @@ bridgeEnable=true
 bridgeAreaThreshold=@Variant(\0\0\0\x87\x41p\0\0)
 bridgeSpeedRatio=@Variant(\0\0\0\x87?\0\0\0)
 extrusionRatio=@Variant(\0\0\0\x87?\x82\x8f\\)
-firstExtrusionRatio=@Variant(\0\0\0\x87?\x80\0\0)
+firstExtrusionRatio=@Variant(\0\0\0\x87?k\x85\x1f)
 pathWidth="@Variant(\0\0\0\x87>\xd7\n=)"
 pathPrecision="@Variant(\0\0\0\x87=\xcc\xcc\xcd)"
 ironingEnable=false
