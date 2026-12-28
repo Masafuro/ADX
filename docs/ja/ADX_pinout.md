@@ -58,13 +58,13 @@ ADX 共通拡張バスは、**2×10ピン（20ピン）2.54mm ピッチ IDC コ�
    そのため ADX 規格では、**「全 Core ボードで必ず保証する機能（`P01`=AIN、`P02`=EXTCLK/クロック/PWM、`P03–P05`=3 線 UART (`DE`/`TX`/`RX`)、`P06–P07`=I2C、`P08–P11`=SPI ＋ 全 11 ピン 3.3V GPIO）」** を本規格の契約とし、各 MCU の追加機能は個別の MCU マッピング文書で定義します。
 
 ### 2.2 コードでの抽象化規約 (`ADX_<BOARD>.h` と `ADX_P01`〜`ADX_P11`)
-各 Core ボード向けに薄いボード定義ヘッダ（例：`ADX_CORE_U_rev6.h`, `ADX_CORE_CX5.h`）を用意し、スケッチからは **`ADX_` プレフィックス付きの定数** でピンを指定します。
+各 Core ボード向けに薄いボード定義ヘッダ（例：`ADX_CORE_U_v3.h`, `ADX_CORE_CX5.h`）を用意し、スケッチからは **`ADX_` プレフィックス付きの定数** でピンを指定します。
 
 - **なぜ裸の `P01` ではなく `ADX_P01` なのか？**  
   I2C の定番 16-bit GPIO エキスパンダ（`PCF8575`, `PCA9555` 等）の Arduino ライブラリでは、グローバルに `#define P00 0`〜`#define P07 7`, `#define P10 8` が定義されています。プリプロセッサマクロは C++ の `namespace` も貫通して衝突するため、ADX ヘッダでは裸の `P01`〜`P11` を定義せず、衝突しない **`ADX_P01`〜`ADX_P11`**（および機能エイリアス `ADX_AIN`, `ADX_DE`, `ADX_TX`, `ADX_CS` 等）を正規名とします。
 
 ```cpp
-#include "ADX_CORE_U_rev6.h"   // 別 Core ボードへ移行するときはここを 1 行変更するだけ
+#include "ADX_CORE_U_v3.h"   // 別 Core ボードへ移行するときはここを 1 行変更するだけ
 
 void setup() {
   pinMode(ADX_P08, OUTPUT);       // 汎用出力なら論理ピン ID で直感的に（ADX_CS と同義）

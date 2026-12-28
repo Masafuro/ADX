@@ -5,8 +5,8 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # ADX ハードウェア・ラインナップ計画書 (Hardware Lineup & Roadmap)
 
-- **文書バージョン**: `v1.2`（`8858 Form Factor v0.2`・`Reference CARD v1`＋標準筐体 Phase 1 完了・`CORE-U v4` 移行方針反映）
-- **最終更新**: 2026-12-20
+- **文書バージョン**: `v1.3`（`v1_3slot` 3 段筐体試作・`CORE-CX5_v2` 見送り・`CORE-R1` 検討状況反映）
+- **最終更新**: 2026-12-28
 - **ステータス**: 現行ロードマップ（Wave 1 実機検証・`8858 v0.2` 筐体基盤整備フェーズ）
 - **関連規格（SSOT）**:
   - 外形・機構: [8858 Form Factor 仕様書 (`v0.2`)](../docs/ja/8858_formfactor.md)
@@ -51,6 +51,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | 項目 | 役割 | ステータス | リンク |
 | :--- | :--- | :--- | :--- |
 | **`ADX Reference CARD v1` & 標準筐体** | `8858 v0.2`（角 `R=4.0`・Right-Angle `C221002`・4 段階タイポグラフィ）の EasyEDA Pro マスターテンプレートおよび `build123d` スロットイン標準筐体（`96 × 90 × H24 mm`）。 | **DRC `0/0` PASS・筐体 Phase 1 干渉ゼロ完了** | [テンプレート計画・実績](CARD/Reference/v1/plan.md) / [標準筐体構想書](CARD/Reference/v1/enclosure/concept.md) |
+| **`ADX 8858 v0.2` 3 段原理試作筐体 (`v1_3slot`)** | `94.8 × 69.9 × 81.0 mm`（3 辺 `100 mm` 以下）・`25 mm` ピッチ・M3 スナップフィット＆圧入ナットボス統合試作。 | **STL 出力完了・実機 3D プリント造形開始** (`2026-12-28`) | [設計まとめ](SANDBOX/Enclosure/v1_3slot/design_summary.md) |
 | **`ADX CORE-U v4`** | `CORE-U v3` の電気設計をそのまま継承し、`8858 v0.2` 筐体・Right-Angle IDC・前面 USB-C 基準・新シルク規約へ移行する次期リビジョン。 | **仕様確定・CAD 移行中** | [コンセプト](CORE-U/v4/concept.md) / [設計仕様書](CORE-U/v4/spec_proposal.md) |
 | **`ADX Prototype CARD v1`** | `8858 v0.2` 純ユニバーサル試作カード（Smart Zone 全廃・上下 2 列 `1×20P` 直結・`r=5` で `14 mm` 端子台回避・SMD 翼 `260 パッド`・ENIG ベア PCB）。 | **DRC `0/0` PASS・ガーバー検証済** | [コンセプト・検証](CARD/Prototype/v1/concept.md) / [Gerber](CARD/Prototype/v1/data/Gerber_ADX_Prototype_CARD_v1.zip) |
 
@@ -104,6 +105,8 @@ Wave 1 / Wave 2 で蓄積した **CARD 資産・`8858` 筐体・ソフトウェ�
 | **`Power CARD` 先行**<br>(`AAA 2S` / `DC 24V-48V ISO`) | 2026-12-03 | **Wave 2 へ保留** | `CORE-U` に既に 5V 10W 電源があるため、裏方電源だけ増やしても「出口（体験）」が増えず、CB（電池）と PF（高圧）で市場が分裂するため。 | — |
 | **`MULTI-COM CARD`**<br>(RS-485 / 232C / CAN) | 2026-12-03 | **Wave 2 へ保留** | 技術的相性は極めて良いが、まず汎用 I/O や実機発信の反応を見てから昇格させるため Wave 2 の筆頭候補として温存。 | — |
 | **`SO-101` サーボ CARD**<br>(LeRobot / `STS3215`) | 2026-12-03 | **Wave 1 見送り<br>（参考調査保全）** | 調査の結果、SO-101 の本丸（ACT / SmolVLA / $\pi_0$ の 30Hz 連続軌道制御）は **Jetson / PC 直結の方が圧倒的に強く**、`ATtiny1616` × MCP を挟む優位性が薄いことが判明。MCP の本丸が「リアルタイム操縦」ではなく「計測・診断・現場制御」である確証を得た。 | [調査レポート](CARD/archive/SO101/so101_ecosystem_research_report.md) / [旧仕様案](CARD/archive/SO101/spec_proposal.md) |
+| **`CORE-CX5_v2`**<br>(CH32X035 低コスト試作) | 2026-12-21 | **発注見送り<br>（Wave 1 集中）** | G9 凍結まで到達したが、小ロット見積もりで `ENIG + Economic` の方が `OSP` より安い逆転が判明。弾数を分散させず `CORE-U` への集中を優先（`原価と魂のパラドックス`）。 | [rev2 メモ](archive/CORE-CX5/rev2/memo.md) / [カフェ記録](../memo/99_Cafe/2026-12-21_dawn_coffee_imbalances_enig_and_ghosts.md) |
+| **`CORE-R1`**<br>(Renesas `RA4M1` / `RA2E1` 検討) | 2026-12-26 | **保留寄り<br>（設計着手前）** | `RA4M1` 在庫（JLCPCB `C1340737`）は確認できたが、原価・価格競争力（UNO R4 `$20` の壁）および `3.3V` バスとの整合面から当面は構想メモで保留。 | [構想メモ](CORE-R1/concept.md) / [検討まとめ](CORE-R1/memo/core_r1_discussion_summary.md) |
 
 ---
 

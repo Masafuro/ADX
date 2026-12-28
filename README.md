@@ -100,6 +100,6 @@ Conventional development boards open the circuit schematic, then leave mounting,
 - **Brand & Manufacturer**: **[ARLE.cc](https://arle.cc)** — Independent open-hardware label building boards engineered to leave the workbench.
 - **Engineering Heritage**: Backed by **Furukawa Kikaku (古川企画)**, an embedded engineering firm based in Sasebo, Nagasaki, Japan ([furukawakikaku.jp](https://furukawakikaku.jp)).
 - **Licensing Model (Tri-License)**:
-  - **Hardware Designs**: [CERN-OHL-P-v2](LICENSES/CERN-OHL-P-2.0.txt) (Strongly Reciprocal)
+  - **Hardware Designs**: [CERN-OHL-P-v2](LICENSES/CERN-OHL-P-2.0.txt) (Permissive)
   - **Firmware & Software**: [MIT License](LICENSES/MIT.txt)
   - **Documentation & Specifications**: [CC-BY-4.0](LICENSES/CC-BY-4.0.txt)

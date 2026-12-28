@@ -92,9 +92,9 @@ According to Microchip Datasheet Table 5-1 and Section 15.3.2 (`PORTMUX.CTRLB` /
 
 ---
 
-## 5. Reference Board Header Snippet (`ADX_CORE_U_rev6.h`)
+## 5. Reference Board Header Snippet (`ADX_CORE_U_v3.h`)
 
-Following `ADX-BUS-SPEC-v5.0` Section 5.4, portable Arduino / C++ sketches for `CORE-U rev6` use collision-safe `ADX_`-prefixed macros:
+Following `ADX-BUS-SPEC-v5.0` Section 5.4, portable Arduino / C++ sketches for `CORE-U v3` (formerly tracked as `CORE-U rev6`) use collision-safe `ADX_`-prefixed macros:
 
 ```cpp
 #pragma once

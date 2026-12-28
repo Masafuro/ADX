@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # ADX リポジトリ 2026 年末大掃除計画書 (`2026_YEAR_END_CLEANING_PLAN`)
 
 - **作成日**: 2026-12-28
-- **ステータス**: 案（Draft — ユーザー判断項目確定後に Phase 1 から順次着手）
+- **ステータス**: 実行中（Phase 1 完了・Phase 2 確定分完了／**§4 Decision Queue 待ちで停止**）
 - **対象**: `ADX` リポジトリ全体（ワークツリー・`.gitignore`・ディレクトリ構造・玄関ドキュメント）
 - **きっかけ**: [2026-12-28 年末カフェメモ](../99_Cafe/2026-12-28_year_end_coffee_3slot_1_7gb_memo_and_ghosts.md)（および「動画はメモじゃねぇよ（笑）」の気づき）
 - **関連文書**:
@@ -90,6 +90,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | # | 作業内容 | 対象 | 完了確認 |
 | :-: | :--- | :--- | :--- |
+| 1-0 | **まず [ANDON_MANTRA.md](../REPORT/development/ANDON_MANTRA.md) を読む**（`Small box. Stop on doubt. Never push through.`） | `memo/REPORT/development/ANDON_MANTRA.md` | マントラを確認して着手 |
 | 1-1 | `CERN-OHL-P-v2 (Strongly Reciprocal)` → `Permissive` 修正 | `README.md`, `docs/ja/README.md`, `site/src/content/docs/adx/standards.mdx` | `grep -rn "Strongly Reciprocal"` が 0 件 |
 | 1-2 | Web サイト再ビルド（同期・出力更新） | `site/` | `site/dist/` から誤記が消滅 |
 | 1-3 | `ADX_CORE_U_rev6.h` の現行表記への整理・注記 | `docs/en/ADX_pinout.md`, `docs/ja/ADX_pinout.md`, `docs/spec/ADX_PINOUT.md`, `docs/spec/mcu_mapping/attiny1616.md` | 旧名が誤解を生まない状態 |
@@ -104,6 +105,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | # | 作業内容 | 対象 | 期待効果・完了確認 |
 | :-: | :--- | :--- | :--- |
+| 2-0 | **まず [ANDON_MANTRA.md](../REPORT/development/ANDON_MANTRA.md) を読む**（`Small box. Stop on doubt. Never push through.`） | `memo/REPORT/development/ANDON_MANTRA.md` | マントラを確認して着手 |
 | 2-1 | `.gitignore` の穴埋め：`**/build_*/`（ビルド生成ディレクトリ）および動画中間出力の整理ルール追記 | `.gitignore` | `build_rev1/` 等の再混入を防止 |
 | 2-2 | `firmware/VERSO-2/build_rev1/` の追跡解除（ローカル残置） | `git rm -r --cached firmware/VERSO-2/build_rev1` | 199 ファイル削減・`git status` クリーン |
 | 2-3 | **動画制作ラインの脱 `memo/`**（※下記 §4 決定事項 A を選択） | `memo/marketing/AI_PCB_Design_Tutorial_2027/` | `memo/` が本来の「メモ帳」サイズ（`~3 MB`）に戻る |
@@ -138,6 +140,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | # | 作業内容 | 対象 | 判断ポイント |
 | :-: | :--- | :--- | :--- |
+| 3-0 | **まず [ANDON_MANTRA.md](../REPORT/development/ANDON_MANTRA.md) を読む**（`Small box. Stop on doubt. Never push through.`） | `memo/REPORT/development/ANDON_MANTRA.md` | マントラを確認して着手 |
 | 3-1 | `ADX` エコシステム外ライン（`VERSO-2` / `VERSO-4`：追跡 `276.4 MB` ＋ `hardware/VERSO-2/data/` `1.8 GB`）の分離検討 | `hardware/VERSO-2/`, `hardware/SANDBOX/SPECIAL/` | 別リポジトリへ切り出すか、ADX 内に置いておくか |
 | 3-2 | 役目終了案件の棚卸し（`Andon_Card` `93.6 MB`, `CORE-CX5_v2` `45.6 MB`, 旧 `CORE-U`〜`v2`） | `hardware/SANDBOX/ADX/` | そのまま保全するか、PDF/PNG を間引いた軽量アーカイブ化にするか |
 | 3-3 | `datasheets/` 等の `.pdf` 重複チェック（現在 `SANDBOX` だけで **`374.2 MB` / 240 ファイル**） | `hardware/SANDBOX/**/*.pdf` | SHA-256 重複リストを出して共通化または ignore 方針を検討 |

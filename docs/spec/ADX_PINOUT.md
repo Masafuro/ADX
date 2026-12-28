@@ -166,7 +166,7 @@ Multiplexed secondary functions on a given pin depend on the host MCU silicon:
   - *(Note 2: On backplanes containing an RS-485 Card, `P03` carries the mandatory Card-side pull-down resistor.)*
 
 ### 5.4 Software Header & Macro Convention (`ADX_<BOARD>.h`)
-To write portable Arduino / C / C++ firmware across different Core boards, each Core board SHOULD provide a board-specific header named `ADX_<BOARD>.h` (e.g., `ADX_CORE_U_rev6.h`, `ADX_CORE_CX5.h`) using underscores rather than hyphens for C identifier compatibility.
+To write portable Arduino / C / C++ firmware across different Core boards, each Core board SHOULD provide a board-specific header named `ADX_<BOARD>.h` (e.g., `ADX_CORE_U_v3.h`, `ADX_CORE_CX5.h`) using underscores rather than hyphens for C identifier compatibility.
 
 1. **Mandatory `ADX_` Prefix (MUST)**:
    - Logical pin macros MUST be prefixed as **`ADX_P01`** through **`ADX_P11`**.
@@ -182,7 +182,7 @@ To write portable Arduino / C / C++ firmware across different Core boards, each 
 
 ```cpp
 // Example: Portable user sketch using ADX_<BOARD>.h (ADX-BUS-SPEC-v5.0)
-#include "ADX_CORE_U_rev6.h"   // Swap header when migrating Core boards
+#include "ADX_CORE_U_v3.h"   // Swap header when migrating Core boards
 
 void setup() {
   pinMode(ADX_P08, OUTPUT);       // Use Logical Pin ID for general I/O (or ADX_CS)

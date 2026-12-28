@@ -64,13 +64,13 @@ MCU-native port identifiers like `PA1` or `PA4` are specific to the ATtiny1616; 
    - **MCU-Specific Bonus Capabilities**: Extra ADC channels, DAC outputs, CCL inputs/outputs, or specialized timers are documented in each controller's `mcu_mapping/*.md` reference.
 
 ### 2.2 Software Abstraction Convention (`ADX_<BOARD>.h` & `ADX_P01`–`ADX_P11`)
-Each Core board provides a lightweight header (`ADX_CORE_U_rev6.h`, `ADX_CORE_CX5.h`, etc.) exposing **`ADX_`-prefixed** pin macros:
+Each Core board provides a lightweight header (`ADX_CORE_U_v3.h`, `ADX_CORE_CX5.h`, etc.) exposing **`ADX_`-prefixed** pin macros:
 
 - **Why `ADX_P01` instead of bare `P01`?**  
   Popular Arduino libraries for 16-bit I2C GPIO expanders (`PCF8575`, `PCA9555`, etc.) define global preprocessor macros `#define P00 0`–`#define P07 7` and `#define P10 8`. Because preprocessor macros bypass C++ namespaces, ADX headers strictly define **`ADX_P01`–`ADX_P11`** (plus functional aliases `ADX_AIN`, `ADX_DE`, `ADX_TX`, `ADX_CS`, etc.) and never define bare `Pxx` macros.
 
 ```cpp
-#include "ADX_CORE_U_rev6.h"   // Swap one line when migrating Core boards
+#include "ADX_CORE_U_v3.h"   // Swap one line when migrating Core boards
 
 void setup() {
   pinMode(ADX_P08, OUTPUT);       // General-purpose digital I/O (alias: ADX_CS)

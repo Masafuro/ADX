@@ -100,6 +100,6 @@ SPDX-License-Identifier: CC-BY-4.0
 - **ブランド ＆ 製造元**: **[ARLE.cc](https://arle.cc)** — 現場と筐体のために設計されたオープンハードウェアブランド。
 - **エンジニアリング母体**: **古川企画 (Furukawa Kikaku)** — 長崎県佐世保市の組込システム開発ファーム（[furukawakikaku.jp](https://furukawakikaku.jp)）。
 - **ライセンス体系（Tri-License）**:
-  - **ハードウェア設計データ**: [CERN-OHL-P-v2](../../LICENSES/CERN-OHL-P-2.0.txt)（Strongly Reciprocal）
+  - **ハードウェア設計データ**: [CERN-OHL-P-v2](../../LICENSES/CERN-OHL-P-2.0.txt)（Permissive）
   - **ファームウェア ＆ ソフトウェア**: [MIT License](../../LICENSES/MIT.txt)
   - **ドキュメント ＆ 規格仕様書**: [CC-BY-4.0](../../LICENSES/CC-BY-4.0.txt)
