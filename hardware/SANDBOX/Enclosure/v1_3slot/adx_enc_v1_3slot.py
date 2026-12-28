@@ -50,7 +50,8 @@ ARM_X_IN = 4.00           # left arm spans X in [4.0, 8.0] (1.0 mm gap to rail l
 ARM_W = 4.00
 ARM_T = 2.00
 ARM_Z_BOT_REL = -3.40     # relative to PCB bottom face (flexes down to -5.00 mm)
-ARM_Y_FRONT = -1.50       # +1.50 mm finger release tab in front of PCB Y=0
+ARM_Y_FRONT = -1.50       # exact v0 +1.50 mm finger tab beyond rail/PCB Y=0 (1.00 mm clear of flat front panel at Y=-2.5)
+RAIL_Y_FRONT = 0.00       # rail front edge flush with PCB Y=0 (exact v0 style)
 ARM_Y_STRAIGHT_END = 23.0 # gusset starts here
 ARM_Y_ROOT = 35.0         # merges into rail inner face X=3.0
 PIN_Y = 6.00              # aligns exactly with front M3 hole Y=6.00
@@ -61,9 +62,11 @@ SLOT_COUNT = 3
 SLOT_PITCH = 25.0         # generous 25.0 mm pitch (5.8 mm air even at full 1.6 mm flex)
 BASE_UNDER_PCB = 6.00     # 6.0 mm below Slot 0 PCB (1.0 mm air even at full -5.0 flex)
 TOP_ABOVE_PCB = 17.40     # matches 25.0 mm cell (6.0 + 1.6 + 17.4 = 25.0)
-Y_FRONT_FACE = -2.00      # clears +1.5 mm release tab & +1.0..+1.5 mm USB-C overhang
+Y_FRONT_FACE = -2.50      # 1.00 mm clear in front of ARM_Y_FRONT=-1.50 & +1.0..+1.5 mm USB-C overhang (matches Phase 1)
 REAR_BAR_DEPTH = 9.00     # rear frame pillar thickness (Y = 58.4 .. 67.4)
 Y_REAR_OUTER = PCB_L + REAR_CLR_Y + REAR_BAR_DEPTH  # 67.4 mm
+REAR_CHAMFER = 5.00       # 5.0 x 5.0 mm 45-deg chamfer on rear top & bottom edges (v0 style)
+REAR_INNER_BEVEL_START_Y = Y_REAR_OUTER - REAR_CHAMFER - 1.0  # 61.4 mm -> 2.83 mm diagonal wall thickness
 
 # IDC Escape Opening (C221002 width = 44.96 mm -> 49.0 mm generous opening!)
 IDC_OPEN_W = 49.00        # X in [19.5, 68.5] (+2.02 mm margin per side)
@@ -181,9 +184,29 @@ def build_enclosure() -> Part:
                 Rectangle(X_GROOVE_R - X_GROOVE_L, OUTER_H - 2 * WALL_T, mode=Mode.SUBTRACT)
         extrude(amount=-OUTER_LEN)
 
+        # 1b. Reinforce inner rear top/bottom edges with 45-deg bevels BEFORE outer chamfer
+        #     so diagonal wall thickness stays ~2.83 mm everywhere (zero thinning!)
+        y_in_b0 = REAR_INNER_BEVEL_START_Y  # 61.4
+        y_in_b1 = Y_REAR_OUTER - 1.0        # 66.4
+        y_in_b2 = Y_REAR_OUTER              # 67.4
+        bot_rib_pts = [
+            (y_in_b0, WALL_T),
+            (y_in_b2, WALL_T),
+            (y_in_b2, WALL_T + REAR_CHAMFER),
+            (y_in_b1, WALL_T + REAR_CHAMFER),
+        ]
+        top_rib_pts = [
+            (y_in_b0, OUTER_H - WALL_T),
+            (y_in_b2, OUTER_H - WALL_T),
+            (y_in_b2, OUTER_H - WALL_T - REAR_CHAMFER),
+            (y_in_b1, OUTER_H - WALL_T - REAR_CHAMFER),
+        ]
+        with BuildSketch(Plane.YZ.offset(X_GROOVE_L - 0.05)):
+            Polygon(*bot_rib_pts, align=None)
+            Polygon(*top_rib_pts, align=None)
+        extrude(amount=(X_GROOVE_R - X_GROOVE_L) + 0.10)
+
         # 2. Rear pillars with 49.0 mm central IDC escape opening
-        #    Left pillar: X in [X_GROOVE_L, IDC_OPEN_X_MIN]
-        #    Right pillar: X in [IDC_OPEN_X_MAX, X_GROOVE_R]
         with BuildSketch(Plane.XZ.offset(-y_stop)):
             lw = IDC_OPEN_X_MIN - X_GROOVE_L
             rw = X_GROOVE_R - IDC_OPEN_X_MAX
@@ -193,11 +216,28 @@ def build_enclosure() -> Part:
                 Rectangle(rw, OUTER_H - 2 * WALL_T)
         extrude(amount=-REAR_BAR_DEPTH)
 
-        # 3. Left & Right card guide rails (all 3 slots, running Y_FRONT_FACE -> y_stop)
-        rail_len = y_stop - Y_FRONT_FACE
+        # 2b. Apply 5.0 x 5.0 mm 45-deg outer chamfers on BOTH rear bottom & rear top edges
+        #     (done AFTER rear pillars so pillars are beveled seamlessly too!)
+        cut_bot = [
+            (Y_REAR_OUTER - REAR_CHAMFER - 0.5, -0.5),
+            (Y_REAR_OUTER + 0.5, -0.5),
+            (Y_REAR_OUTER + 0.5, REAR_CHAMFER + 0.5),
+        ]
+        cut_top = [
+            (Y_REAR_OUTER - REAR_CHAMFER - 0.5, OUTER_H + 0.5),
+            (Y_REAR_OUTER + 0.5, OUTER_H + 0.5),
+            (Y_REAR_OUTER + 0.5, OUTER_H - REAR_CHAMFER - 0.5),
+        ]
+        with BuildSketch(Plane.YZ.offset(X_OUTER_L - 0.5)):
+            Polygon(*cut_bot, align=None)
+            Polygon(*cut_top, align=None)
+        extrude(amount=OUTER_W + 1.0, mode=Mode.SUBTRACT)
+
+        # 3. Left & Right card guide rails (all 3 slots, running RAIL_Y_FRONT=0.0 -> y_stop=58.4, exact v0 style!)
+        rail_len = y_stop - RAIL_Y_FRONT
         rail_w_l = RAIL_ENGAGE_X - X_GROOVE_L  # 3.4 mm
         rail_h_flange = RAIL_FLANGE_T
-        with BuildSketch(Plane.XZ.offset(-Y_FRONT_FACE)):
+        with BuildSketch(Plane.XZ.offset(-RAIL_Y_FRONT)):
             for z_bot in PCB_Z_BOTTOMS:
                 gz_bot = z_bot - GROOVE_Z_CLR
                 gz_top = z_bot + PCB_T + GROOVE_Z_CLR
