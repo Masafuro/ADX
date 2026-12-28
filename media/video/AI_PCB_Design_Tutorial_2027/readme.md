@@ -4,7 +4,7 @@ Google Antigravity IDE × EasyEDA Pro（MCP 連携）で進める PCB 設計チ�
 
 - **公開リポジトリ**: https://github.com/Masafuro/AI-PCB-Design-Tutorial-2027
 - **プロジェクトサイト**: https://arle.cc
-- **デザイン準拠**: [ARLE_VISUAL_TONE_AND_MANNER.md](../../ARLE_VISUAL_TONE_AND_MANNER.md)
+- **デザイン準拠**: [ARLE_VISUAL_TONE_AND_MANNER.md](../../../memo/guidelines/ARLE_VISUAL_TONE_AND_MANNER.md)
 
 ---
 
@@ -35,6 +35,6 @@ Google Antigravity IDE × EasyEDA Pro（MCP 連携）で進める PCB 設計チ�
 ---
 
 ## セキュリティメモ
-- 音声参照プロファイル（`memo/Omnivoice/*.omnicast-voice.zip` / `ref_audio.wav`）は、公開リポジトリに絶対にコミットしないこと。
+- 音声参照プロファイル（`media/voice/*.omnicast-voice.zip` / `ref_audio.wav`）は、公開リポジトリに絶対にコミットしないこと。
 - スポンサー契約情報・専用トラッキングリンク・クーポン条件・書き出し済みサンプル動画は必ず `_private/` 配下（`.gitignore` の `**/_private/` で除外）に閉じ込めること。
 - 公開 Gist に載せるプロンプト＆応答原本は、ローカル絶対パス・クライアント名・セッション ID・未承認／非公開スポンサー表記を除去し `grep` チェックを通してから公開すること。

@@ -18,7 +18,7 @@ from omnicast.omnivoice import CloneSynthesisRequest, GradioOmniVoiceClient
 
 OUT_DIR = Path(__file__).resolve().parent
 OMNIVOICE_URL = "http://192.168.68.5:8000"
-VOICE_ZIP = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/Omnivoice/DEV.omnicast-voice.zip")
+VOICE_ZIP = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/media/voice/DEV.omnicast-voice.zip")
 SCRATCH_REF = Path("/home/ubuntu/.gemini/antigravity/brain/ba98ec56-6079-4273-af62-37da4bccd209/scratch/v9_ref")
 
 TEXT = (

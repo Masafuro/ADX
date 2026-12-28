@@ -134,7 +134,7 @@ podcast/
        podcast/contents/episodes/epXX_<slug>.md
      ```
    * **音声仕様 & 必須 QA ルール**:
-     * **入力**: `@DEV:` 行と `# [PAUSE X.Xs]` コメントを自動抽出（デフォルト声データ: `memo/Omnivoice/DEV.omnicast-voice.zip`、サーバー: `http://192.168.68.5:8000`）。
+     * **入力**: `@DEV:` 行と `# [PAUSE X.Xs]` コメントを自動抽出（デフォルト声データ: `media/voice/DEV.omnicast-voice.zip`、サーバー: `http://192.168.68.5:8000`）。
      * **出力形式**: `48000 Hz` / `stereo` / `MP3 192 kbps`（`title` / `artist` / `album` の ID3 タグ自動付与）。
      * **生成時 QA**: `raw.wav` の音量（`mean >= -30.0 dB`, `max >= -14.0 dB`）と発話速度（`0.03〜0.14 s/文字`）を検査し、NG 時は最大 3 回リトライする。
      * **音量正規化**: 短尺クリップが `-17 dB` 落ちる罠を避けるため、**単パス `loudnorm` は禁止**。実測 `mean_volume` に基づく固定ゲイン正規化（target `-19.5 dB`）＋ `alimiter=limit=-1.5dB:attack=5:release=50:level=disabled` を使い、最終ゲート（`mean: -23.5〜-16.0 dB` / `max: -8.0〜-0.5 dB`）を通過させる。

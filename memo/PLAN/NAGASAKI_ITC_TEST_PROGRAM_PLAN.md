@@ -14,8 +14,8 @@ SPDX-License-Identifier: CC-BY-4.0
   - [CORE-U v4 設計仕様書](../../hardware/CORE-U/v4/spec_proposal.md)
   - [ADX 8858 v1 標準筐体 設計構想書](../../hardware/CARD/Reference/v1/enclosure/concept.md)
   - [ADX-BUS-SPEC-v5.0](../../docs/spec/ADX_PINOUT.md)
-  - [ADX 商品コンセプト（2026年12月）](../ADX_Product_Concept_2026_12.md)
-  - [What_is_ADX.md（サードパーティ戦略）](../What_is_ADX.md)
+  - [ADX 商品コンセプト（2026年12月）](../strategy/ADX_Product_Concept_2026_12.md)
+  - [What_is_ADX.md（サードパーティ戦略）](../strategy/What_is_ADX.md)
 
 ---
 
@@ -29,7 +29,7 @@ SPDX-License-Identifier: CC-BY-4.0
    - 机上の L チカではなく、公的機関の恒温槽・振動試験機・電波暗室の中で実測ログと映像を撮ることで、信頼性の伝わり方を別次元に引き上げる。
    - ※ 認証機関の適合宣言ではなく、**「自主プレ試験（Engineering Pre-Validation / Pre-Compliance）」** として正確に表記する。
 2. **「耐えた／壊れた」ではなく「筐体内での実測特性データ」を作る**
-   - データシート上の数字は開放空間（Open Air）前提が多い。**`8858` の閉じた筐体内で負荷を段階的に上げ下げし、温度・効率・電圧ドロップ・ディレーティング曲線を実測公開** すれば、そのまま **サードパーティ向け設計ガイド（[What_is_ADX.md](../What_is_ADX.md)）** の超価値ある資産になる。
+   - データシート上の数字は開放空間（Open Air）前提が多い。**`8858` の閉じた筐体内で負荷を段階的に上げ下げし、温度・効率・電圧ドロップ・ディレーティング曲線を実測公開** すれば、そのまま **サードパーティ向け設計ガイド（[What_is_ADX.md](../strategy/What_is_ADX.md)）** の超価値ある資産になる。
 3. **「USB ゼロ・Mode 1 本番構成」の実証**
    - 恒温槽や振動試験に脆弱な USB ケーブルを持ち込まず、**`USB-POW` / `USB-COM` を両方抜いた [Mode 1（外部受電）](../../hardware/CORE-U/v3/USER_GUIDE.md)** ＋ **産業用 DC 24V / RS-485** で回すことで、「開発時は USB で手軽、現場で箱を閉めたら USB ゼロで 24/7 稼働」という ADX 本来の価値をそのまま証明できる。
 

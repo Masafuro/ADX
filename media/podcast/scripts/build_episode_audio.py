@@ -22,7 +22,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 OMNIVOICE_URL = "http://192.168.68.5:8000"
 OMNICAST_SRC = Path("/home/ubuntu/AgentWorkspace/Dev/github/OmniCast/src")
-DEFAULT_VOICE_ZIP = REPO_ROOT / "memo" / "Omnivoice" / "DEV.omnicast-voice.zip"
+DEFAULT_VOICE_ZIP = REPO_ROOT / "media" / "voice" / "DEV.omnicast-voice.zip"
 DEFAULT_OUT_DIR = REPO_ROOT / "podcast" / "contents" / "mp3"
 
 SR = 48000

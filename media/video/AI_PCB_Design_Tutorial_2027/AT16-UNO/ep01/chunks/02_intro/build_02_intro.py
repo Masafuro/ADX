@@ -40,7 +40,7 @@ OUT_SRT_JA = HERE / "ja.srt"
 META_JSON = HERE / "meta.json"
 
 OMNIVOICE_URL = "http://192.168.68.5:8000"
-VOICE_ZIP = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/Omnivoice/DEV.omnicast-voice.zip")
+VOICE_ZIP = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/media/voice/DEV.omnicast-voice.zip")
 SCRATCH_REF = Path("/home/ubuntu/.gemini/antigravity/brain/2c8d391e-480d-4654-b31b-f99f66fbc773/scratch/dev_ref")
 
 W, H = 1920, 1080

@@ -92,7 +92,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | [`media/`](../../media/) | **メディア制作（非 SSOT）** | *Off the Breadboard* 音声台本（[`podcast/`](../../media/podcast/README.md)）および動画制作ライン（[`video/`](../../media/video/)） |
 | [`brand/`](../../brand/README.md) | **ブランド資産（非 OSS）** | ブランド別公式ロゴ・アーカイブ・ドラフト（`adx/`, `arle-cc/`, `furukawakikaku/`） |
 | [`agent/`](../../agent/easyeda/README.md) | **開発自動化インフラ** | EasyEDA Pro MCP 自動設計ブリッジ ＆ PoC |
-| [`memo/`](../../memo/) | **社内ワークスペース** | 計画（`PLAN/`）・調査（`REPORT/`）・戦略・哲学・カフェ・履歴アーカイブ |
+| [`memo/`](../../memo/README.md) | **社内ワークスペース** | 計画（`PLAN/`）・調査と ANDON 理論（`REPORT/`）・戦略・規範・思想・カフェ・履歴アーカイブ |
 
 ---
 

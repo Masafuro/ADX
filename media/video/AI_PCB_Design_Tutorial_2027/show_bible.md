@@ -6,7 +6,7 @@
 - **基準パイロット**: `555_LED`（`build_v12_final` / Public Gist: https://gist.github.com/Masafuro/57bd3bdc8f121280ea738b23f9e343b1 ）
 - **現行本番リファレンス**: `AT16-UNO No.1`（`sample_v6` / 7 チャンク構成・3 色ヘッダー・`Lora` 斜体 `THINK` カード）
 - **実行手順**: [EPISODE_RUNBOOK.md](./EPISODE_RUNBOOK.md)（`No.2` 以降のコピペ手順）
-- **デザイン準拠**: [ARLE_VISUAL_TONE_AND_MANNER.md](../../ARLE_VISUAL_TONE_AND_MANNER.md)
+- **デザイン準拠**: [ARLE_VISUAL_TONE_AND_MANNER.md](../../../memo/guidelines/ARLE_VISUAL_TONE_AND_MANNER.md)
 
 ---
 
@@ -81,7 +81,7 @@
 
 ## 5. ビジュアル＆サウンド憲法（Look & Sound）
 
-- **基本カラー・ロゴ**: [ARLE_VISUAL_TONE_AND_MANNER.md](../../ARLE_VISUAL_TONE_AND_MANNER.md) に準拠する。
+- **基本カラー・ロゴ**: [ARLE_VISUAL_TONE_AND_MANNER.md](../../../memo/guidelines/ARLE_VISUAL_TONE_AND_MANNER.md) に準拠する。
   - 白紙カード（`#FFFFFF`）、台紙（`#F4F5F7`）、銘板バー（`#12151C`）、強調ハイライト・進捗ライン（`#F2E700`）。
 - **3 種類の視覚・書体文法（音を消しても瞬時に判別）**:
   - **`THINK` / `TAKEAWAY`（GREEN `#009E60`）**: **セリフ斜体（`Lora SemiBold Italic`）＋ 薄い巨大な `“` ＋ 正体 `DejaVuSans` サブ行** → *人間の設計判断・教訓*

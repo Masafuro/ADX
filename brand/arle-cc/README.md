@@ -28,6 +28,6 @@ SPDX-License-Identifier: CC-BY-4.0
 | **他ブランド公式ロゴ** | [../adx/logo/](../adx/logo/) / [../furukawakikaku/logo/](../furukawakikaku/logo/) | `adx_v5_logo_3.png`、`furukawakikaku_logo.png` |
 | **ブランド理念（v1）** | [../../site/PLAN/v1/00_philosophy.md](../../site/PLAN/v1/00_philosophy.md) | *An applied hardware lab.* / サードパーティ1st / 誠実さ・引き算 |
 | **カラー方針（v1・ダーク単一）** | [../../site/PLAN/v1/03_color_system.md](../../site/PLAN/v1/03_color_system.md) | 白黒ロゴ × マット・ガンメタル × Ver.Ka トリコロール |
-| **旧ビジュアル規定（白・黒・JIS 黄）** | [../../memo/ARLE_VISUAL_TONE_AND_MANNER.md](../../memo/ARLE_VISUAL_TONE_AND_MANNER.md) | 現行動画スプラッシュ（`AI PCB Design Tutorial 2027`）が準拠中 |
-| **言語・執筆トーン** | [../../memo/ADX_TONE_AND_MANNER.md](../../memo/ADX_TONE_AND_MANNER.md) | 技術・ドキュメントの文章規範 |
+| **旧ビジュアル規定（白・黒・JIS 黄）** | [../../memo/guidelines/ARLE_VISUAL_TONE_AND_MANNER.md](../../memo/guidelines/ARLE_VISUAL_TONE_AND_MANNER.md) | 現行動画スプラッシュ（`AI PCB Design Tutorial 2027`）が準拠中 |
+| **言語・執筆トーン** | [../../memo/guidelines/ADX_TONE_AND_MANNER.md](../../memo/guidelines/ADX_TONE_AND_MANNER.md) | 技術・ドキュメントの文章規範 |
 | **現行サイト反映資産** | [../../site/public/](../../site/public/) | 公開サイト用ロゴコピー・現行 `favicon.svg` |

@@ -58,7 +58,7 @@
   - **TTS 合成（`gradio_client`）**: `/home/ubuntu/AgentWorkspace/Dev/github/OmniCast/.venv/bin/python`（`--tts-only`）
   - **映像描画（`numpy` / `PIL`）**: システム `python3`（`--rerender-only`）
 - **回次表記 & TTS ルール**: 画面・タイトル・SRT は **`No.1` / `No.2`**、TTS 入力文字列は **`"Number one"` / `"Number two"`**。
-- カラー・ロゴは [ARLE_VISUAL_TONE_AND_MANNER.md](../../ARLE_VISUAL_TONE_AND_MANNER.md) 準拠（`#FFFFFF` 紙 / `#F4F5F7` 台紙 / `#12151C` 銘板 / `#F2E700` 警告黄）。
+- カラー・ロゴは [ARLE_VISUAL_TONE_AND_MANNER.md](../../../memo/guidelines/ARLE_VISUAL_TONE_AND_MANNER.md) 準拠（`#FFFFFF` 紙 / `#F4F5F7` 台紙 / `#12151C` 銘板 / `#F2E700` 警告黄）。
 - 事前承認済みスポンサー枠のみ `_private/` 配下（`.gitignore` 除外）から挿入し、未承認案件は絶対に入れない。
 
 ### Step 8｜日英それぞれの公開パッケージ作成（YouTube 多言語対応）
@@ -130,7 +130,7 @@ done
 - **`DEV.omnicast-voice.zip`**: 英語クローン（`9.44s` / `lang: English`）。raw 音量は `-23〜-25 dB` と安定。`v9–v12` フィールドノート形式の標準単一話者。
 - **`ECHO` / `HANK` / `MINA`**: 実験用プロフィール（`ECHO`・`HANK` は `lang: Japanese` のため、英語動画で使う場合は `lang="English"` を明示上書き）。
 - **公開リポジトリ・Gist 衛生チェック**:
-  - `memo/Omnivoice/*.omnicast-voice.zip` および展開した `ref_audio.wav` は **公開リポジトリ（`Masafuro/AI-PCB-Design-Tutorial-2027`）に絶対にコミットしない**（一時 scratch ディレクトリへ展開して使用する）。
+  - `media/voice/*.omnicast-voice.zip` および展開した `ref_audio.wav` は **公開リポジトリ（`Masafuro/AI-PCB-Design-Tutorial-2027`）に絶対にコミットしない**（一時 scratch ディレクトリへ展開して使用する）。
   - 承認済みスポンサー情報・専用リンク・クーポン条件・書き出し済みサンプル動画・投稿パックは **`_private/` 配下（`.gitignore` 除外）** に閉じ込める。
   - Gist に公開する `transcript_en_sanitized.md` は **ローカル絶対パス・クライアント名・MCP セッション ID・未承認／非公開スポンサー・トークン** が含まれていないことを必ず確認してから公開する。
 

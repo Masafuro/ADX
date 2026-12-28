@@ -6,13 +6,13 @@ SPDX-License-Identifier: CC-BY-4.0
 # ADX リポジトリ 2026 年末大掃除計画書 (`2026_YEAR_END_CLEANING_PLAN`)
 
 - **作成日**: 2026-12-28
-- **ステータス**: 実行中（Phase 1・Phase 2 完了・`3-1 VERSO 移管` 完了／残りは Phase 3 棚卸し）
+- **ステータス**: **完了（2026-12-28）**（Phase 1・Phase 2・`VERSO` 独立移管・`media/` / `brand/` / `memo/` 再編・データシート PDF 追跡解除 すべて実施済）
 - **対象**: `ADX` リポジトリ全体（ワークツリー・`.gitignore`・ディレクトリ構造・玄関ドキュメント）
 - **きっかけ**: [2026-12-28 年末カフェメモ](../99_Cafe/2026-12-28_year_end_coffee_3slot_1_7gb_memo_and_ghosts.md)（および「動画はメモじゃねぇよ（笑）」の気づき）
 - **関連文書**:
-  - [ADX_REORGANIZATION_MILESTONE_PLAN.md](ADX_REORGANIZATION_MILESTONE_PLAN.md)
-  - [ADX_DOCUMENTATION_REALIGNMENT_PLAN.md](ADX_DOCUMENTATION_REALIGNMENT_PLAN.md)
-  - [ADX_8858_FF_V02_DOC_REALIGNMENT_PLAN.md](ADX_8858_FF_V02_DOC_REALIGNMENT_PLAN.md)
+  - [ADX_REORGANIZATION_MILESTONE_PLAN.md](archive/ADX_REORGANIZATION_MILESTONE_PLAN.md)
+  - [ADX_DOCUMENTATION_REALIGNMENT_PLAN.md](archive/ADX_DOCUMENTATION_REALIGNMENT_PLAN.md)
+  - [ADX_8858_FF_V02_DOC_REALIGNMENT_PLAN.md](archive/ADX_8858_FF_V02_DOC_REALIGNMENT_PLAN.md)
   - [hardware/LINEUP.md](../../hardware/LINEUP.md)
 
 ---
@@ -113,7 +113,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | 2-5 | `logo/` を `brand/` へ統合しブランド別に区画化（`adx/`, `arle-cc/`, `furukawakikaku/`） | `logo/` → `brand/{adx,arle-cc,furukawakikaku}/` | **完了（2026-12-28）**：`brand/README.md` 作成・`logo/` 除去・現役参照更新済 |
 | 2-6 | **フォルダ名・ファイル名の綴り修正**（`git mv` でリネームのみ・**ファイル内は修正しない**） | 下記「2-6 対象一覧」の 4 件 | 検出した綴り間違いパスが `0 件` |
 | 2-7 | `memo/99_Cafe/` 整理（12/15〜16 分を `archive/` へ移動） | `memo/99_Cafe/` | 直近の雑談だけが見渡せる状態 |
-| 2-8 | `memo/PLAN/` 棚卸し（完了済の `ADX_8858_FF_V02_DOC_REALIGNMENT_PLAN.md` 等のステータス確認と `archive/` 移動候補整理） | `memo/PLAN/` | 現役計画だけが残る状態 |
+| 2-8 | `memo/PLAN/` 棚卸し（完了済の `ADX_8858_FF_V02_DOC_REALIGNMENT_PLAN.md` 等 3 本を `archive/` へ移動） | `memo/PLAN/` | **完了（2026-12-28）**：現役計画 3 本のみ残存 |
 
 #### 2-6 対象一覧：フォルダ名・ファイル名の綴り修正（2026-12-28 スキャン確定）
 
@@ -143,7 +143,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | 3-0 | **まず [ANDON_MANTRA.md](../REPORT/development/ANDON_MANTRA.md) を読む**（`Small box. Stop on doubt. Never push through.`） | `memo/REPORT/development/ANDON_MANTRA.md` | マントラを確認して着手 |
 | 3-1 | `ADX` エコシステム外ライン（`VERSO-2` / `VERSO-4`：追跡 `276.4 MB` ＋ `hardware/VERSO-2/data/` `1.8 GB`）の分離検討 | `hardware/VERSO-2/`, `hardware/SANDBOX/SPECIAL/` | **完了（2026-12-28）**：`https://github.com/Masafuro/VERSO`（public）へ移管し ADX から削除済 |
 | 3-2 | 役目終了案件の棚卸し（`Andon_Card` `93.6 MB`, `CORE-CX5_v2` `45.6 MB`, 旧 `CORE-U`〜`v2`） | `hardware/SANDBOX/ADX/` | そのまま保全するか、PDF/PNG を間引いた軽量アーカイブ化にするか |
-| 3-3 | `datasheets/` 等の `.pdf` 重複チェック（現在 `SANDBOX` だけで **`374.2 MB` / 240 ファイル**） | `hardware/SANDBOX/**/*.pdf` | SHA-256 重複リストを出して共通化または ignore 方針を検討 |
+| 3-3 | `datasheets/` 等の `.pdf` 整理（`hardware/` に `147 本 / 256.1 MB`、うち重複 `164.8 MB`） | `hardware/**/datasheets/*.pdf`, `hardware/**/datasheet/*.pdf` | **完了（2026-12-28）**：`.gitignore` 化＋`git rm --cached`（ローカル残置） |
 | 3-4 | `docs/blog/raw_assets/` 等の未追跡ファイル整理状況確認 | `git status --ignored` | 必要なもの／外へ逃がすものの仕分け |
 
 ---

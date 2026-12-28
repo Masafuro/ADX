@@ -23,7 +23,7 @@ BEATS_PATH = VIDEO_DIR / "v9_beats.json"
 BUILD_DIR = VIDEO_DIR / "build_v9"
 AUDIO_OUT = BUILD_DIR / "audio"
 OMNIVOICE_URL = "http://192.168.68.5:8000"
-VOICE_ZIP = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/Omnivoice/DEV.omnicast-voice.zip")
+VOICE_ZIP = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/media/voice/DEV.omnicast-voice.zip")
 SCRATCH_REF = Path("/home/ubuntu/.gemini/antigravity/brain/ba98ec56-6079-4273-af62-37da4bccd209/scratch/v9_ref")
 
 RAW_MIN_MEAN_DB = -30.0
