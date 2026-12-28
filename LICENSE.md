@@ -62,7 +62,7 @@ SOFTWARE.
 
 ## 4. Brand & Trademark Notice
 
-The "ADX" name, logo, and project badges located in `logo/` are trademarks/identifiers of the ADX Project. 
+The "ADX" name, logo, and project badges located in `brand/` (e.g., `brand/adx/logo/`, `brand/arle-cc/logo/`, `brand/furukawakikaku/logo/`) are trademarks/identifiers of their respective owners. 
 
 * Open-source licenses grant rights to copyright and hardware design, but **do not grant permission to use the project logo or brand name in a way that implies official endorsement or certification** of third-party hardware.
 * Third-party products compatible with ADX standards are encouraged to use phrases such as *"Designed for ADX"* or *"ADX 8858 / 8854 / 8748 Compatible"*, rather than naming their product *"Official ADX..."*.

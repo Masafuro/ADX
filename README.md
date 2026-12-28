@@ -90,6 +90,7 @@ Conventional development boards open the circuit schematic, then leave mounting,
 | [`software/`](software/) | **Host Tools & Apps** | Production utilities (`tools/`), companion apps, and [`archive/`](software/archive/) |
 | [`site/`](site/README.md) | **Official Website** | Source for **[ARLE.cc](https://arle.cc)** (Astro Starlight) |
 | [`media/`](media/) | **Media (Non-SSOT)** | *Off the Breadboard* audio scripts ([`podcast/`](media/podcast/README.md)) and video production pipelines ([`video/`](media/video/)) |
+| [`brand/`](brand/README.md) | **Brand Assets (Non-OSS)** | Official logos, archives & drafts partitioned by brand (`adx/`, `arle-cc/`, `furukawakikaku/`) |
 | [`agent/`](agent/easyeda/README.md) | **Automation Infrastructure** | EasyEDA Pro MCP automation bridge and PoC scripts |
 | [`memo/`](memo/) | **Internal Workspace** | Plans (`PLAN/`), research reports (`REPORT/`), strategy, philosophy, and archives |
 

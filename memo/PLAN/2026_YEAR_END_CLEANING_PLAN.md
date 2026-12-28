@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # ADX リポジトリ 2026 年末大掃除計画書 (`2026_YEAR_END_CLEANING_PLAN`)
 
 - **作成日**: 2026-12-28
-- **ステータス**: 実行中（Phase 1・Phase 2 主要分・`3-1 VERSO 移管`・`media/` 区画化 完了／残りは §4 `logo/` vs `brand/` と Phase 3）
+- **ステータス**: 実行中（Phase 1・Phase 2 完了・`3-1 VERSO 移管` 完了／残りは Phase 3 棚卸し）
 - **対象**: `ADX` リポジトリ全体（ワークツリー・`.gitignore`・ディレクトリ構造・玄関ドキュメント）
 - **きっかけ**: [2026-12-28 年末カフェメモ](../99_Cafe/2026-12-28_year_end_coffee_3slot_1_7gb_memo_and_ghosts.md)（および「動画はメモじゃねぇよ（笑）」の気づき）
 - **関連文書**:
@@ -110,7 +110,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | 2-2 | `firmware/VERSO-2/build_rev1/` の追跡解除（ローカル残置） | `git rm -r --cached firmware/VERSO-2/build_rev1` | 199 ファイル削減・`git status` クリーン |
 | 2-3 | **動画制作ラインの脱 `memo/`** | `memo/marketing/AI_PCB_Design_Tutorial_2027/` → `media/video/AI_PCB_Design_Tutorial_2027/`（`podcast/` も `media/podcast/` へ統合） | **完了（2026-12-28）**：`media/` 区画へ統合し `memo/` を軽量化 |
 | 2-4 | 動画中間 `.png`（442 枚 / `109.4 MB`）の追跡解除・`.gitignore` 化（ローカル残置） | `555_LED/video/_archive/`, `build_v*`, `AT16-UNO/show/*/build_*/`, `ep01/chunks/` | **完了（2026-12-28）**：共通アセット・preview の 29 枚のみ保持 |
-| 2-5 | `logo/` と `brand/arle-cc/` の役割整理（正本を 1 箇所に明記し、README で誘導） | `logo/`, `brand/arle-cc/` | 最新アセットの迷子を防止 |
+| 2-5 | `logo/` を `brand/` へ統合しブランド別に区画化（`adx/`, `arle-cc/`, `furukawakikaku/`） | `logo/` → `brand/{adx,arle-cc,furukawakikaku}/` | **完了（2026-12-28）**：`brand/README.md` 作成・`logo/` 除去・現役参照更新済 |
 | 2-6 | **フォルダ名・ファイル名の綴り修正**（`git mv` でリネームのみ・**ファイル内は修正しない**） | 下記「2-6 対象一覧」の 4 件 | 検出した綴り間違いパスが `0 件` |
 | 2-7 | `memo/99_Cafe/` 整理（12/15〜16 分を `archive/` へ移動） | `memo/99_Cafe/` | 直近の雑談だけが見渡せる状態 |
 | 2-8 | `memo/PLAN/` 棚卸し（完了済の `ADX_8858_FF_V02_DOC_REALIGNMENT_PLAN.md` 等のステータス確認と `archive/` 移動候補整理） | `memo/PLAN/` | 現役計画だけが残る状態 |

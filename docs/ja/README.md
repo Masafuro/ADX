@@ -90,6 +90,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | [`software/`](../../software/) | **ホスト側アプリ・ツール** | 現役ツール（`tools/`）、アプリ、[`archive/`](../../software/archive/) |
 | [`site/`](../../site/README.md) | **公式ブランドサイト** | **[ARLE.cc](https://arle.cc)**（Astro Starlight） |
 | [`media/`](../../media/) | **メディア制作（非 SSOT）** | *Off the Breadboard* 音声台本（[`podcast/`](../../media/podcast/README.md)）および動画制作ライン（[`video/`](../../media/video/)） |
+| [`brand/`](../../brand/README.md) | **ブランド資産（非 OSS）** | ブランド別公式ロゴ・アーカイブ・ドラフト（`adx/`, `arle-cc/`, `furukawakikaku/`） |
 | [`agent/`](../../agent/easyeda/README.md) | **開発自動化インフラ** | EasyEDA Pro MCP 自動設計ブリッジ ＆ PoC |
 | [`memo/`](../../memo/) | **社内ワークスペース** | 計画（`PLAN/`）・調査（`REPORT/`）・戦略・哲学・カフェ・履歴アーカイブ |
 

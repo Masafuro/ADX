@@ -5,7 +5,7 @@ SPDX-License-Identifier: CC-BY-4.0
 
 # ARLE.cc YouTube Mark Draft — `8858` Corner & Mounting Hole (`D3`)
 
-- **ステータス**: ドラフト（**`logo/` や `site/` への差し替えは未実施**）
+- **ステータス**: ドラフト（**`brand/arle-cc/logo/` や `site/` への差し替えは未実施**）
 - **検討日**: 2026-12-23
 - **モチーフ元**: [8858 Form Factor Specification v0.2](../../../docs/en/8858_formfactor.md)
 
@@ -14,7 +14,7 @@ SPDX-License-Identifier: CC-BY-4.0
 ## 1. コンセプトと採用候補（`D3`）
 
 - 基板全体や配線を描かず、**「1 隅のコーナーフィレット（`R = 4.0 mm`）＋ M3 マウントホール」** だけを等幅線（Monoline）で切り出したシンボルマーク。
-- **ボードエッジ線と円リングの太さ・色を完全に統一**（`stroke-width: 1.22`、`#F1F5F9`）し、既存ワードマーク（[arle-cc-white.svg](../../../logo/arle-cc-white.svg) / [arle-cc-black.svg](../../../logo/arle-cc-black.svg)）の肉厚なストロークと調和させたバランス。
+- **ボードエッジ線と円リングの太さ・色を完全に統一**（`stroke-width: 1.22`、`#F1F5F9`）し、既存ワードマーク（[arle-cc-white.svg](../logo/arle-cc-white.svg) / [arle-cc-black.svg](../logo/arle-cc-black.svg)）の肉厚なストロークと調和させたバランス。
 - 「ブレッドボードで終わらず、筐体へ留めて現場で動かす（Off the Breadboard）」という姿勢を、抽象度高く・白黒 1 色で成立する造形に落とし込んでいる。
 
 ### `D3` 幾何パラメータ（基準単位 mm）
@@ -66,4 +66,4 @@ SPDX-License-Identifier: CC-BY-4.0
 
 - [ ] YouTube 仮設定での実機スマホ（ライト／ダーク UI）視認性確認
 - [ ] `d3_bold_flat_*.svg` の L 字終端長・`ARLE.cc` ワードマークとの間隔（ロックアップ規定）確定
-- [ ] 正式採用時に `logo/` への配置および `site/public/favicon.svg`・動画スプラッシュとの整合判断
+- [ ] 正式採用時に `brand/arle-cc/logo/` への配置および `site/public/favicon.svg`・動画スプラッシュとの整合判断

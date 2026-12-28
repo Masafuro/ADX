@@ -18,7 +18,7 @@ CARDS_DIR = BUILD_DIR / "cards"
 SEGS_DIR = BUILD_DIR / "segments"
 PREVIEW_DIR = VIDEO_DIR.parent / "preview"
 SRC_VIDEO = VIDEO_DIR / "2026-12-22 08-11-46.mkv"
-LOGO_WHITE = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/logo/arle-cc-white-transparent.png")
+LOGO_WHITE = Path("/home/ubuntu/AgentWorkspace/Dev/github/ADX/brand/arle-cc/logo/arle-cc-white-transparent.png")
 
 W, H = 1920, 1080
 FPS = 30

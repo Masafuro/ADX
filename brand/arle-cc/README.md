@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # ARLE.cc Brand Hub
 
 **ARLE.cc** のブランド資産・理念・ビジュアル規定へのインデックスです。  
-既存ファイル（`logo/`・`site/`・`memo/`）の参照関係を壊さないため、既存アセットはまだ移動していません。今後の新規ブランド資産や改訂ドラフトはこの `brand/arle-cc/` 配下に集約します。
+旧 `logo/` 配下の公式アセットは **`brand/arle-cc/logo/`**・**`brand/adx/logo/`**・**`brand/furukawakikaku/logo/`** へ統合済です（全体マップ: [../README.md](../README.md)）。
 
 ---
 
@@ -24,7 +24,8 @@ SPDX-License-Identifier: CC-BY-4.0
 
 | カテゴリ | パス | 備考 |
 | :--- | :--- | :--- |
-| **公式ワードマーク** | [../../logo/](../../logo/) | `arle-cc-black.svg`, `arle-cc-white.svg`, `arle-*.png`, `adx_v5_logo_3.png`, `furukawakikaku_logo.png`, `old/` |
+| **公式ワードマーク（確定正本）** | [logo/](logo/) | `arle-cc-black.svg`, `arle-cc-white.svg`, `arle-*.png`（旧版は [archive/](archive/)） |
+| **他ブランド公式ロゴ** | [../adx/logo/](../adx/logo/) / [../furukawakikaku/logo/](../furukawakikaku/logo/) | `adx_v5_logo_3.png`、`furukawakikaku_logo.png` |
 | **ブランド理念（v1）** | [../../site/PLAN/v1/00_philosophy.md](../../site/PLAN/v1/00_philosophy.md) | *An applied hardware lab.* / サードパーティ1st / 誠実さ・引き算 |
 | **カラー方針（v1・ダーク単一）** | [../../site/PLAN/v1/03_color_system.md](../../site/PLAN/v1/03_color_system.md) | 白黒ロゴ × マット・ガンメタル × Ver.Ka トリコロール |
 | **旧ビジュアル規定（白・黒・JIS 黄）** | [../../memo/ARLE_VISUAL_TONE_AND_MANNER.md](../../memo/ARLE_VISUAL_TONE_AND_MANNER.md) | 現行動画スプラッシュ（`AI PCB Design Tutorial 2027`）が準拠中 |

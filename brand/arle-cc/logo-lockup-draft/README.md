@@ -1,6 +1,6 @@
 # ARLE Logo Lockup Draft（`D3` シンボル + `ARLE` / `.cc` なし）
 
-`8858 v0.2` コーナーフィレット＋M3 マウントホールをモチーフにしたシンボルマーク **`D3`**（`../youtube-mark-draft/d3_bold_flat_*.svg`）と、`logo/arle-cc-black.svg` から `.cc` を除いた **`ARLE`** ワードマークを横並びに組んだ再利用用ロックアップです。
+`8858 v0.2` コーナーフィレット＋M3 マウントホールをモチーフにしたシンボルマーク **`D3`**（`../youtube-mark-draft/d3_bold_flat_*.svg`）と、`brand/arle-cc/logo/arle-cc-black.svg` から `.cc` を除いた **`ARLE`** ワードマークを横並びに組んだ再利用用ロックアップです。
 
 ## ファイル一覧
 
@@ -14,4 +14,4 @@
 ## 幾何仕様
 - `viewBox`: `0 0 3763.27 1131.00`
 - マーク高 / 文字高: `971.00`（上下左右パディング `80.00`、マーク–文字間ギャップ `220.00`）
-- ベース資産: `brand/arle-cc/youtube-mark-draft/d3_bold_flat_*.svg`、`logo/arle-cc-black.svg`（`A`/`R`/`L`/`E` パスのみ抽出）
+- ベース資産: `brand/arle-cc/youtube-mark-draft/d3_bold_flat_*.svg`、`brand/arle-cc/logo/arle-cc-black.svg`（`A`/`R`/`L`/`E` パスのみ抽出）
