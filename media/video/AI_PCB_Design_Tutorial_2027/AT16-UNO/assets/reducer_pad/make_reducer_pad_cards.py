@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = pathlib.Path(__file__).resolve().parent
 FONT_DIR = pathlib.Path("/usr/share/fonts/truetype/dejavu")
 LORA_ITALIC = pathlib.Path(
-    "/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/assets/fonts/lora/Lora-Italic.ttf"
+    "/home/ubuntu/AgentWorkspace/Dev/github/ADX/media/video/AI_PCB_Design_Tutorial_2027/assets/fonts/lora/Lora-Italic.ttf"
 )
 
 # ARLE.cc Design Tokens

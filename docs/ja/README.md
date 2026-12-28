@@ -89,7 +89,7 @@ SPDX-License-Identifier: CC-BY-4.0
 | [`firmware/`](../../firmware/README.md) | **ファームウェア ＆ Open Control** | 現役主力 [`sandbox/CORE-U_MCP/`](../../firmware/sandbox/CORE-U_MCP/README.md)（ベアメタル C・MCP サーバー・Field Bridge）、[`archive/`](../../firmware/archive/) |
 | [`software/`](../../software/) | **ホスト側アプリ・ツール** | 現役ツール（`tools/`）、アプリ、[`archive/`](../../software/archive/) |
 | [`site/`](../../site/README.md) | **公式ブランドサイト** | **[ARLE.cc](https://arle.cc)**（Astro Starlight） |
-| [`podcast/`](../../podcast/README.md) | **音声メディア（非 SSOT）** | *Off the Breadboard* 台本（開発ログに基づく脚色コンテンツ・データシートではありません） |
+| [`media/`](../../media/) | **メディア制作（非 SSOT）** | *Off the Breadboard* 音声台本（[`podcast/`](../../media/podcast/README.md)）および動画制作ライン（[`video/`](../../media/video/)） |
 | [`agent/`](../../agent/easyeda/README.md) | **開発自動化インフラ** | EasyEDA Pro MCP 自動設計ブリッジ ＆ PoC |
 | [`memo/`](../../memo/) | **社内ワークスペース** | 計画（`PLAN/`）・調査（`REPORT/`）・戦略・哲学・カフェ・履歴アーカイブ |
 

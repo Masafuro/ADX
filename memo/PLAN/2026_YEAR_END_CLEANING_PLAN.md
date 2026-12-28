@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # ADX リポジトリ 2026 年末大掃除計画書 (`2026_YEAR_END_CLEANING_PLAN`)
 
 - **作成日**: 2026-12-28
-- **ステータス**: 実行中（Phase 1・Phase 2 確定分・`3-1 VERSO 移管` 完了／**残りの §4 Decision Queue 待ち**）
+- **ステータス**: 実行中（Phase 1・Phase 2 主要分・`3-1 VERSO 移管`・`media/` 区画化 完了／残りは §4 `logo/` vs `brand/` と Phase 3）
 - **対象**: `ADX` リポジトリ全体（ワークツリー・`.gitignore`・ディレクトリ構造・玄関ドキュメント）
 - **きっかけ**: [2026-12-28 年末カフェメモ](../99_Cafe/2026-12-28_year_end_coffee_3slot_1_7gb_memo_and_ghosts.md)（および「動画はメモじゃねぇよ（笑）」の気づき）
 - **関連文書**:
@@ -108,8 +108,8 @@ SPDX-License-Identifier: CC-BY-4.0
 | 2-0 | **まず [ANDON_MANTRA.md](../REPORT/development/ANDON_MANTRA.md) を読む**（`Small box. Stop on doubt. Never push through.`） | `memo/REPORT/development/ANDON_MANTRA.md` | マントラを確認して着手 |
 | 2-1 | `.gitignore` の穴埋め：`**/build_*/`（ビルド生成ディレクトリ）および動画中間出力の整理ルール追記 | `.gitignore` | `build_rev1/` 等の再混入を防止 |
 | 2-2 | `firmware/VERSO-2/build_rev1/` の追跡解除（ローカル残置） | `git rm -r --cached firmware/VERSO-2/build_rev1` | 199 ファイル削減・`git status` クリーン |
-| 2-3 | **動画制作ラインの脱 `memo/`**（※下記 §4 決定事項 A を選択） | `memo/marketing/AI_PCB_Design_Tutorial_2027/` | `memo/` が本来の「メモ帳」サイズ（`~3 MB`）に戻る |
-| 2-4 | 動画中間 `.png`（`126.0 MB` / 471 ファイル）の追跡ポリシー決定・適用（`555_LED` アーカイブ分を優先整理） | チュートリアル配下の `build_v*/`, `chunks/`, レンダリング画像等 | 追跡容量を大幅に削減（台本・スクリプト・フォント・キーアセットのみ保持） |
+| 2-3 | **動画制作ラインの脱 `memo/`** | `memo/marketing/AI_PCB_Design_Tutorial_2027/` → `media/video/AI_PCB_Design_Tutorial_2027/`（`podcast/` も `media/podcast/` へ統合） | **完了（2026-12-28）**：`media/` 区画へ統合し `memo/` を軽量化 |
+| 2-4 | 動画中間 `.png`（442 枚 / `109.4 MB`）の追跡解除・`.gitignore` 化（ローカル残置） | `555_LED/video/_archive/`, `build_v*`, `AT16-UNO/show/*/build_*/`, `ep01/chunks/` | **完了（2026-12-28）**：共通アセット・preview の 29 枚のみ保持 |
 | 2-5 | `logo/` と `brand/arle-cc/` の役割整理（正本を 1 箇所に明記し、README で誘導） | `logo/`, `brand/arle-cc/` | 最新アセットの迷子を防止 |
 | 2-6 | **フォルダ名・ファイル名の綴り修正**（`git mv` でリネームのみ・**ファイル内は修正しない**） | 下記「2-6 対象一覧」の 4 件 | 検出した綴り間違いパスが `0 件` |
 | 2-7 | `memo/99_Cafe/` 整理（12/15〜16 分を `archive/` へ移動） | `memo/99_Cafe/` | 直近の雑談だけが見渡せる状態 |

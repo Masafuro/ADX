@@ -89,7 +89,7 @@ Conventional development boards open the circuit schematic, then leave mounting,
 | [`firmware/`](firmware/README.md) | **Firmware & Open Control** | Active [`sandbox/CORE-U_MCP/`](firmware/sandbox/CORE-U_MCP/README.md) (bare-metal C, MCP server, Field Bridge), [`archive/`](firmware/archive/) |
 | [`software/`](software/) | **Host Tools & Apps** | Production utilities (`tools/`), companion apps, and [`archive/`](software/archive/) |
 | [`site/`](site/README.md) | **Official Website** | Source for **[ARLE.cc](https://arle.cc)** (Astro Starlight) |
-| [`podcast/`](podcast/README.md) | **Media (Non-SSOT)** | *Off the Breadboard* audio story scripts (dramatized dev logs, not datasheets) |
+| [`media/`](media/) | **Media (Non-SSOT)** | *Off the Breadboard* audio scripts ([`podcast/`](media/podcast/README.md)) and video production pipelines ([`video/`](media/video/)) |
 | [`agent/`](agent/easyeda/README.md) | **Automation Infrastructure** | EasyEDA Pro MCP automation bridge and PoC scripts |
 | [`memo/`](memo/) | **Internal Workspace** | Plans (`PLAN/`), research reports (`REPORT/`), strategy, philosophy, and archives |
 

@@ -90,6 +90,14 @@ Thumbs.db
 # ==========================================
 **/_private/
 
+# ==========================================
+# Generated Video Build Intermediate PNGs
+# ==========================================
+media/video/**/555_LED/video/_archive/**/*.png
+media/video/**/555_LED/video/build_v*/**/*.png
+media/video/**/AT16-UNO/show/*/build_*/**/*.png
+media/video/**/AT16-UNO/ep01/chunks/**/*.png
+
 # VSCode: ignore workspace storage and user cache, keep configs
 .vscode/*
 !.vscode/settings.json

@@ -51,5 +51,5 @@ Configure the `arle.cc` Cloudflare Pages project (**Settings → Build**) as fol
 | **Environment variable** | `NODE_VERSION = 22` *(ローカルは Node 20 以上で動作)* |
 | **Build watch paths (Include)** | `site/*`, `docs/*` |
 
-- Including `docs/*` ensures future SSOT specification updates in `docs/` automatically trigger a rebuild while ignoring unrelated `memo/`, `hardware/`, `firmware/`, and `podcast/` commits.
+- Including `docs/*` ensures future SSOT specification updates in `docs/` automatically trigger a rebuild while ignoring unrelated `memo/`, `hardware/`, `firmware/`, and `media/` commits.
 - Architecture & milestone roadmap: [`memo/PLAN/ARLE_STARLIGHT_SITE_ARCHITECTURE_PLAN.md`](../memo/PLAN/ARLE_STARLIGHT_SITE_ARCHITECTURE_PLAN.md)

@@ -55,8 +55,8 @@ AT16-UNO/show/<NN_slug>/
 2. システム `python3` で 2 枚を出力（`--series ""` でシンプル版 2 枚目になる）：
 
 ```bash
-COMMON="/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/assets/splash/common"
-EP="/home/ubuntu/AgentWorkspace/Dev/github/ADX/memo/marketing/AI_PCB_Design_Tutorial_2027/AT16-UNO/show/<NN_slug>"
+COMMON="/home/ubuntu/AgentWorkspace/Dev/github/ADX/media/video/AI_PCB_Design_Tutorial_2027/assets/splash/common"
+EP="/home/ubuntu/AgentWorkspace/Dev/github/ADX/media/video/AI_PCB_Design_Tutorial_2027/AT16-UNO/show/<NN_slug>"
 
 # 各回タイトルカード（2枚目）
 python3 "$COMMON/build_episode_cards.py" \
