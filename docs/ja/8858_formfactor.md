@@ -198,6 +198,7 @@ PCBA 製造後のオープンソース自動検査（外観・LED 点灯・プ�
    * 外周白リング: 外径 **`Φ4.00 mm`** / 内径 **`Φ3.00 mm`**（CAD 中心径 `Φ3.50 mm`、線幅 `0.50 mm`）
 2. **ボード識別 DataMatrix（`M4`、本体 `4.0 × 4.0 mm` ＋ QZ `1.0 mm`）:**
    * 規格: **DataMatrix ECC200 / `10 × 10` セル**（数字専用圧縮・最大 6 桁 Board ID）、セルサイズ **`0.40 × 0.40 mm`**。
+   * **6 桁 Board ID 採番規則（`000000`〜`999999`）**: リリース成果物のベース名（`board_key`、UTF-8・改行なし。例：`ADX_Carrier_for_QT_Py_v1`）に対し、`uint32_be(SHA-256(board_key)[0:4]) % 1_000_000` を 6 桁ゼロ埋めで算出する（台帳登録時に既存ボードと衝突を検出した場合は `board_key` 側を改名して再計算する）。
    * 極性・向き: 暗色レジスト上に白シルク印刷する反転極性（白レジストは黒シルク）。L 字実線ファインダを **左辺・下辺（正位置）** に統一。
    * 生成ツール: [`software/tools/gen_adx_datamatrix.py`](../../software/tools/gen_adx_datamatrix.py)
 3. **裏面（Bottom 面）配置とキラル表裏自動判別:**
@@ -260,6 +261,7 @@ ADX は特定ベンダー（JLCPCB 等）専用ではなく、**深センの標�
    * **注文番号の無料位置指定（第二選択）**: 発注先の規定に合わせ、`FAB ID ZONE` 内に `JLCJLCJLCJLC`（JLCPCB）または `WayWayWay`（PCBWay / Seeed Fusion 系）を `H = 1.0〜1.1 mm / W ≥ 0.15 mm` で配置し、発注画面で **`Specify a location`** を必ず選択（選択漏れによる二重印字に注意）。
    * **パネル発注**: `Panel by JLCPCB` または自作パネル（エッジレール幅 **`≥ 5 mm`**）を利用し、製品本体への印字を回避。
    * **任意トレーサビリティ（JLCPCB `Mark on PCB` 等）**: 工場注文番号（`Remove Order Number`）とは**別機能**の 2D バーコード／連番シリアルを利用する場合は、ターゲット工場仕様の予約ベタ図形（JLCPCB の場合は `5×5 mm` 正方形 / `2×10 mm` 長方形）を発注用ガーバーに出力し、発注画面で **`Specify Position`** ＋ `Confirm Production File`（`qrt`/`qrb` 層確認）を必ず指定する（※`M4` 位置流用時は **`5×5 mm` `2D Barcode only` 限定**。`Both` は直下シリアルが M3 座面に衝突するため NG）。
+     * **ADX 標準 2D バーコード印字規則（JLCPCB `5×5 mm` Data Matrix）**: **`Prefix = 6 桁 Board ID`**（§5.2 の `SHA-256` 算出値）＋ **`Unique Code = Remove`** ＋ **`Incremental Number = 4 桁`**（`0001`〜`9999`）の **数字のみ計 10 桁** とする。これにより **`12 × 12` ECC200**（最大 10 桁・1 セル `0.36〜0.42 mm`）へ最適圧縮され、先頭 6 桁（`code[:6]`）で自前シルク `M4`（6 桁）と 100% 互換の機種識別を行える。
 
 > [!NOTE]
 > **実画面観測メモ（2026-12-20）**: `Prototype CARD v1` 実発注時の JLCPCB 発注画面では `Remove Order Number` 項目が表示されず、`Mark on PCB: 2D barcode (Serial Number)` のみ確認された。発注画面の最新オプション名称・料金は実発注ごとに必ず確認すること。

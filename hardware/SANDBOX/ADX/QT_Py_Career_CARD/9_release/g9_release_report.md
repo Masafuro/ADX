@@ -32,7 +32,11 @@ SPDX-License-Identifier: CC-BY-4.0
 - **対象工場区分**: **JLCPCB 専用発注パック（Layer B）**。他社工場へ転用する場合は、`8858 v0.2 §7.2` に従い Top `M4` の `5.0 × 5.0 mm` 白ベタ予約枠を除去（または相手工場仕様／公式 DataMatrix へ差し替え）すること。
 - **PCB 仕様**: 2 層 FR-4 / 板厚 `1.6 mm` / 銅厚 `1 oz` / 推奨レジスト色：**マットブラック（白シルク）** / 表面処理：LeadFree HASL または ENIG
 - **トレーサビリティ印字（`Mark on PCB` — 必須設定）**:
-  - **`Mark on PCB` = `2D Barcode only`** / サイズ **`5×5 mm`** / 配置 **`Specify Position`**（Top `M4 (82.0, 14.0)` の `5.0 × 5.0 mm` 白ベタ枠へレーザー印字置換）
+  - **`Mark on PCB` = `2D Barcode only`** / コード種別 **`Data Matrix`** / サイズ **`5×5 mm`** / 配置 **`Specify Position`**（Top `M4 (82.0, 14.0)` の `5.0 × 5.0 mm` 白ベタ枠へレーザー印字置換）
+  - **印字内容（`8858 v0.2 §5.2 / §7.2` 標準 10 桁数字・`12×12` ECC200）**:
+    - **`Prefix`**: **`433738`**（`board_key = ADX_Carrier_for_QT_Py_v1` の `uint32_be(SHA-256[0:4]) % 1_000_000`）
+    - **`Unique Code`**: **`Remove`**（10 桁・`12×12` セルサイズ維持のため必須）
+    - **`Incremental Number`**: **`0001`**（4 桁・実データ例：`4337380001`, `4337380002`, ...）
   - **`Confirm Production File` = `Yes`** を必ず有効化し、JLCPCB 提示の生産確認ファイル（`qrt` 層）で `M4` 位置への正確な置換を確認すること。
   - ※ **`Both`（2D Barcode + 下部シリアル文字）は不可**（下部シリアル文字が M3 座面クリアランスと干渉するため、`2D Barcode only` 限定）。また `Mark on PCB` をオフのまま発注すると `M4` に白ベタ四角がそのまま残るため注意。
 - **注文番号印字（`Remove Order Number` — `Mark on PCB` とは別機能）**:

@@ -189,7 +189,9 @@ Unchanged from `v0.1-alpha`, this two-layer silkscreen optical standard enables 
 
 ### 5.2 Layer 2: Official Optical Profile ([SHOULD])
 1. **Bullseyes (`M1–M3`, `Φ4.0 mm` body + `1.0 mm` QZ)**: Center white dot `Φ1.20 mm`, dark ring `0.90 mm`, outer white ring `OD Φ4.00 mm / ID Φ3.00 mm` (`0.50 mm` stroke).
-2. **Board ID DataMatrix (`M4`, `4.0 × 4.0 mm` body + `1.0 mm` QZ)**: ECC200 `10×10` numeric (up to 6-digit Board ID), `0.40 mm` cell size, inverted white-on-dark polarity, L-finder on left & bottom edges. Generator: [`software/tools/gen_adx_datamatrix.py`](../../software/tools/gen_adx_datamatrix.py).
+2. **Board ID DataMatrix (`M4`, `4.0 × 4.0 mm` body + `1.0 mm` QZ)**: ECC200 `10×10` numeric (6-digit Board ID `000000–999999`), `0.40 mm` cell size, inverted white-on-dark polarity, L-finder on left & bottom edges.
+   * **6-Digit Board ID Rule**: Compute `uint32_be(SHA-256(board_key)[0:4]) % 1_000_000` zero-padded to 6 digits from the UTF-8 canonical release base name (`board_key`, e.g., `ADX_Carrier_for_QT_Py_v1`). If a collision is detected when registering in the board table, rename `board_key` and recompute.
+   * Generator: [`software/tools/gen_adx_datamatrix.py`](../../software/tools/gen_adx_datamatrix.py).
 3. **Chiral Top/Bottom Detection**: Place Bottom-side markers at the **exact same physical coordinates** on `BottomSilkscreen` (never mirror manually). Viewing the flipped board reverses the scalene triangle winding from **CW (Top)** to **CCW (Bottom)**, uniquely resolving side, `0°–360°` rotation, and affine transform from the 3 bullseyes alone.
 
 ---
@@ -249,6 +251,7 @@ Vendor-specific order placeholders (`JLCJLCJLCJLC` / `WayWayWay`, etc.) and trac
    * **Secondary Option (Free Location Override)**: According to the target fab's specification, place `JLCJLCJLCJLC` (JLCPCB) or `WayWayWay` (PCBWay / Seeed Fusion) at `H = 1.0–1.1 mm / W ≥ 0.15 mm` inside `FAB ID ZONE`, and explicitly select **`Specify a location`** at checkout (omitting the option causes double printing).
    * **Panel Ordering**: Use `Panel by JLCPCB` or a custom panel with **`≥ 5 mm` edge rails** so order numbers land on breakaway rails rather than product boards.
    * **Optional Traceability (e.g., JLCPCB `Mark on PCB`)**: Separate from `Remove Order Number`. When using factory 2D barcode / serial marking, emit the target fab's solid reservation block (`5×5 mm` square / `2×10 mm` rectangle for JLCPCB) in the fab-specific Gerber set, select **`Specify Position`**, and enable `Confirm Production File` (`qrt`/`qrb` layers). On the `M4` slot, only **`5×5 mm` `2D Barcode only`** fits (`Both` collides with the M3 keep-out below).
+     * **ADX Standard 2D Barcode Payload (JLCPCB `5×5 mm` Data Matrix)**: **`Prefix = 6-digit Board ID`** (per §5.2 `SHA-256` rule) + **`Unique Code = Remove`** + **`Incremental Number = 4 digits`** (`0001–9999`), forming a **10-digit numeric-only payload**. This fits **`12 × 12` ECC200** exactly (`0.36–0.42 mm` cell pitch) while keeping `code[:6]` 100% compatible with static 6-digit `M4` Board IDs.
 
 > [!NOTE]
 > **Checkout UI Note (2026-12-20)**: During the `Prototype CARD v1` order, `Remove Order Number` was not shown in JLCPCB's UI (only `Mark on PCB: 2D barcode (Serial Number)` appeared). Always verify current checkout options and fees per order.
