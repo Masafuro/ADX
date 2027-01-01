@@ -1,0 +1,176 @@
+{
+  "total_tracks": 228,
+  "total_vias": 28,
+  "routed_non_gnd_nets": 16,
+  "total_l1_mm": 1139.55,
+  "total_l2_mm": 258.26,
+  "l1_ratio_pct": 81.5,
+  "proto_sanctuary_violations": 0,
+  "one_net_one_rule_violations": 0,
+  "non_connection_drc_errors": 0,
+  "remaining_unrouted_nets": [
+    "GND"
+  ],
+  "per_net": {
+    "3V3": {
+      "widths_mm": [
+        0.4
+      ],
+      "segs": 26,
+      "vias": 6,
+      "l1_mm": 54.08,
+      "l2_mm": 54.83,
+      "total_mm": 108.9
+    },
+    "ADX_P01_AIN": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 13,
+      "vias": 2,
+      "l1_mm": 129.82,
+      "l2_mm": 9.4,
+      "total_mm": 139.22
+    },
+    "ADX_P02_CLK": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 15,
+      "vias": 2,
+      "l1_mm": 126.87,
+      "l2_mm": 7.85,
+      "total_mm": 134.72
+    },
+    "ADX_P03_DE": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 16,
+      "vias": 2,
+      "l1_mm": 116.27,
+      "l2_mm": 6.3,
+      "total_mm": 122.57
+    },
+    "ADX_P04_TX": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 11,
+      "vias": 0,
+      "l1_mm": 99.09,
+      "l2_mm": 0.0,
+      "total_mm": 99.09
+    },
+    "ADX_P05_RX": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 12,
+      "vias": 2,
+      "l1_mm": 69.36,
+      "l2_mm": 33.69,
+      "total_mm": 103.04
+    },
+    "ADX_P06_SCL": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 19,
+      "vias": 2,
+      "l1_mm": 100.11,
+      "l2_mm": 26.82,
+      "total_mm": 126.93
+    },
+    "ADX_P07_SDA": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 23,
+      "vias": 2,
+      "l1_mm": 98.28,
+      "l2_mm": 22.49,
+      "total_mm": 120.77
+    },
+    "ADX_P08_CS": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 15,
+      "vias": 2,
+      "l1_mm": 64.95,
+      "l2_mm": 25.65,
+      "total_mm": 90.6
+    },
+    "ADX_P09_MOSI": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 16,
+      "vias": 2,
+      "l1_mm": 72.28,
+      "l2_mm": 14.63,
+      "total_mm": 86.91
+    },
+    "ADX_P10_MISO": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 18,
+      "vias": 2,
+      "l1_mm": 67.56,
+      "l2_mm": 15.29,
+      "total_mm": 82.84
+    },
+    "ADX_P11_SCK": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 18,
+      "vias": 2,
+      "l1_mm": 56.71,
+      "l2_mm": 13.55,
+      "total_mm": 70.26
+    },
+    "LED_3V3_K": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 1,
+      "vias": 0,
+      "l1_mm": 2.79,
+      "l2_mm": 0.0,
+      "total_mm": 2.79
+    },
+    "LED_VBUS_K": {
+      "widths_mm": [
+        0.25
+      ],
+      "segs": 1,
+      "vias": 0,
+      "l1_mm": 2.79,
+      "l2_mm": 0.0,
+      "total_mm": 2.79
+    },
+    "VBUS": {
+      "widths_mm": [
+        0.9
+      ],
+      "segs": 20,
+      "vias": 2,
+      "l1_mm": 44.21,
+      "l2_mm": 27.78,
+      "total_mm": 71.98
+    },
+    "VBUS_QTPY": {
+      "widths_mm": [
+        0.9
+      ],
+      "segs": 4,
+      "vias": 0,
+      "l1_mm": 34.39,
+      "l2_mm": 0.0,
+      "total_mm": 34.39
+    }
+  }
+}

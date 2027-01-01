@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.3",
+  "project": "ADX Carrier for QT Py",
+  "gate": "G3",
+  "pcb_rule_profile": "ADX_QT_Py_Carrier_2L_1oz",
+  "global_defaults": {
+    "min_trace_width_mm": 0.2,
+    "default_trace_width_mm": 0.25,
+    "min_clearance_mm": 0.2,
+    "pad_fanout_clearance_mm": 0.15,
+    "copper_to_board_outline_mm": 0.508,
+    "min_via_drill_mm": 0.3,
+    "min_via_od_mm": 0.6
+  },
+  "net_classes": [
+    {
+      "name": "VBUS_TRUNK",
+      "priority_tier": "P0_POWER_TRUNK",
+      "color": "#DC2626",
+      "nets": [
+        "VBUS",
+        "VBUS_QTPY"
+      ],
+      "trace_width_mm": {
+        "min": 0.9,
+        "default": 0.9,
+        "max": 1.2
+      },
+      "via_mm": {
+        "drill": 0.4,
+        "od": 0.8
+      },
+      "routing_clearance_mm": 0.25,
+      "pad_fanout_clearance_mm": 0.2,
+      "current_note": "Mode A USB max 500mA (ADX-BUS <=350mA); PTC C208467 750mA hold / 1.5A trip. 0.90mm 1oz Cu supports >2.6A @ dT=10C."
+    },
+    {
+      "name": "PWR_3V3",
+      "priority_tier": "P1_LOCAL_POWER",
+      "color": "#7C3AED",
+      "nets": [
+        "3V3"
+      ],
+      "trace_width_mm": {
+        "min": 0.4,
+        "default": 0.4,
+        "max": 0.6
+      },
+      "via_mm": {
+        "drill": 0.3,
+        "od": 0.6
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "current_note": "Local QT Py 3.3V LDO output ONLY (J0201.3 -> N_C0201, LED0201, J0301, J0401.14). STRICTLY FORBIDDEN on CN0101."
+    },
+    {
+      "name": "GND",
+      "priority_tier": "P0_RETURN_PLANE",
+      "color": "#15803D",
+      "nets": [
+        "GND"
+      ],
+      "trace_width_mm": {
+        "min": 0.4,
+        "default": 0.5,
+        "max": 2.0
+      },
+      "via_mm": {
+        "drill": 0.3,
+        "od": 0.6
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15,
+      "plane_policy": "Solid Bottom GND plane on Right QT Py + Upper 1x16P/IDC zone; strict Top/Bottom Keepout in Left 229-hole Proto Area."
+    },
+    {
+      "name": "SIGNAL",
+      "priority_tier": "P2_BUS_SIGNALS",
+      "color": "#2563EB",
+      "nets": [
+        "ADX_P01_AIN",
+        "ADX_P02_CLK",
+        "ADX_P03_DE",
+        "ADX_P04_TX",
+        "ADX_P05_RX",
+        "ADX_P06_SCL",
+        "ADX_P07_SDA",
+        "ADX_P08_CS",
+        "ADX_P09_MOSI",
+        "ADX_P10_MISO",
+        "ADX_P11_SCK",
+        "LED_VBUS_K",
+        "LED_3V3_K"
+      ],
+      "trace_width_mm": {
+        "min": 0.2,
+        "default": 0.25,
+        "max": 0.35
+      },
+      "via_mm": {
+        "drill": 0.3,
+        "od": 0.6
+      },
+      "routing_clearance_mm": 0.2,
+      "pad_fanout_clearance_mm": 0.15
+    }
+  ],
+  "pcb_live_verification": {
+    "pcb_components": 16,
+    "pcb_nets": 17,
+    "net_classes_readback": 4,
+    "non_connection_drc_errors": 0
+  }
+}

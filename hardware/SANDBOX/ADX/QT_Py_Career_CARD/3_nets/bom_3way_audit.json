@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "verdict": "PASS",
+  "shelf_unique_lcsc": 11,
+  "shelf_total_qty": 13,
+  "sch_netlist_unique_lcsc": 11,
+  "sch_netlist_total_qty": 13,
+  "bom_csv_unique_lcsc": 11,
+  "bom_csv_total_qty": 13,
+  "non_bom_excluded_refs": [
+    "J0401",
+    "R0301",
+    "R0302"
+  ],
+  "non_bom_leaks": 0,
+  "shelf_vs_bom_match": true,
+  "sch_vs_bom_match": true
+}

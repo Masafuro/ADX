@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.3",
+  "framework": "ANDON Development v0.5 (G0-G9)",
+  "project": "ADX Carrier for QT Py",
+  "profile": "Light CARD (PCBA Finished Host Carrier — THT 1 + Top SMT 12 Mounted + 2 DNP)",
+  "revision": "rev1",
+  "target_spec": "concept.md (v1.2, G0 Frozen)",
+  "parts_shelf": "0_concept/parts_shelf.json (G0 Frozen)",
+  "bus_spec": "ADX-BUS-SPEC-v5.0",
+  "form_factor": "8858 v0.2 (88.0 x 58.0 mm, R=4.0 mm, M1-M4, Right-Angle Box Header C9144)",
+  "naming_convention": {
+    "standard": "pbp_naming_convention.md v1.0 ([<Tag>_]<Prefix><PP><EE>)",
+    "regex": "^(?:([NK])_)?(U|J|CN|Q|D|LED|R|C|L|FB|F|SW|TP|MH|FID|NT)(\\d{2})(\\d{2})$",
+    "prefix_extension_note": "Standard IEEE prefix 'F' added explicitly for resettable fuse F0101 (C208467).",
+    "n_tag_count": 4,
+    "n_tag_ratio_pct": 30.8,
+    "k_tag_count": 0
+  },
+  "stackup": {
+    "layers": 2,
+    "material": "FR4",
+    "thickness_mm": 1.6,
+    "copper_oz": 1.0,
+    "surface_finish": "Lead-Free HASL / ENIG"
+  },
+  "bom_policy": {
+    "mounted_components_add_into_bom": true,
+    "dnp_components_add_into_bom": false,
+    "non_bom_connectors_add_into_bom": false,
+    "expected_mounted_bom_components": 13,
+    "expected_dnp_components": 2,
+    "expected_non_bom_schematic_elements": 1,
+    "expected_total_schematic_elements": 16,
+    "expected_reducer_pads": 0,
+    "expected_cuttable_sj": 0
+  },
+  "power_policy": {
+    "global_power_nets": ["GND", "VBUS", "3V3"],
+    "local_power_nets": ["VBUS_QTPY"],
+    "strict_isolation_rules": [
+      "3V3 MUST NEVER connect to CN0101 (ADX-BUS 20P).",
+      "VBUS_QTPY connects ONLY to J0201.1 (QT Py 5V) and F0101.1 (PTC input).",
+      "Mode A (PC USB power) system total limit = 500 mA (ADX-BUS nominal <= 350 mA)."
+    ],
+    "zero_reducer_pad_topology": "VBUS -> LED0101 (0805, 1.00x1.40mm pad) -> LED_VBUS_K (0.25mm) -> R0101 (0603) -> GND; 3V3 -> LED0201 (0805) -> LED_3V3_K (0.25mm) -> R0201 (0603) -> GND. Every VBUS pad >= 0.93mm, every 3V3 pad >= 0.60mm, every SIGNAL pad >= 0.60mm."
+  },
+  "net_rules_preview": {
+    "VBUS_TRUNK": {"nets": ["VBUS", "VBUS_QTPY"], "width_mm": 0.90, "min_mm": 0.90, "max_mm": 1.20, "clearance_mm": 0.25},
+    "PWR_3V3": {"nets": ["3V3"], "width_mm": 0.40, "min_mm": 0.40, "max_mm": 0.60, "clearance_mm": 0.20},
+    "SIGNAL": {
+      "nets": [
+        "ADX_P01_AIN", "ADX_P02_CLK", "ADX_P03_DE", "ADX_P04_TX", "ADX_P05_RX",
+        "ADX_P06_SCL", "ADX_P07_SDA", "ADX_P08_CS", "ADX_P09_MOSI", "ADX_P10_MISO", "ADX_P11_SCK",
+        "LED_VBUS_K", "LED_3V3_K"
+      ],
+      "width_mm": 0.25, "min_mm": 0.20, "max_mm": 0.35, "clearance_mm": 0.20
+    },
+    "GND": {"nets": ["GND"], "plane": "Solid Bottom GND (Right + Upper Band) with strict Left 229-hole Proto Keepout"}
+  },
+  "pages": [
+    {
+      "page_id": "S01",
+      "rank_g2": 1,
+      "tier": "S",
+      "name": "S01_BUS_BOX20P",
+      "parent_ref": "CN0101",
+      "parent_lcsc_id": "C9144",
+      "parent_mpn": "2.54-2*10PBent Header",
+      "mounted_components": 7,
+      "dnp_components": 0,
+      "non_bom_elements": 0,
+      "components": [
+        {"ref": "CN0101", "lcsc": "C9144", "mpn": "2.54-2*10PBent Header", "role": "3M Parent: ADX-BUS v5.0 20P RA Box Header", "add_into_bom": true},
+        {"ref": "F0101", "lcsc": "C208467", "mpn": "MF-MSMF075/24-2", "role": "Bidirectional VBUS Resettable PTC (24V/750mA)", "add_into_bom": true},
+        {"ref": "N_D0101", "lcsc": "C2980406", "mpn": "SMF6.0A", "role": "Near VBUS Surge TVS (6.0V/200W, Pin1=K->VBUS, Pin2=A->GND)", "add_into_bom": true},
+        {"ref": "N_C0101", "lcsc": "C12891", "mpn": "CL31A226KAHNNNE", "role": "Near VBUS Bulk MLCC 22uF 25V #1", "add_into_bom": true},
+        {"ref": "N_C0102", "lcsc": "C12891", "mpn": "CL31A226KAHNNNE", "role": "Near VBUS Bulk MLCC 22uF 25V #2", "add_into_bom": true},
+        {"ref": "LED0101", "lcsc": "C2297", "mpn": "KT-0805G", "role": "VBUS 5V Power LED (Green 0805 Basic, VBUS side)", "add_into_bom": true},
+        {"ref": "R0101", "lcsc": "C4190", "mpn": "0603WAF2201T5E", "role": "VBUS LED Series Resistor 2.2kOhm (GND side)", "add_into_bom": true}
+      ],
+      "net_ports": [
+        "GND", "VBUS", "VBUS_QTPY",
+        "ADX_P01_AIN", "ADX_P02_CLK", "ADX_P03_DE", "ADX_P04_TX", "ADX_P05_RX",
+        "ADX_P06_SCL", "ADX_P07_SDA", "ADX_P08_CS", "ADX_P09_MOSI", "ADX_P10_MISO", "ADX_P11_SCK"
+      ],
+      "intentional_nc": []
+    },
+    {
+      "page_id": "S02",
+      "rank_g2": 2,
+      "tier": "S",
+      "name": "S02_QTPY_SLOT",
+      "parent_ref": "J0201",
+      "parent_lcsc_id": "C42379199",
+      "parent_mpn": "HX PM2.54-1x7P TP-YQ",
+      "tailoring_note": "Paired 2x7P logical host slot (J0201 Left 7P Primary Parent + J0202 Right 7P Paired Half) kept on 1 sheet for direct visual verification against Adafruit QT Py pinout.",
+      "mounted_components": 5,
+      "dnp_components": 0,
+      "non_bom_elements": 0,
+      "components": [
+        {"ref": "J0201", "lcsc": "C42379199", "mpn": "HX PM2.54-1x7P TP-YQ", "role": "3M Parent: QT Py Left 1x7P SMD Socket (5V,GND,3V,MO,MI,SCK,RX)", "add_into_bom": true},
+        {"ref": "J0202", "lcsc": "C42379199", "mpn": "HX PM2.54-1x7P TP-YQ", "role": "Paired Half: QT Py Right 1x7P SMD Socket (A0,A1,A2,A3,SDA,SCL,TX)", "add_into_bom": true},
+        {"ref": "N_C0201", "lcsc": "C19702", "mpn": "CL10A106KP8NNNC", "role": "Near 3V3 Local Decoupling MLCC 10uF 10V", "add_into_bom": true},
+        {"ref": "LED0201", "lcsc": "C2296", "mpn": "KT-0805Y", "role": "3V3 Local Power LED (Yellow 0805 Basic, 3V3 side)", "add_into_bom": true},
+        {"ref": "R0201", "lcsc": "C21190", "mpn": "0603WAF1001T5E", "role": "3V3 LED Series Resistor 1kOhm (GND side)", "add_into_bom": true}
+      ],
+      "net_ports": [
+        "GND", "VBUS_QTPY", "3V3",
+        "ADX_P01_AIN", "ADX_P02_CLK", "ADX_P03_DE", "ADX_P04_TX", "ADX_P05_RX",
+        "ADX_P06_SCL", "ADX_P07_SDA", "ADX_P08_CS", "ADX_P09_MOSI", "ADX_P10_MISO", "ADX_P11_SCK"
+      ],
+      "intentional_nc": []
+    },
+    {
+      "page_id": "S03",
+      "rank_g2": 3,
+      "tier": "A",
+      "name": "S03_FRONT_QT",
+      "parent_ref": "J0301",
+      "parent_lcsc_id": "C160404",
+      "parent_mpn": "SM04B-SRSS-TB(LF)(SN)",
+      "mounted_components": 1,
+      "dnp_components": 2,
+      "non_bom_elements": 0,
+      "components": [
+        {"ref": "J0301", "lcsc": "C160404", "mpn": "SM04B-SRSS-TB(LF)(SN)", "role": "3M Parent: Front STEMMA QT / Qwiic JST-SH 4P RA (1:GND,2:3V3,3:SDA,4:SCL,5/6:GND)", "add_into_bom": true},
+        {"ref": "R0301", "lcsc": "C23162", "mpn": "0603WAF4701T5E", "role": "Optional I2C SCL Pull-Up 4.7kOhm (DNP)", "add_into_bom": false, "dnp": true},
+        {"ref": "R0302", "lcsc": "C23162", "mpn": "0603WAF4701T5E", "role": "Optional I2C SDA Pull-Up 4.7kOhm (DNP)", "add_into_bom": false, "dnp": true}
+      ],
+      "net_ports": ["GND", "3V3", "ADX_P06_SCL", "ADX_P07_SDA"],
+      "intentional_nc": []
+    },
+    {
+      "page_id": "S04",
+      "rank_g2": 4,
+      "tier": "B",
+      "name": "S04_BREAKOUT_16P",
+      "parent_ref": "J0401",
+      "parent_lcsc_id": "C56435440",
+      "parent_mpn": "Unpopulated 1x16P THT Pad Row (2.54mm)",
+      "mounted_components": 0,
+      "dnp_components": 0,
+      "non_bom_elements": 1,
+      "components": [
+        {"ref": "J0401", "lcsc": "C56435440", "mpn": "1x16P 2.54mm THT Pads (Unpopulated)", "role": "3M Parent: Left-Aligned 1x16P Breakout Row (r=14, G,P1..P7,G,P8..P11,3V,5V,G)", "add_into_bom": false, "dnp": true}
+      ],
+      "net_ports": [
+        "GND", "VBUS", "3V3",
+        "ADX_P01_AIN", "ADX_P02_CLK", "ADX_P03_DE", "ADX_P04_TX", "ADX_P05_RX",
+        "ADX_P06_SCL", "ADX_P07_SDA", "ADX_P08_CS", "ADX_P09_MOSI", "ADX_P10_MISO", "ADX_P11_SCK"
+      ],
+      "intentional_nc": []
+    }
+  ],
+  "board_mechanical_contract": {
+    "pcb_outline": {"width_mm": 88.0, "height_mm": 58.0, "corner_radius_mm": 4.0},
+    "m3_mounting_holes": {
+      "refs": ["MH0001", "MH0002", "MH0003", "MH0004"],
+      "coords_mm": [[6.0, 6.0], [6.0, 52.0], [82.0, 6.0], [82.0, 52.0]],
+      "drill_mm": 3.30, "washer_silk_mm": 7.0, "keepout_mm": 10.0
+    },
+    "optical_markers": {
+      "refs": ["M1", "M2", "M3", "M4"],
+      "coords_mm": [[6.0, 44.0], [82.0, 44.0], [6.0, 14.0], [82.0, 14.0]],
+      "zone_mm": 6.0
+    },
+    "bottom_test_pads": [
+      {"name": "TP_5V", "net": "VBUS", "layer": "Bottom", "dia_mm": 1.50, "paste": false, "coord_mm": [79.5, 22.0]},
+      {"name": "TP_3V", "net": "3V3", "layer": "Bottom", "dia_mm": 1.50, "paste": false, "coord_mm": [79.5, 26.0]},
+      {"name": "TP_G", "net": "GND", "layer": "Bottom", "dia_mm": 1.50, "paste": false, "coord_mm": [79.5, 30.0]}
+    ],
+    "left_proto_array": {
+      "total_holes": 229,
+      "pitch_mm": 2.54,
+      "x_start_mm": 12.25,
+      "y_start_mm": 2.90,
+      "io_large_rows": {"rows": [0, 1], "cols": 14, "count": 28, "drill_mm": 1.25, "pad_mm": 1.95},
+      "std_rows_front": {"rows": [2], "cols": 14, "count": 14, "drill_mm": 0.91, "pad_mm": 1.52},
+      "std_rows_main": {"rows": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "cols": 17, "count": 187, "drill_mm": 0.91, "pad_mm": 1.52},
+      "copper_policy": "Strict zero pre-routing & Top/Bottom GND plane Keepout"
+    }
+  },
+  "totals": {
+    "pages": 4,
+    "mounted_bom_components": 13,
+    "dnp_components": 2,
+    "non_bom_schematic_elements": 1,
+    "total_schematic_elements": 16,
+    "unique_mounted_lcsc_parts": 10,
+    "reducer_pads": 0,
+    "cuttable_sj": 0,
+    "total_nets": 17,
+    "intentional_nc_pins": 0
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Carrier for QT Py",
+  "gate": "G0",
+  "verified_at": "2027-01-01",
+  "verification_source": "EasyEDA Pro MCP (JLCEDA Pro V4.1.105) + JLCPCB Live API (getComponentDetail) + EasyEDA lib_Footprint.getGeometry()",
+  "stock_policy": "All mounted parts >= 3,000 pcs live JLCPCB stock (actual min: 8,361 pcs)",
+  "assembly_summary": {
+    "tht_parts": 1,
+    "top_smt_parts": 14,
+    "dnp_parts": 2,
+    "non_bom_cuttable_sj": 0,
+    "non_bom_breakout_16p": 1,
+    "non_bom_test_pads": 3,
+    "non_bom_m3_holes": 4,
+    "non_bom_proto_holes": 229,
+    "extended_part_types": 5,
+    "basic_part_types": 6,
+    "estimated_bom_usd_at_100": 1.2079
+  },
+  "parts": [
+    {
+      "role": "ADX-BUS v5.0 20P Right-Angle Box Header",
+      "ref_planned": "CN0101",
+      "qty": 1,
+      "mount": "THT",
+      "dnp": false,
+      "lcsc": "C9144",
+      "brand": "BOOMELE(Boom Precision Elec)",
+      "mpn": "2.54-2*10PBent Header",
+      "package": "Push-Pull,P=2.54mm",
+      "jlcpcb_class": "Extended Part",
+      "stock_verified": 8361,
+      "price_1_usd": 0.2302,
+      "price_100_usd": 0.1822,
+      "easyeda": {
+        "device_uuid": "6e423fe6381d43bf85a8c8d05adc95ff",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "92eab7fa295c419787783a41348fa99c",
+        "footprint_uuid": "082ec1acd2a842f393fd1e61595cb27f",
+        "model_3d": "IDC-TH_20P-L33.0-W13.8-H-M-R2-C10-P2.54-S2.54-TR"
+      },
+      "geometry_mm": {
+        "native_body_bbox": {"minX": -16.64, "minY": -12.455, "maxX": 16.64, "maxY": 1.653},
+        "width": 33.28,
+        "depth": 14.108,
+        "height_z": 8.9,
+        "drill_diameter": 1.10,
+        "pad_size": 1.80,
+        "placement_contract": {
+          "origin_mm": [44.0, 47.0],
+          "rotation_deg": 180,
+          "pin1_board_mm": [32.57, 45.73],
+          "pin20_board_mm": [55.43, 48.27],
+          "board_y_span_mm": [45.347, 59.455],
+          "rear_overhang_mm": 1.455,
+          "verified_ref": "Exact 0.000mm pin match with ADX 8858 v0.2 & CORE-CX5_v2 CN1001"
+        }
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_BOOMELE-Boom-Precision-Elec-2-54-2-10P_C9144.pdf"
+    },
+    {
+      "role": "QT Py 1x7P Low-Profile SMD Female Socket (H=5.0mm)",
+      "ref_planned": "J0201, J0202",
+      "qty": 2,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C42379199",
+      "brand": "hanxia",
+      "mpn": "HX PM2.54-1x7P TP-YQ",
+      "package": "SMD,P=2.54mm(Staggered pins)",
+      "jlcpcb_class": "Extended Part",
+      "stock_verified": 9612,
+      "price_1_usd": 0.2962,
+      "price_100_usd": 0.2962,
+      "price_110_usd": 0.2345,
+      "second_source_lcsc": "C55218891",
+      "easyeda": {
+        "device_uuid": "05f009844a8c4026a60ec3528adac1fa",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "477edb451394441788fd7da5007ed9e4",
+        "footprint_uuid": "21ee4f41d901492d9ababf8f0b815ff7",
+        "model_3d": "HDR-SMD_7P-P2.54_HX-PM2.54-1X7P-TP-YQ"
+      },
+      "geometry_mm": {
+        "native_body_bbox": {"minX": -9.277, "minY": -1.427, "maxX": 9.277, "maxY": 2.69},
+        "native_full_bbox": {"minX": -9.277, "minY": -3.0, "maxX": 9.277, "maxY": 3.0},
+        "length": 18.554,
+        "pad_span_width": 6.00,
+        "pad_size": [1.02, 3.00],
+        "insulation_height_z": 5.0,
+        "placement_contract": {
+          "j0201_center_mm": [58.38, 10.40],
+          "j0202_center_mm": [73.62, 10.40],
+          "rotation_deg": 90,
+          "j0201_pad_x_span_mm": [55.38, 61.38],
+          "j0202_pad_x_span_mm": [70.62, 76.62],
+          "qtpy_z_total_mm": 12.30,
+          "enclosure_ceiling_margin_mm": 1.10,
+          "pcb_reinforcement": "Teardrops + anchor vias adjacent to staggered SMD pads"
+        }
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411121402_hanxia-HX-PM2-54-1x7P-TP-YQ_C42379199.pdf"
+    },
+    {
+      "role": "Front STEMMA QT / Qwiic Connector (JST-SH 4P Right-Angle)",
+      "ref_planned": "J0301",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C160404",
+      "brand": "JST",
+      "mpn": "SM04B-SRSS-TB(LF)(SN)",
+      "package": "SMD,P=1mm,Right Angle",
+      "jlcpcb_class": "Extended Part",
+      "stock_verified": 50673,
+      "price_1_usd": 0.2277,
+      "price_100_usd": 0.1842,
+      "easyeda": {
+        "device_uuid": "eedd7219118d438da4ae449da8ca0ffa",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "924335b946fa4896905ca312b73ed4c8",
+        "footprint_uuid": "f99e2161dfa349eda709d4a9305dc522",
+        "model_3d": "CONN-SMD_SR1.00-WS-4P"
+      },
+      "geometry_mm": {
+        "native_body_bbox": {"minX": -3.147, "minY": -2.587, "maxX": 3.087, "maxY": 2.68},
+        "native_full_bbox": {"minX": -3.4, "minY": -2.838, "maxX": 3.4, "maxY": 2.713},
+        "width_with_tabs": 6.80,
+        "depth": 5.551,
+        "height_z": 2.90,
+        "placement_contract": {
+          "center_x_mm": 50.60,
+          "rotation_deg": 0,
+          "opening_direction": "-Y (Front I/O Edge)",
+          "board_x_span_mm": [47.20, 54.00],
+          "left_clearance_to_proto_c13_mm": 0.95,
+          "right_clearance_to_j0201_pad_mm": 1.38,
+          "pinout_top_view_left_to_right": {
+            "1": "GND (Black)",
+            "2": "3V3 (Red)",
+            "3": "SDA (Blue)",
+            "4": "SCL (Yellow)",
+            "5": "MOUNT_TAB (GND)",
+            "6": "MOUNT_TAB (GND)"
+          }
+        }
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_JST-SM04B-SRSS-TB-LF-SN_C160404.pdf"
+    },
+    {
+      "role": "VBUS Bidirectional Resettable Fuse (PTC 24V / 750mA hold)",
+      "ref_planned": "F0101",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C208467",
+      "brand": "BOURNS",
+      "mpn": "MF-MSMF075/24-2",
+      "package": "1812",
+      "jlcpcb_class": "Extended Part",
+      "stock_verified": 11724,
+      "price_1_usd": 0.0685,
+      "price_100_usd": 0.0544,
+      "second_source_1812_1100mA": "C262027",
+      "specs": {
+        "v_max_v": 24,
+        "i_hold_23c_a": 0.75,
+        "i_trip_23c_a": 1.50,
+        "r_min_ohm": 0.11,
+        "r1_max_ohm": 0.45,
+        "height_z_mm": 0.85,
+        "mode_a_usb_limit_spec_ma": 500,
+        "mode_a_adx_bus_nominal_max_ma": 350
+      },
+      "easyeda": {
+        "device_uuid": "a6f082ca556941beb6fbbf5f3c3dec8f",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "0bdbcee35fc94169a7302c0329b8a5d8",
+        "footprint_uuid": "6b4c4e1add6246e08a84ef66416abda1",
+        "model_3d": "F1812_L4.5-W3.2-H1.0"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_BOURNS-MF-MSMF075-24-2_C208467.pdf"
+    },
+    {
+      "role": "VBUS Surge Protection TVS Diode (6.0V Unidirectional)",
+      "ref_planned": "N_D0101",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C2980406",
+      "brand": "GOODWORK",
+      "mpn": "SMF6.0A",
+      "package": "SOD-123FL",
+      "jlcpcb_class": "Extended Part",
+      "stock_verified": 127828,
+      "price_1_usd": 0.0243,
+      "price_100_usd": 0.0243,
+      "specs": {
+        "v_rwm_v": 6.0,
+        "v_br_min_v": 6.67,
+        "v_c_max_v": 10.3,
+        "p_ppm_w": 200,
+        "height_z_mm": 1.0,
+        "polarity": "Pin 1 (-X) = Cathode (VBUS), Pin 2 (+X) = Anode (GND)"
+      },
+      "easyeda": {
+        "device_uuid": "4e69db177a1c4c6d99ad84572d72164f",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "984be679cafe4d6794be322e2cf8451e",
+        "footprint_uuid": "4b84e1acde354bb9b3d16f760d505f86",
+        "model_3d": "SOD-123FL_L2.8-W1.8-LS3.8-RD"
+      },
+      "datasheet_url": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2203092030_GOODWORK-SMF6-0A_C2980406.pdf"
+    },
+    {
+      "role": "VBUS 5V Power Indicator LED (Green 0805 Basic)",
+      "ref_planned": "LED0101",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C2297",
+      "brand": "Hubei KENTO Elec",
+      "mpn": "KT-0805G",
+      "package": "0805",
+      "jlcpcb_class": "Basic Part",
+      "stock_verified": 2871469,
+      "price_1_usd": 0.0164,
+      "price_100_usd": 0.0164,
+      "specs": {
+        "color": "Emerald Green (525nm)",
+        "vf_v": "2.6~3.1",
+        "series_r_ohm": 2200,
+        "i_nom_ma": 1.0,
+        "height_z_mm": 0.8
+      },
+      "easyeda": {
+        "device_uuid": "cabe1100a18642cca4b0bdb071599cef",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "61440457c4b144d9880964a2d2a3271b",
+        "footprint_uuid": "313092bfa732442d84c889daad09de95",
+        "model_3d": "LED0805-RD"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151820_Hubei-KENTO-Elec-KT-0805G_C2297.pdf"
+    },
+    {
+      "role": "3V3 Power Indicator LED (Yellow 0805 Basic)",
+      "ref_planned": "LED0201",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C2296",
+      "brand": "Hubei KENTO Elec",
+      "mpn": "KT-0805Y",
+      "package": "0805",
+      "jlcpcb_class": "Basic Part",
+      "stock_verified": 657717,
+      "price_1_usd": 0.0149,
+      "price_100_usd": 0.0149,
+      "specs": {
+        "color": "Yellow (590nm)",
+        "vf_v": "1.8~2.4",
+        "series_r_ohm": 1000,
+        "i_nom_ma": 1.2,
+        "height_z_mm": 0.8
+      },
+      "easyeda": {
+        "device_uuid": "0ca737e65e18404eb43378f2259d667f",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "ed7b1c4ff7424c1fb344d48e4fc5ba10",
+        "footprint_uuid": "313092bfa732442d84c889daad09de95",
+        "model_3d": "LED0805-RD"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_1806151129_Hubei-KENTO-Elec-KT-0805Y_C2296.pdf"
+    },
+    {
+      "role": "VBUS Bulk Decoupling Capacitor (22uF 25V 1206 Basic)",
+      "ref_planned": "N_C0101, N_C0102",
+      "qty": 2,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C12891",
+      "brand": "Samsung Electro-Mechanics",
+      "mpn": "CL31A226KAHNNNE",
+      "package": "1206",
+      "jlcpcb_class": "Basic Part",
+      "stock_verified": 1465597,
+      "price_1_usd": 0.0615,
+      "price_100_usd": 0.0615,
+      "specs": {"value": "22uF", "voltage_v": 25, "dielectric": "X5R", "height_z_mm": 1.6},
+      "easyeda": {
+        "device_uuid": "508c6d58b15440aaa060c987c88750dc",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "c3339bf968214ac1a3364da72e3bd888",
+        "footprint_uuid": "662a139c6673408a9f29eec4494c53e9",
+        "model_3d": "C1206_L3.2-W1.6-H1.3"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A226KAHNNNE_C12891.pdf"
+    },
+    {
+      "role": "3V3 Local Decoupling Capacitor (10uF 10V 0603 Basic)",
+      "ref_planned": "N_C0201",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C19702",
+      "brand": "Samsung Electro-Mechanics",
+      "mpn": "CL10A106KP8NNNC",
+      "package": "0603",
+      "jlcpcb_class": "Basic Part",
+      "stock_verified": 8315557,
+      "price_1_usd": 0.0131,
+      "price_100_usd": 0.0131,
+      "specs": {"value": "10uF", "voltage_v": 10, "dielectric": "X5R", "height_z_mm": 0.8},
+      "easyeda": {
+        "device_uuid": "9f83e90cf78c4f3396a8045b3e521dd5",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "2383390d460048ed9f9941f5ba1674ca",
+        "footprint_uuid": "f499007f726c45dbbd59d7d6a82bc126",
+        "model_3d": "C0603_L1.6-W0.8-H0.8"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf"
+    },
+    {
+      "role": "VBUS LED Current Limit Resistor (2.2kOhm 0603 Basic)",
+      "ref_planned": "R0101",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C4190",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF2201T5E",
+      "package": "0603",
+      "jlcpcb_class": "Basic Part",
+      "stock_verified": 3023680,
+      "price_1_usd": 0.0015,
+      "price_100_usd": 0.0015,
+      "easyeda": {
+        "device_uuid": "be60f304bdf4486e908bd15535a43c6d",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "2a6523e6463949f58184a25fade1f911",
+        "footprint_uuid": "b44c1b381d26462586b8a8d9fac22ec8",
+        "model_3d": "R0603"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+    },
+    {
+      "role": "3V3 LED Current Limit Resistor (1kOhm 0603 Basic)",
+      "ref_planned": "R0201",
+      "qty": 1,
+      "mount": "Top SMT",
+      "dnp": false,
+      "lcsc": "C21190",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF1001T5E",
+      "package": "0603",
+      "jlcpcb_class": "Basic Part",
+      "stock_verified": 29037468,
+      "price_1_usd": 0.0015,
+      "price_100_usd": 0.0015,
+      "easyeda": {
+        "device_uuid": "2340647df7144fc5a30489ed06518eb5",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "9a91e91e9eed4d1398253ad92400dfec",
+        "footprint_uuid": "b44c1b381d26462586b8a8d9fac22ec8",
+        "model_3d": "R0603"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
+    },
+    {
+      "role": "Optional I2C Pull-Up Resistor (4.7kOhm 0603 Basic — DNP)",
+      "ref_planned": "R0301, R0302",
+      "qty": 2,
+      "mount": "Top SMT (DNP)",
+      "dnp": true,
+      "lcsc": "C23162",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "mpn": "0603WAF4701T5E",
+      "package": "0603",
+      "jlcpcb_class": "Basic Part",
+      "stock_verified": 19322983,
+      "price_1_usd": 0.0014,
+      "price_100_usd": 0.0014,
+      "easyeda": {
+        "device_uuid": "4c1efea8e0884946a0b9422079d22f25",
+        "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+        "symbol_uuid": "fdc127ca84b64fa7aaacab306020b46f",
+        "footprint_uuid": "b44c1b381d26462586b8a8d9fac22ec8",
+        "model_3d": "R0603"
+      },
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
+    }
+  ],
+  "non_bom_patterns": [
+    {
+      "role": "Left-Aligned 1x16P Breakout Header Pads (Unpopulated THT)",
+      "ref_planned": "J0401",
+      "qty": 1,
+      "add_into_bom": false,
+      "add_into_pcb": true,
+      "spec": "1x16P, P=2.54mm, drill=0.91mm, pad=1.52mm, row r=14 (Y=38.46mm, X=12.25..50.35mm), Pinout: G, P1..P7, G, P8..P11, 3V, 5V, G"
+    },
+    {
+      "role": "Production Inspection Test Pads (Bottom Layer)",
+      "ref_planned": "TP0501, TP0502, TP0503",
+      "qty": 3,
+      "add_into_bom": false,
+      "add_into_pcb": true,
+      "spec": "Bottom SMD circular exposed copper pad D=1.50mm (no paste mask): TP_5V (VBUS), TP_3V (3V3), TP_G (GND)"
+    },
+    {
+      "role": "8858 v0.2 M3 Mounting Holes (NPTH)",
+      "ref_planned": "MH0001..MH0004",
+      "qty": 4,
+      "add_into_bom": false,
+      "add_into_pcb": true,
+      "spec": "NPTH D=3.30mm at (6,6), (6,52), (82,6), (82,52) mm; washer silk D=7.0mm; keepout D=10.0mm"
+    },
+    {
+      "role": "8858 v0.2 Optical Alignment & DataMatrix Markers",
+      "ref_planned": "M1..M4",
+      "qty": 4,
+      "add_into_bom": false,
+      "add_into_pcb": true,
+      "spec": "6.0x6.0mm zones at (6,44), (82,44), (6,14), (82,14) mm (M1..M3 bullseye, M4 DataMatrix)"
+    },
+    {
+      "role": "Left Free Prototype Area (229 PTH Holes, Zero Pre-Routing, GND Plane Keepout)",
+      "ref_planned": "PROTO_ARRAY",
+      "qty": 229,
+      "add_into_bom": false,
+      "add_into_pcb": true,
+      "spec": "2.54mm grid: r=0..1 x c=0..13 (28 holes: drill=1.25mm/pad=1.95mm for up to 7-pole 5.08mm terminal block) + r=2 x c=0..13 & r=3..13 x c=0..16 (201 holes: drill=0.91mm/pad=1.52mm)"
+    }
+  ],
+  "bundled_accessories": [
+    {
+      "role": "1x7P Short Male Pin Header (for user's Adafruit QT Py)",
+      "qty": 2,
+      "spec": "2.54mm pitch, plastic insulator height ~1.5mm, mating pin length ~3.0mm (prevents bottoming out in H=5.0mm C42379199 socket and ensures Z_total = 12.30mm <= 13.40mm)"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "andon_gate": "G8",
+  "project": "ADX Carrier for QT Py",
+  "copper_lock_sha256_expected": "9cd63970688de160dbb8302e3542830e7fe471a3fc942b9582b13a15369c0fc1",
+  "copper_lock_sha256_actual": "9cd63970688de160dbb8302e3542830e7fe471a3fc942b9582b13a15369c0fc1",
+  "copper_lock_match": true,
+  "total_drc_errors": 0,
+  "typography_tokens_used": [
+    "H2 (2.00mm)",
+    "BODY (1.50mm)",
+    "CAPTION (1.10mm)"
+  ],
+  "min_text_height_mm": 1.1,
+  "min_stroke_width_mm": 0.15,
+  "zone_d_designators_moved_to_assembly": 16,
+  "logos_placed": [
+    "adx_v5_logo_3 (Top L3)",
+    "arle_d3_cc_lockup (Bottom L4)"
+  ],
+  "optical_markers": [
+    "M1-M3 Bullseye (Top+Bot)",
+    "M4 5x5mm Solid 2D Target (Top L3)"
+  ],
+  "m3_washer_circles_phi7_mm": 4,
+  "fab_id_zone_mm": {
+    "x_back": [
+      14.6,
+      28.6
+    ],
+    "y": [
+      2.4,
+      5.9
+    ],
+    "size": [
+      14.0,
+      3.5
+    ],
+    "blank": true
+  }
+}

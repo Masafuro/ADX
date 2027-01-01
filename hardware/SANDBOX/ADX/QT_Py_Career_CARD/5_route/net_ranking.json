@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "project": "ADX Carrier for QT Py",
+  "gate": "G5",
+  "policy": "Strict no-tie 1..16 Net Ranking across 3 micro-batches. Zero intrusion into Left 229-hole Proto Area. Solid Bottom GND plane preserved under QT Py & bus.",
+  "sanctuary_keepouts_mm": {
+    "proto_low_r0_r2": { "xmin": 11.275, "xmax": 46.245, "ymin": 1.926, "ymax": 8.741 },
+    "proto_high_r3_r13": { "xmin": 11.490, "xmax": 53.650, "ymin": 9.761, "ymax": 36.681 }
+  },
+  "batches": [
+    {
+      "batch_id": 1,
+      "name": "Power Trunk, Local 3V3 & Status LEDs",
+      "nets": [
+        { "rank": 1, "net": "VBUS_QTPY", "net_class": "VBUS_TRUNK", "width_mm": 0.90, "via_mm": [0.40, 0.80], "strategy": "L1-only 0-via direct left flank X=54.52 from J0201.1 to F0101.1" },
+        { "rank": 2, "net": "VBUS", "net_class": "VBUS_TRUNK", "width_mm": 0.90, "via_mm": [0.40, 0.80], "strategy": "L1 trunk F0101.2->N_C0101/N_D0101/N_C0102->CN0101.17-20->J0401.15; L2 bridge Y=44.30 to LED0101.1 & TP_5V" },
+        { "rank": 3, "net": "3V3", "net_class": "PWR_3V3", "width_mm": 0.40, "via_mm": [0.30, 0.60], "strategy": "L1 source J0201.3->N_C0201.1->R0302.1->R0301.1; short L2 tunnel Y=7.86 to J0301.2; L2 bar Y=41.00 to J0401.14, LED0201.1 & TP_3V" },
+        { "rank": 4, "net": "LED_VBUS_K", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "L1-only 0-via straight 2.79mm drop LED0101.2->R0101.1" },
+        { "rank": 5, "net": "LED_3V3_K", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "L1-only 0-via straight 2.79mm drop LED0201.2->R0201.1" }
+      ]
+    },
+    {
+      "batch_id": 2,
+      "name": "High-Speed SPI & Front/Bus I2C",
+      "nets": [
+        { "rank": 6, "net": "ADX_P11_SCK", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0201.6 -> Gate 1 L1 -> North Highway Y=49.8 -> CN0101.15 -> South Harp L1 -> J0401.13" },
+        { "rank": 7, "net": "ADX_P09_MOSI", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0201.4 -> Gate 1 L1 -> North Highway Y=51.0 -> CN0101.13 -> South Harp L1 -> J0401.11" },
+        { "rank": 8, "net": "ADX_P10_MISO", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0201.5 -> Gate 1 L1 -> North Highway Y=50.4 -> CN0101.14 -> South Harp L1 -> J0401.12" },
+        { "rank": 9, "net": "ADX_P08_CS", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0202.4 -> Gate 1 L1 -> North Highway Y=51.6 -> CN0101.12 -> South Harp L1 -> J0401.10" },
+        { "rank": 10, "net": "ADX_P06_SCL", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0202.6 -> R0301.2 -> North Highway Y=52.8 -> CN0101.9 -> South Harp L1 -> J0401.7; L2 branch Y=8.60 -> J0301.4" },
+        { "rank": 11, "net": "ADX_P07_SDA", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0202.5 -> R0302.2 -> North Highway Y=52.2 -> CN0101.10 -> South Harp L1 -> J0401.8; L2 branch Y=7.10 -> J0301.3" }
+      ]
+    },
+    {
+      "batch_id": 3,
+      "name": "UART & Analog / General-Purpose Bus",
+      "nets": [
+        { "rank": 12, "net": "ADX_P04_TX", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0202.7 -> Gate 2 L1 -> North Highway Y=54.0 -> CN0101.7 -> South Harp L1 -> J0401.5" },
+        { "rank": 13, "net": "ADX_P05_RX", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0201.7 -> Gate 1 L1 -> North Highway Y=53.4 -> CN0101.8 -> South Harp L1 -> J0401.6" },
+        { "rank": 14, "net": "ADX_P03_DE", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0202.3 -> Gate 2 L1 -> North Highway Y=54.6 -> CN0101.6 -> South Harp L1 -> J0401.4" },
+        { "rank": 15, "net": "ADX_P02_CLK", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0202.2 -> Gate 2 L1 -> North Highway Y=55.2 -> CN0101.4 -> South Harp L1 -> J0401.3" },
+        { "rank": 16, "net": "ADX_P01_AIN", "net_class": "SIGNAL", "width_mm": 0.25, "via_mm": [0.30, 0.60], "strategy": "J0202.1 -> Gate 2 L1 -> North Highway Y=55.8 -> CN0101.2 -> South Harp L1 -> J0401.2" }
+      ]
+    }
+  ]
+}
