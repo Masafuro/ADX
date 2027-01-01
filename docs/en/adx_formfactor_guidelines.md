@@ -100,7 +100,7 @@ Requirements are classified using **RFC 2119** levels.
 
 ### 4.3 Silkscreen Typography & Vendor-Neutral DFM
 - **[SHOULD] 4-Token Typography Standard**: Follow the [ADX PCB Silkscreen & Typography Rules](pcb_typography_rules.md) (`H1 2.70 / H2 2.00 / Body 1.50 / Caption 1.10 mm`, min stroke **`0.15 mm`**; never below `1.00 mm` height). Include a `90°` vertical `Body (1.50 mm)` pinout strip (or legend table) and `P1▲` below the IDC header.
-- **[SHOULD] Vendor-Neutral DFM & `FAB ID ZONE`**: Do not bake vendor-specific order placeholders (`JLCJLCJLCJLC`) into published Gerbers. Reserve a `14.0 × 3.0 mm` blank `FAB ID ZONE` on `BottomSilkscreen` so any standard PCB factory can fabricate the board directly.
+- **[SHOULD] Vendor-Neutral DFM & `FAB ID ZONE` (Per-Fab Switching)**: Because order placeholders (`JLCJLCJLCJLC` / `WayWayWay`) and `Mark on PCB` reservation blocks **vary by PCB manufacturer**, reserve a `14.0 × 3.0 mm` blank `FAB ID ZONE` on `BottomSilkscreen` in generic distribution Gerbers and switch vendor-specific markings per target factory in fab-specific order packages (e.g., `release_jlcpcb/`), keeping the base design manufacturable at any standard PCB factory.
 
 ---
 
@@ -133,7 +133,7 @@ Before releasing Gerbers for fabrication:
 - [ ] **[SHOULD]** Is transformer isolation used for industrial `24 V / 48 V` supplies?
 - [ ] **[SHOULD]** For vibration/enclosure compatibility, does the board use a right-angle latched eject header at `(44.0, 47.0) mm` and `R = 4.0 mm` corner fillets?
 - [ ] **[SHOULD]** Does the board satisfy `8858 v0.2` enclosure geometry (`76.0 × 46.0 mm` M3 pitch, `Φ7.0 mm` washer silk, `3.0 mm` card guides, `+1.0–+1.5 mm` front I/O protrusion)?
-- [ ] **[SHOULD]** Does silkscreen follow [PCB Typography Rules](pcb_typography_rules.md) (`H ≥ 1.10 mm / W ≥ 0.15 mm`), with no vendor order placeholder (`JLCJLCJLCJLC`) baked into canonical Gerbers?
+- [ ] **[SHOULD]** Does silkscreen follow [PCB Typography Rules](pcb_typography_rules.md) (`H ≥ 1.10 mm / W ≥ 0.15 mm`), and do any order placeholders / `Mark on PCB` reservation blocks match the release type (generic vs. fab-specific package) and target manufacturer?
 
 ---
 
